@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Recurrent uric acid nephrolithiasis with acute flank pain",
+    "New-onset atrial fibrillation associated with elevated LDH",
+    "Hypercalcemia and leukocyturia",
+    "Need to identify the most useful diagnostic test/maneuver among imaging and cardiac studies",
+    "Possible embolic renal infarction presenting as renal colic mimic"
+  ],
+  "rationale": "The key diagnostic dilemma is distinguishing recurrent nephrolithiasis from alternative causes of acute flank pain, particularly renal infarction associated with new atrial fibrillation and elevated LDH. Evidence is needed on recommended diagnostic approaches and the performance/utility of contrast-enhanced CT versus other imaging modalities in suspected renal infarction or atypical renal colic presentations. Guideline sources and primary literature are complementary here.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline or consensus recommendations on diagnostic evaluation of suspected renal infarction or acute flank pain in patients with atrial fibrillation, including preferred imaging modalities.",
+      "queries": [
+        "renal infarction guideline diagnosis contrast-enhanced CT atrial fibrillation",
+        "acute flank pain atrial fibrillation renal infarction imaging recommendations",
+        "renal artery embolism diagnosis guideline CT angiography",
+        "urolithiasis differential diagnosis renal infarction guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve studies and reviews comparing diagnostic yield of CT with contrast, ultrasound, IVU, plain radiography, and echocardiography in renal infarction or renal colic mimics associated with atrial fibrillation.",
+      "queries": [
+        "renal infarction presenting as renal colic elevated LDH atrial fibrillation contrast CT",
+        "diagnostic accuracy contrast-enhanced CT renal infarction review",
+        "acute renal infarction imaging findings CT ultrasound IVU",
+        "atrial fibrillation flank pain renal infarction case series diagnosis"
+      ]
+    }
+  ]
+}

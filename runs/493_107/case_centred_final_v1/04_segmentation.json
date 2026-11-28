@@ -1,0 +1,1045 @@
+{
+  "schema_version": "1.1",
+  "count": 29,
+  "external_count": 25,
+  "clinical_count": 4,
+  "spans": [
+    {
+      "span_id": "sp_2f4e7acd63d9b9644b5bd8d7",
+      "text": "Diagnosis is essentially based on history, physical examination, a complete blood count and an examination of the peripheral blood smear.",
+      "evidence_id": "ev_9ddf5e1453e4c512355c500c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9ddf5e1453e4c512355c500c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "672b9b9835a3b3f8a66d2814cd2610d23517304647f2ae9fbd0be7e635c6667a",
+        "response_sha256": "dd5b4ab6ebd8312c4b0d33d1c77204e95ebbe318e0de2a465c33cdb39bbd359e",
+        "started_at": "2026-09-28T12:26:38.523288+00:00",
+        "completed_at": "2026-09-28T12:26:39.543240+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 137
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9ddf5e1453e4c512355c500c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9ddf5e1453e4c512355c500c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6cf62c656c191a4e74a88410",
+      "text": "Treatment is recommended taking into account the clinical picture and number of platelets.",
+      "evidence_id": "ev_9ddf5e1453e4c512355c500c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9ddf5e1453e4c512355c500c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "672b9b9835a3b3f8a66d2814cd2610d23517304647f2ae9fbd0be7e635c6667a",
+        "response_sha256": "dd5b4ab6ebd8312c4b0d33d1c77204e95ebbe318e0de2a465c33cdb39bbd359e",
+        "started_at": "2026-09-28T12:26:38.523288+00:00",
+        "completed_at": "2026-09-28T12:26:39.543240+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 138,
+        "end_char": 228
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9ddf5e1453e4c512355c500c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9ddf5e1453e4c512355c500c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f8d3ce382a4947f073831680",
+      "text": "The main difference between these guidelines and those from ASH are: AIEOP guidelines rely on the opinion of the members of the consensus conference, ASH ones on a panel of experts; therapeutic options include only products available in Italy; the indications to treatment rely more on clinical picture than on platelet number.",
+      "evidence_id": "ev_9ddf5e1453e4c512355c500c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9ddf5e1453e4c512355c500c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "672b9b9835a3b3f8a66d2814cd2610d23517304647f2ae9fbd0be7e635c6667a",
+        "response_sha256": "dd5b4ab6ebd8312c4b0d33d1c77204e95ebbe318e0de2a465c33cdb39bbd359e",
+        "started_at": "2026-09-28T12:26:38.523288+00:00",
+        "completed_at": "2026-09-28T12:26:39.543240+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 229,
+        "end_char": 556
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9ddf5e1453e4c512355c500c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9ddf5e1453e4c512355c500c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fb4018cfdb00b2bc3ab8cd8d",
+      "text": "Bernard-Soulier syndrome (BSS) is an inherited platelet function disorder caused by mutations in the genes that encode the glycoprotein (GP) Ibα and GPIbβ subunits, as well as the GPIX subunit in the GPIbIX complex, which is located on the platelet surface and has roles in platelet adhesion and activation.",
+      "evidence_id": "ev_450d1a3d405f8513fdb2f3e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_450d1a3d405f8513fdb2f3e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "75a3c4a422b91f894a243af094f25ae0c07e7cbdb286793067e7e5aae65289ed",
+        "response_sha256": "0756be62ba95355631e5de90a757a97cf6382c5a927b564d7d3a2b2e28ddb076",
+        "started_at": "2026-09-28T12:26:39.552851+00:00",
+        "completed_at": "2026-09-28T12:26:40.565272+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 307
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_450d1a3d405f8513fdb2f3e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_450d1a3d405f8513fdb2f3e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ca6c7ed26e8dc843a159f4ac",
+      "text": "Patients with autosomal recessively inherited biallelic BSS have a homozygous or compound heterozygous expression in the GPIbα, GPIbβ, and GPIX subunits of the GPIbIX complex.",
+      "evidence_id": "ev_450d1a3d405f8513fdb2f3e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_450d1a3d405f8513fdb2f3e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "75a3c4a422b91f894a243af094f25ae0c07e7cbdb286793067e7e5aae65289ed",
+        "response_sha256": "0756be62ba95355631e5de90a757a97cf6382c5a927b564d7d3a2b2e28ddb076",
+        "started_at": "2026-09-28T12:26:39.552851+00:00",
+        "completed_at": "2026-09-28T12:26:40.565272+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 308,
+        "end_char": 483
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_450d1a3d405f8513fdb2f3e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_450d1a3d405f8513fdb2f3e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_10f92dee624d6186364ce6e5",
+      "text": "Patients with autosomal dominantly inherited monoallelic BSS have a heterozygous expression in only the GPIbα and GPIbβ subunits of the GPIbIX complex.",
+      "evidence_id": "ev_450d1a3d405f8513fdb2f3e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_450d1a3d405f8513fdb2f3e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "75a3c4a422b91f894a243af094f25ae0c07e7cbdb286793067e7e5aae65289ed",
+        "response_sha256": "0756be62ba95355631e5de90a757a97cf6382c5a927b564d7d3a2b2e28ddb076",
+        "started_at": "2026-09-28T12:26:39.552851+00:00",
+        "completed_at": "2026-09-28T12:26:40.565272+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 484,
+        "end_char": 635
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_450d1a3d405f8513fdb2f3e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_450d1a3d405f8513fdb2f3e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_96377780f2ca292d4bdc71f1",
+      "text": "To date, no BSS mutations in the GP5 gene have been reported.",
+      "evidence_id": "ev_450d1a3d405f8513fdb2f3e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_450d1a3d405f8513fdb2f3e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "75a3c4a422b91f894a243af094f25ae0c07e7cbdb286793067e7e5aae65289ed",
+        "response_sha256": "0756be62ba95355631e5de90a757a97cf6382c5a927b564d7d3a2b2e28ddb076",
+        "started_at": "2026-09-28T12:26:39.552851+00:00",
+        "completed_at": "2026-09-28T12:26:40.565272+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 636,
+        "end_char": 697
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_450d1a3d405f8513fdb2f3e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_450d1a3d405f8513fdb2f3e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0949682ab1a36c2fc6887329",
+      "text": "Patients with biallelic form are usually diagnosed at a young age, typically with mucocutaneous bleeding, whereas monoallelic forms are generally identified later in life and are frequently misdiagnosed with immune thrombocytopenic purpura (ITP).",
+      "evidence_id": "ev_450d1a3d405f8513fdb2f3e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_450d1a3d405f8513fdb2f3e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "75a3c4a422b91f894a243af094f25ae0c07e7cbdb286793067e7e5aae65289ed",
+        "response_sha256": "0756be62ba95355631e5de90a757a97cf6382c5a927b564d7d3a2b2e28ddb076",
+        "started_at": "2026-09-28T12:26:39.552851+00:00",
+        "completed_at": "2026-09-28T12:26:40.565272+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 698,
+        "end_char": 944
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_450d1a3d405f8513fdb2f3e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_450d1a3d405f8513fdb2f3e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a88d3c057293c84385ede78f",
+      "text": "In biallelic BSS, giant platelets in the peripheral blood smear, absence of ristocetin-induced platelet aggregation (RIPA) using light transmission aggregometry (LTA), and complete loss of GPIbIX complex in flow cytometry are observed, whereas in monoallelic forms, genetic diagnosis is recommended due to the presence of large platelets in the peripheral blood smear, decreased or normal RIPA response in LTA, and partial loss or normal GPIbIX complex in flow cytometry.",
+      "evidence_id": "ev_450d1a3d405f8513fdb2f3e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_450d1a3d405f8513fdb2f3e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "75a3c4a422b91f894a243af094f25ae0c07e7cbdb286793067e7e5aae65289ed",
+        "response_sha256": "0756be62ba95355631e5de90a757a97cf6382c5a927b564d7d3a2b2e28ddb076",
+        "started_at": "2026-09-28T12:26:39.552851+00:00",
+        "completed_at": "2026-09-28T12:26:40.565272+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 945,
+        "end_char": 1416
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_450d1a3d405f8513fdb2f3e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_450d1a3d405f8513fdb2f3e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a74fed7b7494a0cedba37427",
+      "text": "Platelet transfusion is the main therapy but recombinant factor VIIa is advised in alloimmunized patients, and allogeneic stem cell transplantation is suggested in refractory cases.",
+      "evidence_id": "ev_450d1a3d405f8513fdb2f3e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_450d1a3d405f8513fdb2f3e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "75a3c4a422b91f894a243af094f25ae0c07e7cbdb286793067e7e5aae65289ed",
+        "response_sha256": "0756be62ba95355631e5de90a757a97cf6382c5a927b564d7d3a2b2e28ddb076",
+        "started_at": "2026-09-28T12:26:39.552851+00:00",
+        "completed_at": "2026-09-28T12:26:40.565272+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1417,
+        "end_char": 1598
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_450d1a3d405f8513fdb2f3e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_450d1a3d405f8513fdb2f3e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_987e94dfac482dfa9f3b89fb",
+      "text": "Antifibrinolytics and oral contraceptives are utilized as supplementary treatments.",
+      "evidence_id": "ev_450d1a3d405f8513fdb2f3e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_450d1a3d405f8513fdb2f3e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "75a3c4a422b91f894a243af094f25ae0c07e7cbdb286793067e7e5aae65289ed",
+        "response_sha256": "0756be62ba95355631e5de90a757a97cf6382c5a927b564d7d3a2b2e28ddb076",
+        "started_at": "2026-09-28T12:26:39.552851+00:00",
+        "completed_at": "2026-09-28T12:26:40.565272+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1599,
+        "end_char": 1682
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_450d1a3d405f8513fdb2f3e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_450d1a3d405f8513fdb2f3e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_bdf45d58662ae1efb66c2490",
+      "text": "Finally, differentiation from ITP is critical due to differences in management.",
+      "evidence_id": "ev_450d1a3d405f8513fdb2f3e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_450d1a3d405f8513fdb2f3e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "75a3c4a422b91f894a243af094f25ae0c07e7cbdb286793067e7e5aae65289ed",
+        "response_sha256": "0756be62ba95355631e5de90a757a97cf6382c5a927b564d7d3a2b2e28ddb076",
+        "started_at": "2026-09-28T12:26:39.552851+00:00",
+        "completed_at": "2026-09-28T12:26:40.565272+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1683,
+        "end_char": 1762
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_450d1a3d405f8513fdb2f3e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_450d1a3d405f8513fdb2f3e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b8c87a263a25ea050e64b015",
+      "text": "Thus, BSS should be kept in mind in",
+      "evidence_id": "ev_450d1a3d405f8513fdb2f3e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_450d1a3d405f8513fdb2f3e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "75a3c4a422b91f894a243af094f25ae0c07e7cbdb286793067e7e5aae65289ed",
+        "response_sha256": "0756be62ba95355631e5de90a757a97cf6382c5a927b564d7d3a2b2e28ddb076",
+        "started_at": "2026-09-28T12:26:39.552851+00:00",
+        "completed_at": "2026-09-28T12:26:40.565272+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1763,
+        "end_char": 1798
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_450d1a3d405f8513fdb2f3e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_450d1a3d405f8513fdb2f3e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f8ef5b8eac75ef19de14ee41",
+      "text": "A recent evaluation carried out by the Associazione Italiana di Ematologia e Oncologia Pediatrica (AIEOP) about practice management of acute childhood idiopathic thrombocytopenic purpura (ITP) revealed a remarkable difference of behaviors among the different AIEOP centers.",
+      "evidence_id": "ev_65f0ea37a802cc37c1f0b7d3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65f0ea37a802cc37c1f0b7d3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "21df87c1c4dc9f80068f2ff753d0eb6695dcdaeedc68ed0393870a3137636e55",
+        "response_sha256": "02b548b56533dbf5c1d5d15051b6bc14cfa5c09516055b46ed8afe15f06c788e",
+        "started_at": "2026-09-28T12:26:40.570764+00:00",
+        "completed_at": "2026-09-28T12:26:41.427583+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 273
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65f0ea37a802cc37c1f0b7d3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65f0ea37a802cc37c1f0b7d3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b674dda8621d710b04aa98fc",
+      "text": "A need for common practice guidelines for this frequent illness arose from this observation.",
+      "evidence_id": "ev_65f0ea37a802cc37c1f0b7d3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65f0ea37a802cc37c1f0b7d3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "21df87c1c4dc9f80068f2ff753d0eb6695dcdaeedc68ed0393870a3137636e55",
+        "response_sha256": "02b548b56533dbf5c1d5d15051b6bc14cfa5c09516055b46ed8afe15f06c788e",
+        "started_at": "2026-09-28T12:26:40.570764+00:00",
+        "completed_at": "2026-09-28T12:26:41.427583+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 274,
+        "end_char": 366
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65f0ea37a802cc37c1f0b7d3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65f0ea37a802cc37c1f0b7d3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c0eec0c8a3ab764448ad05cb",
+      "text": "Our aim was to make the diagnosis and treatment of childhood ITP uniform.",
+      "evidence_id": "ev_65f0ea37a802cc37c1f0b7d3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65f0ea37a802cc37c1f0b7d3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "21df87c1c4dc9f80068f2ff753d0eb6695dcdaeedc68ed0393870a3137636e55",
+        "response_sha256": "02b548b56533dbf5c1d5d15051b6bc14cfa5c09516055b46ed8afe15f06c788e",
+        "started_at": "2026-09-28T12:26:40.570764+00:00",
+        "completed_at": "2026-09-28T12:26:41.427583+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 367,
+        "end_char": 440
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65f0ea37a802cc37c1f0b7d3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65f0ea37a802cc37c1f0b7d3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8d23f39f6f2f90b9bc76d334",
+      "text": "In the future we will evaluate the influence of these guidelines on practice behaviors.",
+      "evidence_id": "ev_65f0ea37a802cc37c1f0b7d3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65f0ea37a802cc37c1f0b7d3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "21df87c1c4dc9f80068f2ff753d0eb6695dcdaeedc68ed0393870a3137636e55",
+        "response_sha256": "02b548b56533dbf5c1d5d15051b6bc14cfa5c09516055b46ed8afe15f06c788e",
+        "started_at": "2026-09-28T12:26:40.570764+00:00",
+        "completed_at": "2026-09-28T12:26:41.427583+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 441,
+        "end_char": 528
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65f0ea37a802cc37c1f0b7d3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65f0ea37a802cc37c1f0b7d3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f97dac28417561599d1da816",
+      "text": "A 53-year-old male presented with fevers, chills, a productive cough and severe haemoptysis.",
+      "evidence_id": "ev_57b27ca53fdce673032358cf",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_57b27ca53fdce673032358cf"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "12b0e4f4fd1182153dbedfa49096aaa1c848bb1b8404e7a71fa16f6fb336a1dd",
+        "response_sha256": "1592fef0533da88b306a182f4f86f2288a176b2814447039dfb1eab75a8bb31e",
+        "started_at": "2026-09-28T12:26:41.434056+00:00",
+        "completed_at": "2026-09-28T12:26:42.377088+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 92
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_57b27ca53fdce673032358cf.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_57b27ca53fdce673032358cf.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a068f2b83432275c4d9d6988",
+      "text": "Blood work was remarkable for leukocytosis, severe thrombocytopenia and hyponatraemia.",
+      "evidence_id": "ev_57b27ca53fdce673032358cf",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_57b27ca53fdce673032358cf"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "12b0e4f4fd1182153dbedfa49096aaa1c848bb1b8404e7a71fa16f6fb336a1dd",
+        "response_sha256": "1592fef0533da88b306a182f4f86f2288a176b2814447039dfb1eab75a8bb31e",
+        "started_at": "2026-09-28T12:26:41.434056+00:00",
+        "completed_at": "2026-09-28T12:26:42.377088+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 93,
+        "end_char": 179
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_57b27ca53fdce673032358cf.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_57b27ca53fdce673032358cf.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_85ddb6aab92425dea16b0fdd",
+      "text": "Computed tomography (CT) imaging showed left lower lobe lung consolidation, and a peripheral blood smear showed giant platelets consistent with ITP.",
+      "evidence_id": "ev_57b27ca53fdce673032358cf",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_57b27ca53fdce673032358cf"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "12b0e4f4fd1182153dbedfa49096aaa1c848bb1b8404e7a71fa16f6fb336a1dd",
+        "response_sha256": "1592fef0533da88b306a182f4f86f2288a176b2814447039dfb1eab75a8bb31e",
+        "started_at": "2026-09-28T12:26:41.434056+00:00",
+        "completed_at": "2026-09-28T12:26:42.377088+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 180,
+        "end_char": 328
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_57b27ca53fdce673032358cf.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_57b27ca53fdce673032358cf.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_38c14c9e4df8379aaf4156f6",
+      "text": "Legionella urine antigen testing returned positive.",
+      "evidence_id": "ev_57b27ca53fdce673032358cf",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_57b27ca53fdce673032358cf"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "12b0e4f4fd1182153dbedfa49096aaa1c848bb1b8404e7a71fa16f6fb336a1dd",
+        "response_sha256": "1592fef0533da88b306a182f4f86f2288a176b2814447039dfb1eab75a8bb31e",
+        "started_at": "2026-09-28T12:26:41.434056+00:00",
+        "completed_at": "2026-09-28T12:26:42.377088+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 329,
+        "end_char": 380
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_57b27ca53fdce673032358cf.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_57b27ca53fdce673032358cf.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_68066bd9ebe693f81299e4ab",
+      "text": "He was treated with intravenous immunoglobin, steroid taper and a ten-day course of azithromycin, which led to normalisation of his platelet count and resolution of the pneumonia.",
+      "evidence_id": "ev_57b27ca53fdce673032358cf",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_57b27ca53fdce673032358cf"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "12b0e4f4fd1182153dbedfa49096aaa1c848bb1b8404e7a71fa16f6fb336a1dd",
+        "response_sha256": "1592fef0533da88b306a182f4f86f2288a176b2814447039dfb1eab75a8bb31e",
+        "started_at": "2026-09-28T12:26:41.434056+00:00",
+        "completed_at": "2026-09-28T12:26:42.377088+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 381,
+        "end_char": 560
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_57b27ca53fdce673032358cf.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_57b27ca53fdce673032358cf.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cf2bccd2e5d7dbd6b626c9e9",
+      "text": "L. pneumophila can lead to complement-mediated destruction of platelets resulting in ITP.",
+      "evidence_id": "ev_66381c2c18077f121d5997ee",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_66381c2c18077f121d5997ee"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9b4af4836bce86d60e7436c35b46ed599245e757cbb452e242a05e4d079416b6",
+        "response_sha256": "c4244577149bafb67212f3b29d9290986a7769062b6ecf0a996bbd212df474ad",
+        "started_at": "2026-09-28T12:26:42.383588+00:00",
+        "completed_at": "2026-09-28T12:26:43.151195+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 89
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_66381c2c18077f121d5997ee.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_66381c2c18077f121d5997ee.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b2c080e4552dcd01c97e0daa",
+      "text": "Antibodies against L. pneumophila can also cross-react with the enzyme ADAMTS13, inhibiting its function and resulting in TTP and HUS.",
+      "evidence_id": "ev_66381c2c18077f121d5997ee",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_66381c2c18077f121d5997ee"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9b4af4836bce86d60e7436c35b46ed599245e757cbb452e242a05e4d079416b6",
+        "response_sha256": "c4244577149bafb67212f3b29d9290986a7769062b6ecf0a996bbd212df474ad",
+        "started_at": "2026-09-28T12:26:42.383588+00:00",
+        "completed_at": "2026-09-28T12:26:43.151195+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 90,
+        "end_char": 224
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_66381c2c18077f121d5997ee.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_66381c2c18077f121d5997ee.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f2a46d65c8f7b84ced74047d",
+      "text": "Additionally, L. pneumophila can infect vascular endothelial cells causing their death and stimulating release of von Willebrand factor (vWF) multimers into the bloodstream, promoting thrombosis and platelet consumption.",
+      "evidence_id": "ev_66381c2c18077f121d5997ee",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_66381c2c18077f121d5997ee"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-493_107-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9b4af4836bce86d60e7436c35b46ed599245e757cbb452e242a05e4d079416b6",
+        "response_sha256": "c4244577149bafb67212f3b29d9290986a7769062b6ecf0a996bbd212df474ad",
+        "started_at": "2026-09-28T12:26:42.383588+00:00",
+        "completed_at": "2026-09-28T12:26:43.151195+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 225,
+        "end_char": 445
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_66381c2c18077f121d5997ee.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_66381c2c18077f121d5997ee.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_d518b047e651cca29cc17bae",
+      "text": "An 18-year-old patient comes to the emergency department with epistaxis of several days' evolution, with no personal or family history of interest.",
+      "evidence_id": null,
+      "clinical_case_id": "493_107",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:01.784668+00:00",
+        "completed_at": "2026-10-03T19:33:02.085127+00:00",
+        "elapsed_seconds": 0.3,
+        "input_sha256": "6af9d07713d8e327ba6f90288be1aebed970e032aba30f1b4c78138d77983c52",
+        "response_sha256": "f1b656d1fc2ad6f387eea12f9ae36ea162837199ad5feca142a1e0519bac0380",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 147
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_86d5097cd4af7a29bacdda8b",
+      "text": "On examination he is afebrile, multiple ecchymoses are observed, no splenomegaly is palpable.",
+      "evidence_id": null,
+      "clinical_case_id": "493_107",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:01.784668+00:00",
+        "completed_at": "2026-10-03T19:33:02.085127+00:00",
+        "elapsed_seconds": 0.3,
+        "input_sha256": "6af9d07713d8e327ba6f90288be1aebed970e032aba30f1b4c78138d77983c52",
+        "response_sha256": "f1b656d1fc2ad6f387eea12f9ae36ea162837199ad5feca142a1e0519bac0380",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 148,
+        "end_char": 241
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_df35343e6370acf2dd4e80e5",
+      "text": "Laboratory tests: leukocytes 7.2 x103/μL, Hb 12.3 g/dL, platelets 6.0 x103/μL.\nThrombocytopenia is confirmed in the smear, where platelets of increased size are observed.",
+      "evidence_id": null,
+      "clinical_case_id": "493_107",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:01.784668+00:00",
+        "completed_at": "2026-10-03T19:33:02.085127+00:00",
+        "elapsed_seconds": 0.3,
+        "input_sha256": "6af9d07713d8e327ba6f90288be1aebed970e032aba30f1b4c78138d77983c52",
+        "response_sha256": "f1b656d1fc2ad6f387eea12f9ae36ea162837199ad5feca142a1e0519bac0380",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 242,
+        "end_char": 412
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_f518b5e35086ece01b62926f",
+      "text": "Coagulation and biochemistry studies are normal.",
+      "evidence_id": null,
+      "clinical_case_id": "493_107",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:01.784668+00:00",
+        "completed_at": "2026-10-03T19:33:02.085127+00:00",
+        "elapsed_seconds": 0.3,
+        "input_sha256": "6af9d07713d8e327ba6f90288be1aebed970e032aba30f1b4c78138d77983c52",
+        "response_sha256": "f1b656d1fc2ad6f387eea12f9ae36ea162837199ad5feca142a1e0519bac0380",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 413,
+        "end_char": 461
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ablation_condition": "LITERATURE_ONLY",
+  "decision_input": {
+    "case_id": "467_92",
+    "clinical_case": "A woman presenting with difficulty walking after gynecologic surgery.\nShe has mild thigh pain and leg failure on support.\nOn examination she has weakness in hip flexion and knee extension, and dysesthesias in the anterior aspect of the thigh.",
+    "question": "What is the most probable diagnosis of suspicion:",
+    "options": [
+      "1- Femoral nerve neuropathy.",
+      "2- Meralgia paresthetica of the femoral cutaneous nerve.",
+      "3- Obturator nerve neuropathy.",
+      "4- Neuropathy of the sciatic nerve."
+    ],
+    "condition": "CASE_EVIDENCE",
+    "condition_context": "EXTERNAL EVIDENCE:\n[E001] evidence_id=ev_1a42ab75b769f624a52f6d2a\nTitle: Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.\nPassage: Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.\nSource: europe_pmc; document_id=PMID:42650912; url=https://europepmc.org/article/MED/42650912\n\n[E002] evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a\nTitle: A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.\nPassage: Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.\nSource: europe_pmc; document_id=PMID:41869114; url=https://europepmc.org/article/MED/41869114",
+    "input_artifacts": {
+      "case": "f3791a58058a301c722e3ea0429b743486519a491c0d35b286d1f6007e57a796",
+      "frozen_evidence_file": "3924ed653d32e06724b349ef45dd2ca7c8d2b0550ea1127cbd5343ece04b0198",
+      "evidence_subset": "21d2efcddd6b219941d88a3211a1e0525289dfc85cdce13fed0b2d9e183691df"
+    }
+  },
+  "num_evidence_records": 2,
+  "included_evidence_ids": [
+    "ev_1a42ab75b769f624a52f6d2a",
+    "ev_7fdd2e4a3fa86f2b69f2fd7a"
+  ],
+  "frozen_evidence_path": "runs/467_92/case_centred_final_v1/03_evidence_records.json"
+}

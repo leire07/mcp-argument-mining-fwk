@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "493_107",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "4- Primary immune thrombocytopenia.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-493_107",
+    "timestamp": "2026-10-03T17:32:49.235651+00:00",
+    "prompt_sha256": "0afcf1aa5556df0f254c504d27f59991ac20e7d9e4488677d374095068b80765",
+    "input_hashes": {
+      "case": "5fe097ba8daf43baa258926645abb059d75767c94d03f90b595d021a5f988615"
+    },
+    "provider_response_id": "chatcmpl-EUxtIVls7oaFJAz4LjDadqWRspasR"
+  },
+  {
+    "case_id": "493_107",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "4- Primary immune thrombocytopenia.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-493_107",
+    "timestamp": "2026-10-03T17:32:50.124600+00:00",
+    "prompt_sha256": "0150902a1381ef592e5d98582163662aa5cc943537f6d9ebd84db1407ac5d4b3",
+    "input_hashes": {
+      "case": "5fe097ba8daf43baa258926645abb059d75767c94d03f90b595d021a5f988615",
+      "evidence": "a9aa4e74a1c0ed09dc1b991868e305805351233fc91f540c4c5c01e9f37f6310"
+    },
+    "provider_response_id": "chatcmpl-EUxtJWjk5xBthwiD7fu9mdLe7N27J"
+  },
+  {
+    "case_id": "493_107",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "4- Primary immune thrombocytopenia.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-493_107",
+    "timestamp": "2026-10-03T17:32:51.003327+00:00",
+    "prompt_sha256": "b3372557c3094e91262fb7006ec8019fad833c81f4bc62e19a66c5774504c46a",
+    "input_hashes": {
+      "case": "5fe097ba8daf43baa258926645abb059d75767c94d03f90b595d021a5f988615",
+      "propositions": "267cf0a2a19ddea6a529136b0e1bc212b5824d98ad96fc96c353bafd382392c6"
+    },
+    "provider_response_id": "chatcmpl-EUxtKdxns4mv9cNVItR0Ks6K09SeO"
+  },
+  {
+    "case_id": "493_107",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "4- Primary immune thrombocytopenia.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-493_107",
+    "timestamp": "2026-10-03T17:32:52.207202+00:00",
+    "prompt_sha256": "86fc62b02af89d93ae7139c56de69a2bfb3cf890edd5c640ab07b4d9f14a2752",
+    "input_hashes": {
+      "case": "5fe097ba8daf43baa258926645abb059d75767c94d03f90b595d021a5f988615",
+      "xaif": "423e626b657fd58eb14fb9f32de84cb62b6d1bee945e543bb5a005b1833606a5",
+      "provenance": "7e1ea81cfdbcae8c6210087747f2bc20b3068b02e2fc6d6e753d41f24022f68a"
+    },
+    "provider_response_id": "chatcmpl-EUxtLL0Epy6QtioS6XuZrzR6FF8vJ"
+  }
+]

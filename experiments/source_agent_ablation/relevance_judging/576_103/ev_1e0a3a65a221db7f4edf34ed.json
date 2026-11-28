@@ -1,0 +1,14 @@
+{
+  "case_id": "576_103",
+  "evidence_id": "ev_1e0a3a65a221db7f4edf34ed",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 30-year-old male who consults for unilateral periocular headaches that rapidly progress to become very intense.\nThe pain attacks last 30-60 minutes, occur 2-3 times a day, and are accompanied by tearing in the painful eye and unilateral rhinorrhea.\n\nClinical question:\nWhat is the most appropriate preventive treatment?\n\nEvidence passage:\nFor the acute treatment of cluster headache attacks, there is a strong recommendation for oxygen (100%) with a flow of at least 12 L/min over 15 min and 6 mg subcutaneous sumatriptan. Prophylaxis of cluster headache attacks with verapamil at a daily dose of at least 240 mg (maximum dose depends on efficacy and tolerability) is recommended. Corticosteroids are efficacious in cluster headache. To reach an effect, the use of at least 100 mg prednisone (or equivalent corticosteroid) given orally or at up to 500 mg iv per day over 5 days is recommended. Lithium, topiramate, and galcanezumab (only for episodic cluster headache) are recommended as alternative treatments. Noninvasive vagus nerve stimulation is efficacious in episodic but not chronic cluster headache. Greater occipital nerve block is recommended, but electrical stimulation of the greater occipital nerve is not recommended due to the side effect profile.\n",
+  "prompt_sha256": "3a5f7e412f4262b26a172a84c93be7a018dce4dfc93bdca03c8b254eb3efa772",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTbCOxsmNbMHiRqW4audi3mgfUG",
+  "timestamp": "2026-10-07T19:20:23.891317+00:00",
+  "elapsed_seconds": 1.082,
+  "gold_opened": false
+}

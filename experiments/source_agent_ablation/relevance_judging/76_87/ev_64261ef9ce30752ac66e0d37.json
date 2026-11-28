@@ -1,0 +1,14 @@
+{
+  "case_id": "76_87",
+  "evidence_id": "ev_64261ef9ce30752ac66e0d37",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n76-year-old woman with obesity and type 2 diabetes mellitus on metformin.\nShe comes to the emergency room because for 3 days she presents fever of 38ºC, polyuria, dysuria, intense thirst and progressive decrease in the level of consciousness.\nPhysical examination showed signs of dehydration, BP 95/54 mm Hg and no signs of neurological localization.\nThe CBC shows leukocytosis, creatinine of 1.8 mg/dL and blood glucose of 855 mg/dL.\n\nClinical question:\nWhat is the most likely diagnosis?\n\nEvidence passage:\nUntil the publication of the first edition of this document, national guidelines on the management of hyperosmolar hyperglycaemic state (HHS) in adults had been uncommon. As is now well recognised, HHS is different to diabetic ketoacidosis (DKA), and treatment requires a different approach. Although typically occurring in those aged over 45,\n1\n, \n2\n HHS can present in children and younger adults,\n1\n, \n3\n, \n4\n often as the initial presentation of type 2 diabetes mellitus (T2DM).\n1\n, \n5\n",
+  "prompt_sha256": "1b40b4668853cc30f24dd46e0ca5ba22b03040fd72e7bd0f91373307d9711a00",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSCe3gLNtbYAWq4pQjL6XBSrDzk",
+  "timestamp": "2026-10-07T19:18:56.882019+00:00",
+  "elapsed_seconds": 0.919,
+  "gold_opened": false
+}

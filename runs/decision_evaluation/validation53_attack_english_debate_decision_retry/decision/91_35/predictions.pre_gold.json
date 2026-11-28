@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "91_35",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- Surgical sphincteroplasty.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-91_35",
+    "timestamp": "2026-10-03T17:31:25.108908+00:00",
+    "prompt_sha256": "ff39367831bcedc6fc06ebce9110da0e210b7ee9367467207aff92f6675d0706",
+    "input_hashes": {
+      "case": "867b4796c04a18bb8ca25efdc4e2f8c6311b7adc5e29069f2ae6dc3c2ef94f87"
+    },
+    "provider_response_id": "chatcmpl-EUxrwAoLTxaRJCCsByHjdkN4l9wXy"
+  },
+  {
+    "case_id": "91_35",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- Surgical sphincteroplasty.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-91_35",
+    "timestamp": "2026-10-03T17:31:25.847421+00:00",
+    "prompt_sha256": "59f5f2c92c53f85de648e293e0534d9f30f2d544a08a948b72152e3bf721a5b9",
+    "input_hashes": {
+      "case": "867b4796c04a18bb8ca25efdc4e2f8c6311b7adc5e29069f2ae6dc3c2ef94f87",
+      "evidence": "19d6e6bd1c39307c539bf63ae69354dc00b3db9fdeba292a8f7eaa7bd456fef1"
+    },
+    "provider_response_id": "chatcmpl-EUxrxXHwoBvvfcrFaHe6KHIlrmb6c"
+  },
+  {
+    "case_id": "91_35",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "3- Surgical sphincteroplasty.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-91_35",
+    "timestamp": "2026-10-03T17:31:26.247882+00:00",
+    "prompt_sha256": "aaca83aa8de697e2c651d37ee6346c71b68e988f91aa7ad467a412d99ba4d24e",
+    "input_hashes": {
+      "case": "867b4796c04a18bb8ca25efdc4e2f8c6311b7adc5e29069f2ae6dc3c2ef94f87",
+      "propositions": "9072a5d03a70aced5f50a5848d21d6cf6a6699b75ef9cfd0644ccbbd3e9fdff7"
+    },
+    "provider_response_id": "chatcmpl-EUxry9Qh1yq3ZnasDjEmapbuypNBq"
+  },
+  {
+    "case_id": "91_35",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "3- Surgical sphincteroplasty.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-91_35",
+    "timestamp": "2026-10-03T17:31:26.816458+00:00",
+    "prompt_sha256": "baafc271266cd17db100915116f7bba1e757c7e483967f9e4b03e35d2d74d9e0",
+    "input_hashes": {
+      "case": "867b4796c04a18bb8ca25efdc4e2f8c6311b7adc5e29069f2ae6dc3c2ef94f87",
+      "xaif": "1257f19f2f862c62ab7e9a1166baa0283c74827409bc305e241415d77c087a23",
+      "provenance": "2d51804cab7dae042aaab32d49395beb023a9edbad360fa14b4ae402edf3c2a8"
+    },
+    "provider_response_id": "chatcmpl-EUxryk2dtlYDyOQGuKEGsCJOUGXXx"
+  }
+]

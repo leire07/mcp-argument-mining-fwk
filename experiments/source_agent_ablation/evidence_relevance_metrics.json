@@ -1,0 +1,60 @@
+{
+  "status": "completed",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "conditions": {
+    "LITERATURE_ONLY": {
+      "evidence_records": 239,
+      "relevant_evidence_records": 225,
+      "evidence_relevance_rate": 0.9414225941422594,
+      "cases_with_relevant_evidence": 50,
+      "case_relevance_coverage": 0.9090909090909091,
+      "unique_documents": 180,
+      "mean_unique_documents_per_case": 3.327272727272727,
+      "cases_with_zero_evidence_records": 5
+    },
+    "GUIDELINE_ONLY": {
+      "evidence_records": 70,
+      "relevant_evidence_records": 62,
+      "evidence_relevance_rate": 0.8857142857142857,
+      "cases_with_relevant_evidence": 24,
+      "case_relevance_coverage": 0.43636363636363634,
+      "unique_documents": 42,
+      "mean_unique_documents_per_case": 0.7818181818181819,
+      "cases_with_zero_evidence_records": 28
+    },
+    "FULL_MAS": {
+      "evidence_records": 306,
+      "relevant_evidence_records": 284,
+      "evidence_relevance_rate": 0.9281045751633987,
+      "cases_with_relevant_evidence": 52,
+      "case_relevance_coverage": 0.9454545454545454,
+      "unique_documents": 220,
+      "mean_unique_documents_per_case": 4.072727272727272,
+      "cases_with_zero_evidence_records": 3
+    }
+  },
+  "validation": {
+    "unique_case_evidence_records": 306,
+    "evaluations": 306,
+    "labels": [
+      "NOT_RELEVANT",
+      "RELEVANT"
+    ],
+    "shared_records_evaluated_once": 3,
+    "literature_count_includes_shared": 239,
+    "guideline_count_includes_shared": 70,
+    "full_mas_deduplicated_count": 306,
+    "coverage_denominator_cases": 55,
+    "prompts_with_gold_markers": 0,
+    "retrieval_calls": 0,
+    "argument_mining_calls": 0,
+    "decision_agent_calls": 0,
+    "relevance_judge_calls_total": 306,
+    "relevance_judge_calls_this_invocation": 306
+  },
+  "document_id_policy": "Use document_id; if absent, fall back in order to DOI, PMID, PMCID, URL, then evidence_id.",
+  "document_id_fallback_counts": {
+    "document_id": 306
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "460_174",
+  "evidence_id": "ev_89593e5fe10f62a71532a130",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 60-year-old, insulin-dependent diabetic woman presents with right-sided, nocturnal-predominant omalgia of several weeks' duration.\nShe does not report any trauma.\nPhysical examination shows active and passive limitation of all the arcs of movement of the shoulder.\n\nClinical question:\nWhich clinical picture do you suspect as the first diagnostic possibility?\n\nEvidence passage:\nAdhesive capsulitis, colloquially known as \"frozen shoulder,\" is a relatively common disorder, affecting approximately 2% to 5% of the general population. The incidence may be higher as the condition can be relatively mild and self-limited and thus many patients who experience it may never present for treatment. It involves a pathologic process of gradual fibrosis of the glenohumeral joint that leads to limited active and passive range of motion, contracture of the joint capsule, and shoulder pain.\n",
+  "prompt_sha256": "129bfcae8ff10b25d7c19cd9a600b94651df7db670bbeed6661e6508f6e5955d",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQa7DWpCzVYayo9XUvqtfDfneHG",
+  "timestamp": "2026-10-07T19:17:17.069373+00:00",
+  "elapsed_seconds": 0.705,
+  "gold_opened": false
+}

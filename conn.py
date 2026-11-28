@@ -49,7 +49,7 @@ if __name__ == "__main__":
         client = crear_cliente()
         respuesta = call_llm(
             client,
-            "gpt-oss-120b",
+            "gpt-4.1-nano",
             "\u00bfQu\u00e9 es la IA generativa?",
         )
         print(respuesta)

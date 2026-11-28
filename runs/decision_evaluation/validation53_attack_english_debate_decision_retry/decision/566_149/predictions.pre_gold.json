@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "566_149",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "2- He has stage 5 chronic kidney disease and renal replacement therapy should be considered.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-566_149",
+    "timestamp": "2026-10-03T17:31:57.675119+00:00",
+    "prompt_sha256": "4d4fb28054e88f7f25e11e2ef311985c5e82de436d1d72037a2734df53e585bd",
+    "input_hashes": {
+      "case": "831d5993b494554f35d632b9513439633ba36cc62ff7c02f26657b6038b78777"
+    },
+    "provider_response_id": "chatcmpl-EUxsT8EYdnnCa5jcL0aVSB2bqqNWS"
+  },
+  {
+    "case_id": "566_149",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "2- He has stage 5 chronic kidney disease and renal replacement therapy should be considered.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-566_149",
+    "timestamp": "2026-10-03T17:31:58.607106+00:00",
+    "prompt_sha256": "2022b2642fe48482f8584f955131d7bd4dee02acbedf7bf552159680205c50e8",
+    "input_hashes": {
+      "case": "831d5993b494554f35d632b9513439633ba36cc62ff7c02f26657b6038b78777",
+      "evidence": "5c9c180436729bd763b86c9315d4ef5302152e72f54206bd50b6411c58d5ac2a"
+    },
+    "provider_response_id": "chatcmpl-EUxsUmUMRkGOs91QsFKkpUGrKLP4p"
+  },
+  {
+    "case_id": "566_149",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "2- He has stage 5 chronic kidney disease and renal replacement therapy should be considered.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-566_149",
+    "timestamp": "2026-10-03T17:31:59.611420+00:00",
+    "prompt_sha256": "2a7d1ef3a767c89bb1976f9e5395064b686d090c10ee7648f15603b5f4133987",
+    "input_hashes": {
+      "case": "831d5993b494554f35d632b9513439633ba36cc62ff7c02f26657b6038b78777",
+      "propositions": "cb3a8753c4ba973da12bfae13b4347db9a551033763d3b8183cd9d356d50c2b7"
+    },
+    "provider_response_id": "chatcmpl-EUxsVUOw1UyOS1T6JPGnYw2qBMR60"
+  },
+  {
+    "case_id": "566_149",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "2- He has stage 5 chronic kidney disease and renal replacement therapy should be considered.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-566_149",
+    "timestamp": "2026-10-03T17:32:00.484351+00:00",
+    "prompt_sha256": "0b1ad2e6523bf81b148cf7428fb51f3e7b03a721d84cd37ace206c358727a196",
+    "input_hashes": {
+      "case": "831d5993b494554f35d632b9513439633ba36cc62ff7c02f26657b6038b78777",
+      "xaif": "c63a2a797d25867914bc3c995e3bd3955e2e31fa64d57d633561a09540328ed3",
+      "provenance": "f6b277ab0a3377ab662c22f5581a994ef8a2142c4521b6a7c8460f4156abf668"
+    },
+    "provider_response_id": "chatcmpl-EUxsWSCuZxVxC6RBC8GpqvjhuVWI2"
+  }
+]

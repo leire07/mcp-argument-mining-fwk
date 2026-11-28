@@ -1,0 +1,85 @@
+{
+  "model": "raruidol/ArgumentMining-MultiLD-ARI",
+  "model_revision": "eeea80488dbef4315ad47b97c974eb098fc40126",
+  "input_pairs": 12,
+  "per_class": {
+    "NONE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "true_positive": 0,
+      "false_positive": 2,
+      "false_negative": 0,
+      "gold": 0,
+      "predicted": 2
+    },
+    "SUPPORT": {
+      "precision": 0.7,
+      "recall": 0.7777777777777778,
+      "f1": 0.7368421052631577,
+      "true_positive": 7,
+      "false_positive": 3,
+      "false_negative": 2,
+      "gold": 9,
+      "predicted": 10
+    },
+    "ATTACK": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 3,
+      "gold": 3,
+      "predicted": 0
+    }
+  },
+  "macro_f1_support_attack": 0.36842105263157887,
+  "accuracy": 0.5833333333333334,
+  "confusion_matrix": {
+    "rows_gold": [
+      "NONE",
+      "SUPPORT",
+      "ATTACK"
+    ],
+    "columns_predicted": [
+      "NONE",
+      "SUPPORT",
+      "ATTACK"
+    ],
+    "values": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        7,
+        0
+      ],
+      [
+        0,
+        3,
+        0
+      ]
+    ]
+  },
+  "prediction_distribution": {
+    "NONE": 2,
+    "SUPPORT": 10,
+    "ATTACK": 0
+  },
+  "attack_gold": 3,
+  "attack_detected": 0,
+  "load_seconds": 224.02528289999464,
+  "inference_seconds": 33.16548540000804,
+  "total_seconds": 257.1907718000002,
+  "process_rss_gb_at_end": 1.8855819702148438,
+  "python": "3.13.0",
+  "torch": "2.8.0+cpu",
+  "transformers": "5.17.0",
+  "test_split_used": false,
+  "main_pipeline_modified": false,
+  "aamas_final_modified": false
+}

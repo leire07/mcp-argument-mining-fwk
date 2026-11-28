@@ -1,0 +1,14 @@
+{
+  "case_id": "433_118",
+  "evidence_id": "ev_9d3f334b32f57295948a2fc4",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nLuis is a 25-year-old young man who underwent splenectomy after a bicycle accident 1 year ago.\nHe has a dog that bit him 24 hours ago and has caused a small wound on his right hand.\nShe comes to her health center (located 3 hours from the nearest hospital) with fever of 39°C, pain in the wound and general malaise.\nOn examination, BP 100/60 mm Hg, HR 110 beats per minute, slight swelling in the wound without pus.\n\nClinical question:\nWhich of the following actions is most indicated at this time?\n\nEvidence passage:\nAmong patients with a septic shock of unknown etiology, fatal evolution due to C. canimorsus should be avoided by systematic use of early antibiotherapy with amoxicilline and clavulanic acid, especially in patients who live near a pet, even if they are immunocompetent.\n",
+  "prompt_sha256": "a416e233039d21f2929a56001625cf586ada83253a0b87de2868eb71141763d9",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTgpfQCYrhHX2fP9VJ5RMX5fa9S",
+  "timestamp": "2026-10-07T19:20:29.460649+00:00",
+  "elapsed_seconds": 1.211,
+  "gold_opened": false
+}

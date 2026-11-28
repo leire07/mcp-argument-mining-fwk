@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Middle-aged man with diabetes and overweight",
+    "Liver biopsy with macrovesicular steatosis affecting ~50% hepatocytes",
+    "Neutrophilic inflammation, Mallory-Denk bodies, and perivenular fibrosis consistent with steatohepatitis",
+    "Minimal alcohol intake reported; need to distinguish alcoholic vs nonalcoholic steatohepatitis",
+    "Risk of progression to fibrosis/cirrhosis and impact of weight loss and diabetes control"
+  ],
+  "rationale": "The question requires identifying the most accurate statement regarding steatohepatitis in a diabetic overweight patient with biopsy findings suggestive of nonalcoholic steatohepatitis (NASH). Evidence is needed on diagnostic interpretation of histology, differentiation from alcoholic liver disease, reversibility/prognosis, and recommended management with weight reduction and glycemic control. Guidelines can clarify current recommendations and prognosis, while literature can address histopathologic interpretation and natural history.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations on diagnosis, prognosis, and management of nonalcoholic fatty liver disease/nonalcoholic steatohepatitis, including the role of weight loss and diabetes control in preventing fibrosis progression.",
+      "queries": [
+        "nonalcoholic steatohepatitis guideline weight loss diabetes fibrosis progression",
+        "AASLD MASLD MASH guideline histology Mallory bodies perivenular fibrosis",
+        "EASL guideline nonalcoholic fatty liver disease management cirrhosis risk",
+        "NAFLD biopsy findings prognosis reversibility guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and key studies on histologic features distinguishing NASH from alcoholic steatohepatitis, natural history of steatohepatitis, and reversibility/progression with metabolic risk factor control.",
+      "queries": [
+        "nonalcoholic steatohepatitis histology Mallory bodies neutrophils perivenular fibrosis review",
+        "distinguishing alcoholic steatohepatitis from nonalcoholic steatohepatitis biopsy features",
+        "NASH natural history progression to cirrhosis weight loss diabetes control",
+        "macrovesicular steatosis diabetic patient liver biopsy Mallory hyaline fibrosis"
+      ]
+    }
+  ]
+}

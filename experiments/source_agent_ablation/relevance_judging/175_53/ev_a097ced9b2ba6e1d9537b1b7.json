@@ -1,0 +1,14 @@
+{
+  "case_id": "175_53",
+  "evidence_id": "ev_a097ced9b2ba6e1d9537b1b7",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n71-year-old male, retired waiter, non-smoker, who consults for nocturnal snoring.\nThe patient has a body mass index of 31.5 kg/m2 and reports mild postprandial daytime sleepiness (Epworth Sleepiness Scale of 3) with no other relevant symptoms, signs or clinical history.\nThe apnea-hypopnea index obtained in the polysomnography was 18.\n\nClinical question:\nWith these data, what is the most appropriate measure to adopt in this patient?\n\nEvidence passage:\nMost of the participants were men who had moderate-to-severe obstructive sleep apnea and minimal sleepiness. In the CPAP group, the mean duration of adherence to CPAP therapy was 3.3 hours per night, and the mean apnea-hypopnea index (the number of apnea or hypopnea events per hour of recording) decreased from 29.0 events per hour at baseline to 3.7 events per hour during follow-up. After a mean follow-up of 3.7 years, a primary end-point event had occurred in 229 participants in the CPAP group (17.0%) and in 207 participants in the usual-care group (15.4%) (hazard ratio with CPAP, 1.10; 95% confidence interval, 0.91 to 1.32; P=0.34). No significant effect on any individual or other composite cardiovascular end point was observed. CPAP significantly reduced snoring and daytime sleepiness and improved health-related quality of life and mood.\n",
+  "prompt_sha256": "0bc8195f350163df7161145868378b0b974ca37e19621977b2e5354caedbb35e",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSIUWN9u75jepbPtFumvYy0z6fu",
+  "timestamp": "2026-10-07T19:19:03.343319+00:00",
+  "elapsed_seconds": 0.985,
+  "gold_opened": false
+}

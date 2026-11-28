@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "297_50",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- Sporotrichosis.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-297_50",
+    "timestamp": "2026-10-03T17:33:10.173941+00:00",
+    "prompt_sha256": "4221ee35a3fa24df30d5f601ee5e0771ea193984af007194b94f283c5afb1f56",
+    "input_hashes": {
+      "case": "dddcbfec7348781c698194d1ce6efef4452821b94e4050e6eb7e792fd2a9f3ed"
+    },
+    "provider_response_id": "chatcmpl-EUxtd0d5u10egWgQEshnUaDiUMOBL"
+  },
+  {
+    "case_id": "297_50",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- Sporotrichosis.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-297_50",
+    "timestamp": "2026-10-03T17:33:11.050429+00:00",
+    "prompt_sha256": "033f53106991df2ad083dee5cfb44c9214c56c5c72853def46da644b0c169829",
+    "input_hashes": {
+      "case": "dddcbfec7348781c698194d1ce6efef4452821b94e4050e6eb7e792fd2a9f3ed",
+      "evidence": "5fea82d33b129e8189dd795d669f4460beeec169f54974eb3f6bfae9dd1758b6"
+    },
+    "provider_response_id": "chatcmpl-EUxtewLiowdPdOhbJwG1ZhdC16r0e"
+  },
+  {
+    "case_id": "297_50",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "3- Sporotrichosis.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-297_50",
+    "timestamp": "2026-10-03T17:33:12.236063+00:00",
+    "prompt_sha256": "d3df6df32b42fdb348258f059a52e3b72a9736f521ee86a0762e39eed637e5ef",
+    "input_hashes": {
+      "case": "dddcbfec7348781c698194d1ce6efef4452821b94e4050e6eb7e792fd2a9f3ed",
+      "propositions": "fb053e59b19e43900a9f7cfab6cfa0a7ed2ab29e76b3bbee25b6fc29315d6283"
+    },
+    "provider_response_id": "chatcmpl-EUxtfV1i9jQpiwx5vY78R6cp8M4KK"
+  },
+  {
+    "case_id": "297_50",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "3- Sporotrichosis.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-297_50",
+    "timestamp": "2026-10-03T17:33:13.309644+00:00",
+    "prompt_sha256": "a8101b9212963998bb642bbeb13d01f9c94c5fe3215366e9a434f278afe04ec8",
+    "input_hashes": {
+      "case": "dddcbfec7348781c698194d1ce6efef4452821b94e4050e6eb7e792fd2a9f3ed",
+      "xaif": "f7353f6b16196ae8218968f5a1eaca32ea71727e7df5c4625de2fdacbdd5efdf",
+      "provenance": "b831848ecb349d652f06de9b08f5793365def06e44494b7dde521a95dc8ea617"
+    },
+    "provider_response_id": "chatcmpl-EUxtgadfLlwWPbGrcwc0rFywynhpu"
+  }
+]

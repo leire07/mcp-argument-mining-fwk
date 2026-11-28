@@ -1,0 +1,14 @@
+{
+  "case_id": "235_107",
+  "evidence_id": "ev_eab81a7d47c033e57c377c66",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.\n\nClinical question:\nWhat would be the fundamental therapeutic approach?\n\nEvidence passage:\nAllogeneic hematopoietic cell transplantation (HCT) is a potentially curative treatment for severe aplastic anemia (SAA). Existing guidance about HCT in SAA is primarily derived from expert reviews, registry data and societal guidelines; however, transplant-specific guidelines for SAA are lacking. A panel of SAA experts, both pediatric and adult transplant physicians, developed consensus recommendations using Grading of Recommendation, Assessment, Development, and Evaluation (GRADE) methodology employing a GRADE guideline development tool. The panel agrees with previous recommendations for the preferential use of bone marrow as a graft source and the use of rabbit over horse antithymocyte globulin (ATG) for HCT conditioning. Fludarabine containing regimens are preferred for patients at high risk of graft failure and those receiving matched unrelated or haploidentical donor transplant. Given advancements in HCT, the panel does not endorse the historical 40-year age cut-off for considering upfront HCT in adults, acknowledging that fit older patients may also benefit from HCT. The panel also endorses increased utilization of HCT by prioritizing matched unrelated or haploidentical donor HCT over immunosuppressive therapy in children and adults who lack a matched related donor. Finally, the panel suggests either calcineurin inhibitor plus methotrexate or post-transplant cyclophosphamide-based graft-versus-host disease (GVHD) prophylaxis for matched related or matched unrelated donor recipients. These recommendations reflect a significant advancement in transplant strategies for SAA and highlight the importance of ongoing and further research to revisit current evidence in terms of donor choice, conditioning chemotherapy, GVHD prophylaxis and post-transplant\n",
+  "prompt_sha256": "2fcf046887178b5d6a001cb9808392847f6e97ca2dc241b7f5cd8b1d150c27d6",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQfSVijKJDUcVQLaTcN2AtRubCm",
+  "timestamp": "2026-10-07T19:17:22.338099+00:00",
+  "elapsed_seconds": 2.685,
+  "gold_opened": false
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 13-year-old boy presents with subacute headache and diplopia.\nNeurologic examination shows vertical gaze palsy and MRI shows a contrast-enhancing lesion in the pineal region obstructing the aqueduct of Sylvius.\n\nQUESTION:\nThe most likely diagnosis is:\n\nOPTIONS:\n1- Glioblastoma.\n2- Medulloblastoma.\n3- Germ cell tumor.\n4- Meningioma.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

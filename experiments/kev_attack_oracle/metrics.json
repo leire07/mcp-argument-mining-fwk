@@ -1,0 +1,51 @@
+{
+  "model": "jaredpalmer/kev-0.8b",
+  "official_repository_commit": "557598fced1dada75dfbf36ed144dce309ac6ceb",
+  "checkpoint_snapshot": "54f4f8777356cd5bbbb6c6919c657f26e6f2f6d8",
+  "base_model": "Qwen/Qwen3.5-0.8B-Base",
+  "base_revision": "dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68",
+  "device": "cpu",
+  "dtype": "float32",
+  "temperature": 2.406050072164233,
+  "python": "3.13.0",
+  "torch": "2.8.0+cpu",
+  "attack": {
+    "true_positive": 0,
+    "false_positive": 0,
+    "false_negative": 3,
+    "true_negative": 9,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gold": 3,
+    "detected": 0
+  },
+  "confusion_matrix": {
+    "rows": [
+      "ATTACK",
+      "NO_ATTACK"
+    ],
+    "columns": [
+      "ATTACK",
+      "NO_ATTACK"
+    ],
+    "values": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        9
+      ]
+    ]
+  },
+  "total_seconds": 352.19837339996593,
+  "inference_seconds": 135.53843780001625,
+  "peak_process_rss_gb": 2.0854568481445312,
+  "primer_examples": 6,
+  "oracle_pairs": 12,
+  "test_used": false,
+  "full_validation_executed": false,
+  "pipeline_modified": false
+}

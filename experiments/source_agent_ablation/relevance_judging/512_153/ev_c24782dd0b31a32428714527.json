@@ -1,0 +1,14 @@
+{
+  "case_id": "512_153",
+  "evidence_id": "ev_c24782dd0b31a32428714527",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nPatient diagnosed with acute diverticulitis, treated with amoxicillin/clavulanic acid.\nAfter 5 days he starts with fever and diarrhea.\nHe was diagnosed with Clostridium difficile colitis, amoxicillin/clavulanic acid was discontinued and metronidazole was prescribed.\nAfter 4 days he has not responded to metronidazole, but is clinically stable.\n\nClinical question:\nThe next step of treatment is:\n\nEvidence passage:\nNo firm conclusions can be drawn regarding the efficacy of antibiotic treatment in severe CDI as most studies excluded patients with severe disease. The lack of any 'no treatment' control studies does not allow for any conclusions regarding the need for antibiotic treatment in patients with mild CDI beyond withdrawal of the initiating antibiotic. Nonetheless, moderate quality evidence suggests that vancomycin is superior to metronidazole and fidaxomicin is superior to vancomycin. The differences in effectiveness between these antibiotics were not too large and the advantage of metronidazole is its far lower cost compared to the other two antibiotics. The quality of evidence for teicoplanin is very low. Adequately powered studies are needed to determine if teicoplanin performs as well as the other antibiotics. A trial comparing the two cheapest antibiotics, metronidazole and teicoplanin, would be of interest.\n",
+  "prompt_sha256": "7d34a20aa6f3b493b4cf1619f90e2f4c3e9bf1447d6f3522c992db881e824301",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTyxoqUSTFcyd472sWef3rsmup4",
+  "timestamp": "2026-10-07T19:20:46.488885+00:00",
+  "elapsed_seconds": 0.651,
+  "gold_opened": false
+}

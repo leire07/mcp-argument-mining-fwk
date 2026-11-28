@@ -1,0 +1,14 @@
+{
+  "case_id": "576_103",
+  "evidence_id": "ev_9411a12b05aca52b914704a9",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 30-year-old male who consults for unilateral periocular headaches that rapidly progress to become very intense.\nThe pain attacks last 30-60 minutes, occur 2-3 times a day, and are accompanied by tearing in the painful eye and unilateral rhinorrhea.\n\nClinical question:\nWhat is the most appropriate preventive treatment?\n\nEvidence passage:\nThe trigeminal autonomic cephalalgias (TACs) are a group of primary headache disorders characterised by lateralized symptoms: prominent headache and ipsilateral cranial autonomic features, such as conjunctival injection, lacrimation and rhinorrhea. The TACs are: cluster headache (CH), paroxysmal hemicrania (PH), short-lasting unilateral neuralgiform headache attacks with conjunctival injection and tearing (SUNCT)/short-lasting neuralgiform headache attacks with cranial autonomic features (SUNA) and hemicrania continua (HC). Their diagnostic criteria are outlined in the International Classification of Headache Disorders, third edition-beta (ICHD-IIIb). These conditions are distinguished by their attack duration and frequency, as well as response to treatment. HC is continuous and by definition responsive to indomethacin. The main differential when considering this headache is chronic migraine. Other TACs are remarkable for their short duration and must be distinguished from other short-lasting painful conditions, such as trigeminal neuralgia and primary stabbing headache. Cluster headache is characterised by exquisitely painful attacks that occur in discrete episodes lasting 15-180 min a few times a day. In comparison, PH occurs more frequently and is of shorter duration, and like HC is responsive to indomethacin. SUNCT/SUNA is the shortest duration and highest frequency TAC; attacks can occur over a hundred times every day.\n",
+  "prompt_sha256": "f1db57f6bde3ecca64dcee07559e06c946e88ccb5c8d72bf8aa26920668a1d15",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTcuWJ8dpdhPyWyvOuCYr1sP8yv",
+  "timestamp": "2026-10-07T19:20:24.738091+00:00",
+  "elapsed_seconds": 0.84,
+  "gold_opened": false
+}

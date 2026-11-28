@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 60-year-old, insulin-dependent diabetic woman presents with right-sided, nocturnal-predominant omalgia of several weeks' duration.\nShe does not report any trauma.\nPhysical examination shows active and passive limitation of all the arcs of movement of the shoulder.\n\nQUESTION:\nWhich clinical picture do you suspect as the first diagnostic possibility?\n\nOPTIONS:\n1- A malignant tumor located in the proximal epiphysis of the humerus.\n2- Septic arthritis of the shoulder.\n3- Adhesive capsulitis.\n4- A degenerative acromioclavicular arthrosis process.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

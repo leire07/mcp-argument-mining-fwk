@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "484_175",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "1- The patient has lost 15 to 30% of blood volume and requires volume replacement.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-484_175",
+    "timestamp": "2026-10-03T19:35:03.179090+00:00",
+    "prompt_sha256": "6d8e5ae55a94f3223a1ccabe2384c50db25036940c5b45be66a6f636e404e72e",
+    "input_hashes": {
+      "case": "06334dd1c8f40e06d16340a081f47201e2439b36592d85b5c113cd621222b8f8"
+    },
+    "provider_response_id": "chatcmpl-EUznb6vQnF8yqEpMuazIe9tP8dmnM"
+  },
+  {
+    "case_id": "484_175",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "1- The patient has lost 15 to 30% of blood volume and requires volume replacement.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-484_175",
+    "timestamp": "2026-10-03T19:35:04.068404+00:00",
+    "prompt_sha256": "f7d7d170469414e33ce3ce75a6c14d21ab4895963d8cdfda764bf2fe64deee5e",
+    "input_hashes": {
+      "case": "06334dd1c8f40e06d16340a081f47201e2439b36592d85b5c113cd621222b8f8",
+      "evidence": "5f999103065c96cdbdac5488f233fa077eb04779b0e4ec21d293c96324628775"
+    },
+    "provider_response_id": "chatcmpl-EUznbyPNRAzYWc0vjBpnE1Gerq5Pr"
+  },
+  {
+    "case_id": "484_175",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "1- The patient has lost 15 to 30% of blood volume and requires volume replacement.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-484_175",
+    "timestamp": "2026-10-03T19:35:05.027091+00:00",
+    "prompt_sha256": "12eec21ff037191ed4b6184a41326ebe8793f51e9b5dd3ccb5ee5c1e7307d07c",
+    "input_hashes": {
+      "case": "06334dd1c8f40e06d16340a081f47201e2439b36592d85b5c113cd621222b8f8",
+      "propositions": "913773deb9f5f8f6e66b57c064f6383541714a5f84e047ee5a2fcf851be49d29"
+    },
+    "provider_response_id": "chatcmpl-EUzncHFvCJCcZuGEVKAV5GpL6epWI"
+  },
+  {
+    "case_id": "484_175",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "1- The patient has lost 15 to 30% of blood volume and requires volume replacement.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-484_175",
+    "timestamp": "2026-10-03T19:35:06.460522+00:00",
+    "prompt_sha256": "7df6f6fa4cfaf38729ece5b38fe0121f1161663adab8b1ad0b7add581ea5b4a8",
+    "input_hashes": {
+      "case": "06334dd1c8f40e06d16340a081f47201e2439b36592d85b5c113cd621222b8f8",
+      "xaif": "ccce602dde95d72593eeb7566479771993c8c5f61f1d0d4759231454de002b04",
+      "provenance": "652a50e6e4c7941f9fd12c039a1b692722727eae91cfe7915dfedf750fd7b593"
+    },
+    "provider_response_id": "chatcmpl-EUzndKER4NsXoVHxbcOSEemQ8XSfr"
+  }
+]

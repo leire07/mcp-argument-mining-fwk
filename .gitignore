@@ -5,3 +5,20 @@ venv/
 .pytest_cache/
 outputs/
 *.egg-info/
+
+# Local credentials and environment overrides
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+id_rsa
+id_ed25519
+
+# Local packaged copies; publish the reviewed source directory
+/AAMAS_FINAL*.zip

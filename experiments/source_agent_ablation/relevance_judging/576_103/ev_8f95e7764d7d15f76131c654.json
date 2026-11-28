@@ -1,0 +1,14 @@
+{
+  "case_id": "576_103",
+  "evidence_id": "ev_8f95e7764d7d15f76131c654",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 30-year-old male who consults for unilateral periocular headaches that rapidly progress to become very intense.\nThe pain attacks last 30-60 minutes, occur 2-3 times a day, and are accompanied by tearing in the painful eye and unilateral rhinorrhea.\n\nClinical question:\nWhat is the most appropriate preventive treatment?\n\nEvidence passage:\nTACs comprise a subgroup of primary headache disorders presenting with lateralized, often severe, pain accompanied by cranial autonomic features. The key syndromes are cluster headache, paroxysmal hemicrania, short-lasting unilateral neuralgiform headache attacks with conjunctival injection and tearing (SUNCT)/short-lasting unilateral neuralgiform headache attacks with cranial autonomic features (SUNA), and hemicrania continua. Lateralization of symptoms and signs is the key feature differentiating the TACs and migraine. When diagnosing a TAC, it is appropriate to consider underlying pituitary or pituitary region pathology. Cluster headache responds to oxygen and parenteral triptans, with verapamil having the most success for prevention. Paroxysmal hemicrania responds to indomethacin. SUNCT/SUNA responds to lamotrigine and topiramate. Hemicrania continua responds to indomethacin.\n",
+  "prompt_sha256": "00b5bdf7cd58273275a44b18b7c2c2c1e8059d571f18cbc0f449f11afe8626b3",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTes0sbNh0ahsLlAcqOYrmvkLei",
+  "timestamp": "2026-10-07T19:20:27.295920+00:00",
+  "elapsed_seconds": 1.002,
+  "gold_opened": false
+}

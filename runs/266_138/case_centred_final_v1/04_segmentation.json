@@ -1,0 +1,1803 @@
+{
+  "schema_version": "1.1",
+  "count": 49,
+  "external_count": 47,
+  "clinical_count": 2,
+  "spans": [
+    {
+      "span_id": "sp_dd0cd9f825c82ad3833997d6",
+      "text": "Purpose Chronic obstructive pulmonary disease (COPD) and obstructive sleep apnea (OSA) are associated with polycythemia.",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 120
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fbf039f4a4c1f2f4d0b76dd9",
+      "text": "However, there still remain unanswered questions about the relationship between overlap syndrome (OVS), where OSA and COPD coexist, and polycythemia.",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 121,
+        "end_char": 270
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a9da2cffa94e639b1193c94f",
+      "text": "Here, we aimed to establish the prevalence of polycythemia in OVS patients and to explore the impact of OSA on polycythemia.",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 271,
+        "end_char": 395
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a4f235d97a0814e77d16d2f5",
+      "text": "Patients and methods Patients with COPD underwent overnight polysomnography (PSG), pulmonary function tests, echocardiography, and complete blood counts.",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 396,
+        "end_char": 549
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4b829e243757305e59574cd1",
+      "text": "All patients were ethnic Han Chinese and free of prolonged oral corticosteroid use, hematological system disease, severe systemic disease, and other sleep-disordered breathing.",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 550,
+        "end_char": 726
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_361d50eeea5660698f12967a",
+      "text": "OVS was defined as COPD patients with an apnea-hypopnea index ≥15 events/h, and polycythemia was defined as an Hb >165 g/L in men and >160",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 727,
+        "end_char": 865
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8c858b74632e51b060808ca8",
+      "text": "g/L in women.",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 866,
+        "end_char": 879
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ecadfcbb119076a9822988c3",
+      "text": "Results Eight-hundred and eighty-six patients with COPD were included in the analysis.",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 880,
+        "end_char": 966
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_20bf2c2841bc5232bc37431a",
+      "text": "The prevalence of polycythemia was significantly higher in OVS patients than COPD-alone patients (6.4% vs 2.9%,  p  < 0.05).",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 967,
+        "end_char": 1091
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9e3a10f94dd68e921d6b5d20",
+      "text": "The prevalence of polycythemia increased with OSA severity ( χ   2  = 7.885,  p  = 0.007), but not in GOLD grade 3-4 COPD patients ( χ   2  = 0.190,  p  = 0.663).",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1092,
+        "end_char": 1254
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_412256fbfeaa603fe8b58f0a",
+      "text": "After adjusting for confounders, percentage of total sleep time with SaO 2  <90% (TS 90 ) remained independently associated with an increased odds of polycythemia (OR 1.030, 95% CI 1.015-1.046) and, with an increase in TS 90 , the hemoglobin increased, especially in GOLD grade 1-2 patients ( p  < 0.05).",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1255,
+        "end_char": 1559
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b23c195ab211257b2619ec88",
+      "text": "Conclusion Patients with OVS have a higher prevalence of polycythemia than those with COPD alone, and TS 90  is an independent factor for polycythemia, especially in GOLD1-2 COPD patients.",
+      "evidence_id": "ev_27065312fc2a787a3697425a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_27065312fc2a787a3697425a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "caf1a61b302e721b18bd3294b1ac0276a5d3bcbfdffc4cb84f828a7a20bd964c",
+        "response_sha256": "1489f8617ba4b69a733eee645aa7218cd9ffedc00ed37b5a899cd22daa80a325",
+        "started_at": "2026-09-28T12:48:11.787504+00:00",
+        "completed_at": "2026-09-28T12:48:12.576537+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1560,
+        "end_char": 1748
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_27065312fc2a787a3697425a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_27065312fc2a787a3697425a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f75cd77937cf145eb6539fc0",
+      "text": "Background: Noninvasive ventilation (NIV) is used for patients with chronic obstructive pulmonary disease (COPD) and chronic hypercapnia.",
+      "evidence_id": "ev_81add17e94ef51d9b043f30a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_81add17e94ef51d9b043f30a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "09df23225b44e18d16805b2a6ae794afc00e6141ec18a043960078b8de7c83a1",
+        "response_sha256": "ce6ac99a8854d49feab3ee9f5130dcab4ef7677babcf5b376b1c8372e32d728f",
+        "started_at": "2026-09-28T12:48:12.586504+00:00",
+        "completed_at": "2026-09-28T12:48:13.236768+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 137
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_81add17e94ef51d9b043f30a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_81add17e94ef51d9b043f30a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f64d7bd4b98d4aef9d376456",
+      "text": "However, evidence for clinical efficacy and optimal management of therapy is limited.",
+      "evidence_id": "ev_81add17e94ef51d9b043f30a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_81add17e94ef51d9b043f30a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "09df23225b44e18d16805b2a6ae794afc00e6141ec18a043960078b8de7c83a1",
+        "response_sha256": "ce6ac99a8854d49feab3ee9f5130dcab4ef7677babcf5b376b1c8372e32d728f",
+        "started_at": "2026-09-28T12:48:12.586504+00:00",
+        "completed_at": "2026-09-28T12:48:13.236768+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 138,
+        "end_char": 223
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_81add17e94ef51d9b043f30a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_81add17e94ef51d9b043f30a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_94ca8ed8c47068ff061d8528",
+      "text": "Target Audience:",
+      "evidence_id": "ev_81add17e94ef51d9b043f30a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_81add17e94ef51d9b043f30a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "09df23225b44e18d16805b2a6ae794afc00e6141ec18a043960078b8de7c83a1",
+        "response_sha256": "ce6ac99a8854d49feab3ee9f5130dcab4ef7677babcf5b376b1c8372e32d728f",
+        "started_at": "2026-09-28T12:48:12.586504+00:00",
+        "completed_at": "2026-09-28T12:48:13.236768+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 223,
+        "end_char": 239
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_81add17e94ef51d9b043f30a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_81add17e94ef51d9b043f30a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_102d034f0aea77cb42f42c3f",
+      "text": "Patients with COPD, clinicians who care for them, and policy makers.",
+      "evidence_id": "ev_81add17e94ef51d9b043f30a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_81add17e94ef51d9b043f30a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "09df23225b44e18d16805b2a6ae794afc00e6141ec18a043960078b8de7c83a1",
+        "response_sha256": "ce6ac99a8854d49feab3ee9f5130dcab4ef7677babcf5b376b1c8372e32d728f",
+        "started_at": "2026-09-28T12:48:12.586504+00:00",
+        "completed_at": "2026-09-28T12:48:13.236768+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 240,
+        "end_char": 308
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_81add17e94ef51d9b043f30a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_81add17e94ef51d9b043f30a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c4de6a0c16fad5ab6e751e70",
+      "text": "Methods: We summarized evidence addressing five PICO (patients, intervention, comparator, and outcome) questions.",
+      "evidence_id": "ev_81add17e94ef51d9b043f30a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_81add17e94ef51d9b043f30a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "09df23225b44e18d16805b2a6ae794afc00e6141ec18a043960078b8de7c83a1",
+        "response_sha256": "ce6ac99a8854d49feab3ee9f5130dcab4ef7677babcf5b376b1c8372e32d728f",
+        "started_at": "2026-09-28T12:48:12.586504+00:00",
+        "completed_at": "2026-09-28T12:48:13.236768+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 308,
+        "end_char": 421
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_81add17e94ef51d9b043f30a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_81add17e94ef51d9b043f30a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1d17c53296365e5ba040dded",
+      "text": "The GRADE (Grading of Recommendations, Assessment, Development, and Evaluation) approach was used to evaluate the certainty in evidence and generate actionable recommendations.",
+      "evidence_id": "ev_81add17e94ef51d9b043f30a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_81add17e94ef51d9b043f30a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "09df23225b44e18d16805b2a6ae794afc00e6141ec18a043960078b8de7c83a1",
+        "response_sha256": "ce6ac99a8854d49feab3ee9f5130dcab4ef7677babcf5b376b1c8372e32d728f",
+        "started_at": "2026-09-28T12:48:12.586504+00:00",
+        "completed_at": "2026-09-28T12:48:13.236768+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 422,
+        "end_char": 598
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_81add17e94ef51d9b043f30a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_81add17e94ef51d9b043f30a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_baf949a320dd128fe4a45586",
+      "text": "Recommendations were formulated by a panel of pulmonary and sleep physicians, respiratory therapists, and methodologists using the Evidence-to-Decision framework.",
+      "evidence_id": "ev_81add17e94ef51d9b043f30a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_81add17e94ef51d9b043f30a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "09df23225b44e18d16805b2a6ae794afc00e6141ec18a043960078b8de7c83a1",
+        "response_sha256": "ce6ac99a8854d49feab3ee9f5130dcab4ef7677babcf5b376b1c8372e32d728f",
+        "started_at": "2026-09-28T12:48:12.586504+00:00",
+        "completed_at": "2026-09-28T12:48:13.236768+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 599,
+        "end_char": 761
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_81add17e94ef51d9b043f30a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_81add17e94ef51d9b043f30a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3c956a1100006e87c5f21624",
+      "text": "Recommendations:1)",
+      "evidence_id": "ev_81add17e94ef51d9b043f30a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_81add17e94ef51d9b043f30a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "09df23225b44e18d16805b2a6ae794afc00e6141ec18a043960078b8de7c83a1",
+        "response_sha256": "ce6ac99a8854d49feab3ee9f5130dcab4ef7677babcf5b376b1c8372e32d728f",
+        "started_at": "2026-09-28T12:48:12.586504+00:00",
+        "completed_at": "2026-09-28T12:48:13.236768+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 761,
+        "end_char": 779
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_81add17e94ef51d9b043f30a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_81add17e94ef51d9b043f30a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1d0396f12ae0b49008d93706",
+      "text": "We suggest the use of nocturnal NIV in addition to usual care for patients with chronic stable hypercapnic COPD (conditional recommendation, moderate certainty); 2) we suggest that patients with chronic stable hypercapnic COPD undergo screening for obstructive sleep apnea before initiation of long-term NIV (conditional recommendation, very low certainty); 3) we suggest not initiating long-term NIV during an admission for acute-on-chronic hypercapnic respiratory failure, favoring instead reassessment for NIV at 2-4 weeks after resolution (conditional recommendation, low certainty); 4) we suggest not using an in-laboratory overnight polysomnogram to titrate NIV in patients with chronic stable hypercapnic COPD who are initiating NIV (conditional recommendation, very low certainty); and 5) we suggest NIV with targeted normalization of PaCO2 in patients with hypercapnic COPD on long-term NIV (conditional recommendation, low certainty).Conclusions: This expert panel provides evidence-based recommendations",
+      "evidence_id": "ev_81add17e94ef51d9b043f30a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_81add17e94ef51d9b043f30a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "09df23225b44e18d16805b2a6ae794afc00e6141ec18a043960078b8de7c83a1",
+        "response_sha256": "ce6ac99a8854d49feab3ee9f5130dcab4ef7677babcf5b376b1c8372e32d728f",
+        "started_at": "2026-09-28T12:48:12.586504+00:00",
+        "completed_at": "2026-09-28T12:48:13.236768+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 780,
+        "end_char": 1794
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_81add17e94ef51d9b043f30a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_81add17e94ef51d9b043f30a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3f5994690cd244bdfd5146f7",
+      "text": "Polycythemia, derived from poly (many) and cythemia (cells in the blood), is a condition defined as an abnormal increase in the red blood cell (RBC) mass.",
+      "evidence_id": "ev_dd875a06e09700ce09a15bac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd875a06e09700ce09a15bac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a36964dd069f045361d4c4197447a0070eeb9c5d4712449749c9dd02b6ab819f",
+        "response_sha256": "f26f2b0fea0b70c6535a53850e328ded659af9c46598642ae4d515e8d1d98e67",
+        "started_at": "2026-09-28T12:48:13.245088+00:00",
+        "completed_at": "2026-09-28T12:48:13.872948+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 154
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd875a06e09700ce09a15bac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd875a06e09700ce09a15bac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_08633419adc19f7280d494da",
+      "text": "For a normal healthy adult, the RBC mass is 23 to 29 mL/kg in females and 26 to 32 mL/kg in males.",
+      "evidence_id": "ev_dd875a06e09700ce09a15bac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd875a06e09700ce09a15bac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a36964dd069f045361d4c4197447a0070eeb9c5d4712449749c9dd02b6ab819f",
+        "response_sha256": "f26f2b0fea0b70c6535a53850e328ded659af9c46598642ae4d515e8d1d98e67",
+        "started_at": "2026-09-28T12:48:13.245088+00:00",
+        "completed_at": "2026-09-28T12:48:13.872948+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 155,
+        "end_char": 253
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd875a06e09700ce09a15bac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd875a06e09700ce09a15bac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2f6d16e20557fdbcac7bd014",
+      "text": "Patients with hematocrit values greater than 51% and 48% and hemoglobin values greater than 185g/L and 165 g/L in males and females, respectively, usually have an elevated RBC mass.",
+      "evidence_id": "ev_dd875a06e09700ce09a15bac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd875a06e09700ce09a15bac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a36964dd069f045361d4c4197447a0070eeb9c5d4712449749c9dd02b6ab819f",
+        "response_sha256": "f26f2b0fea0b70c6535a53850e328ded659af9c46598642ae4d515e8d1d98e67",
+        "started_at": "2026-09-28T12:48:13.245088+00:00",
+        "completed_at": "2026-09-28T12:48:13.872948+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 254,
+        "end_char": 435
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd875a06e09700ce09a15bac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd875a06e09700ce09a15bac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6e5c4210c09a0b442dcac07e",
+      "text": "Polycythemia is not synonymous with erythrocytosis.",
+      "evidence_id": "ev_dd875a06e09700ce09a15bac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd875a06e09700ce09a15bac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a36964dd069f045361d4c4197447a0070eeb9c5d4712449749c9dd02b6ab819f",
+        "response_sha256": "f26f2b0fea0b70c6535a53850e328ded659af9c46598642ae4d515e8d1d98e67",
+        "started_at": "2026-09-28T12:48:13.245088+00:00",
+        "completed_at": "2026-09-28T12:48:13.872948+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 436,
+        "end_char": 487
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd875a06e09700ce09a15bac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd875a06e09700ce09a15bac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_34f8e12666530fe36b29262c",
+      "text": "Absolute erythrocytosis is defined as an RBC mass greater than 125% of the predicted value adjusted for gender and body weight.",
+      "evidence_id": "ev_dd875a06e09700ce09a15bac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd875a06e09700ce09a15bac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a36964dd069f045361d4c4197447a0070eeb9c5d4712449749c9dd02b6ab819f",
+        "response_sha256": "f26f2b0fea0b70c6535a53850e328ded659af9c46598642ae4d515e8d1d98e67",
+        "started_at": "2026-09-28T12:48:13.245088+00:00",
+        "completed_at": "2026-09-28T12:48:13.872948+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 488,
+        "end_char": 615
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd875a06e09700ce09a15bac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd875a06e09700ce09a15bac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_110e3a8f231228185d712766",
+      "text": "Absolute or true erythrocytosis differentiates from relative polycythemia, where the hematocrit is increased, but the red cell mass lies within the normal range.",
+      "evidence_id": "ev_dd875a06e09700ce09a15bac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd875a06e09700ce09a15bac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a36964dd069f045361d4c4197447a0070eeb9c5d4712449749c9dd02b6ab819f",
+        "response_sha256": "f26f2b0fea0b70c6535a53850e328ded659af9c46598642ae4d515e8d1d98e67",
+        "started_at": "2026-09-28T12:48:13.245088+00:00",
+        "completed_at": "2026-09-28T12:48:13.872948+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 616,
+        "end_char": 777
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd875a06e09700ce09a15bac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd875a06e09700ce09a15bac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_edf7bc963a117954d57e03a2",
+      "text": "The elevated hematocrit can be due to the contracted plasma volume.",
+      "evidence_id": "ev_dd875a06e09700ce09a15bac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd875a06e09700ce09a15bac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a36964dd069f045361d4c4197447a0070eeb9c5d4712449749c9dd02b6ab819f",
+        "response_sha256": "f26f2b0fea0b70c6535a53850e328ded659af9c46598642ae4d515e8d1d98e67",
+        "started_at": "2026-09-28T12:48:13.245088+00:00",
+        "completed_at": "2026-09-28T12:48:13.872948+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 778,
+        "end_char": 845
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd875a06e09700ce09a15bac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd875a06e09700ce09a15bac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3ee5ba103932b3a0b33b7861",
+      "text": "An elevated erythropoietin (EPO) level, usually as a secondary response to chronic hypoxemia, leads to secondary polycythemia.",
+      "evidence_id": "ev_dd875a06e09700ce09a15bac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd875a06e09700ce09a15bac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a36964dd069f045361d4c4197447a0070eeb9c5d4712449749c9dd02b6ab819f",
+        "response_sha256": "f26f2b0fea0b70c6535a53850e328ded659af9c46598642ae4d515e8d1d98e67",
+        "started_at": "2026-09-28T12:48:13.245088+00:00",
+        "completed_at": "2026-09-28T12:48:13.872948+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 846,
+        "end_char": 972
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd875a06e09700ce09a15bac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd875a06e09700ce09a15bac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c5f9e0d670d1a21d406bde4f",
+      "text": "Chronic hypoxemia can be secondary to various conditions, including lung pathologies like chronic obstructive pulmonary disease (COPD), airway pathologies like obstructive sleep apnea as well as muscular abnormalities like obesity hypoventilation syndrome.",
+      "evidence_id": "ev_dd875a06e09700ce09a15bac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd875a06e09700ce09a15bac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a36964dd069f045361d4c4197447a0070eeb9c5d4712449749c9dd02b6ab819f",
+        "response_sha256": "f26f2b0fea0b70c6535a53850e328ded659af9c46598642ae4d515e8d1d98e67",
+        "started_at": "2026-09-28T12:48:13.245088+00:00",
+        "completed_at": "2026-09-28T12:48:13.872948+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 973,
+        "end_char": 1229
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd875a06e09700ce09a15bac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd875a06e09700ce09a15bac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ab1bf30b75d5c053e7e76879",
+      "text": "COPD:",
+      "evidence_id": "ev_010ed2c81e96330e8f4a59cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_010ed2c81e96330e8f4a59cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e56a23bdd819758a143bb1eb69b47f94f26ea511100c60b227b48fe87ec14243",
+        "response_sha256": "1a971b31dfe76925ec46fdd28d0b3ee4f136119371dbdccf50c79c3cb21cb717",
+        "started_at": "2026-09-28T12:48:13.879474+00:00",
+        "completed_at": "2026-09-28T12:48:14.445820+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 5
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_010ed2c81e96330e8f4a59cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_010ed2c81e96330e8f4a59cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8cfa0a3a71b577830ba7b56f",
+      "text": "DIAGNOSTIC AND SEVERITY ASSESSMENT.",
+      "evidence_id": "ev_010ed2c81e96330e8f4a59cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_010ed2c81e96330e8f4a59cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e56a23bdd819758a143bb1eb69b47f94f26ea511100c60b227b48fe87ec14243",
+        "response_sha256": "1a971b31dfe76925ec46fdd28d0b3ee4f136119371dbdccf50c79c3cb21cb717",
+        "started_at": "2026-09-28T12:48:13.879474+00:00",
+        "completed_at": "2026-09-28T12:48:14.445820+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 6,
+        "end_char": 41
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_010ed2c81e96330e8f4a59cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_010ed2c81e96330e8f4a59cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cbadb9e3df17757823f0449e",
+      "text": "Chronic obstructive pulmonary disease (COPD) is a frequent and underdiagnosed respiratory disease and a leading cause of morbidity and mortality.",
+      "evidence_id": "ev_010ed2c81e96330e8f4a59cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_010ed2c81e96330e8f4a59cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e56a23bdd819758a143bb1eb69b47f94f26ea511100c60b227b48fe87ec14243",
+        "response_sha256": "1a971b31dfe76925ec46fdd28d0b3ee4f136119371dbdccf50c79c3cb21cb717",
+        "started_at": "2026-09-28T12:48:13.879474+00:00",
+        "completed_at": "2026-09-28T12:48:14.445820+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 42,
+        "end_char": 187
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_010ed2c81e96330e8f4a59cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_010ed2c81e96330e8f4a59cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5ae84da488c6e00983dcec7e",
+      "text": "It should be suspected in patients aged 40 and over presenting with persistent respiratory symptoms (cough, sputum, shortness of breath, recurrent respiratory tract infections) and a history of exposure to risk factors for the disease (smoking, occupational or domestic exposure to noxious particles).",
+      "evidence_id": "ev_010ed2c81e96330e8f4a59cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_010ed2c81e96330e8f4a59cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e56a23bdd819758a143bb1eb69b47f94f26ea511100c60b227b48fe87ec14243",
+        "response_sha256": "1a971b31dfe76925ec46fdd28d0b3ee4f136119371dbdccf50c79c3cb21cb717",
+        "started_at": "2026-09-28T12:48:13.879474+00:00",
+        "completed_at": "2026-09-28T12:48:14.445820+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 188,
+        "end_char": 489
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_010ed2c81e96330e8f4a59cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_010ed2c81e96330e8f4a59cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_402219d364315c6640606009",
+      "text": "Spirometry is required to confirm the diagnosis of COPD, showing persistent airflow limitation with a post-bronchodilator FEV1/FCV inférieur 0.7.",
+      "evidence_id": "ev_010ed2c81e96330e8f4a59cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_010ed2c81e96330e8f4a59cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e56a23bdd819758a143bb1eb69b47f94f26ea511100c60b227b48fe87ec14243",
+        "response_sha256": "1a971b31dfe76925ec46fdd28d0b3ee4f136119371dbdccf50c79c3cb21cb717",
+        "started_at": "2026-09-28T12:48:13.879474+00:00",
+        "completed_at": "2026-09-28T12:48:14.445820+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 490,
+        "end_char": 635
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_010ed2c81e96330e8f4a59cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_010ed2c81e96330e8f4a59cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a366cb3e6cf7a0aabcbf5dad",
+      "text": "COPD assessment includes: classification of airflow limitation severity with post-bronchodilator FEV1 measurement (GOLD score from 1 to 4), clinical severity assessment (intensity of dyspnea, number and severity of acute exacerbations, impaired quality of life) and evaluation of associated complications (chronic respiratory failure, hypercapnia, pulmonary hypertension).",
+      "evidence_id": "ev_010ed2c81e96330e8f4a59cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_010ed2c81e96330e8f4a59cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e56a23bdd819758a143bb1eb69b47f94f26ea511100c60b227b48fe87ec14243",
+        "response_sha256": "1a971b31dfe76925ec46fdd28d0b3ee4f136119371dbdccf50c79c3cb21cb717",
+        "started_at": "2026-09-28T12:48:13.879474+00:00",
+        "completed_at": "2026-09-28T12:48:14.445820+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 636,
+        "end_char": 1008
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_010ed2c81e96330e8f4a59cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_010ed2c81e96330e8f4a59cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2b9a185b296b2f102c956797",
+      "text": "Comorbidities are frequent and should be carefully sought: lung cancer, cardiovascular diseases, metabolic syndrome, skeletal muscle dysfunction, sleep apnea syndrome, osteoporosis, anxiety and depression.",
+      "evidence_id": "ev_010ed2c81e96330e8f4a59cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_010ed2c81e96330e8f4a59cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e56a23bdd819758a143bb1eb69b47f94f26ea511100c60b227b48fe87ec14243",
+        "response_sha256": "1a971b31dfe76925ec46fdd28d0b3ee4f136119371dbdccf50c79c3cb21cb717",
+        "started_at": "2026-09-28T12:48:13.879474+00:00",
+        "completed_at": "2026-09-28T12:48:14.445820+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1009,
+        "end_char": 1214
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_010ed2c81e96330e8f4a59cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_010ed2c81e96330e8f4a59cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d26e831d18046533166064ff",
+      "text": "Patients with hypercapnic COPD appear to represent a phenotype driven by specific physiology including air trapping and mechanical disadvantage, sleep hypoventilation, and sleep apnea.",
+      "evidence_id": "ev_e0165373aa43f4d8a0b03938",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e0165373aa43f4d8a0b03938"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d04d44d557c0b4e96903a45330ace1bf18d026166c556695e86d9dd8ec52e063",
+        "response_sha256": "45ef2ac26a571c0158140d015e9fade8f226efcb24520473d22bec65bf1151d6",
+        "started_at": "2026-09-28T12:48:14.449301+00:00",
+        "completed_at": "2026-09-28T12:48:15.142300+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 184
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e0165373aa43f4d8a0b03938.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e0165373aa43f4d8a0b03938.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fb49d2d369a895500bf9ff96",
+      "text": "Such individuals appear to be at high risk for adverse health outcomes.",
+      "evidence_id": "ev_e0165373aa43f4d8a0b03938",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e0165373aa43f4d8a0b03938"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d04d44d557c0b4e96903a45330ace1bf18d026166c556695e86d9dd8ec52e063",
+        "response_sha256": "45ef2ac26a571c0158140d015e9fade8f226efcb24520473d22bec65bf1151d6",
+        "started_at": "2026-09-28T12:48:14.449301+00:00",
+        "completed_at": "2026-09-28T12:48:15.142300+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 185,
+        "end_char": 256
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e0165373aa43f4d8a0b03938.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e0165373aa43f4d8a0b03938.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_896d7b869cd1a198cc3f3707",
+      "text": "Home noninvasive ventilation (NIV) has been shown to have the potential to help compensate for physiological issues underlying hypercapnia.",
+      "evidence_id": "ev_e0165373aa43f4d8a0b03938",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e0165373aa43f4d8a0b03938"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d04d44d557c0b4e96903a45330ace1bf18d026166c556695e86d9dd8ec52e063",
+        "response_sha256": "45ef2ac26a571c0158140d015e9fade8f226efcb24520473d22bec65bf1151d6",
+        "started_at": "2026-09-28T12:48:14.449301+00:00",
+        "completed_at": "2026-09-28T12:48:15.142300+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 257,
+        "end_char": 396
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e0165373aa43f4d8a0b03938.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e0165373aa43f4d8a0b03938.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cd56624d79dc06e4f4c7e14e",
+      "text": "In contrast to older literature, contemporary clinical trials of home NIV have been shown to improve patient-oriented outcomes including quality of life, hospitalizations, and mortality.",
+      "evidence_id": "ev_e0165373aa43f4d8a0b03938",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e0165373aa43f4d8a0b03938"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d04d44d557c0b4e96903a45330ace1bf18d026166c556695e86d9dd8ec52e063",
+        "response_sha256": "45ef2ac26a571c0158140d015e9fade8f226efcb24520473d22bec65bf1151d6",
+        "started_at": "2026-09-28T12:48:14.449301+00:00",
+        "completed_at": "2026-09-28T12:48:15.142300+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 397,
+        "end_char": 583
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e0165373aa43f4d8a0b03938.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e0165373aa43f4d8a0b03938.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4e7d3cf26a67471513cd07ba",
+      "text": "Advancements in the use of NIV, including the use of higher inspiratory pressures, may account for recent success.",
+      "evidence_id": "ev_e0165373aa43f4d8a0b03938",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e0165373aa43f4d8a0b03938"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d04d44d557c0b4e96903a45330ace1bf18d026166c556695e86d9dd8ec52e063",
+        "response_sha256": "45ef2ac26a571c0158140d015e9fade8f226efcb24520473d22bec65bf1151d6",
+        "started_at": "2026-09-28T12:48:14.449301+00:00",
+        "completed_at": "2026-09-28T12:48:15.142300+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 584,
+        "end_char": 698
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e0165373aa43f4d8a0b03938.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e0165373aa43f4d8a0b03938.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d624d89da943a137cea5dfbb",
+      "text": "Successful practical application of home NIV thus requires an adequate understanding of patient selection, devices and modes, and strategies for titration.",
+      "evidence_id": "ev_e0165373aa43f4d8a0b03938",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e0165373aa43f4d8a0b03938"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d04d44d557c0b4e96903a45330ace1bf18d026166c556695e86d9dd8ec52e063",
+        "response_sha256": "45ef2ac26a571c0158140d015e9fade8f226efcb24520473d22bec65bf1151d6",
+        "started_at": "2026-09-28T12:48:14.449301+00:00",
+        "completed_at": "2026-09-28T12:48:15.142300+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 699,
+        "end_char": 854
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e0165373aa43f4d8a0b03938.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e0165373aa43f4d8a0b03938.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e7d6ee8c555da97f8975f4ea",
+      "text": "The emergence of telemonitoring holds promise for further improvements in patient care by facilitating titration, promoting adherence, troubleshooting issues, and possibly predicting exacerbations.",
+      "evidence_id": "ev_e0165373aa43f4d8a0b03938",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e0165373aa43f4d8a0b03938"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d04d44d557c0b4e96903a45330ace1bf18d026166c556695e86d9dd8ec52e063",
+        "response_sha256": "45ef2ac26a571c0158140d015e9fade8f226efcb24520473d22bec65bf1151d6",
+        "started_at": "2026-09-28T12:48:14.449301+00:00",
+        "completed_at": "2026-09-28T12:48:15.142300+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 855,
+        "end_char": 1052
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e0165373aa43f4d8a0b03938.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e0165373aa43f4d8a0b03938.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_566c93bf51f705e39f74d46c",
+      "text": "Given the complexity of home NIV, clinicians and health systems might consider establishment of dedicated home ventilation programs to provide such care.",
+      "evidence_id": "ev_e0165373aa43f4d8a0b03938",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e0165373aa43f4d8a0b03938"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d04d44d557c0b4e96903a45330ace1bf18d026166c556695e86d9dd8ec52e063",
+        "response_sha256": "45ef2ac26a571c0158140d015e9fade8f226efcb24520473d22bec65bf1151d6",
+        "started_at": "2026-09-28T12:48:14.449301+00:00",
+        "completed_at": "2026-09-28T12:48:15.142300+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1053,
+        "end_char": 1206
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e0165373aa43f4d8a0b03938.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e0165373aa43f4d8a0b03938.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8c09e816ab1d7c0d04571602",
+      "text": "In addition, incorporation of respiratory therapist expertise is likely to improve success.",
+      "evidence_id": "ev_e0165373aa43f4d8a0b03938",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e0165373aa43f4d8a0b03938"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d04d44d557c0b4e96903a45330ace1bf18d026166c556695e86d9dd8ec52e063",
+        "response_sha256": "45ef2ac26a571c0158140d015e9fade8f226efcb24520473d22bec65bf1151d6",
+        "started_at": "2026-09-28T12:48:14.449301+00:00",
+        "completed_at": "2026-09-28T12:48:15.142300+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1207,
+        "end_char": 1298
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e0165373aa43f4d8a0b03938.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e0165373aa43f4d8a0b03938.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e4712e54700e0deb34fac350",
+      "text": "Traditional fee-for-service structures have been a challenge for financing such programs, but ongoing changes toward value-based care are likely to make home NIV programs more feasible.",
+      "evidence_id": "ev_e0165373aa43f4d8a0b03938",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e0165373aa43f4d8a0b03938"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-266_138-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d04d44d557c0b4e96903a45330ace1bf18d026166c556695e86d9dd8ec52e063",
+        "response_sha256": "45ef2ac26a571c0158140d015e9fade8f226efcb24520473d22bec65bf1151d6",
+        "started_at": "2026-09-28T12:48:14.449301+00:00",
+        "completed_at": "2026-09-28T12:48:15.142300+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1299,
+        "end_char": 1484
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e0165373aa43f4d8a0b03938.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e0165373aa43f4d8a0b03938.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_9de0167def247bf2460da10b",
+      "text": "In a patient with mild chronic obstructive pulmonary disease (COPD) in stable phase, polyglobulia and respiratory insufficiency are evident.",
+      "evidence_id": null,
+      "clinical_case_id": "266_138",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:34:54.554134+00:00",
+        "completed_at": "2026-10-03T19:34:54.857662+00:00",
+        "elapsed_seconds": 0.304,
+        "input_sha256": "311a18db22ddb74a05bf4da5f39e20b526ede3c14f179f5196fe6ddb4492a2c1",
+        "response_sha256": "ae5965fb26bd8c7c1f80b2a6214f67090432770321652b7831680ec86405b005",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 140
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_d88a61eb0c3e16c035a9a88e",
+      "text": "In the chest X-ray there are no notable alterations.",
+      "evidence_id": null,
+      "clinical_case_id": "266_138",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:34:54.554134+00:00",
+        "completed_at": "2026-10-03T19:34:54.857662+00:00",
+        "elapsed_seconds": 0.304,
+        "input_sha256": "311a18db22ddb74a05bf4da5f39e20b526ede3c14f179f5196fe6ddb4492a2c1",
+        "response_sha256": "ae5965fb26bd8c7c1f80b2a6214f67090432770321652b7831680ec86405b005",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 141,
+        "end_char": 193
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

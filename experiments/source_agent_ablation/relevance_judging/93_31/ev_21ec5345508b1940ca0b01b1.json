@@ -1,0 +1,14 @@
+{
+  "case_id": "93_31",
+  "evidence_id": "ev_21ec5345508b1940ca0b01b1",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 17-year-old boy with Crohn's disease with colonic involvement of 2 years of evolution, in maintenance treatment with azathioprine, consults for the appearance for 5 days of subcutaneous purplish red, hot, painful, bilateral, pretibial localization nodules, associated with an increase in the number of stools and abdominal pain.\n\nClinical question:\nThe most appropriate approach in this case is:\n\nEvidence passage:\nInflammatory bowel diseases (IBDs) may be associated with extra-intestinal manifestations. Among these, mucocutaneous manifestations are relatively frequent, often difficult to diagnose and treat, and may complicate the course of the underlying disease. In the present review, a summary of the most relevant literature on the dermatologic manifestations occurring in patients with inflammatory bowel diseases has been reviewed. The following dermatological manifestations associated with IBDs have been identified: (i) specific manifestations with the same histological features of the underlying IBD (occurring only in Crohn's disease); (ii) cutaneous disorders associated with IBDs (such as aphthous stomatitis, erythema nodosum, psoriasis, epidermolysis bullosa acquisita); (iii) reactive mucocutaneous manifestations of IBDs (such as pyoderma gangrenosum, Sweet's syndrome, bowel-associated dermatosis-arthritis syndrome, aseptic abscess ulcers, pyodermatitis-pyostomatitis vegetans, etc.); (iv) mucocutaneous conditions secondary to treatment (including injection site reactions, infusion reactions, paradoxical reactions, eczematous and psoriasis-like reactions, cutaneous infections, and cutaneous malignancies); (v) manifestations due to nutritional malabsorption (such as stomatitis, glossitis, angular cheilitis, pellagra, scurvy, purpura, acrodermatitis enteropathica, phrynoderma, seborrheic-type dermatitis, hair and nail abnormalities). An accurate dermatological examination is essential in all IBD patients, especially in candidates to biologic therapies, in whom drug-induced cutaneous reactions may assume marked clinical relevance.\n",
+  "prompt_sha256": "fe1c076b76ae3961c003ec061df91c6d82c57ee178312cc7eac60462f8b5aff6",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRUQdMoI1bSgoJ0pw5954zTKBnq0",
+  "timestamp": "2026-10-07T19:21:14.682087+00:00",
+  "elapsed_seconds": 0.768,
+  "gold_opened": false
+}

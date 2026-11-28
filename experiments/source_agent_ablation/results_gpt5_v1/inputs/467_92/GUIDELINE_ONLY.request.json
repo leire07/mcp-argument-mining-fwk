@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA woman presenting with difficulty walking after gynecologic surgery.\nShe has mild thigh pain and leg failure on support.\nOn examination she has weakness in hip flexion and knee extension, and dysesthesias in the anterior aspect of the thigh.\n\nQUESTION:\nWhat is the most probable diagnosis of suspicion:\n\nOPTIONS:\n1- Femoral nerve neuropathy.\n2- Meralgia paresthetica of the femoral cutaneous nerve.\n3- Obturator nerve neuropathy.\n4- Neuropathy of the sciatic nerve.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

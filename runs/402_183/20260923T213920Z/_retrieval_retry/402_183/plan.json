@@ -1,0 +1,31 @@
+{
+  "clinical_aspects": [
+    "Professional boundaries between physicians and adolescent patients",
+    "Use of social media and friend requests in physician-patient relationships",
+    "Digital professionalism and online conduct for healthcare professionals",
+    "Ethical management of vulnerable adolescent patients in emergency or clinical settings"
+  ],
+  "rationale": "The question asks about the most appropriate professional response to a patient's social media friend request. Relevant evidence is likely to come from professional ethics guidelines and position statements on physician use of social media, boundaries with patients, and digital professionalism, complemented by literature discussing risks, professionalism, and boundary management in adolescent or vulnerable patients. Both guideline and literature searches are complementary.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify professional guidelines, ethics statements, or consensus recommendations on physician-patient interactions through social media, especially regarding friend requests and boundaries with adolescent patients.",
+      "queries": [
+        "physician patient social media friend request professional boundaries guideline",
+        "digital professionalism social media policy physicians adolescent patients",
+        "medical ethics social networking with patients position statement",
+        "AMA social media professionalism patient relationships"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews or empirical literature on physician-patient social media interactions, boundary issues, and professionalism in clinical practice involving adolescents or vulnerable patients.",
+      "queries": [
+        "physician patient interactions on social media review",
+        "digital professionalism physician social networking patients boundaries",
+        "social media friend requests from patients ethics physicians adolescents",
+        "online professionalism healthcare professionals patient boundary violations"
+      ]
+    }
+  ]
+}

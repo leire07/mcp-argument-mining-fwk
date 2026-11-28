@@ -1,0 +1,14 @@
+{
+  "case_id": "617_119",
+  "evidence_id": "ev_bc0054493940bcb7a29880f0",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n13-year-old female, with no relevant history, with menarche 3 months ago, followed since the age of 10 years for idiopathic scoliosis that has worsened.\n\nClinical question:\nIn the physical examination she presents a hump of 7 degrees in the Adams test and in the scoliogram a T4-L1 thoracolumbar curve of 35 degrees of Cobb and a Risser 0:\n\nEvidence passage:\nA model of therapeutic management is presented based on the experience of Polish clinicians specialising in the treatment of scoliosis as well as the effects of work of a panel of experts of SOSORT (Society on Scoliosis Orthopaedic and Rehabilitation Treatment). The model comprises the indications for conservative treatment according to age, curve type and size and Risser grading. The aetiology, classifications, usefulness of the Lonstein and Carlson factor of progression and other methods of determining the probability of scoliosis progression, as well as the psychological aspects of conservative management are presented.\n",
+  "prompt_sha256": "6382b5953e046a32cd28e38c66e6416cf2ed56675897713699ef760fa55ba398",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPu962vSbIqihliXez414miwtTJ",
+  "timestamp": "2026-10-07T19:16:34.985654+00:00",
+  "elapsed_seconds": 0.845,
+  "gold_opened": false
+}

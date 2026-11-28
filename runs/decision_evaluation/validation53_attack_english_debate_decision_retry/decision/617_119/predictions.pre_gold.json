@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "617_119",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "2- Prescribe a brace type orthosis.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-617_119",
+    "timestamp": "2026-10-03T17:31:03.486005+00:00",
+    "prompt_sha256": "a4cbd39ede00e2f465f58c8c72169b04878acfed8db1b3818ee674f3f423c373",
+    "input_hashes": {
+      "case": "608cc66c682eb339b0adbb5498ef9dd38b341b867f3ac793f8c3a97b815aa0cc"
+    },
+    "provider_response_id": "chatcmpl-EUxrbnutRZUtR5cgNDw1J08P8uxWW"
+  },
+  {
+    "case_id": "617_119",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "2- Prescribe a brace type orthosis.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-617_119",
+    "timestamp": "2026-10-03T17:31:04.515782+00:00",
+    "prompt_sha256": "bf63a93eee485047e33e96d5554a215aca6567e5a3fda0415856590f3f47435e",
+    "input_hashes": {
+      "case": "608cc66c682eb339b0adbb5498ef9dd38b341b867f3ac793f8c3a97b815aa0cc",
+      "evidence": "e196ea40fa1ab4a6ce7865d325a5330ef67b15ad0767478a951b476aaadf226f"
+    },
+    "provider_response_id": "chatcmpl-EUxrbo82CFVViSR1mVW3v8gt05OjU"
+  },
+  {
+    "case_id": "617_119",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "2- Prescribe a brace type orthosis.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-617_119",
+    "timestamp": "2026-10-03T17:31:05.572752+00:00",
+    "prompt_sha256": "37a22de8979a5acb9e9bcc58f413bbb1c4f91c4486af24cf3314c62c9f2c8584",
+    "input_hashes": {
+      "case": "608cc66c682eb339b0adbb5498ef9dd38b341b867f3ac793f8c3a97b815aa0cc",
+      "propositions": "a2a2a14cca3d60b030e1089058569305761ba6824dbb5db94785c0dbb6527a63"
+    },
+    "provider_response_id": "chatcmpl-EUxrcK3BFLvkn51CUpiWONff16tKI"
+  },
+  {
+    "case_id": "617_119",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "2- Prescribe a brace type orthosis.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-617_119",
+    "timestamp": "2026-10-03T17:31:06.755528+00:00",
+    "prompt_sha256": "ee69c6044c2090bf694f7d6aad6c8a56c5f3fb59f97b4604f680040f89011358",
+    "input_hashes": {
+      "case": "608cc66c682eb339b0adbb5498ef9dd38b341b867f3ac793f8c3a97b815aa0cc",
+      "xaif": "4522ddcf33f2e5c2051733625dcbc4260aa3f2db0b993837af2451fd4d184f50",
+      "provenance": "fe6d6c3930312598f67a98895767fdbe177a434fcee3dc6ad3baa57d4ea22b54"
+    },
+    "provider_response_id": "chatcmpl-EUxresO3hQnF0Ht36TSjnMJTJIzW5"
+  }
+]

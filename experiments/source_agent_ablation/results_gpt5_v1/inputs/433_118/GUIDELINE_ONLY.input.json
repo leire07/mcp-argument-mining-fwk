@@ -1,0 +1,26 @@
+{
+  "ablation_condition": "GUIDELINE_ONLY",
+  "decision_input": {
+    "case_id": "433_118",
+    "clinical_case": "Luis is a 25-year-old young man who underwent splenectomy after a bicycle accident 1 year ago.\nHe has a dog that bit him 24 hours ago and has caused a small wound on his right hand.\nShe comes to her health center (located 3 hours from the nearest hospital) with fever of 39°C, pain in the wound and general malaise.\nOn examination, BP 100/60 mm Hg, HR 110 beats per minute, slight swelling in the wound without pus.",
+    "question": "Which of the following actions is most indicated at this time?",
+    "options": [
+      "1- Send to hospital for rabies and tetanus vaccination and keep under observation.",
+      "2- Clean the wound and administer intramuscular nonspecific gamma globulin.",
+      "3- Give 400 mg of oral moxifloxacin and send to hospital.",
+      "4- Give clindamycin 600 mg orally every 8 hours and observation."
+    ],
+    "condition": "CASE_EVIDENCE",
+    "condition_context": "EXTERNAL EVIDENCE:\n[E001] evidence_id=ev_5c174a9ac210b521ab08db50\nTitle: Biting the hand that feeds you: Management of human and animal bites.\nPassage: Bites from animal and humans represent a very small proportion of all the patients presenting to emergency departments, However, they require prompt medical and surgical intervention in order to minimise the risk of infection, that may lead to limb and life-threatening complications. In this review article we synthesise the existing literature for treatment of human and animal bites and offer practical considerations when managing bite injuries.\nSource: europe_pmc; document_id=PMID:34838260; url=https://europepmc.org/article/MED/34838260",
+    "input_artifacts": {
+      "case": "5892b937d0a1f79f73b0dabdede75aacb18a7bed3e2a275da4a48741023f06fe",
+      "frozen_evidence_file": "8e05589908b777391059ce684b50a94491a48d486361c3296ec20e8f1ffefa2c",
+      "evidence_subset": "b590cbb053ef91af6f9242098664ea20b32daed5212717abae1dea49309789da"
+    }
+  },
+  "num_evidence_records": 1,
+  "included_evidence_ids": [
+    "ev_5c174a9ac210b521ab08db50"
+  ],
+  "frozen_evidence_path": "runs/433_118/case_centred_final_v1/03_evidence_records.json"
+}

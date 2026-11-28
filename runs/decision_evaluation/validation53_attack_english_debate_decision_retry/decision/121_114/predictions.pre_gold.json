@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "121_114",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "5- Trypanosoma cruzi.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-121_114",
+    "timestamp": "2026-10-03T17:30:41.448802+00:00",
+    "prompt_sha256": "70f66da4df129ec4b8a7207a12399dbcbacece9c51373311a241254e49510a50",
+    "input_hashes": {
+      "case": "1dd15a6cac9c6beb0af7ec6916fa8b86d12bf214018821c40bbaa478c702e8b9"
+    },
+    "provider_response_id": "chatcmpl-EUxrFqzdCVkPY2uNUAF1npgLfLpv0"
+  },
+  {
+    "case_id": "121_114",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "5- Trypanosoma cruzi.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-121_114",
+    "timestamp": "2026-10-03T17:30:42.614363+00:00",
+    "prompt_sha256": "5ea2efd9121980a907ec36e76707eef8a251b97cad61b7236ecfe65a060a7183",
+    "input_hashes": {
+      "case": "1dd15a6cac9c6beb0af7ec6916fa8b86d12bf214018821c40bbaa478c702e8b9",
+      "evidence": "19f1b5cf74965b5422ebd398271a364cd9378f6b0db720cdcb0bbb1c9b3aa7f3"
+    },
+    "provider_response_id": "chatcmpl-EUxrG5Ub1O2XCW8YXwtHal0pQmGxV"
+  },
+  {
+    "case_id": "121_114",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "5- Trypanosoma cruzi.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-121_114",
+    "timestamp": "2026-10-03T17:30:43.828165+00:00",
+    "prompt_sha256": "54f32e92df2f7f96fa052a4193c6d3b437be9f9b76fe79b5f2fac6f85f987e6a",
+    "input_hashes": {
+      "case": "1dd15a6cac9c6beb0af7ec6916fa8b86d12bf214018821c40bbaa478c702e8b9",
+      "propositions": "ed1a0bffecb52503452a9de77ed4013ee6caf51d048def29c122d78081677dad"
+    },
+    "provider_response_id": "chatcmpl-EUxrHxGeVN0m6cHx2EcU8eVl6YW1C"
+  },
+  {
+    "case_id": "121_114",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "5- Trypanosoma cruzi.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-121_114",
+    "timestamp": "2026-10-03T17:30:45.501362+00:00",
+    "prompt_sha256": "3e94fbb01b76e72324bf16a7d3b64f50991f05b6a5b71bb1590a18d105810795",
+    "input_hashes": {
+      "case": "1dd15a6cac9c6beb0af7ec6916fa8b86d12bf214018821c40bbaa478c702e8b9",
+      "xaif": "2b5da6ed1a80e913419ea54795a18c2cc4ec3003a4a94e26c2dc7a6a7a2a33ac",
+      "provenance": "0a431075b4ddeb82e33e2e4b3d4baed2beb95859af2fd0c76664f9a9bbe7c9fd"
+    },
+    "provider_response_id": "chatcmpl-EUxrI9wRgXOjPQSNpGLryyVulIl9i"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "case_id": "114_96",
+  "evidence_id": "ev_5952e0fb8a4d4d772d78479d",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 43-year-old woman consults her primary care physician for fatigue, gingivorrhea and petechiae.\nLaboratory tests showed anemia of 8 g/dL, thrombopenia of 4000/microliter and leukopenia of 1200/microliter with absolute neutropenia.\nThe coagulation study showed APTT elongation (43″), decreased prothrombin activity (55%), hypofibrinogenemia (98 mg/dl) and presence of high concentration of D-Dimer and fibrin monomers.\nShe is referred for urgent hematologic workup and a bone marrow aspirate is performed showing massive infiltration by immature elements with cleaved nuclei and Auer rods in the cytoplasm.\n\nClinical question:\nWhat is the most likely diagnosis in this patient?\n\nEvidence passage:\nHematologic emergencies are urgent health conditions which result in significant mortality and morbidity unless timely therapeutic measures are taken. Therapeutic success depends on their timely and accurate recognition by hematology laboratory services. This review highlights the laboratory's role in identifying conditions associated with increased schistocytes (thrombotic microangiopathies) and acute promyelocytic leukemia. Their detection based on the routine laboratory and morphology methods should trigger appropriate additional laboratory workup including molecular tests, flow cytometry, etc. Hematology laboratory professionals should be skilled to recognize these emergencies and recommend additional workup, playing a critical role in the timely diagnosis and management of life-threatening conditions.\n",
+  "prompt_sha256": "eb663089ea055974c9dfa6aad5736acfb49d2e6f5455ae26b2b9ca0c75b9e2fb",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRfdYF6reUUmn8M7He9Ai8rqRvt",
+  "timestamp": "2026-10-07T19:18:24.300430+00:00",
+  "elapsed_seconds": 0.732,
+  "gold_opened": false
+}

@@ -1,0 +1,33 @@
+{
+  "clinical_aspects": [
+    "Asplenia/splenectomy as risk factor for overwhelming infection after dog bite",
+    "Dog bite wound with fever, tachycardia and early systemic signs suggesting severe bacterial infection",
+    "Capnocytophaga canimorsus infection risk in asplenic patients after dog exposure",
+    "Empiric antibiotic recommendations for infected dog bites in adults",
+    "Need for urgent hospital referral/observation in potentially septic asplenic patients",
+    "Role of rabies prophylaxis, tetanus prophylaxis, immunoglobulin, and alternative antibiotics"
+  ],
+  "rationale": "The key issue is management of a febrile asplenic patient after a dog bite, where Capnocytophaga canimorsus sepsis is a major concern and urgent empiric therapy/referral may be indicated. Guidelines are needed for dog bite management, prophylaxis, and severe infection risk in asplenic patients. Literature is complementary to identify evidence on Capnocytophaga infections, outcomes, and recommended empiric antimicrobial coverage in asplenic hosts.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify current guideline recommendations for management of dog bites and suspected Capnocytophaga infection in asplenic adults, including empiric antibiotics, indications for hospital referral, rabies/tetanus prophylaxis, and management of systemic signs.",
+      "queries": [
+        "dog bite infection guideline asplenic patient Capnocytophaga empiric antibiotics",
+        "IDSA skin soft tissue infection dog bite amoxicillin clavulanate Capnocytophaga",
+        "asplenia animal bite prophylaxis guideline sepsis referral",
+        "rabies tetanus prophylaxis dog bite fever guideline adult"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and key studies on Capnocytophaga canimorsus infection after dog bites in splenectomized patients, including clinical presentation, mortality, and recommended antimicrobial therapy.",
+      "queries": [
+        "Capnocytophaga canimorsus asplenic dog bite sepsis review",
+        "splenectomy dog bite Capnocytophaga empiric treatment study",
+        "Capnocytophaga canimorsus overwhelming sepsis asplenia antibiotic susceptibility",
+        "febrile asplenic patient after dog bite case series Capnocytophaga"
+      ]
+    }
+  ]
+}

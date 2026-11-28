@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "266_138",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- Thoracic computed tomography.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-266_138",
+    "timestamp": "2026-10-03T19:34:57.111626+00:00",
+    "prompt_sha256": "aee40e9396c9557cb7a57493d2ff88d77d7d50410ec6442be5544ae13055b7f6",
+    "input_hashes": {
+      "case": "fbdddb7ba7247517ab5db933836a92b64134cd80b91355dbeb18a0edcb73e3d5"
+    },
+    "provider_response_id": "chatcmpl-EUznVCtUm8qJ8PqgncYvxQV2q3KcI"
+  },
+  {
+    "case_id": "266_138",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "1- Respiratory polygraphy.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-266_138",
+    "timestamp": "2026-10-03T19:34:57.962729+00:00",
+    "prompt_sha256": "85d0d876713fcaf4a9c2f12da7d486c709ac9a7fb60f4b1626777fd57b7483b3",
+    "input_hashes": {
+      "case": "fbdddb7ba7247517ab5db933836a92b64134cd80b91355dbeb18a0edcb73e3d5",
+      "evidence": "362912d591c9bc7acc009796e4383057fbfcdf1cae8878ea638306cdc190b1a0"
+    },
+    "provider_response_id": "chatcmpl-EUznVRvdC2n4QusmWz45tWpPFqURh"
+  },
+  {
+    "case_id": "266_138",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "1- Respiratory polygraphy.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-266_138",
+    "timestamp": "2026-10-03T19:34:58.833746+00:00",
+    "prompt_sha256": "e8588c54485cb4e5db526431acd90920bf8bb348c4ec69238c52d30a6af0e4e3",
+    "input_hashes": {
+      "case": "fbdddb7ba7247517ab5db933836a92b64134cd80b91355dbeb18a0edcb73e3d5",
+      "propositions": "ddcdf0266545d3badb7e6f735b2cc72476c3a334378353b13d47d0874aea2cc7"
+    },
+    "provider_response_id": "chatcmpl-EUznWtTKkM6dZsXKBKFnEjfP30x9q"
+  },
+  {
+    "case_id": "266_138",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "1- Respiratory polygraphy.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-266_138",
+    "timestamp": "2026-10-03T19:35:00.314668+00:00",
+    "prompt_sha256": "7d04cbeaa41d31b4a4de1527ce8199767127eb7bda0f40cddba75eefda2edbd3",
+    "input_hashes": {
+      "case": "fbdddb7ba7247517ab5db933836a92b64134cd80b91355dbeb18a0edcb73e3d5",
+      "xaif": "dd7bc723c8033cd37d3a5b63c60be229f6ecfe9eecb9c92b925dd884427bf1f4",
+      "provenance": "7c3ba533c8041c86d4c8f72ad390a8649b1288f7f34be3c12c3468de9ed01a31"
+    },
+    "provider_response_id": "chatcmpl-EUznXWxB9R7B5IBuxlo0zQaiViBlZ"
+  }
+]

@@ -1,0 +1,152 @@
+{
+  "protocol": {
+    "scope": "oracle relation classification on 12 shared directed pairs",
+    "baseline": "existing RelationAgent predictions",
+    "attack_detector": "raruidol/ArgumentMining-EN-ARI-Debate",
+    "attack_detector_revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+    "fusion_rule": "replace baseline NONE with ATTACK only when detector predicts ATTACK",
+    "support_can_be_overridden": false,
+    "gold_used_by_fusion": false,
+    "models_rerun": false,
+    "test_used": false,
+    "main_pipeline_modified": false,
+    "aamas_final_modified": false
+  },
+  "baseline_metrics": {
+    "per_class": {
+      "none": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "true_positive": 0,
+        "false_positive": 3,
+        "false_negative": 0,
+        "gold": 0,
+        "predicted": 3
+      },
+      "support": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 9,
+        "false_positive": 0,
+        "false_negative": 0,
+        "gold": 9,
+        "predicted": 9
+      },
+      "attack": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 3,
+        "gold": 3,
+        "predicted": 0
+      }
+    },
+    "macro_f1_support_attack": 0.5,
+    "accuracy": 0.75,
+    "confusion_matrix": {
+      "rows_gold": [
+        "none",
+        "support",
+        "attack"
+      ],
+      "columns_predicted": [
+        "none",
+        "support",
+        "attack"
+      ],
+      "values": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "combined_metrics": {
+    "per_class": {
+      "none": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "true_positive": 0,
+        "false_positive": 1,
+        "false_negative": 0,
+        "gold": 0,
+        "predicted": 1
+      },
+      "support": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 9,
+        "false_positive": 0,
+        "false_negative": 0,
+        "gold": 9,
+        "predicted": 9
+      },
+      "attack": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "true_positive": 2,
+        "false_positive": 0,
+        "false_negative": 1,
+        "gold": 3,
+        "predicted": 2
+      }
+    },
+    "macro_f1_support_attack": 0.9,
+    "accuracy": 0.9166666666666666,
+    "confusion_matrix": {
+      "rows_gold": [
+        "none",
+        "support",
+        "attack"
+      ],
+      "columns_predicted": [
+        "none",
+        "support",
+        "attack"
+      ],
+      "values": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "corrected_count": 2,
+  "corrected_case_ids": [
+    "235_107",
+    "266_138"
+  ],
+  "regression_count": 0,
+  "regressed_case_ids": []
+}

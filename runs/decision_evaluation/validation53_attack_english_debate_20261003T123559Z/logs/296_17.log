@@ -1,0 +1,102 @@
+Traceback (most recent call last):
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpx2\_transports\default.py", line 98, in map_httpcore_exceptions
+    yield
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpx2\_transports\default.py", line 245, in handle_request
+    resp = self._pool.handle_request(req)
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpcore2\_sync\connection_pool.py", line 242, in handle_request
+    raise exc from None
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpcore2\_sync\connection_pool.py", line 224, in handle_request
+    response = connection.handle_request(pool_request.request)
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpcore2\_sync\connection.py", line 94, in handle_request
+    raise exc
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpcore2\_sync\connection.py", line 74, in handle_request
+    stream = self._connect(request)
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpcore2\_sync\connection.py", line 117, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpcore2\_backends\sync.py", line 203, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\leire\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpcore2\_exceptions.py", line 17, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ConnectTimeout: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\openai\_base_client.py", line 1148, in request
+    response = self._send_request(
+        request,
+        stream=stream or self._should_stream_response_body(request=request),
+        **kwargs,
+    )
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\openai\_client.py", line 601, in _send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\openai\_client.py", line 580, in _send_with_auth_retry
+    response = super()._send_request(request, stream=stream, **kwargs)
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\openai\_base_client.py", line 1069, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpx2\_client.py", line 980, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpx2\_client.py", line 1008, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpx2\_client.py", line 1043, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpx2\_client.py", line 1076, in _send_single_request
+    response = transport.handle_request(request)
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpx2\_transports\default.py", line 244, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\leire\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\httpx2\_transports\default.py", line 115, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ConnectTimeout: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\clinical_decision\__main__.py", line 106, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\clinical_decision\__main__.py", line 82, in main
+    prediction, prompt, audit = agent.predict(prediction_input, run_id=run_id)
+                                ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\clinical_decision\agent.py", line 112, in predict
+    response = self.client.chat.completions.create(
+        model=self.model,
+    ...<13 lines>...
+        },
+    )
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\openai\_utils\_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1318, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\openai\_base_client.py", line 1440, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\leire\Escritorio\AAMAS\2027\FWK-MAS\.venv313\Lib\site-packages\openai\_base_client.py", line 1166, in request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.

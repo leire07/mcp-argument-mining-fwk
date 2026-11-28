@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Initial trauma assessment after fall from height",
+    "Need for cervical spine immobilization/imaging in awake trauma patient",
+    "Significance of neurologic symptoms (paresthesias/dysesthesias) after trauma",
+    "Thoracolumbar spine evaluation in blunt trauma",
+    "Associated calcaneal/heel injury and axial skeletal injuries"
+  ],
+  "rationale": "The key clinical decision concerns trauma evaluation priorities and spinal precautions/imaging in an alert patient with neurologic symptoms after blunt trauma. Evidence from trauma and cervical spine clearance guidelines is likely central, complemented by literature on decision rules and thoracolumbar assessment in blunt trauma. Both guideline and literature searches are complementary.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify current trauma guidelines and validated decision rules regarding cervical spine immobilization/clearance, imaging indications, and thoracolumbar evaluation in alert blunt trauma patients with neurologic symptoms.",
+      "queries": [
+        "blunt trauma cervical spine clearance guideline neurologic symptoms",
+        "ATLS cervical collar indications awake trauma patient paresthesia",
+        "NEXUS Canadian C-spine rule guideline blunt trauma",
+        "thoracolumbar spine evaluation guideline blunt trauma neurologic deficits"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve primary studies and reviews validating cervical spine decision rules and evidence on associated spinal injuries in patients with calcaneal fractures or falls from height.",
+      "queries": [
+        "NEXUS cervical spine rule neurologic deficit validation study",
+        "Canadian C-spine rule blunt trauma sensitivity specificity",
+        "calcaneal fracture associated spine injury fall from height review",
+        "blunt trauma thoracolumbar spine examination accuracy neurologic symptoms"
+      ]
+    }
+  ]
+}

@@ -67,8 +67,13 @@ def make_model(settings: Settings):
         raise ValueError("Define OPENAI_BASE_URL y OPENAI_API_KEY en .env, como en conn.py")
     # El prefijo elige el adaptador; el endpoint recibe el nombre original del modelo.
     name = settings.model if settings.model.startswith("openai/") else f"openai/{settings.model}"
+    # OpenAI-compatible institutional endpoints may implement structured output
+    # and tool calling while rejecting optional OpenAI parameters added by ADK
+    # (for example, unsupported sampling fields). LiteLLM's compatibility flag
+    # drops only parameters that the selected provider declares unsupported; it
+    # does not alter the configured model or the agent prompts.
     return LiteLlm(model=name, api_base=base, api_key=key,
-                   timeout=settings.llm_timeout, num_retries=1)
+                   timeout=settings.llm_timeout, num_retries=1, drop_params=True)
 
 
 def mcp_toolset(agent_name: str, output: Path, settings: Settings) -> McpToolset:

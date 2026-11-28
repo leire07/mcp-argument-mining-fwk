@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "casimedicos-159_111-e2e-validation55_frozen_20260928",
+  "run_kind": "relation_identification",
+  "dataset_version": "HiTZ/casimedicos-arg:en",
+  "dataset_name": null,
+  "dataset_split": null,
+  "evaluation_reference": "unannotated",
+  "gold_version": null,
+  "random_seed": 42,
+  "timestamp": "2026-09-28T13:21:49.388928+00:00",
+  "input_kind": {
+    "relation_identification": "predicted"
+  },
+  "modules": {
+    "relation_identification": {
+      "module_id": "SARIM",
+      "stage": "relation_identification",
+      "endpoint": "http://amfws-rp.arg.tech/somaye",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "somaye",
+      "endpoint_status": "operational",
+      "endpoint_checked_at": "2026-09-10",
+      "version": "public-service-unreported",
+      "model": "app/svm_pipeline.joblib",
+      "model_revision": null,
+      "repository": "https://github.com/arg-tech/AMF-RP",
+      "repository_commit": "2582534f512c02a5497d924ea142d9b81e9460e4",
+      "config": {}
+    }
+  },
+  "pair_generation": {
+    "strategy": "within_passage",
+    "thresholds": {},
+    "version": "1"
+  },
+  "outputs": {
+    "relations": "relations.json",
+    "xaif": "xaif.json",
+    "evidence": "evidence.json",
+    "provenance_map": "provenance_map.json",
+    "candidate_pairs": "candidate_pairs.json",
+    "module_runs": "module_runs.json",
+    "raw": "relation_identification/raw/"
+  },
+  "status": "completed",
+  "error": null,
+  "hardware": {},
+  "container": {},
+  "execution_seconds": null
+}

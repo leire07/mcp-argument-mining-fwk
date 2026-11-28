@@ -1,0 +1,14 @@
+{
+  "case_id": "555_51",
+  "evidence_id": "ev_5e9fd6994968c2b6830d3aff",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n55-year-old woman with type 1 diabetes diagnosed at age 15 years who refers nausea and abdominal distention, especially after meals.\nEvaluation is consistent with diabetic gastroparesis.\n\nClinical question:\nWhich of the following medications would be the most appropriate treatment to improve her symptoms:\n\nEvidence passage:\nThe aims of our study were to: determine the effect of metoclopramide parenterally and orally on delayed gastric emptying of a radionuclide test meal in symptomatic patients with diabetic gastroparesis not explained by ulceration or other mechanical problems; and evaluate in a double-blind crossover fashion the efficacy of metoclopramide in relieving the symptoms of diabetic gastroparesis. Thirteen patients with subjective evidence of gastric stasis had delayed gastric emptying of an isotope-labeled semisolid meal which was significantly accelerated (p less than 0.05) after 10 mg of metoclopramide parenterally. Patients then received metoclopramide 10 mg and placebo before meals and prior to retiring for 3 weeks in a randomized double-blind crossover design. During metoclopramide therapy nausea, vomiting, anorexia, fullness, and bloating were significantly (p less than 0.05) ameliorated compared to placebo with an overall mean symptom reduction of 52.6%. Gastric emptying studies after completion of the trial is seven patients, subjectively improved and receiving open-labeled metoclopramide, showed significantly less gastric retention. Individual improvements in gastric emptying after parenteral or oral metoclopramide, however, could not be correlated with symptom change during the treatment trial. We conclude that metoclopramide is an important therapeutic adjunct in the management of diabetic gastroparesis and its therapeutic effects are mediated through its prokinetic properties as well as centrally mediated antiemetic actions.\n",
+  "prompt_sha256": "804fb65e796d98447edacd5dc2967ef123d66f90cdd39550862a007cb4fa0510",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRR8m6XtsawAZi1OMhEopKjdjJC2",
+  "timestamp": "2026-10-07T19:17:51.150101+00:00",
+  "elapsed_seconds": 0.879,
+  "gold_opened": false
+}

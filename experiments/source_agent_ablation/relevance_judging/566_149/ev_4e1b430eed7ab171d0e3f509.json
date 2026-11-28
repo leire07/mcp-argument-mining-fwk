@@ -1,0 +1,14 @@
+{
+  "case_id": "566_149",
+  "evidence_id": "ev_4e1b430eed7ab171d0e3f509",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 67-year-old woman with chronic kidney disease secondary to diabetic nephropathy.\nShe currently has a creatinine of 3.2 mg/dL with estimated glomerular filtration rate (CKD-EPI) 14 ml/min.\n\nClinical question:\nWhich of the following is true?\n\nEvidence passage:\nThe KDIGO 2017 Clinical Practice Guideline Update for the Diagnosis, Evaluation, Prevention, and Treatment of CKD-MBD represents a selective update of the prior CKD-MBD Guideline published in 2009. This update, along with the 2009 publication, is intended to assist the practitioner caring for adults and children with chronic kidney disease (CKD), those on chronic dialysis therapy, or individuals with a kidney transplant. This review highlights key aspects of the 2017 CKD-MBD Guideline Update, with an emphasis on the rationale for the changes made to the original guideline document. Topic areas encompassing updated recommendations include diagnosis of bone abnormalities in CKD-mineral and bone disorder (MBD), treatment of CKD-MBD by targeting phosphate lowering and calcium maintenance, treatment of abnormalities in parathyroid hormone in CKD-MBD, treatment of bone abnormalities by antiresorptives and other osteoporosis therapies, and evaluation and treatment of kidney transplant bone disease.\n",
+  "prompt_sha256": "7b8f4ae24ca8a13135e29feca1918854317f1fc9774cb40d4c7e8e43534fd4e3",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQWrirhpVFcQNSz84DgdazS9010",
+  "timestamp": "2026-10-07T19:17:12.995152+00:00",
+  "elapsed_seconds": 0.744,
+  "gold_opened": false
+}

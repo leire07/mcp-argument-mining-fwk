@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "433_118",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- Give 400 mg of oral moxifloxacin and send to hospital.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-433_118",
+    "timestamp": "2026-09-28T13:29:58.562610+00:00",
+    "prompt_sha256": "9b7886799c0f816fb44d58e6a1a448b4b06edeba9efce25680d9d126061025bf",
+    "input_hashes": {
+      "case": "5892b937d0a1f79f73b0dabdede75aacb18a7bed3e2a275da4a48741023f06fe"
+    },
+    "provider_response_id": "chatcmpl-ET5iYgFx3qq3mNXBWNap6Yi9lJodA"
+  },
+  {
+    "case_id": "433_118",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- Give 400 mg of oral moxifloxacin and send to hospital.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-433_118",
+    "timestamp": "2026-09-28T13:29:59.685142+00:00",
+    "prompt_sha256": "032d573287f7d4e9b01490c231a55263d0955165d20b8bdd3799f729872aa8dd",
+    "input_hashes": {
+      "case": "5892b937d0a1f79f73b0dabdede75aacb18a7bed3e2a275da4a48741023f06fe",
+      "evidence": "8e05589908b777391059ce684b50a94491a48d486361c3296ec20e8f1ffefa2c"
+    },
+    "provider_response_id": "chatcmpl-ET5ia4THDdqhMEkBR8q13A3foeVS7"
+  },
+  {
+    "case_id": "433_118",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "3- Give 400 mg of oral moxifloxacin and send to hospital.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-433_118",
+    "timestamp": "2026-09-28T13:30:04.290417+00:00",
+    "prompt_sha256": "d27f733d72f8a459fd02238f821fbcb92d9dbff76f3976ac1986d0230bd777c8",
+    "input_hashes": {
+      "case": "5892b937d0a1f79f73b0dabdede75aacb18a7bed3e2a275da4a48741023f06fe",
+      "propositions": "7a609c6876f5d88521b0078965735d53d791708f9f1e09c58574888b9a4aad9a"
+    },
+    "provider_response_id": "chatcmpl-ET5ieGiVTCSJ2tdZGopTFi90tNA9W"
+  },
+  {
+    "case_id": "433_118",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "3- Give 400 mg of oral moxifloxacin and send to hospital.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-433_118",
+    "timestamp": "2026-09-28T13:30:06.482043+00:00",
+    "prompt_sha256": "dc891144ef06512c9a2c489ac54d0bd19730a7a3cf9274e3871440958eb47c3f",
+    "input_hashes": {
+      "case": "5892b937d0a1f79f73b0dabdede75aacb18a7bed3e2a275da4a48741023f06fe",
+      "xaif": "fae3f3c60b6935b09b7aab7a288ea25d0e1b377944ea5a87dc039e20a8ff5edf",
+      "provenance": "e73beffd4a4054bead23069efaca100ad7bc9ca9171313a3d738b3b0883f9cc8"
+    },
+    "provider_response_id": "chatcmpl-ET5igmL00YCH6PV7nCdOFFLkhImOT"
+  }
+]

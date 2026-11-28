@@ -1,0 +1,14 @@
+{
+  "case_id": "512_153",
+  "evidence_id": "ev_2b68f5e872566fc1e9fb1f71",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nPatient diagnosed with acute diverticulitis, treated with amoxicillin/clavulanic acid.\nAfter 5 days he starts with fever and diarrhea.\nHe was diagnosed with Clostridium difficile colitis, amoxicillin/clavulanic acid was discontinued and metronidazole was prescribed.\nAfter 4 days he has not responded to metronidazole, but is clinically stable.\n\nClinical question:\nThe next step of treatment is:\n\nEvidence passage:\nAt present, vancomycin (VCM) and metronidazole (MNZ) are used for the first-line standard treatment of Clostridioides difficile infection (CDI). However, their differential use has not been sufficiently investigated. In this study, a meta-analysis on differences in the efficacy for CDI between VCM and MNZ was performed. Reports of randomized controlled studies using VCM or MNZ to treat CDI were surveyed. Meta-analysis was performed using the Mantel-Haenszel method and random-effects model, and the risk ratio and 95% confidence interval were calculated. Excluding overlapping reports, 1043 reports were extracted and 5 randomized controlled studies were extracted. There was no difference in therapeutic effects for CDI between VCM and MNZ (RR = 1.08, 95% CI (0.99-1.17), p = 0.09, I2 = 37%). On subgroup analysis by the severity, there was no difference in the clinical effects for CDI between VCM and MNZ in non-severe cases (risk ratio: 1.09, 95% confidence interval: 1.00-1.19, p = 0.06), but the clinical effects of VCM were significantly higher than those of MNZ in severe cases (risk ratio: 1.19, 95% confidence interval: 1.02-1.39, p = 0.03). No significant difference was noted in the recurrence rate, incidence of adverse event, time to exhibit therapeutic effects, or judgment of the bacteriological effects. As the therapeutic effects of VCM were superior in severe CDI cases, VCM should be considered first in severe cases.\n",
+  "prompt_sha256": "68e05aaa4159446b308eec14bd9b1a88158463e80f4463aec4177d4e18c5d01b",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTvYTljuB08qB5OckE6OjwpjyU6",
+  "timestamp": "2026-10-07T19:20:44.096216+00:00",
+  "elapsed_seconds": 0.866,
+  "gold_opened": false
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "pair_index": 1,
+    "case_id": "274_73",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: This is a grade IIa ulcer (Forrest classification), with a high risk of recurrence.\nTARGET: Therefore, endoscopic treatment and hospitalization with intravenous treatment with PPIs (in our setting it is usually omeprazole) for at least 72 hours is clearly indicated.",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "899783c4a4fe2042e6078401225ccab7782d89dec6493901fca4faccac17cc1b"
+  },
+  {
+    "pair_index": 2,
+    "case_id": "274_73",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: A 52-year-old man with no concomitant diseases comes to the emergency department for melena of 24 hours evolution without hemodynamic repercussions.\nTARGET: Surgery is indicated in massive bleeding or bleeding refractory to medical treatment.",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "639c93496c53c16262147ce1f029ca17564d432d9a37c58850330d0d2b3c9f31"
+  },
+  {
+    "pair_index": 3,
+    "case_id": "233_104",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: The most frequent cause of microcytic iron deficiency anemia in young women is chronic gynecologic leaks.\nTARGET: Gynecological examination.",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "9e1468c082ad7b264d2e078dec0ce29fd25e10a2c83ebbe253ae5ee639c8fcac"
+  },
+  {
+    "pair_index": 4,
+    "case_id": "235_107",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: Antisuppressants seem to be the most suitable.\nTARGET: Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin.",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "3c7e3d08d8dad270e4f63ba57174a56fb08492866cfc6cf14c8b81615355313a"
+  },
+  {
+    "pair_index": 5,
+    "case_id": "235_107",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: Severe aplastic anemia and not a candidate for allogeneic transplant because of his age.\nTARGET: Chemotherapy and if response autologous transplantation of hematopoietic progenitors.",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "842ec3286df3672736837416ae65e4d0f40774bacb4d3f583a76d07094e43bcf"
+  },
+  {
+    "pair_index": 6,
+    "case_id": "266_138",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: it could also be correct 2 (echocardiogram) in the case of suspicion of associated cardiopathy, less frequent but also possible.\nTARGET: The correct answer could be respiratory polygraphy, especially in the case of an obese patient, which we do not know,",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "1c4391adca888583b0852e2f59bc01fa14470b55845af121e702ea154fbfcad1"
+  },
+  {
+    "pair_index": 7,
+    "case_id": "266_138",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: The correct answer could be respiratory polygraphy, especially in the case of an obese patient, which we do not know,\nTARGET: Respiratory polygraphy.",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "f4630e72573fedfbd7cec87420ef97ea61f0f5fd2bba389c98c0977a5196384e"
+  },
+  {
+    "pair_index": 8,
+    "case_id": "266_138",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: it could also be correct 2 (echocardiogram) in the case of suspicion of associated cardiopathy, less frequent but also possible.\nTARGET: Echocardiogram.",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "5f083f50b09123dd1fa579a93b270b1f9a61373b6c8c27951b3930aac74378ce"
+  },
+  {
+    "pair_index": 9,
+    "case_id": "13_150",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: I believe that the correct answer is 4\nTARGET: A cholangioresonance will be performed to delimit the cyst and a laparotomy will be indicated for resection of the cyst and anastomosis of the biliary tract.",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "f8020145362e3a8fd7ff3100fbf6725fe48d6d387f4c8ec034a90e8f6d351f6b"
+  },
+  {
+    "pair_index": 10,
+    "case_id": "13_150",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: its treatment is surgical and consists of resection of the cyst and hepaticojejunosotomy.\nTARGET: A cholangioresonance will be performed to delimit the cyst and a laparotomy will be indicated for resection of the cyst and anastomosis of the biliary tract.",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "2489078d2d49b3fcb0127e016e346326a191ba192242ead6fec0d588e3e2afa5"
+  },
+  {
+    "pair_index": 11,
+    "case_id": "13_150",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: its treatment is surgical and consists of resection of the cyst and hepaticojejunosotomy.\nTARGET: I believe that the correct answer is 4",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "55f501568de4e429f7c8241a6a64d8f6b568ad691a602302c72321044d6102e7"
+  },
+  {
+    "pair_index": 12,
+    "case_id": "13_150",
+    "state": "TASK:\nDetermine whether SOURCE argumentatively attacks TARGET.\n\nDEFINITION:\nATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.\nAn ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.\nNO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.\nDo not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.\n\nDIRECTION:\nSOURCE -> TARGET\n\nEXAMPLES:\n\nExample 1\nSOURCE: Neither would it be a hypochondriacal disorder\nTARGET: Hypochondriac disorder\nANSWER: ATTACK\n\nExample 2\nSOURCE: As for the rest, anti-Sm are specific to SLE\nTARGET: The anti-Sm antibodies are not specific for this pathology\nANSWER: ATTACK\n\nExample 3\nSOURCE: A patent ductus would give cyanosis: ruled out\nTARGET: Patent ductus arteriosus\nANSWER: ATTACK\n\nExample 4\nSOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia\nTARGET: Membranoproliferative glomerulonephritis\nANSWER: NO_ATTACK\n\nExample 5\nSOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\nTARGET: Intravenous cyclosporine 2mg/kg\nANSWER: NO_ATTACK\n\nExample 6\nSOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)\nTARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)\nANSWER: NO_ATTACK\n\nINSTANCE:\nSOURCE: Cholangioresonance is necessary to choose the appropriate technique for the four existing classes of common bile duct cyst (Todani classification).\nTARGET: A cholangioresonance will be performed to delimit the cyst and a laparotomy will be indicated for resection of the cyst and anastomosis of the biliary tract.",
+    "question": {
+      "type": "noul",
+      "instructions": "Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.",
+      "criteria": {
+        "false": "NO — SOURCE does not argumentatively attack TARGET.",
+        "true": "YES — SOURCE argumentatively attacks TARGET."
+      }
+    },
+    "gold_label_present_in_input": false,
+    "sha256": "25351d85cbecfa2f847055cef3f34b594ba50b5fae79c2d3729c02af693fdebf"
+  }
+]

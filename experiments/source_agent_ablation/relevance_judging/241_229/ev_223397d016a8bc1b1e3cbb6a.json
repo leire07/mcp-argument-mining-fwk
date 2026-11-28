@@ -1,0 +1,14 @@
+{
+  "case_id": "241_229",
+  "evidence_id": "ev_223397d016a8bc1b1e3cbb6a",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 29-year-old obese woman, with no past history of interest, consults for a month of intense, bilateral, pulsating headache, accompanied by horizontal diplopia and episodes of monocular amaurosis lasting seconds.\nExamination is normal, except for the presence of bilateral papilledema.\n\nClinical question:\nWhich of these tests do you think will allow you to fully confirm the diagnosis?\n\nEvidence passage:\nThe entire clinical syndrome of IIH is defined in the diagnostic criteria established by Friedman et al. [2] (Fig. 1) whereas the associated headache is defined in the Headache Classification of the International Headache Society (IHS) [3] (Table 1). The term ‘pseudotumor cerebri’, in the past commonly used as a synonym for IIH, is now used as an umbrella term that describes the chronic elevation of ICP regardless of its aetiology and further subdivides in the primary (IIH) and secondary forms [2]. The remit of this manuscript will exclusively focus on the diagnostic and therapeutic algorithm of primary IIH.\n",
+  "prompt_sha256": "9d98400b3902f706660c9c86a95286283b4ff26044e5e8a2533aef71cf275aa7",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQD9DDMrGRBP5Nsx5Dc6mevUR8K",
+  "timestamp": "2026-10-07T19:16:53.957367+00:00",
+  "elapsed_seconds": 0.771,
+  "gold_opened": false
+}

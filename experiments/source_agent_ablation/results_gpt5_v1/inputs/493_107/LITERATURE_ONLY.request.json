@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nAn 18-year-old patient comes to the emergency department with epistaxis of several days' evolution, with no personal or family history of interest.\nOn examination he is afebrile, multiple ecchymoses are observed, no splenomegaly is palpable.\nLaboratory tests: leukocytes 7.2 x103/μL, Hb 12.3 g/dL, platelets 6.0 x103/μL.\nThrombocytopenia is confirmed in the smear, where platelets of increased size are observed.\nCoagulation and biochemistry studies are normal.\n\nQUESTION:\nWhat do you consider the most probable diagnosis?\n\nOPTIONS:\n1- Thrombotic thrombocytopenic purpura.\n2- Disseminated intravascular coagulation.\n3- Thrombocytopenia induced by infection.\n4- Primary immune thrombocytopenia.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n[E001] evidence_id=ev_450d1a3d405f8513fdb2f3e8\nTitle: Bernard-Soulier Syndrome: A Review of Epidemiology, Molecular Pathology, Clinical Features, Laboratory Diagnosis, and Therapeutic Management.\nPassage: Bernard-Soulier syndrome (BSS) is an inherited platelet function disorder caused by mutations in the genes that encode the glycoprotein (GP) Ibα and GPIbβ subunits, as well as the GPIX subunit in the GPIbIX complex, which is located on the platelet surface and has roles in platelet adhesion and activation. Patients with autosomal recessively inherited biallelic BSS have a homozygous or compound heterozygous expression in the GPIbα, GPIbβ, and GPIX subunits of the GPIbIX complex. Patients with autosomal dominantly inherited monoallelic BSS have a heterozygous expression in only the GPIbα and GPIbβ subunits of the GPIbIX complex. To date, no BSS mutations in the GP5 gene have been reported. Patients with biallelic form are usually diagnosed at a young age, typically with mucocutaneous bleeding, whereas monoallelic forms are generally identified later in life and are frequently misdiagnosed with immune thrombocytopenic purpura (ITP). In biallelic BSS, giant platelets in the peripheral blood smear, absence of ristocetin-induced platelet aggregation (RIPA) using light transmission aggregometry (LTA), and complete loss of GPIbIX complex in flow cytometry are observed, whereas in monoallelic forms, genetic diagnosis is recommended due to the presence of large platelets in the peripheral blood smear, decreased or normal RIPA response in LTA, and partial loss or normal GPIbIX complex in flow cytometry. Platelet transfusion is the main therapy but recombinant factor VIIa is advised in alloimmunized patients, and allogeneic stem cell transplantation is suggested in refractory cases. Antifibrinolytics and oral contraceptives are utilized as supplementary treatments. Finally, differentiation from ITP is critical due to differences in management. Thus, BSS should be kept in mind in\nSource: pubmed; document_id=PMID:39191409; url=https://pubmed.ncbi.nlm.nih.gov/39191409/\n\n[E002] evidence_id=ev_57b27ca53fdce673032358cf\nTitle: Legionella Pneumophila Presenting as a Rare Cause of Acute Thrombocytopenia: A Case Report and Review of Literature.\nPassage: A 53-year-old male presented with fevers, chills, a productive cough and severe haemoptysis. Blood work was remarkable for leukocytosis, severe thrombocytopenia and hyponatraemia. Computed tomography (CT) imaging showed left lower lobe lung consolidation, and a peripheral blood smear showed giant platelets consistent with ITP. Legionella urine antigen testing returned positive. He was treated with intravenous immunoglobin, steroid taper and a ten-day course of azithromycin, which led to normalisation of his platelet count and resolution of the pneumonia.\nSource: pubmed; document_id=PMID:39247236; url=https://pubmed.ncbi.nlm.nih.gov/39247236/\n\n[E003] evidence_id=ev_66381c2c18077f121d5997ee\nTitle: Legionella Pneumophila Presenting as a Rare Cause of Acute Thrombocytopenia: A Case Report and Review of Literature.\nPassage: L. pneumophila can lead to complement-mediated destruction of platelets resulting in ITP. Antibodies against L. pneumophila can also cross-react with the enzyme ADAMTS13, inhibiting its function and resulting in TTP and HUS. Additionally, L. pneumophila can infect vascular endothelial cells causing their death and stimulating release of von Willebrand factor (vWF) multimers into the bloodstream, promoting thrombosis and platelet consumption.\nSource: pubmed; document_id=PMID:39247236; url=https://pubmed.ncbi.nlm.nih.gov/39247236/\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

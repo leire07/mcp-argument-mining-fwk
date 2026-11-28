@@ -1,0 +1,14 @@
+{
+  "case_id": "91_35",
+  "evidence_id": "ev_580644be1c681f57fb93e876",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 26-year-old woman presenting with fecal incontinence after a prolonged instrumental delivery.\nAn endoanal ultrasound was performed showing a section of the external anal sphincter of 30º amplitude.\nThe electrophysiological study shows normal innervation.\n\nClinical question:\nWhat is the most indicated treatment?\n\nEvidence passage:\nObstetrical care providers caring for women with OASIS have the option of repairing the anal sphincter using end-to-end or overlapping techniques. They may also be involved in counselling women with prior OASIS regarding the route of delivery for future pregnancies.\n",
+  "prompt_sha256": "73416893d9ba43fdac06b4debd732fbc614528ab30abda11c418b2a15e84fe81",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQKgQNOshDEgxxQLvzoyw7cL1qB",
+  "timestamp": "2026-10-07T19:17:00.917511+00:00",
+  "elapsed_seconds": 0.951,
+  "gold_opened": false
+}

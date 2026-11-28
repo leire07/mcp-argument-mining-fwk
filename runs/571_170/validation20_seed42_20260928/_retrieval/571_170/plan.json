@@ -1,0 +1,33 @@
+{
+  "clinical_aspects": [
+    "Hyponatremia with confusion in an elderly patient",
+    "Euvolemic hyponatremia with high urine sodium",
+    "Possible SIADH associated with SSRI (sertraline)",
+    "Differential diagnosis versus adrenal insufficiency and diabetes insipidus",
+    "Management of symptomatic chronic/moderate hyponatremia",
+    "Role of water restriction versus hypertonic saline"
+  ],
+  "rationale": "The key issue is identifying evidence-based diagnosis and management of likely SIADH-related euvolemic hyponatremia in a patient taking sertraline, while distinguishing it from adrenal insufficiency and diabetes insipidus. Guidelines are essential for recommended diagnostic criteria and treatment thresholds, and literature searches can complement with evidence on SSRI-induced SIADH and outcomes of treatment strategies.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify current guideline recommendations for diagnosis and management of euvolemic hyponatremia/SIADH, including indications for water restriction, isotonic or hypertonic saline, and exclusion of adrenal insufficiency or diabetes insipidus.",
+      "queries": [
+        "hyponatremia guideline SIADH management hypertonic saline water restriction",
+        "European Clinical Practice Guideline hyponatraemia SIADH",
+        "Endocrine Society hyponatremia adrenal insufficiency differential diagnosis",
+        "SSRI induced SIADH guideline elderly sertraline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and clinical studies on SSRI-associated SIADH/hyponatremia in older adults and evidence comparing fluid restriction and saline strategies in symptomatic euvolemic hyponatremia.",
+      "queries": [
+        "sertraline induced SIADH elderly review",
+        "SSRI associated hyponatremia older adults management",
+        "euvolemic hyponatremia fluid restriction versus hypertonic saline",
+        "symptomatic SIADH treatment outcomes saline water restriction review"
+      ]
+    }
+  ]
+}

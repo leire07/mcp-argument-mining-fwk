@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 38-year-old nonsmoking woman previously diagnosed with atopic rhinitis presents with a two-month history of intermittent cough and wheezing, predominantly at night.\nChest X-ray was normal.\nSpirometry within the normal range with negative bronchodilator test.\n\nQUESTION:\nWhich of the following tests would you request next?\n\nOPTIONS:\n1- Paranasal sinus Rx.\n2- Thoracic CT.\n3- Methacholine test.\n4- Prick test.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n[E001] evidence_id=ev_aefb3a13508e3969f928e446\nTitle: [Guidelines for the prevention and management of bronchial asthma (2024 edition)].\nPassage: Bronchial asthma (asthma) is a common chronic respiratory disease. Standardized diagnosis, treatment and effective clinical management are critical to improving asthma control, improving patients' quality of life, and reducing the disease burden. Based on the latest evidence-based research from both domestic and international references, the Asthma Group of the Chinese Thoracic Society has revised the \"Guidelines for bronchial asthma prevent and management (2020 edition)\". This revision supplements the diagnostic pathway, and updates clinical staging, and severity grading of asthma. Furthermore, adjustments have been made in asthma evaluation, maintenance therapy, acute exacerbation management, severe asthma, atypical asthma, and treatment principles of asthma, according to the latest research evidence. The updated guideline serves as a comprehensive resource for healthcare professionals in China, providing the latest recommendations to improve their knowledge and competence in the standardized diagnosis and management of asthma.The key recommendations are listed below.Recommendation 1: Bronchial provocation test should be considered when forced expiratory volume in one second (FEV1) is ≥70% predicted (excluding respiratory infections within the past 4 weeks) (1, D).Recommendation 2: When clinical symptoms suggest asthma but the bronchial provocation test is not available or does not meet the diagnostic criteria for variable airflow limitation, reliance on cutoff value alone to exclude asthma should be avoided. A presumptive diagnostic pathway may be initiated to improve the diagnostic accuracy (1, D).Recommendation 3: Diagnostic anti-inflammatory therapy may be initiated to confirm the diagnosis if any of the following criteria are met: (1) positive results (≥20%\nSource: pubmed; document_id=PMID:40050074; url=https://pubmed.ncbi.nlm.nih.gov/40050074/\n\n[E002] evidence_id=ev_371b2adaf6c1675b358fbda0\nTitle: [Guidelines for the prevention and management of bronchial asthma (2024 edition)].\nPassage: ICS-LABA is recommended as the first choice and should be used for more than 8 weeks (1, B).Recommendation 28: There are different phenotypes and treatment responses in CVA. For CVA patients with poor therapeutic response and severe airway inflammation, the addition of leukotriene receptor antagonist therapy or short-term use of OCS (10-20 mg/d, 3-5 d) may be considered (2, D).Recommendation 29: In asthma associated with fungal sensitization, antifungal drugs can reduce airway inflammation and reduce the dose of systemic corticosteroids by minimizing fungal colonization and burden (1, D).Recommendation 30: In asthma associated with fungal sensitization, anti-IgE, anti-interleukin (IL)-5, anti-IL-5Rα, anti-IL-4Rα monoclonal antibodies, and other targeted biologic therapies can reduce exacerbations, improve asthma control and lung function, and improve quality of life. However, large-scale trials are needed to further investigate their efficacy and safety (1, B).Recommendation 31: The most effective way to prevent aspirin-induced asthma (AIA) is to avoid reapplication of this drug, and desensitization therapy may be considered in AIA patients who require high-dose ICS to control asthma symptoms, or who have failed to improve nasal inflammation and polyposis with conventional treatment, or who require aspirin for other diseases (2, B).Recommendation 32: Severe asthma with chronic rhinosinusitis with nasal polyps may benefit from anti-IgE monoclonal antibodies, anti-IL-5 monoclonal antibodies, anti-IL-5Rα monoclonal antibodies, and anti-IL-4Rα monoclonal antibodies (1, B).Recommendation 33: Patients with a diagnosis of asthma should be considered for the diagnosis of asthma-COPD overlap (ACO) if they have persistent airflow limitation (FEV1/FVC<70% after bronchodilator\nSource: pubmed; document_id=PMID:40050074; url=https://pubmed.ncbi.nlm.nih.gov/40050074/\n\n[E003] evidence_id=ev_4625b184cfa16f74b86b6c38\nTitle: [Guidelines for the prevention and management of bronchial asthma (2024 edition)].\nPassage: increase from baseline) in peak expiratory flow (PEF)-based bronchodilation test when spirometry is unavailable, excluding respiratory infections within the past 4 weeks; (2) FEV1 variability≥12% and absolute change ≥200 ml between two prior tests, excluding respiratory tract infections within the past 4 weeks; (3) small airway dysfunction [met 2 of 3 ≤65% predicated among the maximum instantaneous forced expiratory flow with 25% of the forced vital capacity (FVC) remaining to be exhaled (MEF25), MEF50, maximal mid-expiratory flow(MMEF)], or FEV1 improvement ≥ 10% with fractional exhaled nitric oxide (FeNO)≥35 ppb in bronchodilation test when baseline FEV1 ≥ 80% predicted (1, C).Recommendation 4: After biologic therapy or other anti-asthma therapy, patients who achieve≥ 1 year of symptom-free status, no exacerbation, normal/near-normal lung function, and no need for oral corticosteroids (OCS) may be considered to have achieved \"clinical remission\" (1, D).Recommendation 5: It would be better to classify asthma severity based on the treatment steps required to achieve asthma control rather than relying on the patient's pre-treatment (1, D).Recommendation 6: Type 2 airway inflammation characterized by elevated blood/sputum eosinophils, and/or FeNO, and/or atopy or elevated total immunoglobulin E (IgE) is predominant in severe asthma. Non-type 2 inflammation, defined as not meeting any of the above criteria, should be identified only after excluding confounders (e.g., infections and medications) (1, D).Recommendation 7: Patients should undergo psychosocial assessment (e.g., anxiety/depression scales) and evaluation for comorbidities if they suffered from dyspnea/chest tightness after routine therapy, and had normalized lung function, peripheral blood eosinophil, and FeNO\nSource: pubmed; document_id=PMID:40050074; url=https://pubmed.ncbi.nlm.nih.gov/40050074/\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

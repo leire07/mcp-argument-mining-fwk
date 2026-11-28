@@ -1,0 +1,40 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 1-month-old infant comes to the hospital emergency department referred by his pediatrician for jaundice.\nHe reports jaundice for 10 days and it has been increasing.\nThe blood test showed a total bilirubin of 7mg/dl with an indirect bilirubin of 1.5mg/dl.\n\nQUESTION:\nThe most probable cause, among the following, of this jaundice is:\n\nOPTIONS:\n1- Bile duct atresia.\n2- Breastfeeding jaundice.\n3- Late onset 0-A isoimmunization.\n4- Gilbert's disease.\n5- Hereditary spherocytosis.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "50_160",
+  "evidence_id": "ev_d12e0a09519759731f49e9b5",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 5-year-old girl, completely asymptomatic, who comes to the pediatrician for a regular check-up.\nShe consults because her mother was operated on for a thyroid tumor and a grandmother died 10 years ago from a pheochromocytoma.\n\nClinical question:\nThe priority therapeutic attitude we will adopt will be:\n\nEvidence passage:\nonly curative treatment and has minimal complications when performed by expert surgeons. Early thyroidectomy is recommended since distant metastatic spread can occur at early age.\n",
+  "prompt_sha256": "f8156dd1337761e36e458eeeaf6c4303e039cc0717ac176b2ce53fc65849d6f2",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRR3xZlm5JQKzgxT2GT8sccKYGEF",
+  "timestamp": "2026-10-07T19:17:46.648046+00:00",
+  "elapsed_seconds": 1.222,
+  "gold_opened": false
+}

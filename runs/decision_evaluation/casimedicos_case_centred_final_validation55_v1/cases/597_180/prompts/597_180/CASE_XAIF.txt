@@ -1,0 +1,60 @@
+CLINICAL CASE:
+26-year-old woman diagnosed with systemic lupus erythematosus, on treatment with hydroxychloroquine, who consults for a feeling of generalized weakness that has progressively set in over the last 15 days.
+The physical examination reveals cutaneous pallor and the CBC shows Hb 7.4 g/dL, Hct 31%, MCV 108.
+
+QUESTION:
+Which of the following determinations will be most useful in deciding the course of action?
+
+OPTIONS:
+1- Haptoglobin.
+2- Coombs test.
+3- Vitamin B12.
+4- Antinuclear antibodies.
+
+CONDITION: CASE_XAIF
+ADDITIONAL MATERIAL:
+CLINICAL ARGUMENTS:
+[A011] proposition_id=cp_507dded2c558eaf40397c66d; origin=clinical_case; evidence_id=(none); text=26-year-old woman diagnosed with systemic lupus erythematosus, on treatment with hydroxychloroquine, who consults for a feeling of generalized weakness that has progressively set in over the last 15 days.
+[A012] proposition_id=cp_c16e8eacfcca3777529d0b07; origin=clinical_case; evidence_id=(none); text=The physical examination reveals cutaneous pallor and the CBC shows Hb 7.4 g/dL, Hct 31%, MCV 108.
+
+EXTERNAL ARGUMENTS:
+[A001] proposition_id=cl_1889382b301712ef8ac983b3; origin=external_evidence; evidence_id=ev_539283692185227f2b7e8651; text=A 47-year-old Middle Eastern female presented with symptoms including shortness of breath, chest pain, and weakness.
+[A002] proposition_id=cl_74692c6aafb70ec88be4c35c; origin=external_evidence; evidence_id=ev_539283692185227f2b7e8651; text=Physical examination revealed pallor, pale conjunctiva, icteric sclera, tachycardia, and tachypnea.
+[A003] proposition_id=cl_cbfd5a7edd021669894efa13; origin=external_evidence; evidence_id=ev_539283692185227f2b7e8651; text=She was diagnosed with Evans syndrome owing to hemolytic anemia, thrombocytopenia, and a positive Coombs test, where initial resistance to treatment prompted intensive therapy with methylprednisolone, intravenous immunoglobulin, and rituximab.
+[A004] proposition_id=cl_cdfd0f63d313de155a1edfee; origin=external_evidence; evidence_id=ev_539283692185227f2b7e8651; text=Subsequent identification of systemic lupus erythematosus on the basis of positive anti-nuclear antibodies and anti-double-stranded deoxyribonucleic acid antibodies led to treatment with mycophenolate mofetil and hydroxychloroquine.
+[A005] proposition_id=cl_f0c70c53c620d91b8e08c6fc; origin=external_evidence; evidence_id=ev_539283692185227f2b7e8651; text=Further evaluations uncovered Hashimoto's thyroiditis and pernicious anemia, necessitating thyroxine supplementation and vitamin B12 injections.
+[A006] proposition_id=cl_9d87ebbe12eb10c1d8be42d2; origin=external_evidence; evidence_id=ev_b271a6268d075b4acb594f08; text=Hematologic abnormalities play a crucial role in the diagnostic framework of systemic lupus erythematosus.
+[A007] proposition_id=cl_1da9f155494b92290f134703; origin=external_evidence; evidence_id=ev_b271a6268d075b4acb594f08; text=This case highlights a patient initially diagnosed with Evans syndrome, revealing an underlying systemic lupus erythematosus.
+[A008] proposition_id=cl_cb0ab9d993e74668b020acc2; origin=external_evidence; evidence_id=ev_b271a6268d075b4acb594f08; text=The presentation underscores the significance of hematologic manifestations as integral components of the diagnostic framework for autoimmune diseases, emphasizing the intricate relationship between Evans syndrome and systemic lupus erythematosus.
+[A009] proposition_id=cl_0e57cf1b049eeb56b81850ab; origin=external_evidence; evidence_id=ev_edab4e61e962236731be0bd4; text=Evans syndrome is a rare disorder characterized by the simultaneous or sequential combination of autoimmune hemolytic anemia and immunological thrombocytopenia, together with a positive direct antiglobulin test.
+[A010] proposition_id=cl_7482c300ec88273f3fa6123a; origin=external_evidence; evidence_id=ev_edab4e61e962236731be0bd4; text=This syndrome, which can be primary or secondary, is a rare initial manifestation of autoimmune diseases, notably systemic lupus erythematosus, with 1.7-2.7% of patients with systemic lupus erythematosus developing secondary Evans syndrome, sometimes preceding the onset of systemic lupus erythematosus symptoms.
+
+RELATIONS:
+[A001] SUPPORTS [A002]  # cl_1889382b301712ef8ac983b3 -> cl_74692c6aafb70ec88be4c35c
+[A001] SUPPORTS [A003]  # cl_1889382b301712ef8ac983b3 -> cl_cbfd5a7edd021669894efa13
+[A001] SUPPORTS [A004]  # cl_1889382b301712ef8ac983b3 -> cl_cdfd0f63d313de155a1edfee
+[A001] SUPPORTS [A005]  # cl_1889382b301712ef8ac983b3 -> cl_f0c70c53c620d91b8e08c6fc
+[A002] SUPPORTS [A003]  # cl_74692c6aafb70ec88be4c35c -> cl_cbfd5a7edd021669894efa13
+[A002] SUPPORTS [A004]  # cl_74692c6aafb70ec88be4c35c -> cl_cdfd0f63d313de155a1edfee
+[A002] SUPPORTS [A005]  # cl_74692c6aafb70ec88be4c35c -> cl_f0c70c53c620d91b8e08c6fc
+[A003] SUPPORTS [A004]  # cl_cbfd5a7edd021669894efa13 -> cl_cdfd0f63d313de155a1edfee
+[A003] SUPPORTS [A005]  # cl_cbfd5a7edd021669894efa13 -> cl_f0c70c53c620d91b8e08c6fc
+[A004] SUPPORTS [A005]  # cl_cdfd0f63d313de155a1edfee -> cl_f0c70c53c620d91b8e08c6fc
+[A006] SUPPORTS [A007]  # cl_9d87ebbe12eb10c1d8be42d2 -> cl_1da9f155494b92290f134703
+[A006] SUPPORTS [A008]  # cl_9d87ebbe12eb10c1d8be42d2 -> cl_cb0ab9d993e74668b020acc2
+[A007] SUPPORTS [A008]  # cl_1da9f155494b92290f134703 -> cl_cb0ab9d993e74668b020acc2
+[A009] SUPPORTS [A010]  # cl_0e57cf1b049eeb56b81850ab -> cl_7482c300ec88273f3fa6123a
+
+SOURCES:
+[A001] -> evidence_id=ev_539283692185227f2b7e8651; document_id=PMID:39732732; title=Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/39732732/
+[A002] -> evidence_id=ev_539283692185227f2b7e8651; document_id=PMID:39732732; title=Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/39732732/
+[A003] -> evidence_id=ev_539283692185227f2b7e8651; document_id=PMID:39732732; title=Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/39732732/
+[A004] -> evidence_id=ev_539283692185227f2b7e8651; document_id=PMID:39732732; title=Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/39732732/
+[A005] -> evidence_id=ev_539283692185227f2b7e8651; document_id=PMID:39732732; title=Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/39732732/
+[A006] -> evidence_id=ev_b271a6268d075b4acb594f08; document_id=PMID:39732732; title=Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/39732732/
+[A007] -> evidence_id=ev_b271a6268d075b4acb594f08; document_id=PMID:39732732; title=Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/39732732/
+[A008] -> evidence_id=ev_b271a6268d075b4acb594f08; document_id=PMID:39732732; title=Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/39732732/
+[A009] -> evidence_id=ev_edab4e61e962236731be0bd4; document_id=PMID:39732732; title=Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/39732732/
+[A010] -> evidence_id=ev_edab4e61e962236731be0bd4; document_id=PMID:39732732; title=Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/39732732/
+
+Select the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.

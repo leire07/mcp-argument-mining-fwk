@@ -1,0 +1,85 @@
+{
+  "AIF": {
+    "descriptorfulfillments": null,
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 3
+      },
+      {
+        "edgeID": 1,
+        "fromID": 3,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 1,
+        "toID": 5
+      },
+      {
+        "edgeID": 3,
+        "fromID": 5,
+        "toID": 4
+      },
+      {
+        "edgeID": 80000,
+        "fromID": 2,
+        "toID": 90000
+      },
+      {
+        "edgeID": 80001,
+        "fromID": 90000,
+        "toID": 4
+      }
+    ],
+    "locutions": [],
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "Iron deficiency anemia is often attributed to menstrual blood loss in premenopausal women.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "The aims of this study were to determine the diagnostic yield of endoscopy and to evaluate the clinical outcome in these women.",
+        "type": "L"
+      },
+      {
+        "nodeID": 2,
+        "text": "Iron deficiency anemia is often attributed to menstrual blood loss in premenopausal women.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 4,
+        "text": "The aims of this study were to determine the diagnostic yield of endoscopy and to evaluate the clinical outcome in these women.",
+        "type": "I"
+      },
+      {
+        "nodeID": 5,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 90000,
+        "scheme": "Default Inference",
+        "schemeID": "72",
+        "text": "Default Inference",
+        "timestamp": "",
+        "type": "RA"
+      }
+    ],
+    "participants": [],
+    "schemefulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "Iron deficiency anemia is often attributed to menstrual blood loss in premenopausal women.\nThe aims of this study were to determine the diagnostic yield of endoscopy and to evaluate the clinical outcome in these women."
+  }
+}

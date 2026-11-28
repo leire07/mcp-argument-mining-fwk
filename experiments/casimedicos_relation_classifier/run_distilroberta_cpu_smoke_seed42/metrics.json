@@ -1,0 +1,60 @@
+{
+  "per_class": {
+    "NONE": {
+      "precision": 0.9747191011235955,
+      "recall": 0.9353099730458221,
+      "f1": 0.9546079779917469,
+      "support": 371
+    },
+    "SUPPORT": {
+      "precision": 0.6865284974093264,
+      "recall": 0.9706959706959707,
+      "f1": 0.8042488619119879,
+      "support": 273
+    },
+    "ATTACK": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 98
+    }
+  },
+  "macro_f1_support_attack": 0.40212443095599393,
+  "macro_f1_three_classes": 0.586285613301245,
+  "confusion_matrix": {
+    "label_order": [
+      "NONE",
+      "SUPPORT",
+      "ATTACK"
+    ],
+    "rows_are_gold_columns_are_predicted": [
+      [
+        347,
+        24,
+        0
+      ],
+      [
+        8,
+        265,
+        0
+      ],
+      [
+        1,
+        97,
+        0
+      ]
+    ]
+  },
+  "attack_details": {
+    "gold_attack": 98,
+    "attack_correct": 0,
+    "attack_to_support": 97,
+    "attack_to_none": 1
+  },
+  "training_seconds": 119.40162950003287,
+  "evaluation_seconds": 49.39369979995536,
+  "total_wall_seconds": 223.17187429999467,
+  "process_peak_rss_gb": 1.897,
+  "test_used": false,
+  "paper_result": false
+}

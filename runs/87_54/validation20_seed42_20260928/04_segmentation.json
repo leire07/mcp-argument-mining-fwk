@@ -1,0 +1,1096 @@
+{
+  "schema_version": "1.0",
+  "count": 28,
+  "backend_calls": [
+    {
+      "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+      "stage": "segmentation",
+      "module_id": "DSG",
+      "module_version": "public-service-unreported",
+      "model": "spacy/en_core_web_sm@3.7.1",
+      "model_revision": null,
+      "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "segmenter-01",
+      "repository": "https://github.com/arg-tech/default_segmenter",
+      "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+      "config": {},
+      "input_sha256": "55808c1281d5048a938886554efa5a3be1e4a65bbe04b730bc5f97845bcedd8d",
+      "response_sha256": "a7db08b32ebd956f89aa16e52d30bce6ea7a8a78ede0cc9176c294e2f8edfe1f",
+      "started_at": "2026-09-28T10:53:22.936328+00:00",
+      "completed_at": "2026-09-28T10:53:23.662556+00:00",
+      "attempts": 1
+    },
+    {
+      "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+      "stage": "segmentation",
+      "module_id": "DSG",
+      "module_version": "public-service-unreported",
+      "model": "spacy/en_core_web_sm@3.7.1",
+      "model_revision": null,
+      "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "segmenter-01",
+      "repository": "https://github.com/arg-tech/default_segmenter",
+      "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+      "config": {},
+      "input_sha256": "362d67b57426924de5ced350c586a1c1ef8ac3e2f2bb130c26284889d2c43697",
+      "response_sha256": "93f57ead0f2f590ac25e31c2d7f9490bbec8873a26e47f9cd0c7f92083e46d28",
+      "started_at": "2026-09-28T10:53:23.669041+00:00",
+      "completed_at": "2026-09-28T10:53:24.206098+00:00",
+      "attempts": 1
+    },
+    {
+      "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+      "stage": "segmentation",
+      "module_id": "DSG",
+      "module_version": "public-service-unreported",
+      "model": "spacy/en_core_web_sm@3.7.1",
+      "model_revision": null,
+      "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "segmenter-01",
+      "repository": "https://github.com/arg-tech/default_segmenter",
+      "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+      "config": {},
+      "input_sha256": "8f88a40c307b3cfbe6504fe91de4c813f9bdf4817db609ccda9b5bf65b452589",
+      "response_sha256": "fded302ee477be267507ceeb635d0c6b84c7b1ac3e34826ebfc2c6e09ac686bd",
+      "started_at": "2026-09-28T10:53:24.209100+00:00",
+      "completed_at": "2026-09-28T10:53:24.818838+00:00",
+      "attempts": 1
+    },
+    {
+      "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+      "stage": "segmentation",
+      "module_id": "DSG",
+      "module_version": "public-service-unreported",
+      "model": "spacy/en_core_web_sm@3.7.1",
+      "model_revision": null,
+      "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "segmenter-01",
+      "repository": "https://github.com/arg-tech/default_segmenter",
+      "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+      "config": {},
+      "input_sha256": "057e027459ddb0dc48610c8e6006c6ab9c8d64cc569b309ec45cd5fdadc42fee",
+      "response_sha256": "d34a612e619bf62892e0dd2050729956de886d776c530b722fc5e6027877fb62",
+      "started_at": "2026-09-28T10:53:24.827804+00:00",
+      "completed_at": "2026-09-28T10:53:25.428880+00:00",
+      "attempts": 1
+    }
+  ],
+  "spans": [
+    {
+      "span_id": "sp_c13c84686c04e6891db56b7e",
+      "text": "We present a case of a 61 year old man who presented with a 3 week history of easy bruising and ecchymoses in both thighs and right arm without significant trauma.",
+      "evidence_id": "ev_55aada4c5d07f6937d67bccd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55aada4c5d07f6937d67bccd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "55808c1281d5048a938886554efa5a3be1e4a65bbe04b730bc5f97845bcedd8d",
+        "response_sha256": "a7db08b32ebd956f89aa16e52d30bce6ea7a8a78ede0cc9176c294e2f8edfe1f",
+        "started_at": "2026-09-28T10:53:22.936328+00:00",
+        "completed_at": "2026-09-28T10:53:23.662556+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 163
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55aada4c5d07f6937d67bccd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55aada4c5d07f6937d67bccd.json"
+    },
+    {
+      "span_id": "sp_64d3689c2d8b6ee1a60fe18c",
+      "text": "Physical exam was remarkable for oozing gums, diminished second heart sound, a systolic ejection murmur at the aortic position with radiation to carotids, and delayed pulses.",
+      "evidence_id": "ev_55aada4c5d07f6937d67bccd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55aada4c5d07f6937d67bccd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "55808c1281d5048a938886554efa5a3be1e4a65bbe04b730bc5f97845bcedd8d",
+        "response_sha256": "a7db08b32ebd956f89aa16e52d30bce6ea7a8a78ede0cc9176c294e2f8edfe1f",
+        "started_at": "2026-09-28T10:53:22.936328+00:00",
+        "completed_at": "2026-09-28T10:53:23.662556+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 164,
+        "end_char": 338
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55aada4c5d07f6937d67bccd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55aada4c5d07f6937d67bccd.json"
+    },
+    {
+      "span_id": "sp_3d9dca455789d2728b205560",
+      "text": "Laboratories were remarkable for iron deficiency anemia.",
+      "evidence_id": "ev_55aada4c5d07f6937d67bccd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55aada4c5d07f6937d67bccd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "55808c1281d5048a938886554efa5a3be1e4a65bbe04b730bc5f97845bcedd8d",
+        "response_sha256": "a7db08b32ebd956f89aa16e52d30bce6ea7a8a78ede0cc9176c294e2f8edfe1f",
+        "started_at": "2026-09-28T10:53:22.936328+00:00",
+        "completed_at": "2026-09-28T10:53:23.662556+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 339,
+        "end_char": 395
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55aada4c5d07f6937d67bccd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55aada4c5d07f6937d67bccd.json"
+    },
+    {
+      "span_id": "sp_dce9d52c4157698409c3e56c",
+      "text": "Echocardiogram was consistent with severe aortic stenosis.",
+      "evidence_id": "ev_55aada4c5d07f6937d67bccd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55aada4c5d07f6937d67bccd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "55808c1281d5048a938886554efa5a3be1e4a65bbe04b730bc5f97845bcedd8d",
+        "response_sha256": "a7db08b32ebd956f89aa16e52d30bce6ea7a8a78ede0cc9176c294e2f8edfe1f",
+        "started_at": "2026-09-28T10:53:22.936328+00:00",
+        "completed_at": "2026-09-28T10:53:23.662556+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 396,
+        "end_char": 454
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55aada4c5d07f6937d67bccd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55aada4c5d07f6937d67bccd.json"
+    },
+    {
+      "span_id": "sp_d33ed4c6512677c540e1983f",
+      "text": "Colonoscopy revealed several arteriovenous malformations throughout the colon.",
+      "evidence_id": "ev_55aada4c5d07f6937d67bccd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55aada4c5d07f6937d67bccd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "55808c1281d5048a938886554efa5a3be1e4a65bbe04b730bc5f97845bcedd8d",
+        "response_sha256": "a7db08b32ebd956f89aa16e52d30bce6ea7a8a78ede0cc9176c294e2f8edfe1f",
+        "started_at": "2026-09-28T10:53:22.936328+00:00",
+        "completed_at": "2026-09-28T10:53:23.662556+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 455,
+        "end_char": 533
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55aada4c5d07f6937d67bccd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55aada4c5d07f6937d67bccd.json"
+    },
+    {
+      "span_id": "sp_e6e118749b400f1fdd6fd82e",
+      "text": "There is an association between severe aortic stenosis and gastrointestinal bleeding.",
+      "evidence_id": "ev_55aada4c5d07f6937d67bccd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55aada4c5d07f6937d67bccd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "55808c1281d5048a938886554efa5a3be1e4a65bbe04b730bc5f97845bcedd8d",
+        "response_sha256": "a7db08b32ebd956f89aa16e52d30bce6ea7a8a78ede0cc9176c294e2f8edfe1f",
+        "started_at": "2026-09-28T10:53:22.936328+00:00",
+        "completed_at": "2026-09-28T10:53:23.662556+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 534,
+        "end_char": 619
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55aada4c5d07f6937d67bccd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55aada4c5d07f6937d67bccd.json"
+    },
+    {
+      "span_id": "sp_4033efb06937b10a99501d2c",
+      "text": "The pathogenesis of Heyde's Syndrome involves iron deficiency anemia due to acquired von Willebrand factor (vWF) deficiency and ultimately gastrointestinal angiodysplasia.",
+      "evidence_id": "ev_55aada4c5d07f6937d67bccd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55aada4c5d07f6937d67bccd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "55808c1281d5048a938886554efa5a3be1e4a65bbe04b730bc5f97845bcedd8d",
+        "response_sha256": "a7db08b32ebd956f89aa16e52d30bce6ea7a8a78ede0cc9176c294e2f8edfe1f",
+        "started_at": "2026-09-28T10:53:22.936328+00:00",
+        "completed_at": "2026-09-28T10:53:23.662556+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 620,
+        "end_char": 791
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55aada4c5d07f6937d67bccd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55aada4c5d07f6937d67bccd.json"
+    },
+    {
+      "span_id": "sp_662b354b689970c630e07ed7",
+      "text": "Correct diagnosis and management warrants a multidisciplinary approach.",
+      "evidence_id": "ev_55aada4c5d07f6937d67bccd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55aada4c5d07f6937d67bccd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "55808c1281d5048a938886554efa5a3be1e4a65bbe04b730bc5f97845bcedd8d",
+        "response_sha256": "a7db08b32ebd956f89aa16e52d30bce6ea7a8a78ede0cc9176c294e2f8edfe1f",
+        "started_at": "2026-09-28T10:53:22.936328+00:00",
+        "completed_at": "2026-09-28T10:53:23.662556+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 792,
+        "end_char": 863
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55aada4c5d07f6937d67bccd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55aada4c5d07f6937d67bccd.json"
+    },
+    {
+      "span_id": "sp_b587fc295b3900b8334cf483",
+      "text": "Left ventricular hypertrophy (LVH) is a not uncommon finding on cardiac imaging, seen in 10-20% of adults.",
+      "evidence_id": "ev_f7efd65cfc5d69af472820fa",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f7efd65cfc5d69af472820fa"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "362d67b57426924de5ced350c586a1c1ef8ac3e2f2bb130c26284889d2c43697",
+        "response_sha256": "93f57ead0f2f590ac25e31c2d7f9490bbec8873a26e47f9cd0c7f92083e46d28",
+        "started_at": "2026-09-28T10:53:23.669041+00:00",
+        "completed_at": "2026-09-28T10:53:24.206098+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 106
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f7efd65cfc5d69af472820fa.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f7efd65cfc5d69af472820fa.json"
+    },
+    {
+      "span_id": "sp_41ded3ed979de7656266cad7",
+      "text": "LVH can represent a response to a physiological load on the heart (either by athletic training, hypertension, or structural heart issues) or it can represent a primary pathology (e.g. infiltrative disorders, including cardiac amyloidosis and sarcoidosis) or familial/genetic conditions (e.g. hypertrophic cardiomyopathy).",
+      "evidence_id": "ev_f7efd65cfc5d69af472820fa",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f7efd65cfc5d69af472820fa"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "362d67b57426924de5ced350c586a1c1ef8ac3e2f2bb130c26284889d2c43697",
+        "response_sha256": "93f57ead0f2f590ac25e31c2d7f9490bbec8873a26e47f9cd0c7f92083e46d28",
+        "started_at": "2026-09-28T10:53:23.669041+00:00",
+        "completed_at": "2026-09-28T10:53:24.206098+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 107,
+        "end_char": 428
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f7efd65cfc5d69af472820fa.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f7efd65cfc5d69af472820fa.json"
+    },
+    {
+      "span_id": "sp_f476910dc6b31b4c523c1ca7",
+      "text": "LVH is an independent risk factor for adverse cardiovascular events, regardless of its etiology.",
+      "evidence_id": "ev_f7efd65cfc5d69af472820fa",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f7efd65cfc5d69af472820fa"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "362d67b57426924de5ced350c586a1c1ef8ac3e2f2bb130c26284889d2c43697",
+        "response_sha256": "93f57ead0f2f590ac25e31c2d7f9490bbec8873a26e47f9cd0c7f92083e46d28",
+        "started_at": "2026-09-28T10:53:23.669041+00:00",
+        "completed_at": "2026-09-28T10:53:24.206098+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 429,
+        "end_char": 525
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f7efd65cfc5d69af472820fa.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f7efd65cfc5d69af472820fa.json"
+    },
+    {
+      "span_id": "sp_722ce92bd0f21efa99c9fde0",
+      "text": "In this review, we survey the etiologies, clinical approach, and use of multimodality imaging in those with LVH.",
+      "evidence_id": "ev_f7efd65cfc5d69af472820fa",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f7efd65cfc5d69af472820fa"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "362d67b57426924de5ced350c586a1c1ef8ac3e2f2bb130c26284889d2c43697",
+        "response_sha256": "93f57ead0f2f590ac25e31c2d7f9490bbec8873a26e47f9cd0c7f92083e46d28",
+        "started_at": "2026-09-28T10:53:23.669041+00:00",
+        "completed_at": "2026-09-28T10:53:24.206098+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 526,
+        "end_char": 638
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f7efd65cfc5d69af472820fa.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f7efd65cfc5d69af472820fa.json"
+    },
+    {
+      "span_id": "sp_d1d398574c068cc5d7c7b4f0",
+      "text": "Systolic anterior motion (SAM) of the mitral valve can occur either in association with or in the absence of hypertrophic obstructive cardiomyopathy (HOCM).",
+      "evidence_id": "ev_35967d4f22b6cc547854ac83",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_35967d4f22b6cc547854ac83"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8f88a40c307b3cfbe6504fe91de4c813f9bdf4817db609ccda9b5bf65b452589",
+        "response_sha256": "fded302ee477be267507ceeb635d0c6b84c7b1ac3e34826ebfc2c6e09ac686bd",
+        "started_at": "2026-09-28T10:53:24.209100+00:00",
+        "completed_at": "2026-09-28T10:53:24.818838+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 156
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_35967d4f22b6cc547854ac83.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_35967d4f22b6cc547854ac83.json"
+    },
+    {
+      "span_id": "sp_2ec340849aeef0e5810c4aa8",
+      "text": "SAM induces dynamic left ventricular outflow tract obstruction (LVOTO) and, in the majority of cases, is associated with a substantial degree of mitral regurgitation (MR) that significantly impacts patient morbidity and mortality.",
+      "evidence_id": "ev_35967d4f22b6cc547854ac83",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_35967d4f22b6cc547854ac83"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8f88a40c307b3cfbe6504fe91de4c813f9bdf4817db609ccda9b5bf65b452589",
+        "response_sha256": "fded302ee477be267507ceeb635d0c6b84c7b1ac3e34826ebfc2c6e09ac686bd",
+        "started_at": "2026-09-28T10:53:24.209100+00:00",
+        "completed_at": "2026-09-28T10:53:24.818838+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 157,
+        "end_char": 387
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_35967d4f22b6cc547854ac83.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_35967d4f22b6cc547854ac83.json"
+    },
+    {
+      "span_id": "sp_d829f4b7c601a0568a33a31a",
+      "text": "This narrative review explores the contemporary understanding of the pathophysiology, diagnosis, and management of SAM, focusing particularly on surgical strategies and the novel therapeutic class of cardiac myosin inhibitors.",
+      "evidence_id": "ev_35967d4f22b6cc547854ac83",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_35967d4f22b6cc547854ac83"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8f88a40c307b3cfbe6504fe91de4c813f9bdf4817db609ccda9b5bf65b452589",
+        "response_sha256": "fded302ee477be267507ceeb635d0c6b84c7b1ac3e34826ebfc2c6e09ac686bd",
+        "started_at": "2026-09-28T10:53:24.209100+00:00",
+        "completed_at": "2026-09-28T10:53:24.818838+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 388,
+        "end_char": 614
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_35967d4f22b6cc547854ac83.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_35967d4f22b6cc547854ac83.json"
+    },
+    {
+      "span_id": "sp_6ec7b8a088b280451543fa57",
+      "text": "Extended septal myectomy remains the gold-standard treatment for HOCM-related SAM, yielding superior long-term outcomes compared to alcohol septal ablation (ASA).",
+      "evidence_id": "ev_35967d4f22b6cc547854ac83",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_35967d4f22b6cc547854ac83"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8f88a40c307b3cfbe6504fe91de4c813f9bdf4817db609ccda9b5bf65b452589",
+        "response_sha256": "fded302ee477be267507ceeb635d0c6b84c7b1ac3e34826ebfc2c6e09ac686bd",
+        "started_at": "2026-09-28T10:53:24.209100+00:00",
+        "completed_at": "2026-09-28T10:53:24.818838+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 615,
+        "end_char": 777
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_35967d4f22b6cc547854ac83.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_35967d4f22b6cc547854ac83.json"
+    },
+    {
+      "span_id": "sp_64abac544915757c8415d40c",
+      "text": "Advanced imaging modalities, including three-dimensional transesophageal echocardiography (3D-TEE), enable precise pre-operative characterization of the mitral valve apparatus.",
+      "evidence_id": "ev_35967d4f22b6cc547854ac83",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_35967d4f22b6cc547854ac83"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8f88a40c307b3cfbe6504fe91de4c813f9bdf4817db609ccda9b5bf65b452589",
+        "response_sha256": "fded302ee477be267507ceeb635d0c6b84c7b1ac3e34826ebfc2c6e09ac686bd",
+        "started_at": "2026-09-28T10:53:24.209100+00:00",
+        "completed_at": "2026-09-28T10:53:24.818838+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 778,
+        "end_char": 954
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_35967d4f22b6cc547854ac83.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_35967d4f22b6cc547854ac83.json"
+    },
+    {
+      "span_id": "sp_f59b09f3a130a2447c4a404f",
+      "text": "Some patients may benefit from septal reduction strategies while concomitant mitral valve interventions are generally reserved for highly selected cases with intrinsic valve pathology or persistent residual SAM, thereby avoiding unnecessary valvular manipulation and its potential hemodynamic risks.",
+      "evidence_id": "ev_35967d4f22b6cc547854ac83",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_35967d4f22b6cc547854ac83"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8f88a40c307b3cfbe6504fe91de4c813f9bdf4817db609ccda9b5bf65b452589",
+        "response_sha256": "fded302ee477be267507ceeb635d0c6b84c7b1ac3e34826ebfc2c6e09ac686bd",
+        "started_at": "2026-09-28T10:53:24.209100+00:00",
+        "completed_at": "2026-09-28T10:53:24.818838+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 955,
+        "end_char": 1254
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_35967d4f22b6cc547854ac83.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_35967d4f22b6cc547854ac83.json"
+    },
+    {
+      "span_id": "sp_e9e0a607e150d4eab43f33d8",
+      "text": "Mavacamten, a selective cardiac myosin inhibitor, represents an important advance in pharmacological management, achieving a mean LVOT gradient reduction of 37.2 mmHg in symptomatic patients.",
+      "evidence_id": "ev_35967d4f22b6cc547854ac83",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_35967d4f22b6cc547854ac83"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8f88a40c307b3cfbe6504fe91de4c813f9bdf4817db609ccda9b5bf65b452589",
+        "response_sha256": "fded302ee477be267507ceeb635d0c6b84c7b1ac3e34826ebfc2c6e09ac686bd",
+        "started_at": "2026-09-28T10:53:24.209100+00:00",
+        "completed_at": "2026-09-28T10:53:24.818838+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1255,
+        "end_char": 1446
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_35967d4f22b6cc547854ac83.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_35967d4f22b6cc547854ac83.json"
+    },
+    {
+      "span_id": "sp_779d76845e387a99ccfb0b6a",
+      "text": "Furthermore, data from the MARVEL registry confirm the real-world clinical efficacy of mavacamten in obstructive hypertrophic cardiomyopathy, with 86% of patients successfully down-staged to NYHA functional class I-II.",
+      "evidence_id": "ev_35967d4f22b6cc547854ac83",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_35967d4f22b6cc547854ac83"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8f88a40c307b3cfbe6504fe91de4c813f9bdf4817db609ccda9b5bf65b452589",
+        "response_sha256": "fded302ee477be267507ceeb635d0c6b84c7b1ac3e34826ebfc2c6e09ac686bd",
+        "started_at": "2026-09-28T10:53:24.209100+00:00",
+        "completed_at": "2026-09-28T10:53:24.818838+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1447,
+        "end_char": 1665
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_35967d4f22b6cc547854ac83.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_35967d4f22b6cc547854ac83.json"
+    },
+    {
+      "span_id": "sp_2a5d032930281bc7cb115b57",
+      "text": "Although ASA serves as a viable alternative to surgery, it entails a higher risk of conduction abnormalities requiring permanent",
+      "evidence_id": "ev_35967d4f22b6cc547854ac83",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_35967d4f22b6cc547854ac83"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8f88a40c307b3cfbe6504fe91de4c813f9bdf4817db609ccda9b5bf65b452589",
+        "response_sha256": "fded302ee477be267507ceeb635d0c6b84c7b1ac3e34826ebfc2c6e09ac686bd",
+        "started_at": "2026-09-28T10:53:24.209100+00:00",
+        "completed_at": "2026-09-28T10:53:24.818838+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1666,
+        "end_char": 1794
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_35967d4f22b6cc547854ac83.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_35967d4f22b6cc547854ac83.json"
+    },
+    {
+      "span_id": "sp_9bb7392048cdbcbc0b00ac83",
+      "text": "A 56-year hypertensive, multiparous woman presented to the cardiology unit with Canadian Cardiovascular Society (CCS) class-III angina and worsening dyspnea for the past few weeks.",
+      "evidence_id": "ev_9a93e32693d087c52e14cec7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9a93e32693d087c52e14cec7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "057e027459ddb0dc48610c8e6006c6ab9c8d64cc569b309ec45cd5fdadc42fee",
+        "response_sha256": "d34a612e619bf62892e0dd2050729956de886d776c530b722fc5e6027877fb62",
+        "started_at": "2026-09-28T10:53:24.827804+00:00",
+        "completed_at": "2026-09-28T10:53:25.428880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 180
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9a93e32693d087c52e14cec7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9a93e32693d087c52e14cec7.json"
+    },
+    {
+      "span_id": "sp_de9cf60302b35469f64a8462",
+      "text": "Her clinical examination showed high blood pressure and mid-systolic crescendo-decrescendo murmur radiating to carotids.",
+      "evidence_id": "ev_9a93e32693d087c52e14cec7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9a93e32693d087c52e14cec7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "057e027459ddb0dc48610c8e6006c6ab9c8d64cc569b309ec45cd5fdadc42fee",
+        "response_sha256": "d34a612e619bf62892e0dd2050729956de886d776c530b722fc5e6027877fb62",
+        "started_at": "2026-09-28T10:53:24.827804+00:00",
+        "completed_at": "2026-09-28T10:53:25.428880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 181,
+        "end_char": 301
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9a93e32693d087c52e14cec7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9a93e32693d087c52e14cec7.json"
+    },
+    {
+      "span_id": "sp_b76d0fa32e32395c13df8b2d",
+      "text": "However, there was no radio-femoral delay or significant blood pressure difference between her arms.",
+      "evidence_id": "ev_9a93e32693d087c52e14cec7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9a93e32693d087c52e14cec7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "057e027459ddb0dc48610c8e6006c6ab9c8d64cc569b309ec45cd5fdadc42fee",
+        "response_sha256": "d34a612e619bf62892e0dd2050729956de886d776c530b722fc5e6027877fb62",
+        "started_at": "2026-09-28T10:53:24.827804+00:00",
+        "completed_at": "2026-09-28T10:53:25.428880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 302,
+        "end_char": 402
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9a93e32693d087c52e14cec7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9a93e32693d087c52e14cec7.json"
+    },
+    {
+      "span_id": "sp_4a09ac8c9d24909cd71bc003",
+      "text": "Her transthoracic echocardiography (TTE) revealed moderate aortic stenosis (AS) and mid cavity left ventricular outflow (LVO) obstruction.",
+      "evidence_id": "ev_9a93e32693d087c52e14cec7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9a93e32693d087c52e14cec7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "057e027459ddb0dc48610c8e6006c6ab9c8d64cc569b309ec45cd5fdadc42fee",
+        "response_sha256": "d34a612e619bf62892e0dd2050729956de886d776c530b722fc5e6027877fb62",
+        "started_at": "2026-09-28T10:53:24.827804+00:00",
+        "completed_at": "2026-09-28T10:53:25.428880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 403,
+        "end_char": 541
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9a93e32693d087c52e14cec7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9a93e32693d087c52e14cec7.json"
+    },
+    {
+      "span_id": "sp_e8526bf0ebedff964a03db15",
+      "text": "Left heart catheterization (LHC) showed coarctation of aorta with extensive collaterals, mid cavity LVO obstruction, and moderate AS.",
+      "evidence_id": "ev_9a93e32693d087c52e14cec7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9a93e32693d087c52e14cec7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "057e027459ddb0dc48610c8e6006c6ab9c8d64cc569b309ec45cd5fdadc42fee",
+        "response_sha256": "d34a612e619bf62892e0dd2050729956de886d776c530b722fc5e6027877fb62",
+        "started_at": "2026-09-28T10:53:24.827804+00:00",
+        "completed_at": "2026-09-28T10:53:25.428880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 542,
+        "end_char": 675
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9a93e32693d087c52e14cec7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9a93e32693d087c52e14cec7.json"
+    },
+    {
+      "span_id": "sp_bfa631d30b4c5378d792c3bb",
+      "text": "Thus, she was diagnosed as a case of multi-level LVO obstruction including mid cavity LVO obstruction AS and coarctation of aorta.",
+      "evidence_id": "ev_9a93e32693d087c52e14cec7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9a93e32693d087c52e14cec7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "057e027459ddb0dc48610c8e6006c6ab9c8d64cc569b309ec45cd5fdadc42fee",
+        "response_sha256": "d34a612e619bf62892e0dd2050729956de886d776c530b722fc5e6027877fb62",
+        "started_at": "2026-09-28T10:53:24.827804+00:00",
+        "completed_at": "2026-09-28T10:53:25.428880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 676,
+        "end_char": 806
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9a93e32693d087c52e14cec7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9a93e32693d087c52e14cec7.json"
+    },
+    {
+      "span_id": "sp_2d03fb6f7dc22dd17e122882",
+      "text": "She underwent stenting of aortic coarctation as the initial step of graded approach to her disease, and is doing well.",
+      "evidence_id": "ev_9a93e32693d087c52e14cec7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9a93e32693d087c52e14cec7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-87_54-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "057e027459ddb0dc48610c8e6006c6ab9c8d64cc569b309ec45cd5fdadc42fee",
+        "response_sha256": "d34a612e619bf62892e0dd2050729956de886d776c530b722fc5e6027877fb62",
+        "started_at": "2026-09-28T10:53:24.827804+00:00",
+        "completed_at": "2026-09-28T10:53:25.428880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 807,
+        "end_char": 925
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9a93e32693d087c52e14cec7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9a93e32693d087c52e14cec7.json"
+    }
+  ]
+}

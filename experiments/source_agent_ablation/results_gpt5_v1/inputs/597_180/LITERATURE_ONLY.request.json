@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\n26-year-old woman diagnosed with systemic lupus erythematosus, on treatment with hydroxychloroquine, who consults for a feeling of generalized weakness that has progressively set in over the last 15 days.\nThe physical examination reveals cutaneous pallor and the CBC shows Hb 7.4 g/dL, Hct 31%, MCV 108.\n\nQUESTION:\nWhich of the following determinations will be most useful in deciding the course of action?\n\nOPTIONS:\n1- Haptoglobin.\n2- Coombs test.\n3- Vitamin B12.\n4- Antinuclear antibodies.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n[E001] evidence_id=ev_539283692185227f2b7e8651\nTitle: Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.\nPassage: A 47-year-old Middle Eastern female presented with symptoms including shortness of breath, chest pain, and weakness. Physical examination revealed pallor, pale conjunctiva, icteric sclera, tachycardia, and tachypnea. She was diagnosed with Evans syndrome owing to hemolytic anemia, thrombocytopenia, and a positive Coombs test, where initial resistance to treatment prompted intensive therapy with methylprednisolone, intravenous immunoglobulin, and rituximab. Subsequent identification of systemic lupus erythematosus on the basis of positive anti-nuclear antibodies and anti-double-stranded deoxyribonucleic acid antibodies led to treatment with mycophenolate mofetil and hydroxychloroquine. Further evaluations uncovered Hashimoto's thyroiditis and pernicious anemia, necessitating thyroxine supplementation and vitamin B12 injections.\nSource: pubmed; document_id=PMID:39732732; url=https://pubmed.ncbi.nlm.nih.gov/39732732/\n\n[E002] evidence_id=ev_b271a6268d075b4acb594f08\nTitle: Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.\nPassage: Hematologic abnormalities play a crucial role in the diagnostic framework of systemic lupus erythematosus. This case highlights a patient initially diagnosed with Evans syndrome, revealing an underlying systemic lupus erythematosus. The presentation underscores the significance of hematologic manifestations as integral components of the diagnostic framework for autoimmune diseases, emphasizing the intricate relationship between Evans syndrome and systemic lupus erythematosus.\nSource: pubmed; document_id=PMID:39732732; url=https://pubmed.ncbi.nlm.nih.gov/39732732/\n\n[E003] evidence_id=ev_edab4e61e962236731be0bd4\nTitle: Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.\nPassage: Evans syndrome is a rare disorder characterized by the simultaneous or sequential combination of autoimmune hemolytic anemia and immunological thrombocytopenia, together with a positive direct antiglobulin test. This syndrome, which can be primary or secondary, is a rare initial manifestation of autoimmune diseases, notably systemic lupus erythematosus, with 1.7-2.7% of patients with systemic lupus erythematosus developing secondary Evans syndrome, sometimes preceding the onset of systemic lupus erythematosus symptoms.\nSource: pubmed; document_id=PMID:39732732; url=https://pubmed.ncbi.nlm.nih.gov/39732732/\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

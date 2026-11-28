@@ -1,0 +1,94 @@
+CLINICAL CASE:
+A woman presenting with difficulty walking after gynecologic surgery.
+She has mild thigh pain and leg failure on support.
+On examination she has weakness in hip flexion and knee extension, and dysesthesias in the anterior aspect of the thigh.
+
+QUESTION:
+What is the most probable diagnosis of suspicion:
+
+OPTIONS:
+1- Femoral nerve neuropathy.
+2- Meralgia paresthetica of the femoral cutaneous nerve.
+3- Obturator nerve neuropathy.
+4- Neuropathy of the sciatic nerve.
+
+CONDITION: CASE_XAIF
+ADDITIONAL MATERIAL:
+ARGUMENTS:
+[A001] claim_id=cl_784916326ec43b0da698661d; evidence_id=ev_1a42ab75b769f624a52f6d2a; text=Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders.
+[A002] claim_id=cl_f24da215ccc4f3a677f531d7; evidence_id=ev_1a42ab75b769f624a52f6d2a; text=However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus.
+[A003] claim_id=cl_188f0384c16ccec042f67be0; evidence_id=ev_1a42ab75b769f624a52f6d2a; text=These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management.
+[A004] claim_id=cl_cd4920d44433c110bca78ea1; evidence_id=ev_1a42ab75b769f624a52f6d2a; text=The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions.
+[A005] claim_id=cl_74f368149bf51354fbc4f7c4; evidence_id=ev_1a42ab75b769f624a52f6d2a; text=A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives.
+[A006] claim_id=cl_08d5e8855e938ef112a4c878; evidence_id=ev_1a42ab75b769f624a52f6d2a; text=The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries.
+[A007] claim_id=cl_f501a44f11092cc3654b38b5; evidence_id=ev_1a42ab75b769f624a52f6d2a; text=Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures.
+[A008] claim_id=cl_f12fb7bd2731d34be582344c; evidence_id=ev_1a42ab75b769f624a52f6d2a; text=Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.
+[A009] claim_id=cl_d5b303b61a9223a62b91a718; evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; text=Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery.
+[A010] claim_id=cl_2c8c9e8723ef525e81105c42; evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; text=This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations.
+[A011] claim_id=cl_386f366ece572d6ed5e8430c; evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; text=Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve.
+[A012] claim_id=cl_2836ce15f12a7a3a9f1a0c71; evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; text=In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning.
+[A013] claim_id=cl_ab91157705632d9d208b50c3; evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; text=Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning.
+[A014] claim_id=cl_de9339807902aa30ed9af036; evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; text=From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.
+
+RELATIONS:
+[A001] SUPPORTS [A002]  # cl_784916326ec43b0da698661d -> cl_f24da215ccc4f3a677f531d7
+[A001] SUPPORTS [A003]  # cl_784916326ec43b0da698661d -> cl_188f0384c16ccec042f67be0
+[A001] SUPPORTS [A004]  # cl_784916326ec43b0da698661d -> cl_cd4920d44433c110bca78ea1
+[A001] SUPPORTS [A005]  # cl_784916326ec43b0da698661d -> cl_74f368149bf51354fbc4f7c4
+[A001] SUPPORTS [A006]  # cl_784916326ec43b0da698661d -> cl_08d5e8855e938ef112a4c878
+[A001] SUPPORTS [A007]  # cl_784916326ec43b0da698661d -> cl_f501a44f11092cc3654b38b5
+[A001] SUPPORTS [A008]  # cl_784916326ec43b0da698661d -> cl_f12fb7bd2731d34be582344c
+[A002] SUPPORTS [A003]  # cl_f24da215ccc4f3a677f531d7 -> cl_188f0384c16ccec042f67be0
+[A002] SUPPORTS [A004]  # cl_f24da215ccc4f3a677f531d7 -> cl_cd4920d44433c110bca78ea1
+[A002] SUPPORTS [A005]  # cl_f24da215ccc4f3a677f531d7 -> cl_74f368149bf51354fbc4f7c4
+[A002] SUPPORTS [A006]  # cl_f24da215ccc4f3a677f531d7 -> cl_08d5e8855e938ef112a4c878
+[A002] SUPPORTS [A007]  # cl_f24da215ccc4f3a677f531d7 -> cl_f501a44f11092cc3654b38b5
+[A002] SUPPORTS [A008]  # cl_f24da215ccc4f3a677f531d7 -> cl_f12fb7bd2731d34be582344c
+[A003] SUPPORTS [A004]  # cl_188f0384c16ccec042f67be0 -> cl_cd4920d44433c110bca78ea1
+[A003] SUPPORTS [A005]  # cl_188f0384c16ccec042f67be0 -> cl_74f368149bf51354fbc4f7c4
+[A003] SUPPORTS [A006]  # cl_188f0384c16ccec042f67be0 -> cl_08d5e8855e938ef112a4c878
+[A003] SUPPORTS [A007]  # cl_188f0384c16ccec042f67be0 -> cl_f501a44f11092cc3654b38b5
+[A003] SUPPORTS [A008]  # cl_188f0384c16ccec042f67be0 -> cl_f12fb7bd2731d34be582344c
+[A004] SUPPORTS [A005]  # cl_cd4920d44433c110bca78ea1 -> cl_74f368149bf51354fbc4f7c4
+[A004] SUPPORTS [A006]  # cl_cd4920d44433c110bca78ea1 -> cl_08d5e8855e938ef112a4c878
+[A004] SUPPORTS [A007]  # cl_cd4920d44433c110bca78ea1 -> cl_f501a44f11092cc3654b38b5
+[A004] SUPPORTS [A008]  # cl_cd4920d44433c110bca78ea1 -> cl_f12fb7bd2731d34be582344c
+[A005] SUPPORTS [A006]  # cl_74f368149bf51354fbc4f7c4 -> cl_08d5e8855e938ef112a4c878
+[A005] SUPPORTS [A007]  # cl_74f368149bf51354fbc4f7c4 -> cl_f501a44f11092cc3654b38b5
+[A005] SUPPORTS [A008]  # cl_74f368149bf51354fbc4f7c4 -> cl_f12fb7bd2731d34be582344c
+[A006] SUPPORTS [A007]  # cl_08d5e8855e938ef112a4c878 -> cl_f501a44f11092cc3654b38b5
+[A006] SUPPORTS [A008]  # cl_08d5e8855e938ef112a4c878 -> cl_f12fb7bd2731d34be582344c
+[A007] SUPPORTS [A008]  # cl_f501a44f11092cc3654b38b5 -> cl_f12fb7bd2731d34be582344c
+[A009] SUPPORTS [A010]  # cl_d5b303b61a9223a62b91a718 -> cl_2c8c9e8723ef525e81105c42
+[A009] SUPPORTS [A011]  # cl_d5b303b61a9223a62b91a718 -> cl_386f366ece572d6ed5e8430c
+[A009] SUPPORTS [A012]  # cl_d5b303b61a9223a62b91a718 -> cl_2836ce15f12a7a3a9f1a0c71
+[A009] SUPPORTS [A013]  # cl_d5b303b61a9223a62b91a718 -> cl_ab91157705632d9d208b50c3
+[A009] SUPPORTS [A014]  # cl_d5b303b61a9223a62b91a718 -> cl_de9339807902aa30ed9af036
+[A010] SUPPORTS [A011]  # cl_2c8c9e8723ef525e81105c42 -> cl_386f366ece572d6ed5e8430c
+[A010] SUPPORTS [A012]  # cl_2c8c9e8723ef525e81105c42 -> cl_2836ce15f12a7a3a9f1a0c71
+[A010] SUPPORTS [A013]  # cl_2c8c9e8723ef525e81105c42 -> cl_ab91157705632d9d208b50c3
+[A010] SUPPORTS [A014]  # cl_2c8c9e8723ef525e81105c42 -> cl_de9339807902aa30ed9af036
+[A011] SUPPORTS [A012]  # cl_386f366ece572d6ed5e8430c -> cl_2836ce15f12a7a3a9f1a0c71
+[A011] SUPPORTS [A013]  # cl_386f366ece572d6ed5e8430c -> cl_ab91157705632d9d208b50c3
+[A011] SUPPORTS [A014]  # cl_386f366ece572d6ed5e8430c -> cl_de9339807902aa30ed9af036
+[A012] SUPPORTS [A013]  # cl_2836ce15f12a7a3a9f1a0c71 -> cl_ab91157705632d9d208b50c3
+[A012] SUPPORTS [A014]  # cl_2836ce15f12a7a3a9f1a0c71 -> cl_de9339807902aa30ed9af036
+[A013] SUPPORTS [A014]  # cl_ab91157705632d9d208b50c3 -> cl_de9339807902aa30ed9af036
+
+SOURCES:
+[A001] -> evidence_id=ev_1a42ab75b769f624a52f6d2a; document_id=PMID:42650912; title=Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.; source=europe_pmc; url=https://europepmc.org/article/MED/42650912
+[A002] -> evidence_id=ev_1a42ab75b769f624a52f6d2a; document_id=PMID:42650912; title=Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.; source=europe_pmc; url=https://europepmc.org/article/MED/42650912
+[A003] -> evidence_id=ev_1a42ab75b769f624a52f6d2a; document_id=PMID:42650912; title=Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.; source=europe_pmc; url=https://europepmc.org/article/MED/42650912
+[A004] -> evidence_id=ev_1a42ab75b769f624a52f6d2a; document_id=PMID:42650912; title=Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.; source=europe_pmc; url=https://europepmc.org/article/MED/42650912
+[A005] -> evidence_id=ev_1a42ab75b769f624a52f6d2a; document_id=PMID:42650912; title=Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.; source=europe_pmc; url=https://europepmc.org/article/MED/42650912
+[A006] -> evidence_id=ev_1a42ab75b769f624a52f6d2a; document_id=PMID:42650912; title=Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.; source=europe_pmc; url=https://europepmc.org/article/MED/42650912
+[A007] -> evidence_id=ev_1a42ab75b769f624a52f6d2a; document_id=PMID:42650912; title=Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.; source=europe_pmc; url=https://europepmc.org/article/MED/42650912
+[A008] -> evidence_id=ev_1a42ab75b769f624a52f6d2a; document_id=PMID:42650912; title=Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.; source=europe_pmc; url=https://europepmc.org/article/MED/42650912
+[A009] -> evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; document_id=PMID:41869114; title=A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.; source=europe_pmc; url=https://europepmc.org/article/MED/41869114
+[A010] -> evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; document_id=PMID:41869114; title=A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.; source=europe_pmc; url=https://europepmc.org/article/MED/41869114
+[A011] -> evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; document_id=PMID:41869114; title=A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.; source=europe_pmc; url=https://europepmc.org/article/MED/41869114
+[A012] -> evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; document_id=PMID:41869114; title=A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.; source=europe_pmc; url=https://europepmc.org/article/MED/41869114
+[A013] -> evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; document_id=PMID:41869114; title=A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.; source=europe_pmc; url=https://europepmc.org/article/MED/41869114
+[A014] -> evidence_id=ev_7fdd2e4a3fa86f2b69f2fd7a; document_id=PMID:41869114; title=A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.; source=europe_pmc; url=https://europepmc.org/article/MED/41869114
+
+Select the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.

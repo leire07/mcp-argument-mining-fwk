@@ -1,0 +1,14 @@
+{
+  "case_id": "175_53",
+  "evidence_id": "ev_1f5ec316ecf6f8393f80b7fc",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n71-year-old male, retired waiter, non-smoker, who consults for nocturnal snoring.\nThe patient has a body mass index of 31.5 kg/m2 and reports mild postprandial daytime sleepiness (Epworth Sleepiness Scale of 3) with no other relevant symptoms, signs or clinical history.\nThe apnea-hypopnea index obtained in the polysomnography was 18.\n\nClinical question:\nWith these data, what is the most appropriate measure to adopt in this patient?\n\nEvidence passage:\nOSA is the most common form of sleep-disordered breathing and is highly prevalent and grossly underdiagnosed. Recent studies suggest that prevalence rates in patients with neurologic disorders including epilepsy and stroke exceed general population estimates. The physiologic changes that occur in OSA are vast and involve complex mechanisms that play a role in the pathogenesis of cardiovascular and metabolic disorders and, although largely unproven, likely impact brain health and disease progression in neurologic patients. A tailored sleep history and examination as well as validated screening instruments are effective in identifying patients with sleep-disordered breathing, although sleep testing is necessary for diagnostic confirmation. While continuous positive airway pressure therapy and other forms of noninvasive positive pressure ventilation remain gold standard treatments, newer therapies, including mandibular advancement, oral appliance devices, and hypoglossal nerve stimulation, have become available. Emerging evidence of the beneficial effects of treatment of sleep-disordered breathing on neurologic outcomes underscores the importance of sleep education and awareness for neurologic providers.\n",
+  "prompt_sha256": "028e85868ceece8be069d432b2cd049969692771e04ac37abf589e9f07fc9e25",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSOWsFTwCGkSuf8Xjz38ChfopJU",
+  "timestamp": "2026-10-07T19:19:08.788478+00:00",
+  "elapsed_seconds": 0.995,
+  "gold_opened": false
+}

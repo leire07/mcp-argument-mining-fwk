@@ -1,0 +1,14 @@
+{
+  "case_id": "241_229",
+  "evidence_id": "ev_b48dce85ad76f491666aec3f",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 29-year-old obese woman, with no past history of interest, consults for a month of intense, bilateral, pulsating headache, accompanied by horizontal diplopia and episodes of monocular amaurosis lasting seconds.\nExamination is normal, except for the presence of bilateral papilledema.\n\nClinical question:\nWhich of these tests do you think will allow you to fully confirm the diagnosis?\n\nEvidence passage:\nLP is mandatory in the diagnostic algorithm of IIH. In addition to a normal CSF composition, diagnostic criteria require that opening pressure, which should be measured in the lateral decubitus position with stretched legs and without sedative medications, should not exceed 25 cmH2O in adults and 28 cmH2O in children [2, 58, 59]. Increases of ICP may also occur intermittently, in particular in IIH patients without papilloedema [60, 61]. Therefore, if IIH is suspected but opening pressure lies within the normal range during the initial assessment, a second measurement or even continuous monitoring could be considered [61–63]. Conversely, pressures above 25 cmH2O can occur in normality [64], with pressures in the range 25–30 cmH2O constituting a grey area that could be pathological or normal and should be interpreted with caution [43]. Patients with pressures in this “grey zone” should be evaluated cautiously to ensure they meet the other aspects of the IIH diagnostic criteria [43].\n",
+  "prompt_sha256": "2e7e52e883a5d7c9ea6bcaf1ba3ecebf64330512a0849daef2c86e7b5bff2585",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQBqDU92jhY2CsVXS80PgcyHabL",
+  "timestamp": "2026-10-07T19:16:52.437158+00:00",
+  "elapsed_seconds": 0.754,
+  "gold_opened": false
+}

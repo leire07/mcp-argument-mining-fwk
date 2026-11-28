@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "576_103",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "2- Oral prednisone with withdrawal in one month, associated with oral verapamil at a dose of 80-180 mg every 8 hours.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-576_103",
+    "timestamp": "2026-10-03T17:34:36.852453+00:00",
+    "prompt_sha256": "77d0cdf27a3b2408c9c8cd400b3607b3cb9b8dc0d87a6a8b50d0e77d8f8a9e27",
+    "input_hashes": {
+      "case": "459f773322f817c765a7051399acbbc0b4aebecd2a4f296875ca66923c5ef396"
+    },
+    "provider_response_id": "chatcmpl-EUxv2AXNRc7G9biMfrwE3ahjpgO1m"
+  },
+  {
+    "case_id": "576_103",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "2- Oral prednisone with withdrawal in one month, associated with oral verapamil at a dose of 80-180 mg every 8 hours.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-576_103",
+    "timestamp": "2026-10-03T17:34:37.290809+00:00",
+    "prompt_sha256": "26393c522ad2c9eb196c58e5c330bc9e5a1f10e4c35a83d1f42c681e69fc6fee",
+    "input_hashes": {
+      "case": "459f773322f817c765a7051399acbbc0b4aebecd2a4f296875ca66923c5ef396",
+      "evidence": "8402ff936df238539d9144ccc47fe67f3a6ab7b619a7ce0cb5009390801af82c"
+    },
+    "provider_response_id": "chatcmpl-EUxv3eqQ3cJEd0g99zwGEjhM9ulTE"
+  },
+  {
+    "case_id": "576_103",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "2- Oral prednisone with withdrawal in one month, associated with oral verapamil at a dose of 80-180 mg every 8 hours.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-576_103",
+    "timestamp": "2026-10-03T17:34:38.277786+00:00",
+    "prompt_sha256": "c4337c0a7266f7235c3a4c3a85de34d039a1dff295b7b5f3d87939d9a464b020",
+    "input_hashes": {
+      "case": "459f773322f817c765a7051399acbbc0b4aebecd2a4f296875ca66923c5ef396",
+      "propositions": "a7b5e560a70a810a05852a69d0196e588582f778212b7452890abbd912b8f49d"
+    },
+    "provider_response_id": "chatcmpl-EUxv3GideH5CRQhSP0QdxaS30T0WN"
+  },
+  {
+    "case_id": "576_103",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "2- Oral prednisone with withdrawal in one month, associated with oral verapamil at a dose of 80-180 mg every 8 hours.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-576_103",
+    "timestamp": "2026-10-03T17:34:39.796490+00:00",
+    "prompt_sha256": "1e049f1283f817a16d78e59b24db2a36c0cf7329b16db3f437950b6ca4336c26",
+    "input_hashes": {
+      "case": "459f773322f817c765a7051399acbbc0b4aebecd2a4f296875ca66923c5ef396",
+      "xaif": "91e8e2f7319c823da93e417b1cf486a506cd46a240a88113eb63a3dae62c9632",
+      "provenance": "fc7735476075d668ec0cc183fce7febfb746563f4668674cbc06d48caee184c6"
+    },
+    "provider_response_id": "chatcmpl-EUxv43rFzaKnhBEBYZlx7Y8zzkF2h"
+  }
+]

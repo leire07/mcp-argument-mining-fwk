@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "case_id": "254_89",
+  "source_run": "C:/Users/leire/Escritorio/AAMAS/2027/FWK-MAS/runs/254_89/validation55_frozen_20260928/_retrieval/254_89",
+  "tool_events_raw": [
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "Gilbert syndrome diagnosis guideline indirect hyperbilirubinemia",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "approach to asymptomatic jaundice normal liver enzymes guideline",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.34399999999914144,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(Gilbert syndrome diagnosis guideline indirect hyperbilirubinemia) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/d0cec947f1704fd9a5ef2da437fa8dea.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.6100000000005821,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(approach to asymptomatic jaundice normal liver enzymes guideline) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/2122b5cc467049db8f9ab656006a8b30.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [\n      \"to\"\n    ],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "TITLE_ABS:(Gilbert syndrome unconjugated hyperbilirubinemia diagnosis) AND PUB_TYPE:guideline",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "TITLE_ABS:(hereditary hyperbilirubinemia Dubin-Johnson Rotor Gilbert) AND PUB_TYPE:review",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.2970000000004802,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(TITLE_ABS:(hereditary hyperbilirubinemia Dubin-Johnson Rotor Gilbert) AND PUB_TYPE:review) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n  \"raw_files\": [\n    \"raw/1ada13bc12bd4fa19ce70503b43a5ed9.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.5,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(TITLE_ABS:(Gilbert syndrome unconjugated hyperbilirubinemia diagnosis) AND PUB_TYPE:guideline) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n  \"raw_files\": [\n    \"raw/20470f3c11444f078f885cb441d599bd.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "assess_evidence",
+      "args": {
+        "evidence_ids": [],
+        "relevance_scores": [],
+        "reasons": []
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "assess_evidence",
+      "seconds": 0.0,
+      "response": {
+        "recorded": 0
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "Gilbert syndrome clinical features intermittent jaundice normal liver enzymes review",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "Dubin-Johnson versus Rotor syndrome conjugated hyperbilirubinemia review",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.375,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"Gilbert syndrome clinical features intermittent jaundice normal liver enzymes review\",\n  \"raw_files\": [\n    \"raw/cadb7ab40f3e40e6bc7d017d5d97a327.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.5779999999995198,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"Dubin-Johnson versus Rotor syndrome conjugated hyperbilirubinemia review\",\n  \"raw_files\": [\n    \"raw/eff97cd7d1f549bc8af756b6f4f23d15.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "TITLE_ABS:(Gilbert syndrome intermittent jaundice unconjugated hyperbilirubinemia normal liver enzymes) AND PUB_TYPE:review",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "TITLE_ABS:(Dubin-Johnson Rotor syndrome conjugated hyperbilirubinemia laboratory patterns) AND PUB_TYPE:review",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.8119999999998981,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"TITLE_ABS:(Dubin-Johnson Rotor syndrome conjugated hyperbilirubinemia laboratory patterns) AND PUB_TYPE:review\",\n  \"raw_files\": [\n    \"raw/df9873a1e902493e9b9507b95ee1bd4d.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 2.5469999999986612,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"TITLE_ABS:(Gilbert syndrome intermittent jaundice unconjugated hyperbilirubinemia normal liver enzymes) AND PUB_TYPE:review\",\n  \"raw_files\": [\n    \"raw/c3842de275d243c78a4a5289c64ce62e.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ],
+  "results_before_selection": [],
+  "result_count": 0,
+  "selection_rule": "max_agent_relevance_then_source_rank; uncalibrated LLM scores"
+}

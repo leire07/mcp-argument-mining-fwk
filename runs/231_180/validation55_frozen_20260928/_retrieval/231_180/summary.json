@@ -1,0 +1,31 @@
+{
+  "case_id": "231_180",
+  "status": "partial",
+  "elapsed_seconds": 47.328,
+  "candidate_count": 13,
+  "selected_count": 6,
+  "agent_status": {
+    "coordinator_agent": "completed",
+    "guideline_agent": "completed",
+    "literature_agent": "completed"
+  },
+  "errors": [
+    {
+      "agent": "guideline_agent",
+      "message": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida"
+    }
+  ],
+  "llm_calls": 8,
+  "tool_calls": {
+    "guideline_agent": 5,
+    "literature_agent": 3
+  },
+  "token_usage": {
+    "cached_content_token_count": 7936,
+    "candidates_token_count": 1836,
+    "prompt_token_count": 23929,
+    "total_token_count": 25765
+  },
+  "monetary_cost": null,
+  "ranking": "max_agent_relevance_then_source_rank; uncalibrated LLM scores"
+}

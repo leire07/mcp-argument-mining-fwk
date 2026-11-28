@@ -1,0 +1,14 @@
+{
+  "case_id": "61_92",
+  "evidence_id": "ev_9a4b9529c312e7a4ec282513",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 30-year-old man suffers fall from a standing height of 2 meters.\nOn arrival at the ER, he is cyo, catheterized with clear urine.\nHe shows swelling of the left heel, as well as mild tingling in the anterior aspect of the right thigh and scrotum, and dysesthesia in both feet.\nThe patient says goodbye to the stretcher-bearer with a handshake, with a simultaneous pat on the shoulder.\nRotation of the MMII on the stretcher grasped by the ankles is painless and compression of the pelvis is asymptomatic.\n\nClinical question:\nNext:\n\nEvidence passage:\nAmong the study sample, 151 (1.7%) had important C-spine injury. The resultant model and final Canadian C-Spine Rule comprises 3 main questions: (1) is there any high-risk factor present that mandates radiography (ie, age >/=65 years, dangerous mechanism, or paresthesias in extremities)? (2) is there any low-risk factor present that allows safe assessment of range of motion (ie, simple rear-end motor vehicle collision, sitting position in ED, ambulatory at any time since injury, delayed onset of neck pain, or absence of midline C-spine tenderness)? and (3) is the patient able to actively rotate neck 45 degrees to the left and right? By cross-validation, this rule had 100% sensitivity (95% confidence interval [CI], 98%-100%) and 42.5% specificity (95% CI, 40%-44%) for identifying 151 clinically important C-spine injuries. The potential radiography ordering rate would be 58.2%.\n",
+  "prompt_sha256": "42a4790247fde7ceea9bd061699d3c97815620ae5fb45e13d6a3342faadaf1d4",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRDNxhBRNNZZmARmSYTdzlUJuda",
+  "timestamp": "2026-10-07T19:17:55.808268+00:00",
+  "elapsed_seconds": 0.628,
+  "gold_opened": false
+}

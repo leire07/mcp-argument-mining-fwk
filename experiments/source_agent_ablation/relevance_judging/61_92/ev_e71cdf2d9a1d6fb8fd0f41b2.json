@@ -1,0 +1,14 @@
+{
+  "case_id": "61_92",
+  "evidence_id": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 30-year-old man suffers fall from a standing height of 2 meters.\nOn arrival at the ER, he is cyo, catheterized with clear urine.\nHe shows swelling of the left heel, as well as mild tingling in the anterior aspect of the right thigh and scrotum, and dysesthesia in both feet.\nThe patient says goodbye to the stretcher-bearer with a handshake, with a simultaneous pat on the shoulder.\nRotation of the MMII on the stretcher grasped by the ankles is painless and compression of the pelvis is asymptomatic.\n\nClinical question:\nNext:\n\nEvidence passage:\nWe included 15 studies of modest methodologic quality. For the Canadian C-spine rule, sensitivity ranged from 0.90 to 1.00 and specificity ranged from 0.01 to 0.77. For NEXUS, sensitivity ranged from 0.83 to 1.00 and specificity ranged from 0.02 to 0.46. One study directly compared the accuracy of these 2 rules using the same cohort and found that the Canadian C-spine rule had better accuracy. For both rules, a negative test was more informative for reducing the probability of a clinically important cervical spine injury.\n",
+  "prompt_sha256": "13018c14752da3f4af51f5a7ddc7e3e4def4fa9384e4c4aac14c1b6d048a206d",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "NOT_RELEVANT",
+  "parsed_label": "NOT_RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRE6mSOjxng33ezmU1qhfhxLUex",
+  "timestamp": "2026-10-07T19:17:56.986067+00:00",
+  "elapsed_seconds": 1.171,
+  "gold_opened": false
+}

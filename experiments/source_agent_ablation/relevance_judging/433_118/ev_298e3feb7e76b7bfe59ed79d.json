@@ -1,0 +1,14 @@
+{
+  "case_id": "433_118",
+  "evidence_id": "ev_298e3feb7e76b7bfe59ed79d",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nLuis is a 25-year-old young man who underwent splenectomy after a bicycle accident 1 year ago.\nHe has a dog that bit him 24 hours ago and has caused a small wound on his right hand.\nShe comes to her health center (located 3 hours from the nearest hospital) with fever of 39°C, pain in the wound and general malaise.\nOn examination, BP 100/60 mm Hg, HR 110 beats per minute, slight swelling in the wound without pus.\n\nClinical question:\nWhich of the following actions is most indicated at this time?\n\nEvidence passage:\nA total of 37 cases of Capnocytophaga canimorsus meningitis were identified including the current case (Table 1) [2, 4, 8–28]. Median age at presentation was 63 years (range, 12 days to 83 years) with a male predominance (28/37, 76%). While C. canimorsus meningitis has classically been characterized as a disease of immunocompromised patients, particularly patients who are asplenic, only 16% (6/37) of published cases occurred in patients with splenectomies. Five percent (2/37) had active steroid use. When summating all possible immunosuppressive states (e.g., medications or the presence of splenectomy or hematologic/autoimmune condition that impairs the immune system), 24% (9/37) of cases had one of these conditions: 5 splenectomy, 1 splenectomy and lymphoma, 2 steroid use, and 1 rheumatoid arthritis. Additionally, alcoholism was noted in 19% (7/37) and was the most common single medical condition identified.\n",
+  "prompt_sha256": "1aeab9a9f4078f553165c02ba96bc8c2766b776e07074f45295c43570c93e3e6",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTlDu0Tz8bZIdhqbu7RQBqx64xZ",
+  "timestamp": "2026-10-07T19:20:33.896317+00:00",
+  "elapsed_seconds": 0.915,
+  "gold_opened": false
+}

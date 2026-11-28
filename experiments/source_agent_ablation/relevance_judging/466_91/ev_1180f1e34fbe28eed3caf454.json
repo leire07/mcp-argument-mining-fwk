@@ -1,0 +1,14 @@
+{
+  "case_id": "466_91",
+  "evidence_id": "ev_1180f1e34fbe28eed3caf454",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nAn 11-year-old, 6-month-old, premenarchal girl with known idiopathic scoliosis.\nThe spine x-ray performed 6 months ago showed a left thoracolumbar curve of 18º (Cobb angle).\nThe current x-ray shows a Cobb angle of 28º, with an iliac crest maturation (Risser's sign) of 2.\n\nClinical question:\nAt this stage of evolution, what is the most appropriate treatment to try to stop the progression of the curve?\n\nEvidence passage:\nIdiopathic scoliosis, defined as a lateral curvature of the spine of above 10 degrees (Cobb angle), is seen in 2-3% of the growing age population, while curves above 20 degrees , requiring conservative treatment, are found in 0.3-0.5%. In our observation, both under-treatment of progressive curves and over-treatment of stable cases are common during conservative management of scoliosis.\n",
+  "prompt_sha256": "f5e47bfcdabdd34d7a59d04c476f5d243fa1a12d04fc76c9b36eca56eea0041c",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTTxmeSyOY87D11fHcrkNtmu83M",
+  "timestamp": "2026-10-07T19:20:16.378502+00:00",
+  "elapsed_seconds": 0.726,
+  "gold_opened": false
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 13-year-old boy presents with subacute headache and diplopia.\nNeurologic examination shows vertical gaze palsy and MRI shows a contrast-enhancing lesion in the pineal region obstructing the aqueduct of Sylvius.\n\nQUESTION:\nThe most likely diagnosis is:\n\nOPTIONS:\n1- Glioblastoma.\n2- Medulloblastoma.\n3- Germ cell tumor.\n4- Meningioma.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n[E001] evidence_id=ev_9f808a2abe576bdca353b41b\nTitle: Diagnosis and management challenge of a granular cell astrocytoma of the pineal region: case report.\nPassage: Granular cell astrocytoma (GCA) is a rare type of infiltrative brain tumor with most reported cases occurring in the suprasellar region. A pineal localization is extremely rare, with only 4 previously reported cases in the literature. The authors describe the case of a 16-year-old boy who developed signs of increased intracranial pressure and Parinaud syndrome. Cranial CT and MRI revealed a well-demarcated and enhanced mass in the pineal region accompanied by obstructive hydrocephalus. Subtotal resection was performed via a subtemporal approach. A histological diagnosis of GCA was made. Three years after surgery, the patient was alive and well without adjuvant therapy, and serial MRI showed no signs of progression of a small residual tumor. After a thorough review of the different epidemiological, clinical, and imaging features; treatments; and prognoses of GCAs in other intracranial localizations, the authors analyzed features of this tumor in the pineal region.\nSource: pubmed; document_id=PMID:25700123; url=https://pubmed.ncbi.nlm.nih.gov/25700123/\n\n[E002] evidence_id=ev_d5c95dc359c887bbbdbd1ae3\nTitle: Pineal Cyst Associated with Apoplexy and Hydrocephalus: A Case Report.\nPassage: Pineal cysts (PCs) are common findings on (Magnetic resonance Imaging) MRI, often incidental in females and asymptomatic throughout life. Rare complications, like pineal apoplexy with acute hydrocephalus, require differential diagnosis and urgent intervention. We report a 19-year-old male with a progressive headache and visual decline. MRI showed a 2.3 cm pineal cyst with hemorrhagic features (apoplexy) causing hydrocephalus. He underwent endoscopic third ventriculostomy and microsurgical resection, both successful. Postoperatively, symptoms resolved completely. Though often benign, complicated PCs can be life-threatening. This case highlights their management, aiding understanding of etiologies, differential diagnoses, and treatments, enhancing medical knowledge.\nSource: europe_pmc; document_id=PMID:40678303; url=https://europepmc.org/article/MED/40678303\n\n[E003] evidence_id=ev_c81d961e65ac2b96991737bb\nTitle: Symptomatic glial cysts of the pineal gland.\nPassage: Small asymptomatic cysts of the pineal gland represent a common incidental finding in adults undergoing computerized tomography or magnetic resonance (MR) imaging or at postmortem examination. In contrast, large symptomatic pineal cysts are rare, being limited to individual case reports or small series. The authors have reviewed 24 cases of large pineal cysts. The mean patient age at presentation was 28.7 years (range 15 to 46 years); 18 were female and six male. Presenting features in 20 symptomatic cases included: headache in 19; nausea and/or vomiting in seven; papilledema in five; visual disturbances in five (diplopia in three, \"blurred vision\" in two, and unilateral partial oculomotor nerve palsy in one); Parinaud's syndrome in two; hemiparesis in one; hemisensory aberration in one; and seizures in one. Four lesions were discovered incidentally. Magnetic resonance imaging typically demonstrated a 0.8- to 3.0-cm diameter mass (mean 1.7 cm) with homogeneous decreased signal intensity on T1-weighted images, increased signal intensity on T2-weighted images, and a distinct margin. Hydrocephalus was present in eight cases. The cysts were surgically excised via an infratentorial/supracerebellar approach (23 cases) or stereotactically biopsied (one case). Histological examination revealed a cyst wall 0.5 to 2.0 mm thick comprised of three layers: an outer fibrous layer, a middle layer of pineal parenchymal cells with variable calcification, and an inner layer of hypocellular glial tissue often exhibiting Rosenthal fibers and/or granular bodies. Evidence of prior hemorrhage, mild astrocytic degenerative atypia, and disorganization of pineal parenchyma were often present. Postoperative follow-up review in all 24 cases (range 3 months to 10 years) revealed no complications\nSource: pubmed; document_id=PMID:8113858; url=https://pubmed.ncbi.nlm.nih.gov/8113858/\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

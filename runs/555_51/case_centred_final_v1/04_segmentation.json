@@ -1,0 +1,2025 @@
+{
+  "schema_version": "1.1",
+  "count": 55,
+  "external_count": 53,
+  "clinical_count": 2,
+  "spans": [
+    {
+      "span_id": "sp_c5c734e2be7b35a946c14a1d",
+      "text": "This guideline presents recommendations for the evaluation and management of patients with gastroparesis.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 105
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a8c9e8837c84bea1035cdd7a",
+      "text": "Gastroparesis is identified in clinical practice through the recognition of the clinical symptoms and documentation of delayed gastric emptying.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 106,
+        "end_char": 250
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c1d8b365aa902b2ccd36d54a",
+      "text": "Symptoms from gastroparesis include nausea, vomiting, early satiety, postprandial fullness, bloating, and upper abdominal pain.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 251,
+        "end_char": 378
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b9226e64c0cd89e12efc413c",
+      "text": "Management of gastroparesis should include assessment and correction of nutritional state, relief of symptoms, improvement of gastric emptying and, in diabetics, glycemic control.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 379,
+        "end_char": 558
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_22227f3953b5bffb0bdd1a50",
+      "text": "Patient nutritional state should be managed by oral dietary modifications.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 559,
+        "end_char": 633
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d52135f5dfd1181f06bbb24b",
+      "text": "If oral intake is not adequate, then enteral nutrition via jejunostomy tube needs to be considered.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 634,
+        "end_char": 733
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b86e6e673ed1d31d97367c66",
+      "text": "Parenteral nutrition is rarely required when hydration and nutritional state cannot be maintained.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 734,
+        "end_char": 832
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2e2970fbf73298fcb5672bb4",
+      "text": "Medical treatment entails use of prokinetic and antiemetic therapies.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 833,
+        "end_char": 902
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_628c673f375482e435d89fdc",
+      "text": "Current approved treatment options, including metoclopramide and gastric electrical stimulation (GES, approved on a humanitarian device exemption), do not adequately address clinical need.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 903,
+        "end_char": 1091
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c4fe358b1928a1077b9ce4f0",
+      "text": "Antiemetics have not been specifically tested in gastroparesis, but they may relieve nausea and vomiting.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1092,
+        "end_char": 1197
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3a31d3896399e889c85f24df",
+      "text": "Other medications aimed at symptom relief include unapproved medications or off-label indications, and include domperidone, erythromycin (primarily over a short term), and centrally acting antidepressants used as symptom modulators.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1198,
+        "end_char": 1430
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4d63030376dbf6a33f3d2806",
+      "text": "GES may relieve symptoms, including weekly vomiting frequency, and the need for nutritional supplementation, based on open-label studies.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1431,
+        "end_char": 1568
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_add5ffe1af8de271bb158c8e",
+      "text": "Second-line approaches include venting gastrostomy or feeding jejunostomy; intrapyloric botulinum toxin injection was not effective in randomized controlled trials.",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1569,
+        "end_char": 1733
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_af82aad5d55bddfc436089db",
+      "text": "Most of these treatments are based on open-label treatment trials",
+      "evidence_id": "ev_196a9db940c95cdcb2ea1b63",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_196a9db940c95cdcb2ea1b63"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2f3516978b7ac627eea98ccb1a2f42ff6b8c97b66e1cd2995196ee1e84ef11af",
+        "response_sha256": "eab30c4bcf63bdda176ccf39ededba16bb3dad1dae356a7b7a00592af3892ba0",
+        "started_at": "2026-09-28T11:05:50.041302+00:00",
+        "completed_at": "2026-09-28T11:05:50.921625+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1734,
+        "end_char": 1799
+      },
+      "l_node_id": "14",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_196a9db940c95cdcb2ea1b63.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_196a9db940c95cdcb2ea1b63.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1f35d8b3555c07a04f09e928",
+      "text": "Pharmacological interventions of diabetic gastroparesis (DG) constitute an essential element of a patient's management.",
+      "evidence_id": "ev_2629171f71c8321d3556dcb2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_2629171f71c8321d3556dcb2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ca3ab801291630d64d3f677f0a83083859fb035e197fdc1caea948bfe76e77a3",
+        "response_sha256": "d39558bec0dfbc49d22b04a09eed507618a9426eb45b571098060c055d4e0ede",
+        "started_at": "2026-09-28T11:05:50.930618+00:00",
+        "completed_at": "2026-09-28T11:05:51.635084+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 119
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_2629171f71c8321d3556dcb2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_2629171f71c8321d3556dcb2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5d365b0e35a90ae3336fbb85",
+      "text": "This article aimed to systematically review the available pharmacological approaches of DG, including their efficacy and safety.",
+      "evidence_id": "ev_2629171f71c8321d3556dcb2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_2629171f71c8321d3556dcb2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ca3ab801291630d64d3f677f0a83083859fb035e197fdc1caea948bfe76e77a3",
+        "response_sha256": "d39558bec0dfbc49d22b04a09eed507618a9426eb45b571098060c055d4e0ede",
+        "started_at": "2026-09-28T11:05:50.930618+00:00",
+        "completed_at": "2026-09-28T11:05:51.635084+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 120,
+        "end_char": 248
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_2629171f71c8321d3556dcb2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_2629171f71c8321d3556dcb2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f07f558a1d41b02e9807f584",
+      "text": "A total of 24 randomised clinical trials (RCTs) that investigated the efficacy and/or safety of medications targeting DG symptoms were identified using several online databases.",
+      "evidence_id": "ev_2629171f71c8321d3556dcb2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_2629171f71c8321d3556dcb2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ca3ab801291630d64d3f677f0a83083859fb035e197fdc1caea948bfe76e77a3",
+        "response_sha256": "d39558bec0dfbc49d22b04a09eed507618a9426eb45b571098060c055d4e0ede",
+        "started_at": "2026-09-28T11:05:50.930618+00:00",
+        "completed_at": "2026-09-28T11:05:51.635084+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 249,
+        "end_char": 426
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_2629171f71c8321d3556dcb2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_2629171f71c8321d3556dcb2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_13b8e079c9c7a8ef8a37cc56",
+      "text": "Their results revealed that metoclopramide was the only approved drug for accelerating gastric emptying and improving disease symptoms.",
+      "evidence_id": "ev_2629171f71c8321d3556dcb2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_2629171f71c8321d3556dcb2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ca3ab801291630d64d3f677f0a83083859fb035e197fdc1caea948bfe76e77a3",
+        "response_sha256": "d39558bec0dfbc49d22b04a09eed507618a9426eb45b571098060c055d4e0ede",
+        "started_at": "2026-09-28T11:05:50.930618+00:00",
+        "completed_at": "2026-09-28T11:05:51.635084+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 427,
+        "end_char": 562
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_2629171f71c8321d3556dcb2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_2629171f71c8321d3556dcb2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3ae0d614f62cc79bc6a7c509",
+      "text": "However, this medication may have several adverse effects on the cardiovascular and nervous systems, which might be resolved with a new intranasal preparation.",
+      "evidence_id": "ev_2629171f71c8321d3556dcb2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_2629171f71c8321d3556dcb2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ca3ab801291630d64d3f677f0a83083859fb035e197fdc1caea948bfe76e77a3",
+        "response_sha256": "d39558bec0dfbc49d22b04a09eed507618a9426eb45b571098060c055d4e0ede",
+        "started_at": "2026-09-28T11:05:50.930618+00:00",
+        "completed_at": "2026-09-28T11:05:51.635084+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 563,
+        "end_char": 722
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_2629171f71c8321d3556dcb2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_2629171f71c8321d3556dcb2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7b4e4c5f6cc0601d45bdfa50",
+      "text": "Acceptable alternatives are oral domperidone for patients without cardiovascular risk factors or intravenous erythromycin for hospitalised patients.",
+      "evidence_id": "ev_2629171f71c8321d3556dcb2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_2629171f71c8321d3556dcb2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ca3ab801291630d64d3f677f0a83083859fb035e197fdc1caea948bfe76e77a3",
+        "response_sha256": "d39558bec0dfbc49d22b04a09eed507618a9426eb45b571098060c055d4e0ede",
+        "started_at": "2026-09-28T11:05:50.930618+00:00",
+        "completed_at": "2026-09-28T11:05:51.635084+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 723,
+        "end_char": 871
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_2629171f71c8321d3556dcb2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_2629171f71c8321d3556dcb2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1d00799f1b4d0d830b540afb",
+      "text": "Preliminary data indicated that relamorelin and prucalopride are novel candidates that have proven to be effective and safe.",
+      "evidence_id": "ev_2629171f71c8321d3556dcb2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_2629171f71c8321d3556dcb2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ca3ab801291630d64d3f677f0a83083859fb035e197fdc1caea948bfe76e77a3",
+        "response_sha256": "d39558bec0dfbc49d22b04a09eed507618a9426eb45b571098060c055d4e0ede",
+        "started_at": "2026-09-28T11:05:50.930618+00:00",
+        "completed_at": "2026-09-28T11:05:51.635084+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 872,
+        "end_char": 996
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_2629171f71c8321d3556dcb2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_2629171f71c8321d3556dcb2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f9d8b4e30c91b9b252f140bf",
+      "text": "Future RCTs should be conducted based on unified guidelines using universal diagnostic modalities to reveal reliable and comprehensive outcomes.",
+      "evidence_id": "ev_2629171f71c8321d3556dcb2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_2629171f71c8321d3556dcb2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ca3ab801291630d64d3f677f0a83083859fb035e197fdc1caea948bfe76e77a3",
+        "response_sha256": "d39558bec0dfbc49d22b04a09eed507618a9426eb45b571098060c055d4e0ede",
+        "started_at": "2026-09-28T11:05:50.930618+00:00",
+        "completed_at": "2026-09-28T11:05:51.635084+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 997,
+        "end_char": 1141
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_2629171f71c8321d3556dcb2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_2629171f71c8321d3556dcb2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_74813d160f0ee2ca562e0f4c",
+      "text": "The diagnosis of gastroparesis requires the use of 4-hour gastric emptying tests.",
+      "evidence_id": "ev_4da39f6d8d7afa9819bac69a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4da39f6d8d7afa9819bac69a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9755bfa7a5a5c33f2ec2ca135f2ea26c0005b2fcb097b1f4fbab49997028bb4b",
+        "response_sha256": "aa0920bdea9340951608c4fce5cf0739da15fc6bf305e32700e19f0f9c978512",
+        "started_at": "2026-09-28T11:05:51.638373+00:00",
+        "completed_at": "2026-09-28T11:05:52.169030+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 81
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4da39f6d8d7afa9819bac69a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4da39f6d8d7afa9819bac69a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a1fa59ebf2d35c6836c1f7c9",
+      "text": "Metoclopramide or erythromycin is appropriate for initial pharmacologic treatment.",
+      "evidence_id": "ev_4da39f6d8d7afa9819bac69a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4da39f6d8d7afa9819bac69a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9755bfa7a5a5c33f2ec2ca135f2ea26c0005b2fcb097b1f4fbab49997028bb4b",
+        "response_sha256": "aa0920bdea9340951608c4fce5cf0739da15fc6bf305e32700e19f0f9c978512",
+        "started_at": "2026-09-28T11:05:51.638373+00:00",
+        "completed_at": "2026-09-28T11:05:52.169030+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 82,
+        "end_char": 164
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4da39f6d8d7afa9819bac69a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4da39f6d8d7afa9819bac69a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2aac3bb495060b1353fec081",
+      "text": "Other treatment recommendations require shared patient-physician decision making.",
+      "evidence_id": "ev_4da39f6d8d7afa9819bac69a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4da39f6d8d7afa9819bac69a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9755bfa7a5a5c33f2ec2ca135f2ea26c0005b2fcb097b1f4fbab49997028bb4b",
+        "response_sha256": "aa0920bdea9340951608c4fce5cf0739da15fc6bf305e32700e19f0f9c978512",
+        "started_at": "2026-09-28T11:05:51.638373+00:00",
+        "completed_at": "2026-09-28T11:05:52.169030+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 165,
+        "end_char": 246
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4da39f6d8d7afa9819bac69a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4da39f6d8d7afa9819bac69a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a4cc265364c9697b982a1280",
+      "text": "There are still considerable unmet needs in the treatment of gastroparesis.",
+      "evidence_id": "ev_4da39f6d8d7afa9819bac69a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4da39f6d8d7afa9819bac69a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9755bfa7a5a5c33f2ec2ca135f2ea26c0005b2fcb097b1f4fbab49997028bb4b",
+        "response_sha256": "aa0920bdea9340951608c4fce5cf0739da15fc6bf305e32700e19f0f9c978512",
+        "started_at": "2026-09-28T11:05:51.638373+00:00",
+        "completed_at": "2026-09-28T11:05:52.169030+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 247,
+        "end_char": 322
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4da39f6d8d7afa9819bac69a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4da39f6d8d7afa9819bac69a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_56baecf2cbcecd7d0eda6c86",
+      "text": "The Guideline Panel agreed on 12 recommendations.",
+      "evidence_id": "ev_55395460261c3bd4fa0e6c4c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55395460261c3bd4fa0e6c4c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a3e3a12b0c56ab33ef5c7f9e49ece6075f5d10802b7e3a121463086e1141047f",
+        "response_sha256": "7ec4b9993ca1b4c5936f3088d051651055954c52e9ca72d4a3ad2b2299562248",
+        "started_at": "2026-09-28T11:05:52.173030+00:00",
+        "completed_at": "2026-09-28T11:05:52.770422+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 49
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55395460261c3bd4fa0e6c4c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55395460261c3bd4fa0e6c4c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5109dad2576add02cd717894",
+      "text": "A conditional recommendation was issued against using 2-hour gastric emptying testing and in favor of 4-hour testing in patients with suspected gastroparesis.",
+      "evidence_id": "ev_55395460261c3bd4fa0e6c4c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55395460261c3bd4fa0e6c4c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a3e3a12b0c56ab33ef5c7f9e49ece6075f5d10802b7e3a121463086e1141047f",
+        "response_sha256": "7ec4b9993ca1b4c5936f3088d051651055954c52e9ca72d4a3ad2b2299562248",
+        "started_at": "2026-09-28T11:05:52.173030+00:00",
+        "completed_at": "2026-09-28T11:05:52.770422+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 50,
+        "end_char": 208
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55395460261c3bd4fa0e6c4c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55395460261c3bd4fa0e6c4c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_aeeb5f0186e0562c810569f7",
+      "text": "There are conditional recommendations for the use of metoclopramide and erythromycin in patients with gastroparesis.",
+      "evidence_id": "ev_55395460261c3bd4fa0e6c4c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55395460261c3bd4fa0e6c4c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a3e3a12b0c56ab33ef5c7f9e49ece6075f5d10802b7e3a121463086e1141047f",
+        "response_sha256": "7ec4b9993ca1b4c5936f3088d051651055954c52e9ca72d4a3ad2b2299562248",
+        "started_at": "2026-09-28T11:05:52.173030+00:00",
+        "completed_at": "2026-09-28T11:05:52.770422+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 209,
+        "end_char": 325
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55395460261c3bd4fa0e6c4c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55395460261c3bd4fa0e6c4c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a86bace52b3ffe062a052c8b",
+      "text": "Conditional recommendations were issued against the use of domperidone, prucalopride, aprepitant, nortriptyline, buspirone, and cannabidiol as first-line therapies.",
+      "evidence_id": "ev_55395460261c3bd4fa0e6c4c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55395460261c3bd4fa0e6c4c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a3e3a12b0c56ab33ef5c7f9e49ece6075f5d10802b7e3a121463086e1141047f",
+        "response_sha256": "7ec4b9993ca1b4c5936f3088d051651055954c52e9ca72d4a3ad2b2299562248",
+        "started_at": "2026-09-28T11:05:52.173030+00:00",
+        "completed_at": "2026-09-28T11:05:52.770422+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 326,
+        "end_char": 490
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55395460261c3bd4fa0e6c4c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55395460261c3bd4fa0e6c4c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_15fd58a8cc56dea010212d39",
+      "text": "In addition, conditional recommendations were issued against the routine initial use of gastric per-oral endoscopic pyloromyotomy or gastric electrical stimulation in patients with gastroparesis, reserving these treatments for select patients with symptoms refractory to medical therapies.",
+      "evidence_id": "ev_55395460261c3bd4fa0e6c4c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55395460261c3bd4fa0e6c4c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a3e3a12b0c56ab33ef5c7f9e49ece6075f5d10802b7e3a121463086e1141047f",
+        "response_sha256": "7ec4b9993ca1b4c5936f3088d051651055954c52e9ca72d4a3ad2b2299562248",
+        "started_at": "2026-09-28T11:05:52.173030+00:00",
+        "completed_at": "2026-09-28T11:05:52.770422+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 491,
+        "end_char": 780
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55395460261c3bd4fa0e6c4c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55395460261c3bd4fa0e6c4c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_059554134433a857dd3b044d",
+      "text": "No recommendation was given regarding the use of surgical pyloromyotomy and surgical pyloroplasty, which were identified as procedures with knowledge gaps in their use for treatment for gastroparesis.",
+      "evidence_id": "ev_55395460261c3bd4fa0e6c4c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_55395460261c3bd4fa0e6c4c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a3e3a12b0c56ab33ef5c7f9e49ece6075f5d10802b7e3a121463086e1141047f",
+        "response_sha256": "7ec4b9993ca1b4c5936f3088d051651055954c52e9ca72d4a3ad2b2299562248",
+        "started_at": "2026-09-28T11:05:52.173030+00:00",
+        "completed_at": "2026-09-28T11:05:52.770422+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 781,
+        "end_char": 981
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_55395460261c3bd4fa0e6c4c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_55395460261c3bd4fa0e6c4c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7c5f2c325e25285a03637c22",
+      "text": "The aims of our study were to: determine the effect of metoclopramide parenterally and orally on delayed gastric emptying of a radionuclide test meal in symptomatic patients with diabetic gastroparesis not explained by ulceration or other mechanical problems; and evaluate in a double-blind crossover fashion the efficacy of metoclopramide in relieving the symptoms of diabetic gastroparesis.",
+      "evidence_id": "ev_5e9fd6994968c2b6830d3aff",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e9fd6994968c2b6830d3aff"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c6300b6969a3f47b702b5d67ef664a728db44680666bbe342209a9936e806a2b",
+        "response_sha256": "5db7fdb8a9353a3e6ae6452b4875c3ccc16083e4eb3d535ba73f0819ef77d2a9",
+        "started_at": "2026-09-28T11:05:52.773720+00:00",
+        "completed_at": "2026-09-28T11:05:53.405132+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 392
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e9fd6994968c2b6830d3aff.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e9fd6994968c2b6830d3aff.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_48cc1fdef1828af8f46ac4be",
+      "text": "Thirteen patients with subjective evidence of gastric stasis had delayed gastric emptying of an isotope-labeled semisolid meal which was significantly accelerated (p less than 0.05) after 10 mg of metoclopramide parenterally.",
+      "evidence_id": "ev_5e9fd6994968c2b6830d3aff",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e9fd6994968c2b6830d3aff"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c6300b6969a3f47b702b5d67ef664a728db44680666bbe342209a9936e806a2b",
+        "response_sha256": "5db7fdb8a9353a3e6ae6452b4875c3ccc16083e4eb3d535ba73f0819ef77d2a9",
+        "started_at": "2026-09-28T11:05:52.773720+00:00",
+        "completed_at": "2026-09-28T11:05:53.405132+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 393,
+        "end_char": 618
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e9fd6994968c2b6830d3aff.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e9fd6994968c2b6830d3aff.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f6ff1ef61fc25fd9d7a5d420",
+      "text": "Patients then received metoclopramide 10 mg and placebo before meals and prior to retiring for 3 weeks in a randomized double-blind crossover design.",
+      "evidence_id": "ev_5e9fd6994968c2b6830d3aff",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e9fd6994968c2b6830d3aff"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c6300b6969a3f47b702b5d67ef664a728db44680666bbe342209a9936e806a2b",
+        "response_sha256": "5db7fdb8a9353a3e6ae6452b4875c3ccc16083e4eb3d535ba73f0819ef77d2a9",
+        "started_at": "2026-09-28T11:05:52.773720+00:00",
+        "completed_at": "2026-09-28T11:05:53.405132+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 619,
+        "end_char": 768
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e9fd6994968c2b6830d3aff.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e9fd6994968c2b6830d3aff.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ce93a395119037dec83cfa85",
+      "text": "During metoclopramide therapy nausea, vomiting, anorexia, fullness, and bloating were significantly (p less than 0.05) ameliorated compared to placebo with an overall mean symptom reduction of 52.6%.",
+      "evidence_id": "ev_5e9fd6994968c2b6830d3aff",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e9fd6994968c2b6830d3aff"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c6300b6969a3f47b702b5d67ef664a728db44680666bbe342209a9936e806a2b",
+        "response_sha256": "5db7fdb8a9353a3e6ae6452b4875c3ccc16083e4eb3d535ba73f0819ef77d2a9",
+        "started_at": "2026-09-28T11:05:52.773720+00:00",
+        "completed_at": "2026-09-28T11:05:53.405132+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 769,
+        "end_char": 968
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e9fd6994968c2b6830d3aff.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e9fd6994968c2b6830d3aff.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1e4b3ab0e55aa28210351dbd",
+      "text": "Gastric emptying studies after completion of the trial is seven patients, subjectively improved and receiving open-labeled metoclopramide, showed significantly less gastric retention.",
+      "evidence_id": "ev_5e9fd6994968c2b6830d3aff",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e9fd6994968c2b6830d3aff"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c6300b6969a3f47b702b5d67ef664a728db44680666bbe342209a9936e806a2b",
+        "response_sha256": "5db7fdb8a9353a3e6ae6452b4875c3ccc16083e4eb3d535ba73f0819ef77d2a9",
+        "started_at": "2026-09-28T11:05:52.773720+00:00",
+        "completed_at": "2026-09-28T11:05:53.405132+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 969,
+        "end_char": 1152
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e9fd6994968c2b6830d3aff.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e9fd6994968c2b6830d3aff.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_724fa08f6612e4d215dfba14",
+      "text": "Individual improvements in gastric emptying after parenteral or oral metoclopramide, however, could not be correlated with symptom change during the treatment trial.",
+      "evidence_id": "ev_5e9fd6994968c2b6830d3aff",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e9fd6994968c2b6830d3aff"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c6300b6969a3f47b702b5d67ef664a728db44680666bbe342209a9936e806a2b",
+        "response_sha256": "5db7fdb8a9353a3e6ae6452b4875c3ccc16083e4eb3d535ba73f0819ef77d2a9",
+        "started_at": "2026-09-28T11:05:52.773720+00:00",
+        "completed_at": "2026-09-28T11:05:53.405132+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1153,
+        "end_char": 1318
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e9fd6994968c2b6830d3aff.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e9fd6994968c2b6830d3aff.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d6421865456270735083cf2b",
+      "text": "We conclude that metoclopramide is an important therapeutic adjunct in the management of diabetic gastroparesis and its therapeutic effects are mediated through its prokinetic properties as well as centrally mediated antiemetic actions.",
+      "evidence_id": "ev_5e9fd6994968c2b6830d3aff",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e9fd6994968c2b6830d3aff"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c6300b6969a3f47b702b5d67ef664a728db44680666bbe342209a9936e806a2b",
+        "response_sha256": "5db7fdb8a9353a3e6ae6452b4875c3ccc16083e4eb3d535ba73f0819ef77d2a9",
+        "started_at": "2026-09-28T11:05:52.773720+00:00",
+        "completed_at": "2026-09-28T11:05:53.405132+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1319,
+        "end_char": 1555
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e9fd6994968c2b6830d3aff.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e9fd6994968c2b6830d3aff.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_949b0cc7d7b7929cee7afa9f",
+      "text": "Metoclopramide nasal spray (MNS) was developed as an alternative to oral metoclopramide.",
+      "evidence_id": "ev_94b70b45ae4fa385f454d8c0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94b70b45ae4fa385f454d8c0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c4d3d4ba0aad04765f851a750f3fc0d254c5ff32a6a321591dfb2707baf159bd",
+        "response_sha256": "1cd2da1b8d53ccec50dbba04df81bf1232feca825e82fc764a83a55b86061aa6",
+        "started_at": "2026-09-28T11:05:53.411110+00:00",
+        "completed_at": "2026-09-28T11:05:53.972764+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 88
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94b70b45ae4fa385f454d8c0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94b70b45ae4fa385f454d8c0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2dd69db76762c1c81cd904d8",
+      "text": "Prior phase 2 studies demonstrated efficacy in reducing symptoms in women, but not men with diabetic gastroparesis.",
+      "evidence_id": "ev_94b70b45ae4fa385f454d8c0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94b70b45ae4fa385f454d8c0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c4d3d4ba0aad04765f851a750f3fc0d254c5ff32a6a321591dfb2707baf159bd",
+        "response_sha256": "1cd2da1b8d53ccec50dbba04df81bf1232feca825e82fc764a83a55b86061aa6",
+        "started_at": "2026-09-28T11:05:53.411110+00:00",
+        "completed_at": "2026-09-28T11:05:53.972764+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 89,
+        "end_char": 204
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94b70b45ae4fa385f454d8c0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94b70b45ae4fa385f454d8c0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_63835c974fa4212824edac76",
+      "text": "The aim of this phase 3 study was to further determine the safety and efficacy of MNS compared with placebo in reducing symptoms of diabetic gastroparesis in women.",
+      "evidence_id": "ev_94b70b45ae4fa385f454d8c0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94b70b45ae4fa385f454d8c0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c4d3d4ba0aad04765f851a750f3fc0d254c5ff32a6a321591dfb2707baf159bd",
+        "response_sha256": "1cd2da1b8d53ccec50dbba04df81bf1232feca825e82fc764a83a55b86061aa6",
+        "started_at": "2026-09-28T11:05:53.411110+00:00",
+        "completed_at": "2026-09-28T11:05:53.972764+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 205,
+        "end_char": 369
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94b70b45ae4fa385f454d8c0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94b70b45ae4fa385f454d8c0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b921a820f788cea2950060a7",
+      "text": "Two hundred and five subjects were randomized to receive placebo (n = 103) or MNS (n = 102).",
+      "evidence_id": "ev_e2b90a798d449bf6452131a4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e2b90a798d449bf6452131a4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c43173ec2184f9bb65e37db2488b0a7e57c8a181f981a5ec33f0a1f5d8fac059",
+        "response_sha256": "62a8cacd4e96303fccbf366b8090b3f5a4db562e569f5cb69cd39982450cd228",
+        "started_at": "2026-09-28T11:05:53.980858+00:00",
+        "completed_at": "2026-09-28T11:05:54.534647+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 92
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e2b90a798d449bf6452131a4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e2b90a798d449bf6452131a4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6355fe95fbaff9a33028e5ee",
+      "text": "Overall, the MNS group did not experience a significant reduction in symptoms compared with the placebo group from baseline to Week 4 (P = .881).",
+      "evidence_id": "ev_e2b90a798d449bf6452131a4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e2b90a798d449bf6452131a4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c43173ec2184f9bb65e37db2488b0a7e57c8a181f981a5ec33f0a1f5d8fac059",
+        "response_sha256": "62a8cacd4e96303fccbf366b8090b3f5a4db562e569f5cb69cd39982450cd228",
+        "started_at": "2026-09-28T11:05:53.980858+00:00",
+        "completed_at": "2026-09-28T11:05:54.534647+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 93,
+        "end_char": 238
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e2b90a798d449bf6452131a4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e2b90a798d449bf6452131a4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_377be6ba18deb316aaff3208",
+      "text": "However, subjects with moderate-to-severe symptoms at baseline had a significant treatment effect from Weeks 1 to 3 (P < .05) and experienced a significant reduction in nausea and upper abdominal pain for all 4 weeks versus placebo (P < .05).",
+      "evidence_id": "ev_e2b90a798d449bf6452131a4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e2b90a798d449bf6452131a4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c43173ec2184f9bb65e37db2488b0a7e57c8a181f981a5ec33f0a1f5d8fac059",
+        "response_sha256": "62a8cacd4e96303fccbf366b8090b3f5a4db562e569f5cb69cd39982450cd228",
+        "started_at": "2026-09-28T11:05:53.980858+00:00",
+        "completed_at": "2026-09-28T11:05:54.534647+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 239,
+        "end_char": 481
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e2b90a798d449bf6452131a4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e2b90a798d449bf6452131a4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d4e89df52a2c440227b8e050",
+      "text": "Treatment-emergent adverse events were primarily mild to moderate with headache and abdominal pain reported most frequently.",
+      "evidence_id": "ev_e2b90a798d449bf6452131a4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e2b90a798d449bf6452131a4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c43173ec2184f9bb65e37db2488b0a7e57c8a181f981a5ec33f0a1f5d8fac059",
+        "response_sha256": "62a8cacd4e96303fccbf366b8090b3f5a4db562e569f5cb69cd39982450cd228",
+        "started_at": "2026-09-28T11:05:53.980858+00:00",
+        "completed_at": "2026-09-28T11:05:54.534647+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 482,
+        "end_char": 606
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e2b90a798d449bf6452131a4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e2b90a798d449bf6452131a4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3f4898276ef6b2b6ea084424",
+      "text": "Gastroparesis is a chronic and debilitating neuromuscular disorder of the upper gastrointestinal tract.",
+      "evidence_id": "ev_a34b950142b99dc8a7921eed",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a34b950142b99dc8a7921eed"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3146ed86d831c00e0327ef1ab7d0cec3159e47465658e97a2ce7fc2179e9d291",
+        "response_sha256": "d3ba12b033e949f558472b628855ec6a8cc9a7223cc26443ad052550c3d0a697",
+        "started_at": "2026-09-28T11:05:54.538720+00:00",
+        "completed_at": "2026-09-28T11:05:55.146271+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 103
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a34b950142b99dc8a7921eed.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a34b950142b99dc8a7921eed.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_efe508df4af6cc0fe8613483",
+      "text": "Symptoms of gastroparesis include nausea, vomiting, epigastric pain, early satiety, and weight loss.",
+      "evidence_id": "ev_a34b950142b99dc8a7921eed",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a34b950142b99dc8a7921eed"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3146ed86d831c00e0327ef1ab7d0cec3159e47465658e97a2ce7fc2179e9d291",
+        "response_sha256": "d3ba12b033e949f558472b628855ec6a8cc9a7223cc26443ad052550c3d0a697",
+        "started_at": "2026-09-28T11:05:54.538720+00:00",
+        "completed_at": "2026-09-28T11:05:55.146271+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 104,
+        "end_char": 204
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a34b950142b99dc8a7921eed.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a34b950142b99dc8a7921eed.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8601edd7af177926841b5b56",
+      "text": "Treating gastroparesis can be difficult.",
+      "evidence_id": "ev_a34b950142b99dc8a7921eed",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a34b950142b99dc8a7921eed"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3146ed86d831c00e0327ef1ab7d0cec3159e47465658e97a2ce7fc2179e9d291",
+        "response_sha256": "d3ba12b033e949f558472b628855ec6a8cc9a7223cc26443ad052550c3d0a697",
+        "started_at": "2026-09-28T11:05:54.538720+00:00",
+        "completed_at": "2026-09-28T11:05:55.146271+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 205,
+        "end_char": 245
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a34b950142b99dc8a7921eed.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a34b950142b99dc8a7921eed.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a9bde9c376e7d4ffd11ee2b1",
+      "text": "Dietary changes may improve symptoms in patients with mild disease.",
+      "evidence_id": "ev_a34b950142b99dc8a7921eed",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a34b950142b99dc8a7921eed"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3146ed86d831c00e0327ef1ab7d0cec3159e47465658e97a2ce7fc2179e9d291",
+        "response_sha256": "d3ba12b033e949f558472b628855ec6a8cc9a7223cc26443ad052550c3d0a697",
+        "started_at": "2026-09-28T11:05:54.538720+00:00",
+        "completed_at": "2026-09-28T11:05:55.146271+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 246,
+        "end_char": 313
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a34b950142b99dc8a7921eed.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a34b950142b99dc8a7921eed.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b922b3e5647783489e868efb",
+      "text": "A variety of medications can be used to treat symptoms of nausea and vomiting, although most have not been subjected to randomized controlled trials and only one is approved by the Food and Drug Administration (metoclopramide).",
+      "evidence_id": "ev_a34b950142b99dc8a7921eed",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a34b950142b99dc8a7921eed"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3146ed86d831c00e0327ef1ab7d0cec3159e47465658e97a2ce7fc2179e9d291",
+        "response_sha256": "d3ba12b033e949f558472b628855ec6a8cc9a7223cc26443ad052550c3d0a697",
+        "started_at": "2026-09-28T11:05:54.538720+00:00",
+        "completed_at": "2026-09-28T11:05:55.146271+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 314,
+        "end_char": 541
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a34b950142b99dc8a7921eed.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a34b950142b99dc8a7921eed.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d9c0343a40df41803a989c9e",
+      "text": "Pain management is essential, as nearly 90% of patients report symptoms of epigastric pain.",
+      "evidence_id": "ev_a34b950142b99dc8a7921eed",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a34b950142b99dc8a7921eed"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3146ed86d831c00e0327ef1ab7d0cec3159e47465658e97a2ce7fc2179e9d291",
+        "response_sha256": "d3ba12b033e949f558472b628855ec6a8cc9a7223cc26443ad052550c3d0a697",
+        "started_at": "2026-09-28T11:05:54.538720+00:00",
+        "completed_at": "2026-09-28T11:05:55.146271+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 542,
+        "end_char": 633
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a34b950142b99dc8a7921eed.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a34b950142b99dc8a7921eed.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4c25f7691d532dcce7e3a18d",
+      "text": "This article reviews treatment options for symptoms of gastroparesis.",
+      "evidence_id": "ev_a34b950142b99dc8a7921eed",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a34b950142b99dc8a7921eed"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-555_51-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3146ed86d831c00e0327ef1ab7d0cec3159e47465658e97a2ce7fc2179e9d291",
+        "response_sha256": "d3ba12b033e949f558472b628855ec6a8cc9a7223cc26443ad052550c3d0a697",
+        "started_at": "2026-09-28T11:05:54.538720+00:00",
+        "completed_at": "2026-09-28T11:05:55.146271+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 634,
+        "end_char": 703
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a34b950142b99dc8a7921eed.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a34b950142b99dc8a7921eed.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_6356010ce86d3b3fae884572",
+      "text": "55-year-old woman with type 1 diabetes diagnosed at age 15 years who refers nausea and abdominal distention, especially after meals.",
+      "evidence_id": null,
+      "clinical_case_id": "555_51",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:32:24.443720+00:00",
+        "completed_at": "2026-10-03T19:32:24.961415+00:00",
+        "elapsed_seconds": 0.518,
+        "input_sha256": "815010aa7fba90d9028e7c10381f4d4b9c8cdfca5d1d69e45069371966827ee8",
+        "response_sha256": "463025c9835b5ba18e164079a1b129ad3bb564e4aedc36487d5bccd355df4a8b",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 132
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_21110cc487d1e3bb691cd35e",
+      "text": "Evaluation is consistent with diabetic gastroparesis.",
+      "evidence_id": null,
+      "clinical_case_id": "555_51",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:32:24.443720+00:00",
+        "completed_at": "2026-10-03T19:32:24.961415+00:00",
+        "elapsed_seconds": 0.518,
+        "input_sha256": "815010aa7fba90d9028e7c10381f4d4b9c8cdfca5d1d69e45069371966827ee8",
+        "response_sha256": "463025c9835b5ba18e164079a1b129ad3bb564e4aedc36487d5bccd355df4a8b",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 133,
+        "end_char": 186
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

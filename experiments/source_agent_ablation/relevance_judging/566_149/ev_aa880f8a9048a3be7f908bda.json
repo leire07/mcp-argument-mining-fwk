@@ -1,0 +1,14 @@
+{
+  "case_id": "566_149",
+  "evidence_id": "ev_aa880f8a9048a3be7f908bda",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 67-year-old woman with chronic kidney disease secondary to diabetic nephropathy.\nShe currently has a creatinine of 3.2 mg/dL with estimated glomerular filtration rate (CKD-EPI) 14 ml/min.\n\nClinical question:\nWhich of the following is true?\n\nEvidence passage:\nDiabetic kidney disease (DKD) is a common, complex condition that has become a significant public health problem. The beneficial effects of intensive glycemic control in type 1 diabetes mellitus on development of DKD are proven; however, the evidence for nephroprotection in patients with type 2 diabetes is conflicting. Moreover, a strategy of intensive glycemic control increases the risk for adverse effects (hypoglycemic episodes) with no obvious impact on macrovascular events or mortality in recent large randomized controlled trials. The risk for hypoglycemia with intensive therapy is heightened in patients with significant renal dysfunction, due to decreased renal clearance of insulin. Establishing an ideal level of glycemic control in patients requires an individualized approach taking into account duration of diabetes and presence of coexisting comorbidities and pre-existing DKD. In this article, we review the available evidence from both observational studies and randomized controlled trials and provide suggestions about evaluating the potential benefits and harm from intensive glycemic control in patients. We also discuss how in the future, a personalized approach using biomarkers might help identify patients most likely to respond as well as those most susceptible to harm. We believe that using the optimal level of glycemic control in diabetic patients using a multi-pronged strategy will improve individual patient outcomes and decrease the overall burden of morbidity and mortality.\n",
+  "prompt_sha256": "cf65c5647e3ce2ebca6dd373ab085689c7b508e4837b734b6e32e39a1e70bb5b",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQV0BbU2RwRqfF2GFeHNJkvDOfT",
+  "timestamp": "2026-10-07T19:17:12.244658+00:00",
+  "elapsed_seconds": 0.693,
+  "gold_opened": false
+}

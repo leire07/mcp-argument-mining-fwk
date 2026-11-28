@@ -1,0 +1,128 @@
+{
+  "status": "completed",
+  "conditions": {
+    "CASE_ONLY": {
+      "n": 55,
+      "correct": 50,
+      "accuracy": 0.9090909090909091,
+      "total_evidence_records": null,
+      "mean_evidence_records_per_case": null,
+      "zero_evidence_cases": null
+    },
+    "LITERATURE_ONLY": {
+      "n": 55,
+      "correct": 51,
+      "accuracy": 0.9272727272727272,
+      "total_evidence_records": 239,
+      "mean_evidence_records_per_case": 4.345454545454546,
+      "zero_evidence_cases": 5
+    },
+    "GUIDELINE_ONLY": {
+      "n": 55,
+      "correct": 50,
+      "accuracy": 0.9090909090909091,
+      "total_evidence_records": 70,
+      "mean_evidence_records_per_case": 1.2727272727272727,
+      "zero_evidence_cases": 28
+    },
+    "FULL_MAS": {
+      "n": 55,
+      "correct": 51,
+      "accuracy": 0.9272727272727272,
+      "total_evidence_records": 306,
+      "mean_evidence_records_per_case": 5.5636363636363635,
+      "zero_evidence_cases": 3
+    }
+  },
+  "complementarity": {
+    "literature_correct_guideline_incorrect": [
+      "159_111"
+    ],
+    "guideline_correct_literature_incorrect": [],
+    "both_correct": [
+      "571_170",
+      "121_114",
+      "233_104",
+      "354_166",
+      "467_92",
+      "617_119",
+      "320_142",
+      "241_229",
+      "16_131",
+      "91_35",
+      "87_54",
+      "299_104",
+      "566_149",
+      "460_174",
+      "235_107",
+      "615_118",
+      "50_160",
+      "555_51",
+      "531_58",
+      "171_226",
+      "74_63",
+      "493_107",
+      "114_96",
+      "449_151",
+      "577_105",
+      "297_50",
+      "274_73",
+      "52_144",
+      "254_89",
+      "76_87",
+      "175_53",
+      "504_87",
+      "333_90",
+      "13_150",
+      "296_17",
+      "266_138",
+      "484_175",
+      "185_66",
+      "65_218",
+      "466_91",
+      "231_180",
+      "576_103",
+      "433_118",
+      "512_153",
+      "456_200",
+      "390_188",
+      "146_231",
+      "367_119",
+      "93_31",
+      "107_206"
+    ],
+    "both_incorrect": [
+      "61_92",
+      "597_180",
+      "326_173",
+      "337_31"
+    ],
+    "full_mas_corrects_literature": [],
+    "full_mas_corrects_guideline": [
+      "159_111"
+    ],
+    "full_mas_regresses_from_literature": [],
+    "full_mas_regresses_from_guideline": []
+  },
+  "validation": {
+    "cases_per_condition": {
+      "CASE_ONLY": 55,
+      "LITERATURE_ONLY": 55,
+      "GUIDELINE_ONLY": 55,
+      "FULL_MAS": 55
+    },
+    "unique_prediction_per_case_condition": true,
+    "case_only_matches_final": true,
+    "full_mas_matches_final_case_evidence": true,
+    "retrieval_calls": 0,
+    "argument_mining_calls": 0,
+    "new_decision_predictions_total": 110,
+    "gold_opened_after_all_predictions_saved": true,
+    "all_prompts_gold_free": true
+  },
+  "calls_this_invocation": {
+    "DecisionAgent": 110,
+    "retrieval": 0,
+    "argument_mining": 0
+  }
+}

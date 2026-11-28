@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Postpartum fecal incontinence after prolonged instrumental delivery",
+    "Obstetric anal sphincter injury with external anal sphincter defect on endoanal ultrasound",
+    "Small external anal sphincter defect (30º)",
+    "Normal pudendal/electrophysiological innervation",
+    "Selection of treatment among conservative therapy, biofeedback, sphincteroplasty, pelvic floor repair, or artificial anal sphincter"
+  ],
+  "rationale": "The question requires determining the recommended management for postpartum fecal incontinence associated with a documented external anal sphincter defect and preserved innervation. Guidelines are important to identify current recommendations for obstetric anal sphincter injuries and indications for sphincteroplasty versus conservative approaches. Literature review is complementary to evaluate outcomes of sphincteroplasty according to defect size and neurophysiological status.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations for management of fecal incontinence after obstetric anal sphincter injury, including indications for sphincteroplasty and the role of conservative therapy or biofeedback.",
+      "queries": [
+        "fecal incontinence obstetric anal sphincter injury guideline sphincteroplasty",
+        "postpartum anal sphincter defect management guideline endoanal ultrasound",
+        "ASCRS guideline fecal incontinence obstetric sphincter injury",
+        "RCOG obstetric anal sphincter injury follow-up fecal incontinence repair"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve studies and reviews on outcomes and indications of surgical sphincteroplasty in women with postpartum fecal incontinence, especially considering sphincter defect extent and normal innervation.",
+      "queries": [
+        "obstetric fecal incontinence external anal sphincter defect sphincteroplasty outcomes",
+        "endoanal ultrasound sphincter defect angle sphincteroplasty indication",
+        "fecal incontinence normal pudendal nerve terminal motor latency sphincteroplasty prognosis",
+        "review obstetric anal sphincter injury repair versus biofeedback fecal incontinence"
+      ]
+    }
+  ]
+}

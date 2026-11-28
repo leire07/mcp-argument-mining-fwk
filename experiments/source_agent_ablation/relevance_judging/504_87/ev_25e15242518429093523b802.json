@@ -1,0 +1,14 @@
+{
+  "case_id": "504_87",
+  "evidence_id": "ev_25e15242518429093523b802",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nGiven sudden-onset obsessive-compulsive disorder (OCD) in a 9-year-old boy who also has tics and chorea as neurologic manifestations, an infection by should be ruled out:\n\nClinical question:\nGiven sudden-onset obsessive-compulsive disorder (OCD) in a 9-year-old boy who also has tics and chorea as neurologic manifestations, an infection by should be ruled out:\n\nEvidence passage:\nInterest in the possibility of an immune-mediated pathophysiology of obsessive-compulsive disorder and related disorders has increased. In the late 1980s, the National Institute of Mental Health reported an increase in obsessive-compulsive symptoms (OCS) in patients with Sydenham chorea (SC). Subsequently, a precipitating streptococcal infection in children with sudden onset of OCS but no chorea led to the coining of PANDAS (Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infection). This association has furthered interest in biological measures for immune and genetic susceptibility in non-PANDAS obsessive-compulsive disorder patients (OCD). Furthermore, some studies are trying to demonstrate alterations of immune parameters in OCD patients, with few positive results. In this narrative review, our objective was to describe the immunologic findings in OCD, PANDAS, and their association with SC.\n",
+  "prompt_sha256": "f0885f52059f80af9b02687b951f310ae6fd722828c278d40b99a563195d6c34",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSTG66CUwpNPsmbX6mtkA4XKqGX",
+  "timestamp": "2026-10-07T19:19:14.372754+00:00",
+  "elapsed_seconds": 1.047,
+  "gold_opened": false
+}

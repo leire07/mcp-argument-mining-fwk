@@ -1,0 +1,14 @@
+{
+  "case_id": "235_107",
+  "evidence_id": "ev_fb3ac56beb62f6a46ee28939",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.\n\nClinical question:\nWhat would be the fundamental therapeutic approach?\n\nEvidence passage:\nManagement of acquired aplastic anemia (AA) in emerging countries depends on the means of prognostic stratification, treatment and logistics available. During the 13th annual harmonization workshop of the francophone Society of bone marrow transplantation and cellular therapy (SFGM-TC), a designated working group reviewed the literature in order to elaborate unified guidelines for allogeneic hematopoietic cell transplantation (Allo-HCT) in this disease. In terms of practice, the conclusions are as follows; The use of anti-tymocyte globuline (ATG) is mainly from rabbit and very little from horse. Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor. The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA. For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended. If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status. Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended.\n",
+  "prompt_sha256": "93cffc015fd7b30efdb9c65de8ce958446d44b76e7bd75dc0d2ca9a7e22ef59c",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQjJQOBwN6QcwhQzWAZDKPjCdWs",
+  "timestamp": "2026-10-07T19:17:25.660255+00:00",
+  "elapsed_seconds": 0.764,
+  "gold_opened": false
+}

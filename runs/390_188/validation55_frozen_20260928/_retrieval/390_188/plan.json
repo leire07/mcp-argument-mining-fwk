@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Older adult with probable cognitive impairment/confusion and unsafe self-care",
+    "Assessment of decision-making capacity regarding discharge and medical treatment",
+    "Distinction between capacity assessment, dementia evaluation, and depression screening in acute illness",
+    "Functional ability and ability to manage medications/insulin safely at home",
+    "Discharge safety and self-neglect in vulnerable older adults"
+  ],
+  "rationale": "The key issue is the appropriate next step to determine safety for discharge in an older adult with possible cognitive impairment, treatment nonadherence, self-neglect, and inability to self-manage medications. Evidence is needed on clinical and ethical recommendations for assessing decision-making capacity in hospitalized older adults, especially when cognitive impairment or delirium may be present, and on how this differs from formal dementia or depression evaluation. Guidelines can clarify recommended clinical workflow, while primary literature can address diagnostic frameworks and outcomes associated with capacity assessment and discharge planning.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline and consensus recommendations on evaluating medical decision-making capacity and discharge safety in older adults with suspected cognitive impairment or self-neglect.",
+      "queries": [
+        "decision-making capacity assessment older adults hospital discharge guideline",
+        "capacity to make medical decisions cognitive impairment delirium guideline",
+        "elder self-neglect discharge planning capacity assessment consensus",
+        "older adult unable to manage medications at home capacity evaluation guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and clinical studies comparing decision-making capacity assessment with dementia or depression evaluation in hospitalized older adults and addressing functional safety for independent living.",
+      "queries": [
+        "medical decision-making capacity versus dementia assessment review older adults",
+        "hospitalized elderly self-neglect capacity assessment review",
+        "capacity assessment independent living medication management older adults",
+        "decision-making capacity delirium dementia discharge safety elderly study"
+      ]
+    }
+  ]
+}

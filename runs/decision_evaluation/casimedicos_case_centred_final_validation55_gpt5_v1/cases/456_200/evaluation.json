@@ -1,0 +1,70 @@
+{
+  "predictions": [
+    {
+      "case_id": "456_200",
+      "condition": "CASE_ONLY",
+      "predicted_option": "4",
+      "gold_option": "4",
+      "correct": true,
+      "model": "gpt-5",
+      "run_id": "case-centred-final-456_200"
+    },
+    {
+      "case_id": "456_200",
+      "condition": "CASE_EVIDENCE",
+      "predicted_option": "4",
+      "gold_option": "4",
+      "correct": true,
+      "model": "gpt-5",
+      "run_id": "case-centred-final-456_200"
+    },
+    {
+      "case_id": "456_200",
+      "condition": "CASE_PROPOSITIONS",
+      "predicted_option": "4",
+      "gold_option": "4",
+      "correct": true,
+      "model": "gpt-5",
+      "run_id": "case-centred-final-456_200"
+    },
+    {
+      "case_id": "456_200",
+      "condition": "CASE_XAIF",
+      "predicted_option": "4",
+      "gold_option": "4",
+      "correct": true,
+      "model": "gpt-5",
+      "run_id": "case-centred-final-456_200"
+    }
+  ],
+  "summary": [
+    {
+      "condition": "CASE_EVIDENCE",
+      "n": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "accuracy": 1.0
+    },
+    {
+      "condition": "CASE_ONLY",
+      "n": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "accuracy": 1.0
+    },
+    {
+      "condition": "CASE_PROPOSITIONS",
+      "n": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "accuracy": 1.0
+    },
+    {
+      "condition": "CASE_XAIF",
+      "n": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "accuracy": 1.0
+    }
+  ]
+}

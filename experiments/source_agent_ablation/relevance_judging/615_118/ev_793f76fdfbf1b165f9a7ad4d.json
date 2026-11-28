@@ -1,0 +1,14 @@
+{
+  "case_id": "615_118",
+  "evidence_id": "ev_793f76fdfbf1b165f9a7ad4d",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 41-year-old male consults for gonalgia of several days' evolution.\nDuring the examination, the Thessaly test is performed (pain with internal and external rotation movements with the knee flexed), which is positive.\n\nClinical question:\nWhich of the following lesions is more probable?\n\nEvidence passage:\nA total of 593 patients were included, of whom 493 (83%) had a meniscal tear, as determined by the arthroscopic examination. The Thessaly test had a sensitivity of 64% (95% confidence interval [CI]: 60%, 68%), specificity of 53% (95% CI: 43%, 63%), positive predictive value of 87% (95% CI: 83%, 90%), negative predictive value of 23% (95% CI: 18%, 29%), and positive and negative likelihood ratios of 1.37 (95% CI: 1.10, 1.70) and 0.68 (95% CI: 0.59, 0.78), respectively. The combination of positive Thessaly and McMurray tests showed a sensitivity of 53% and specificity of 62%.\n",
+  "prompt_sha256": "eeadb721525cb82b23aeb67954b9234a7f04e69ae401b6ddb4085790e8689f7a",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQnnK29V1t7igvvy34c1n69qrN4",
+  "timestamp": "2026-10-07T19:17:30.150539+00:00",
+  "elapsed_seconds": 0.927,
+  "gold_opened": false
+}

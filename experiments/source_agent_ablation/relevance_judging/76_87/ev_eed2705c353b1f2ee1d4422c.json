@@ -1,0 +1,14 @@
+{
+  "case_id": "76_87",
+  "evidence_id": "ev_eed2705c353b1f2ee1d4422c",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n76-year-old woman with obesity and type 2 diabetes mellitus on metformin.\nShe comes to the emergency room because for 3 days she presents fever of 38ºC, polyuria, dysuria, intense thirst and progressive decrease in the level of consciousness.\nPhysical examination showed signs of dehydration, BP 95/54 mm Hg and no signs of neurological localization.\nThe CBC shows leukocytosis, creatinine of 1.8 mg/dL and blood glucose of 855 mg/dL.\n\nClinical question:\nWhat is the most likely diagnosis?\n\nEvidence passage:\nThe features of HHS include hypovolaemia, hyperglycaemia and hyperosmolality, but criteria for diagnosis vary from glucose ≥33.3 mmol/L and osmolality ≥320 mOsm/kg (American Diabetes Association [ADA] and Diabetes Canada [DC]) to glucose ≥30.0 mmol/L with osmolality ≥320 mOsm/kg (Joint British Diabetes Society [JBDS]). The ADA and DC guidelines recommend correction of serum osmolality <3 mOsm/kg/h, whereas the JBDS accepts an osmolality change of 3-8 mOsm/kg/h. ADA guidelines suggest 0.9% normal saline at 15-20 mL/kg/h or 1-1.5 L/h, whereas JBDS guidelines suggest replacing ~50% of the estimated fluid loss within the first 12 h. The ADA and DC guidelines recommend a fixed rate insulin infusion of 0.1 units/kg/h. The JBDS guidelines recommend 0.05 units/kg/h, increasing by 1.0 units/h as required.\n",
+  "prompt_sha256": "dfe4d2e10f01205a27794efe9531160da0195e883e9558a30bf149c6a7178469",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSG1RZBsPg7TUBzPTBagzXvHSeI",
+  "timestamp": "2026-10-07T19:19:01.450858+00:00",
+  "elapsed_seconds": 0.806,
+  "gold_opened": false
+}

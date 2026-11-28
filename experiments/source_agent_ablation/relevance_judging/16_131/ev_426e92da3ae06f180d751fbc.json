@@ -1,0 +1,14 @@
+{
+  "case_id": "16_131",
+  "evidence_id": "ev_426e92da3ae06f180d751fbc",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 62-year-old man with a history of significant alcohol abuse, carrier of hepatitis C virus, treated with Ibuprofen for tendinitis of the right shoulder, goes to his dermatologist because after spending two weeks on vacation at the beach he notices the appearance of tense blisters on the dorsum of his hands.\nOn examination, in addition to localization and slight malar hypertrichosis.\n\nClinical question:\nThe most likely diagnosis is:\n\nEvidence passage:\nPorphyria cutanea tarda (PCT) is the most frequent type of porphyria worldwide and results from a catalytic deficiency of uroporphyrinogen decarboxylase (UROD), the fifth enzyme in heme biosynthesis. At least two different types of PCT are currently distinguished: an acquired variant, also referred to as sporadic or type I PCT, in which the enzymatic deficiency is limited to the liver; and an autosomal dominantly inherited form, also known as familial or type II PCT, in which there is a decrease of enzymatic activity in all tissues. The cutaneous findings include increased photosensitivity, skin fragility, blistering, erosions, crusts, and miliae on the sun-exposed areas of the body. Additionally, hyperpigmentation, hypertrichosis, sclerodermoid plaques, and scarring alopecia might be observed. In patients with type I PCT, there is a significant association with liver disease that can be triggered by genetic and environmental factors, such as alcohol abuse, iron overload, haemochromatosis, polychlorinated hydrocarbons, and hepatitis C virus infection. The diagnosis of PCT can be made based on the skin symptoms, a characteristic urinary porphyrin excretion profile, and the detection of isocoproporphyrin in the feces. In red blood cells of individuals with type II PCT, UROD activity is decreased by approximately 50% due to heterozygous mutations in the UROD gene. Here we provide an update on clinical, diagnostic and therapeutic aspects of PCT, a disorder that affects both skin and liver.\n",
+  "prompt_sha256": "a47a8487057db20fb5fe38000c8bc53e4207d7096d7e98c7cb232fb550ff9a8c",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQHycdxsgZFDVs0rQfB2AgKwxDm",
+  "timestamp": "2026-10-07T19:16:58.260169+00:00",
+  "elapsed_seconds": 0.738,
+  "gold_opened": false
+}

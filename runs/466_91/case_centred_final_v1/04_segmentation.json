@@ -1,0 +1,1868 @@
+{
+  "schema_version": "1.1",
+  "count": 51,
+  "external_count": 48,
+  "clinical_count": 3,
+  "spans": [
+    {
+      "span_id": "sp_3aaed8b9c1b3948074e8c298",
+      "text": "Bracing significantly decreased the progression of high-risk curves to the threshold for surgery in patients with adolescent idiopathic scoliosis.",
+      "evidence_id": "ev_1417cbc84fbe1b66ea6d606c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1417cbc84fbe1b66ea6d606c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3385da168419727ca6b2a71069aa3ef12afa13e0f56563f13979da809a265340",
+        "response_sha256": "b488f616eba13e2cf8db2e0117c25273d8b6e40ffbcc09c2dd3ca617f33b130a",
+        "started_at": "2026-09-28T12:53:38.212394+00:00",
+        "completed_at": "2026-09-28T12:53:38.952022+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 146
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1417cbc84fbe1b66ea6d606c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1417cbc84fbe1b66ea6d606c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fc7e67010ff43d35463ba97f",
+      "text": "The benefit increased with longer hours of brace wear.",
+      "evidence_id": "ev_1417cbc84fbe1b66ea6d606c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1417cbc84fbe1b66ea6d606c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3385da168419727ca6b2a71069aa3ef12afa13e0f56563f13979da809a265340",
+        "response_sha256": "b488f616eba13e2cf8db2e0117c25273d8b6e40ffbcc09c2dd3ca617f33b130a",
+        "started_at": "2026-09-28T12:53:38.212394+00:00",
+        "completed_at": "2026-09-28T12:53:38.952022+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 147,
+        "end_char": 201
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1417cbc84fbe1b66ea6d606c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1417cbc84fbe1b66ea6d606c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_124a8540b47663198312f74a",
+      "text": "(Funded by the National Institute of Arthritis and Musculoskeletal and Skin Diseases and others; BRAIST ClinicalTrials.gov number, NCT00448448.).",
+      "evidence_id": "ev_1417cbc84fbe1b66ea6d606c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1417cbc84fbe1b66ea6d606c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3385da168419727ca6b2a71069aa3ef12afa13e0f56563f13979da809a265340",
+        "response_sha256": "b488f616eba13e2cf8db2e0117c25273d8b6e40ffbcc09c2dd3ca617f33b130a",
+        "started_at": "2026-09-28T12:53:38.212394+00:00",
+        "completed_at": "2026-09-28T12:53:38.952022+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 202,
+        "end_char": 347
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1417cbc84fbe1b66ea6d606c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1417cbc84fbe1b66ea6d606c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ea5e4a8af5d6e83f1d10599e",
+      "text": "The trial was stopped early owing to the efficacy of bracing.",
+      "evidence_id": "ev_244414b869c2224d0751bb2c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_244414b869c2224d0751bb2c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5509fa902d53376274c96f441df662ddd3d49c6080177f5ddc0acc2559ea3943",
+        "response_sha256": "7d8b8613a6b0872805e28640d3ddcc9310b6ac2f95814ce7fca359ddbf8603d3",
+        "started_at": "2026-09-28T12:53:38.959852+00:00",
+        "completed_at": "2026-09-28T12:53:39.485332+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 61
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_244414b869c2224d0751bb2c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_244414b869c2224d0751bb2c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_79fc8b7daf746ce293990db1",
+      "text": "In an analysis that included both the randomized and preference cohorts, the rate of treatment success was 72% after bracing, as compared with 48% after observation (propensity-score-adjusted odds ratio for treatment success, 1.93; 95% confidence interval",
+      "evidence_id": "ev_244414b869c2224d0751bb2c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_244414b869c2224d0751bb2c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5509fa902d53376274c96f441df662ddd3d49c6080177f5ddc0acc2559ea3943",
+        "response_sha256": "7d8b8613a6b0872805e28640d3ddcc9310b6ac2f95814ce7fca359ddbf8603d3",
+        "started_at": "2026-09-28T12:53:38.959852+00:00",
+        "completed_at": "2026-09-28T12:53:39.485332+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 62,
+        "end_char": 317
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_244414b869c2224d0751bb2c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_244414b869c2224d0751bb2c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_25789e004d7ac20d072f1683",
+      "text": "[CI], 1.08 to 3.46).",
+      "evidence_id": "ev_244414b869c2224d0751bb2c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_244414b869c2224d0751bb2c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5509fa902d53376274c96f441df662ddd3d49c6080177f5ddc0acc2559ea3943",
+        "response_sha256": "7d8b8613a6b0872805e28640d3ddcc9310b6ac2f95814ce7fca359ddbf8603d3",
+        "started_at": "2026-09-28T12:53:38.959852+00:00",
+        "completed_at": "2026-09-28T12:53:39.485332+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 318,
+        "end_char": 338
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_244414b869c2224d0751bb2c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_244414b869c2224d0751bb2c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1bb5905467d340840b700379",
+      "text": "In the intention-to-treat analysis, the rate of treatment success was 75% among patients randomly assigned to bracing, as compared with 42% among those randomly assigned to observation (odds ratio, 4.11; 95% CI, 1.85 to 9.16).",
+      "evidence_id": "ev_244414b869c2224d0751bb2c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_244414b869c2224d0751bb2c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5509fa902d53376274c96f441df662ddd3d49c6080177f5ddc0acc2559ea3943",
+        "response_sha256": "7d8b8613a6b0872805e28640d3ddcc9310b6ac2f95814ce7fca359ddbf8603d3",
+        "started_at": "2026-09-28T12:53:38.959852+00:00",
+        "completed_at": "2026-09-28T12:53:39.485332+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 339,
+        "end_char": 565
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_244414b869c2224d0751bb2c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_244414b869c2224d0751bb2c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5ee0e99dedf8d77eb9db68e9",
+      "text": "There was a significant positive association between hours of brace wear and rate of treatment success (P<0.001).",
+      "evidence_id": "ev_244414b869c2224d0751bb2c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_244414b869c2224d0751bb2c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5509fa902d53376274c96f441df662ddd3d49c6080177f5ddc0acc2559ea3943",
+        "response_sha256": "7d8b8613a6b0872805e28640d3ddcc9310b6ac2f95814ce7fca359ddbf8603d3",
+        "started_at": "2026-09-28T12:53:38.959852+00:00",
+        "completed_at": "2026-09-28T12:53:39.485332+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 566,
+        "end_char": 679
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_244414b869c2224d0751bb2c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_244414b869c2224d0751bb2c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_af63570ace73c626b045f79d",
+      "text": "Based on the knowledge of the natural history of idiopathic scoliosis, factors of progression and on the SOSORT experts' opinion, guidelines are proposed for clinicians treating children and adolescents with idiopathic scoliosis, including the timing and course of brace treatment and the types of exercises.",
+      "evidence_id": "ev_adc69a481093e845a0b92b31",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_adc69a481093e845a0b92b31"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9ae3123ed53e3ca7b804a2d618f7a5df490768920b6d727ee58e7a523beaa595",
+        "response_sha256": "9ae3123ed53e3ca7b804a2d618f7a5df490768920b6d727ee58e7a523beaa595",
+        "started_at": "2026-09-28T12:53:39.489688+00:00",
+        "completed_at": "2026-09-28T12:53:40.067491+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 308
+      },
+      "l_node_id": "0",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_adc69a481093e845a0b92b31.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_adc69a481093e845a0b92b31.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1843f7aa90ba994b7da89024",
+      "text": "A model of therapeutic management is presented based on the experience of Polish clinicians specialising in the treatment of scoliosis as well as the effects of work of a panel of experts of SOSORT (Society on Scoliosis Orthopaedic and Rehabilitation Treatment).",
+      "evidence_id": "ev_bc0054493940bcb7a29880f0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bc0054493940bcb7a29880f0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c81f9ae58625437625bdbcf1e1fa11640e5fc0abfc579f26aff50239efffe1d5",
+        "response_sha256": "ebf213717b8616f16f57ca0e03c836ba8925c45a04701ca1cf33bfaf472b7f3d",
+        "started_at": "2026-09-28T12:53:40.077488+00:00",
+        "completed_at": "2026-09-28T12:53:40.638474+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 262
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bc0054493940bcb7a29880f0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bc0054493940bcb7a29880f0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fa6412543c59373fe96a7b04",
+      "text": "The model comprises the indications for conservative treatment according to age, curve type and size and Risser grading.",
+      "evidence_id": "ev_bc0054493940bcb7a29880f0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bc0054493940bcb7a29880f0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c81f9ae58625437625bdbcf1e1fa11640e5fc0abfc579f26aff50239efffe1d5",
+        "response_sha256": "ebf213717b8616f16f57ca0e03c836ba8925c45a04701ca1cf33bfaf472b7f3d",
+        "started_at": "2026-09-28T12:53:40.077488+00:00",
+        "completed_at": "2026-09-28T12:53:40.638474+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 263,
+        "end_char": 383
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bc0054493940bcb7a29880f0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bc0054493940bcb7a29880f0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1c478611b7b95ff13e1d7c00",
+      "text": "The aetiology, classifications, usefulness of the Lonstein and Carlson factor of progression and other methods of determining the probability of scoliosis progression, as well as the psychological aspects of conservative management are presented.",
+      "evidence_id": "ev_bc0054493940bcb7a29880f0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bc0054493940bcb7a29880f0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c81f9ae58625437625bdbcf1e1fa11640e5fc0abfc579f26aff50239efffe1d5",
+        "response_sha256": "ebf213717b8616f16f57ca0e03c836ba8925c45a04701ca1cf33bfaf472b7f3d",
+        "started_at": "2026-09-28T12:53:40.077488+00:00",
+        "completed_at": "2026-09-28T12:53:40.638474+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 384,
+        "end_char": 630
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bc0054493940bcb7a29880f0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bc0054493940bcb7a29880f0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e66295921a9fa6e95815cb1d",
+      "text": "We included seven studies (662 participants).",
+      "evidence_id": "ev_572c5aa42e9d940a084d5d91",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_572c5aa42e9d940a084d5d91"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5ea4d79631c0156598f1ca87fbd3a98fe8c3216984711ba8120d7a9ef80f44da",
+        "response_sha256": "378a570d86a723aa4f4a894bf80c2808e7fef98def6ee41e268cf6c3dbae9f47",
+        "started_at": "2026-09-28T12:53:40.643390+00:00",
+        "completed_at": "2026-09-28T12:53:41.240479+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 45
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_572c5aa42e9d940a084d5d91.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_572c5aa42e9d940a084d5d91.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8e92f53c3b59e3953a459883",
+      "text": "Five were planned as RCTs and two as prospective controlled trials.",
+      "evidence_id": "ev_572c5aa42e9d940a084d5d91",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_572c5aa42e9d940a084d5d91"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5ea4d79631c0156598f1ca87fbd3a98fe8c3216984711ba8120d7a9ef80f44da",
+        "response_sha256": "378a570d86a723aa4f4a894bf80c2808e7fef98def6ee41e268cf6c3dbae9f47",
+        "started_at": "2026-09-28T12:53:40.643390+00:00",
+        "completed_at": "2026-09-28T12:53:41.240479+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 46,
+        "end_char": 113
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_572c5aa42e9d940a084d5d91.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_572c5aa42e9d940a084d5d91.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6057c705f1665f8584632340",
+      "text": "One RCT failed completely, another was continued as an observational study, reporting also the results of the participants that had been randomized.",
+      "evidence_id": "ev_572c5aa42e9d940a084d5d91",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_572c5aa42e9d940a084d5d91"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5ea4d79631c0156598f1ca87fbd3a98fe8c3216984711ba8120d7a9ef80f44da",
+        "response_sha256": "378a570d86a723aa4f4a894bf80c2808e7fef98def6ee41e268cf6c3dbae9f47",
+        "started_at": "2026-09-28T12:53:40.643390+00:00",
+        "completed_at": "2026-09-28T12:53:41.240479+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 114,
+        "end_char": 262
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_572c5aa42e9d940a084d5d91.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_572c5aa42e9d940a084d5d91.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1bac40d4795d32c5773882f1",
+      "text": "There was very low quality evidence from one small RCT (111 participants) that quality of life (QoL) during treatment did not differ significantly between rigid bracing and observation (mean difference (MD) -2.10, 95% confidence interval (CI) -7.69 to 3.49).",
+      "evidence_id": "ev_572c5aa42e9d940a084d5d91",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_572c5aa42e9d940a084d5d91"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5ea4d79631c0156598f1ca87fbd3a98fe8c3216984711ba8120d7a9ef80f44da",
+        "response_sha256": "378a570d86a723aa4f4a894bf80c2808e7fef98def6ee41e268cf6c3dbae9f47",
+        "started_at": "2026-09-28T12:53:40.643390+00:00",
+        "completed_at": "2026-09-28T12:53:41.240479+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 262,
+        "end_char": 520
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_572c5aa42e9d940a084d5d91.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_572c5aa42e9d940a084d5d91.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_07f81424d2dca13124e5d048",
+      "text": "There was very low quality evidence from a subgroup of 77 adolescents from one prospective cohort study showing that QoL, back pain, psychological, and cosmetic issues did not differ significantly between rigid bracing and observation in the long term (16 years).Results of the secondary outcomes showed that there was low quality evidence that rigid bracing compared with observation significantly increased the success rate in 20° to 40° curves at two years' follow-up (one RCT, 116 participants; risk ratio (RR) 1.79, 95% CI 1.29 to 2.50).",
+      "evidence_id": "ev_572c5aa42e9d940a084d5d91",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_572c5aa42e9d940a084d5d91"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5ea4d79631c0156598f1ca87fbd3a98fe8c3216984711ba8120d7a9ef80f44da",
+        "response_sha256": "378a570d86a723aa4f4a894bf80c2808e7fef98def6ee41e268cf6c3dbae9f47",
+        "started_at": "2026-09-28T12:53:40.643390+00:00",
+        "completed_at": "2026-09-28T12:53:41.240479+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 521,
+        "end_char": 1063
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_572c5aa42e9d940a084d5d91.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_572c5aa42e9d940a084d5d91.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_dc51cb7ddef9356f7189bad9",
+      "text": "There was low quality evidence that elastic bracing increased the success rate in 15° to 30° curves at three years' follow-up (one RCT, 47 participants; RR 1.88, 95% CI 1.11 to 3.20).There is very low quality evidence from two prospective cohort studies with a control group that rigid bracing increases the success rate (curves not evolving to 50° or above) at two years' follow-up (one study, 242 participants; RR 1.50, 95% CI 1.19 to 1.89) and at three years' follow-up (one study, 240 participants; RR 1.75, 95% CI 1.42 to 2.16).",
+      "evidence_id": "ev_572c5aa42e9d940a084d5d91",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_572c5aa42e9d940a084d5d91"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5ea4d79631c0156598f1ca87fbd3a98fe8c3216984711ba8120d7a9ef80f44da",
+        "response_sha256": "378a570d86a723aa4f4a894bf80c2808e7fef98def6ee41e268cf6c3dbae9f47",
+        "started_at": "2026-09-28T12:53:40.643390+00:00",
+        "completed_at": "2026-09-28T12:53:41.240479+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1064,
+        "end_char": 1597
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_572c5aa42e9d940a084d5d91.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_572c5aa42e9d940a084d5d91.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_65b0ec2d7a8a91d6ceb98af1",
+      "text": "There was very low quality evidence from a prospective cohort study (57 participants) that very rigid bracing increased the success rate (no progression of 5° or more, fusion, or waiting list for",
+      "evidence_id": "ev_572c5aa42e9d940a084d5d91",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_572c5aa42e9d940a084d5d91"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5ea4d79631c0156598f1ca87fbd3a98fe8c3216984711ba8120d7a9ef80f44da",
+        "response_sha256": "378a570d86a723aa4f4a894bf80c2808e7fef98def6ee41e268cf6c3dbae9f47",
+        "started_at": "2026-09-28T12:53:40.643390+00:00",
+        "completed_at": "2026-09-28T12:53:41.240479+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1598,
+        "end_char": 1793
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_572c5aa42e9d940a084d5d91.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_572c5aa42e9d940a084d5d91.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a1be6804d063c422dff8a8de",
+      "text": "Due to the important clinical differences among the studies, it was not possible to perform a meta-analysis.",
+      "evidence_id": "ev_654ea51ec81c34c17aee2e9e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_654ea51ec81c34c17aee2e9e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0b42ca497b9c97efbe8edc98b1f77915efd38923dde49fe11f1080442f2184d6",
+        "response_sha256": "9af8b257ee785eee50c850b57acb7b0f53814fea18a0f2bd4b9252f6d437c0f7",
+        "started_at": "2026-09-28T12:53:41.249232+00:00",
+        "completed_at": "2026-09-28T12:53:41.803381+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 108
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_654ea51ec81c34c17aee2e9e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_654ea51ec81c34c17aee2e9e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_61badc8aafc28e591de51f9c",
+      "text": "Two studies showed that bracing did not change QoL during treatment (low quality), and QoL, back pain, and psychological and cosmetic issues in the long term (16 years) (very low quality).",
+      "evidence_id": "ev_654ea51ec81c34c17aee2e9e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_654ea51ec81c34c17aee2e9e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0b42ca497b9c97efbe8edc98b1f77915efd38923dde49fe11f1080442f2184d6",
+        "response_sha256": "9af8b257ee785eee50c850b57acb7b0f53814fea18a0f2bd4b9252f6d437c0f7",
+        "started_at": "2026-09-28T12:53:41.249232+00:00",
+        "completed_at": "2026-09-28T12:53:41.803381+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 109,
+        "end_char": 297
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_654ea51ec81c34c17aee2e9e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_654ea51ec81c34c17aee2e9e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f435038ddd1af69507d66439",
+      "text": "All included papers consistently showed that bracing prevented curve progression (secondary outcome).",
+      "evidence_id": "ev_654ea51ec81c34c17aee2e9e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_654ea51ec81c34c17aee2e9e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0b42ca497b9c97efbe8edc98b1f77915efd38923dde49fe11f1080442f2184d6",
+        "response_sha256": "9af8b257ee785eee50c850b57acb7b0f53814fea18a0f2bd4b9252f6d437c0f7",
+        "started_at": "2026-09-28T12:53:41.249232+00:00",
+        "completed_at": "2026-09-28T12:53:41.803381+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 298,
+        "end_char": 399
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_654ea51ec81c34c17aee2e9e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_654ea51ec81c34c17aee2e9e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1ac9d6549dc88b17f4a684d5",
+      "text": "However, due to the strength of evidence (from low to very low quality), further research is very likely to have an impact on our confidence in the estimate of effect.",
+      "evidence_id": "ev_654ea51ec81c34c17aee2e9e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_654ea51ec81c34c17aee2e9e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0b42ca497b9c97efbe8edc98b1f77915efd38923dde49fe11f1080442f2184d6",
+        "response_sha256": "9af8b257ee785eee50c850b57acb7b0f53814fea18a0f2bd4b9252f6d437c0f7",
+        "started_at": "2026-09-28T12:53:41.249232+00:00",
+        "completed_at": "2026-09-28T12:53:41.803381+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 400,
+        "end_char": 567
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_654ea51ec81c34c17aee2e9e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_654ea51ec81c34c17aee2e9e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f8c04755dee21c2976576ddc",
+      "text": "The high rate of failure of RCTs demonstrates the huge difficulties in performing RCTs in a field where parents reject randomization of their children.",
+      "evidence_id": "ev_654ea51ec81c34c17aee2e9e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_654ea51ec81c34c17aee2e9e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0b42ca497b9c97efbe8edc98b1f77915efd38923dde49fe11f1080442f2184d6",
+        "response_sha256": "9af8b257ee785eee50c850b57acb7b0f53814fea18a0f2bd4b9252f6d437c0f7",
+        "started_at": "2026-09-28T12:53:41.249232+00:00",
+        "completed_at": "2026-09-28T12:53:41.803381+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 568,
+        "end_char": 719
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_654ea51ec81c34c17aee2e9e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_654ea51ec81c34c17aee2e9e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e370c696acfc74c0c5ee3df3",
+      "text": "This challenge may prevent us from seeing increases in the quality of the evidence over time.",
+      "evidence_id": "ev_654ea51ec81c34c17aee2e9e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_654ea51ec81c34c17aee2e9e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0b42ca497b9c97efbe8edc98b1f77915efd38923dde49fe11f1080442f2184d6",
+        "response_sha256": "9af8b257ee785eee50c850b57acb7b0f53814fea18a0f2bd4b9252f6d437c0f7",
+        "started_at": "2026-09-28T12:53:41.249232+00:00",
+        "completed_at": "2026-09-28T12:53:41.803381+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 720,
+        "end_char": 813
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_654ea51ec81c34c17aee2e9e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_654ea51ec81c34c17aee2e9e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_06951a8b095cfd134e2be0ae",
+      "text": "Other designs need to be implemented and included in future reviews, including 'expertise-based' trials, prospective controlled cohort studies, prospective studies conducted according to pre-defined criteria such as the Scoliosis Research Society (SRS) and the international Society on Scoliosis Orthopedic and Rehabilitation Treatment (SOSORT) criteria.",
+      "evidence_id": "ev_654ea51ec81c34c17aee2e9e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_654ea51ec81c34c17aee2e9e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0b42ca497b9c97efbe8edc98b1f77915efd38923dde49fe11f1080442f2184d6",
+        "response_sha256": "9af8b257ee785eee50c850b57acb7b0f53814fea18a0f2bd4b9252f6d437c0f7",
+        "started_at": "2026-09-28T12:53:41.249232+00:00",
+        "completed_at": "2026-09-28T12:53:41.803381+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 814,
+        "end_char": 1168
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_654ea51ec81c34c17aee2e9e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_654ea51ec81c34c17aee2e9e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_dc6a4bac95dfd603d10e771b",
+      "text": "Future studies should increase their focus on participant outcomes, adverse effects, methods to increase compliance, and usefulness of physiotherapeutic scoliosis specific exercises added to bracing.",
+      "evidence_id": "ev_654ea51ec81c34c17aee2e9e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_654ea51ec81c34c17aee2e9e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0b42ca497b9c97efbe8edc98b1f77915efd38923dde49fe11f1080442f2184d6",
+        "response_sha256": "9af8b257ee785eee50c850b57acb7b0f53814fea18a0f2bd4b9252f6d437c0f7",
+        "started_at": "2026-09-28T12:53:41.249232+00:00",
+        "completed_at": "2026-09-28T12:53:41.803381+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1169,
+        "end_char": 1368
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_654ea51ec81c34c17aee2e9e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_654ea51ec81c34c17aee2e9e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4b7b656331f7476703c0c1d8",
+      "text": "Idiopathic scoliosis, defined as a lateral curvature of the spine of above 10 degrees (Cobb angle), is seen in 2-3% of the growing age population, while curves above 20 degrees , requiring conservative treatment, are found in 0.3-0.5%.",
+      "evidence_id": "ev_1180f1e34fbe28eed3caf454",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1180f1e34fbe28eed3caf454"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cc4a810baa388307dd6e0ca25381e640a42779f1ce9f32f9aca3738b46670063",
+        "response_sha256": "e16c871a9f0e3b549144a8b49f0217c5535251265a9c3d88640058aadcf606c6",
+        "started_at": "2026-09-28T12:53:41.807391+00:00",
+        "completed_at": "2026-09-28T12:53:42.426502+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 235
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1180f1e34fbe28eed3caf454.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1180f1e34fbe28eed3caf454.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b1ffbde8913020bcb9cb508d",
+      "text": "In our observation, both under-treatment of progressive curves and over-treatment of stable cases are common during conservative management of scoliosis.",
+      "evidence_id": "ev_1180f1e34fbe28eed3caf454",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1180f1e34fbe28eed3caf454"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cc4a810baa388307dd6e0ca25381e640a42779f1ce9f32f9aca3738b46670063",
+        "response_sha256": "e16c871a9f0e3b549144a8b49f0217c5535251265a9c3d88640058aadcf606c6",
+        "started_at": "2026-09-28T12:53:41.807391+00:00",
+        "completed_at": "2026-09-28T12:53:42.426502+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 236,
+        "end_char": 389
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1180f1e34fbe28eed3caf454.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1180f1e34fbe28eed3caf454.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e34ebaf3467c00de21f8f330",
+      "text": "This systematic review and meta-analysis suggest that therapeutic exercises can be effective in preventing Cobb angle progression in AIS.",
+      "evidence_id": "ev_6404e643f6585fbacbe7ad00",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6404e643f6585fbacbe7ad00"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "413927cbb68279233c6883b09500f92d1e01fdd09e6ede68b5133b183c25fddc",
+        "response_sha256": "d7b61a056834e178503f8c679b0fa517b09f791ca7db5738bffe12572bdda5bd",
+        "started_at": "2026-09-28T12:53:42.431469+00:00",
+        "completed_at": "2026-09-28T12:53:43.219044+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 137
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6404e643f6585fbacbe7ad00.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6404e643f6585fbacbe7ad00.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cd0e4860aa1487384a0b4035",
+      "text": "Specifically, targeted therapeutic exercises led to a greater reduction in Cobb angle compared with general exercises both in the short and long term.",
+      "evidence_id": "ev_6404e643f6585fbacbe7ad00",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6404e643f6585fbacbe7ad00"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "413927cbb68279233c6883b09500f92d1e01fdd09e6ede68b5133b183c25fddc",
+        "response_sha256": "d7b61a056834e178503f8c679b0fa517b09f791ca7db5738bffe12572bdda5bd",
+        "started_at": "2026-09-28T12:53:42.431469+00:00",
+        "completed_at": "2026-09-28T12:53:43.219044+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 138,
+        "end_char": 288
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6404e643f6585fbacbe7ad00.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6404e643f6585fbacbe7ad00.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ba313f4857f6ae76c5538289",
+      "text": "Although no significant difference was found between therapeutic exercises and minimal intervention in the short term, combining therapeutic exercises with bracing demonstrated a significant short term advantage over bracing alone.",
+      "evidence_id": "ev_6404e643f6585fbacbe7ad00",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6404e643f6585fbacbe7ad00"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "413927cbb68279233c6883b09500f92d1e01fdd09e6ede68b5133b183c25fddc",
+        "response_sha256": "d7b61a056834e178503f8c679b0fa517b09f791ca7db5738bffe12572bdda5bd",
+        "started_at": "2026-09-28T12:53:42.431469+00:00",
+        "completed_at": "2026-09-28T12:53:43.219044+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 289,
+        "end_char": 520
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6404e643f6585fbacbe7ad00.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6404e643f6585fbacbe7ad00.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d9b0dd56cfed6f9abab42a66",
+      "text": "In the long term, bracing was found to be more effective than therapeutic exercises in preventing Cobb angle progression.",
+      "evidence_id": "ev_6404e643f6585fbacbe7ad00",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6404e643f6585fbacbe7ad00"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "413927cbb68279233c6883b09500f92d1e01fdd09e6ede68b5133b183c25fddc",
+        "response_sha256": "d7b61a056834e178503f8c679b0fa517b09f791ca7db5738bffe12572bdda5bd",
+        "started_at": "2026-09-28T12:53:42.431469+00:00",
+        "completed_at": "2026-09-28T12:53:43.219044+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 521,
+        "end_char": 642
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6404e643f6585fbacbe7ad00.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6404e643f6585fbacbe7ad00.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2ea3358a35e82f53f888e037",
+      "text": "Given the varied outcomes across different interventions and time frames, further high-quality trials are needed to establish optimal treatment protocols for managing AIS.",
+      "evidence_id": "ev_6404e643f6585fbacbe7ad00",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6404e643f6585fbacbe7ad00"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "413927cbb68279233c6883b09500f92d1e01fdd09e6ede68b5133b183c25fddc",
+        "response_sha256": "d7b61a056834e178503f8c679b0fa517b09f791ca7db5738bffe12572bdda5bd",
+        "started_at": "2026-09-28T12:53:42.431469+00:00",
+        "completed_at": "2026-09-28T12:53:43.219044+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 643,
+        "end_char": 814
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6404e643f6585fbacbe7ad00.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6404e643f6585fbacbe7ad00.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d452356459985511915dca0a",
+      "text": "Traditionally, the treatment options for adolescent idiopathic scoliosis (AIS), the most common form of scoliosis, are exercises; in-patient rehabilitation; braces and surgery.",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 176
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3912cd687b2ab5401910be16",
+      "text": "The outcomes of treatments are usually compared with the natural history or observation (non-intervention).",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 177,
+        "end_char": 284
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_69ba7e4a0c78dfbf15b7ea69",
+      "text": "The aim of this paper was to provide a synopsis of all treatment options in the light of evidence based practice (EBP).",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 285,
+        "end_char": 404
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7170525e3d5e11259b781482",
+      "text": "A systematic review was carried out using the most encompassing databases available.",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 405,
+        "end_char": 489
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_211fa187476a7604c5d0ff78",
+      "text": "Literature has been searched for the outcome parameter ''rate of progression'' and only prospective controlled studies that have considered the treatment versus the natural history have been included.",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 490,
+        "end_char": 690
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_604193f86c1d2357ae34d435",
+      "text": "The search strategy included the following terms: ''adolescent idiopathic scoliosis''; ''idiopathic scoliosis''; ''natural history''; ''observation''; ''physiotherapy''; ''physical therapy''; ''rehabilitation''; ''bracing''; ''orthotics'' and ''surgery''.",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 691,
+        "end_char": 946
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_49c47559100cb453138303e9",
+      "text": "Prospective short-term studies have been found to support outpatient physiotherapy.",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 947,
+        "end_char": 1030
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2bc79e3b9381fd439e124048",
+      "text": "One prospective controlled study was found to support scoliosis in-patient rehabilitation (SIR).",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1031,
+        "end_char": 1127
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_60631577756702d7834f5a52",
+      "text": "One prospective multi-centre study, a long-term prospective controlled study and a meta-analysis have been found to support bracing.",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1128,
+        "end_char": 1260
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a0c8ce84fdadb88bd36c157f",
+      "text": "No controlled study, neither short, mid nor long-term, was found to reveal any substantial evidence to support surgery as a treatment for this condition.",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1261,
+        "end_char": 1414
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_947d02367e5580bd349ac7c8",
+      "text": "There is some evidence supporting the conservative treatment for AIS.",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1415,
+        "end_char": 1484
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0dd923af44e63271c213acc7",
+      "text": "No substantial evidence has been found in terms of prospective controlled studies to support surgical intervention.",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1485,
+        "end_char": 1600
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_33775cb31522bc367640e895",
+      "text": "In light of the unknown long-term effects of surgery, a randomised controlled trial (RCT) seems necessary.",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1601,
+        "end_char": 1707
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7c51128ae4100df094d45063",
+      "text": "Due to the presence of evidence to support conservative treatments, a plan to compose a RCT",
+      "evidence_id": "ev_5e5921f6f1361564c187c9cc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e5921f6f1361564c187c9cc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "191d4e8f5c6b59e301ea2d6abe0b0f00490e3b79879170c442d32add67ab09ee",
+        "response_sha256": "e183554022fd21316b95852ba59261c3293825dd73ec3d0d650be2cc01aa2cbc",
+        "started_at": "2026-09-28T12:53:43.226005+00:00",
+        "completed_at": "2026-09-28T12:53:43.908824+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1708,
+        "end_char": 1799
+      },
+      "l_node_id": "14",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e5921f6f1361564c187c9cc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e5921f6f1361564c187c9cc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_02a81c5ecdc74d7519b36681",
+      "text": "An 11-year-old, 6-month-old, premenarchal girl with known idiopathic scoliosis.",
+      "evidence_id": null,
+      "clinical_case_id": "466_91",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:20.191935+00:00",
+        "completed_at": "2026-10-03T19:35:20.478710+00:00",
+        "elapsed_seconds": 0.287,
+        "input_sha256": "1557df1c185b29ff829738e725b17e1d42ee17195ea34b4f9048c94e48884426",
+        "response_sha256": "039c7a31536b10fa8721ffcf826b24f57f2b13c062aab4db41ed2702ad61c3d1",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 79
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_faa2ae306d6f226f8fd47f7d",
+      "text": "The spine x-ray performed 6 months ago showed a left thoracolumbar curve of 18º (Cobb angle).",
+      "evidence_id": null,
+      "clinical_case_id": "466_91",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:20.191935+00:00",
+        "completed_at": "2026-10-03T19:35:20.478710+00:00",
+        "elapsed_seconds": 0.287,
+        "input_sha256": "1557df1c185b29ff829738e725b17e1d42ee17195ea34b4f9048c94e48884426",
+        "response_sha256": "039c7a31536b10fa8721ffcf826b24f57f2b13c062aab4db41ed2702ad61c3d1",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 80,
+        "end_char": 173
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_bc970f94ca84a1c1c1d7f8b4",
+      "text": "The current x-ray shows a Cobb angle of 28º, with an iliac crest maturation (Risser's sign) of 2.",
+      "evidence_id": null,
+      "clinical_case_id": "466_91",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:20.191935+00:00",
+        "completed_at": "2026-10-03T19:35:20.478710+00:00",
+        "elapsed_seconds": 0.287,
+        "input_sha256": "1557df1c185b29ff829738e725b17e1d42ee17195ea34b4f9048c94e48884426",
+        "response_sha256": "039c7a31536b10fa8721ffcf826b24f57f2b13c062aab4db41ed2702ad61c3d1",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 174,
+        "end_char": 271
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

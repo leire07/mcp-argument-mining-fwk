@@ -1,0 +1,46 @@
+{
+  "protocol": {
+    "input_pairs": 12,
+    "gold_support": 9,
+    "gold_attack": 3,
+    "direction": "source_text -> target_text",
+    "decision_rule": "argmax",
+    "training_or_tuning": false,
+    "test_split_used": false
+  },
+  "models": [
+    {
+      "model": "raruidol/ArgumentMining-MultiLD-ARI",
+      "revision": "eeea80488dbef4315ad47b97c974eb098fc40126",
+      "support_f1": 0.7368421052631577,
+      "attack_precision": 0.0,
+      "attack_recall": 0.0,
+      "attack_f1": 0.0,
+      "attack_detected": 0,
+      "macro_f1_support_attack": 0.36842105263157887,
+      "accuracy": 0.5833333333333334
+    },
+    {
+      "model": "raruidol/ArgumentMining-EN-ARI-AIF-RoBERTa_L",
+      "revision": "7e7747dcc124d85e704edb11355fae452edada9c",
+      "support_f1": 0.6666666666666667,
+      "attack_precision": 0.0,
+      "attack_recall": 0.0,
+      "attack_f1": 0.0,
+      "attack_detected": 0,
+      "macro_f1_support_attack": 0.33333333333333337,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "model": "raruidol/ArgumentMining-EN-ARI-Debate",
+      "revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+      "support_f1": 0.823529411764706,
+      "attack_precision": 1.0,
+      "attack_recall": 0.6666666666666666,
+      "attack_f1": 0.8,
+      "attack_detected": 2,
+      "macro_f1_support_attack": 0.8117647058823529,
+      "accuracy": 0.75
+    }
+  ]
+}

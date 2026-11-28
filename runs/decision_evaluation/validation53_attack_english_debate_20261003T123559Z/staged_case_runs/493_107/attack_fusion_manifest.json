@@ -1,0 +1,41 @@
+{
+  "case_id": "493_107",
+  "created_at": "2026-10-03T13:37:41.234196+00:00",
+  "source_run": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\493_107\\validation55_frozen_20260928",
+  "source_xaif_sha256": "2f632882c1f0381335a20d83899295cd561d0f2b84a2670db9dce87d168bc1dc",
+  "augmented_xaif_sha256": "423e626b657fd58eb14fb9f32de84cb62b6d1bee945e543bb5a005b1833606a5",
+  "candidate_generation": "frozen within_passage_all_ordered_pairs",
+  "candidate_count": 134,
+  "model": "raruidol/ArgumentMining-EN-ARI-Debate",
+  "model_revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+  "input_contract": "tokenizer(source_text, target_text)",
+  "direction": "source_text -> target_text",
+  "fusion_rule": "replace SARIM NONE with ATTACK only when detector predicts ATTACK",
+  "support_overridden": false,
+  "existing_relations_removed": false,
+  "injected_attack_count": 3,
+  "injected_relations": [
+    {
+      "source_proposition_id": "cl_204b4aa03cf725a749836a59",
+      "target_proposition_id": "cl_ad70114e5804decfc26b9f40",
+      "xaif_relation_node_id": 142,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_501cf4cd41c0f793244de6e9",
+      "target_proposition_id": "cl_050f33c1d7264e8cb22fb593",
+      "xaif_relation_node_id": 143,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_3dd79b9914e83af2b31d8a84",
+      "target_proposition_id": "cl_050f33c1d7264e8cb22fb593",
+      "xaif_relation_node_id": 144,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    }
+  ],
+  "gold_read": false
+}

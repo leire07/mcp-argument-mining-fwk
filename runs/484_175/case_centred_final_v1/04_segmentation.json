@@ -1,0 +1,2090 @@
+{
+  "schema_version": "1.1",
+  "count": 57,
+  "external_count": 54,
+  "clinical_count": 3,
+  "spans": [
+    {
+      "span_id": "sp_d64f7650a1191f790347d26b",
+      "text": "lower in patients who required blood product replacement due to traumatic shock compared to those who did not.",
+      "evidence_id": "ev_243e800b314bcf1bfe0ec59d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_243e800b314bcf1bfe0ec59d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4f58c990e366a4435e8aabd3c7b7cbef56319cc498b5ef47025088dfeed33876",
+        "response_sha256": "53fb6040670b2f0f26947dfa5f4a377a6d42a7bc27b66d99c1d90db37d6e4e8c",
+        "started_at": "2026-09-28T12:49:29.988356+00:00",
+        "completed_at": "2026-09-28T12:49:30.627631+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 110
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_243e800b314bcf1bfe0ec59d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_243e800b314bcf1bfe0ec59d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_80993ee59ca6e0ae91cead45",
+      "text": "These results suggest that PPI measurements may serve as an effective assessment method for predicting the need for blood product replacement, particularly in patients in the Class II shock group according to the ATLS shock classification.",
+      "evidence_id": "ev_243e800b314bcf1bfe0ec59d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_243e800b314bcf1bfe0ec59d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4f58c990e366a4435e8aabd3c7b7cbef56319cc498b5ef47025088dfeed33876",
+        "response_sha256": "53fb6040670b2f0f26947dfa5f4a377a6d42a7bc27b66d99c1d90db37d6e4e8c",
+        "started_at": "2026-09-28T12:49:29.988356+00:00",
+        "completed_at": "2026-09-28T12:49:30.627631+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 111,
+        "end_char": 350
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_243e800b314bcf1bfe0ec59d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_243e800b314bcf1bfe0ec59d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_bd5ac28ae505f9374a037e5f",
+      "text": "Background Early detection of hemorrhagic shock and the need for blood product replacement in trauma patients is crucial.",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 121
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5d4df28453cbd8a92c14d83b",
+      "text": "The present study aimed to evaluate the effectiveness of peripheral perfusion index (PPI) measurements in determining the severity of hemorrhagic shock and predicting the need for blood product replacement in trauma patients.",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 122,
+        "end_char": 347
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d22afa266ceb389f83fe8070",
+      "text": "Methods A total of 43 patients who presented to the emergency department due to trauma and were diagnosed with hemorrhagic shock according to the Advanced Trauma Life Support (ATLS) guidelines were included in this prospective cross-sectional study.",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 348,
+        "end_char": 597
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2ead3e66e74e81db7106dcaf",
+      "text": "Demographic characteristics, vital signs, laboratory parameters, PPI values, ATLS shock classification, and blood product replacement status were evaluated.",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 598,
+        "end_char": 754
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6da1862331d455e7c4c013a2",
+      "text": "Results The median age of the patients was 35 years (range: 18-94), and 12 (27.9%) were female.",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 755,
+        "end_char": 850
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4ff237b6058e96cbc6e63286",
+      "text": "The median PPI value was 1.30 (range: 0.15-10.00), and 23 (53.5%)",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 851,
+        "end_char": 916
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_05a05f3d52bee3045221cda3",
+      "text": "patients received blood product replacement.",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 917,
+        "end_char": 961
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ae0dfb73dc25579ce07b0128",
+      "text": "PPI values were found to be statistically significantly lower in patients who received blood product replacement compared to those who did not.",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 962,
+        "end_char": 1105
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_273c7385ef3ae69c307379d5",
+      "text": "The PPI values of ATLS Class I patients were statistically significantly higher than those of ATLS Class III and IV patients.",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1106,
+        "end_char": 1231
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c51bb593f0902b46b556c77a",
+      "text": "Among patients in the Class II shock group, the PPI value was 0.75 (range: 0.30-4.70) in patients who received blood product replacement and 2.20 (range: 1.10-10.00) in those who did not, indicating a statistically significant difference between the groups.",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1232,
+        "end_char": 1489
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c1c611f74243b079db6d2b28",
+      "text": "According to the receiver operating characteristic curve analysis performed to determine the effectiveness of PPI measurement in predicting the need for blood product replacement in Class II shock patients, the cut-off value was 1.2.",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1490,
+        "end_char": 1723
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6be766c141c4ef4b38f87dd0",
+      "text": "Conclusion The findings of this study demonstrated that PPI values were",
+      "evidence_id": "ev_32ba11bc353318a3de627ccb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_32ba11bc353318a3de627ccb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6e1052d3ca0ab4aebe2d033538245858efd861efc0bdc106b04b60a6c78bcff5",
+        "response_sha256": "f608358c892e1c53a602593c00efc3313cf5db6d18455bb66df19c4152333d53",
+        "started_at": "2026-09-28T12:49:30.633129+00:00",
+        "completed_at": "2026-09-28T12:49:31.285494+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1724,
+        "end_char": 1795
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_32ba11bc353318a3de627ccb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_32ba11bc353318a3de627ccb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_757bf151aad68117315cde23",
+      "text": "Introduction Excessive blood loss remains a major cause of early mortality in trauma patients.",
+      "evidence_id": "ev_ceb1333645d7f2fc7384d796",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ceb1333645d7f2fc7384d796"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd62e20fc6460857f3adaa7436c181fa2f4b888b96c430f05ae2ae4e1e58315b",
+        "response_sha256": "26008d41c40b49840919986955a3fc71748c000f8c619e74a2e0cf638f07867e",
+        "started_at": "2026-09-28T12:49:31.290401+00:00",
+        "completed_at": "2026-09-28T12:49:31.874590+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 94
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ceb1333645d7f2fc7384d796.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ceb1333645d7f2fc7384d796.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_617674e6101994f62ef5dff4",
+      "text": "Prompt recognition of circulatory failure is crucial for initiating life-saving interventions.",
+      "evidence_id": "ev_ceb1333645d7f2fc7384d796",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ceb1333645d7f2fc7384d796"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd62e20fc6460857f3adaa7436c181fa2f4b888b96c430f05ae2ae4e1e58315b",
+        "response_sha256": "26008d41c40b49840919986955a3fc71748c000f8c619e74a2e0cf638f07867e",
+        "started_at": "2026-09-28T12:49:31.290401+00:00",
+        "completed_at": "2026-09-28T12:49:31.874590+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 95,
+        "end_char": 189
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ceb1333645d7f2fc7384d796.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ceb1333645d7f2fc7384d796.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_86a01e29fbc77016c0512305",
+      "text": "However, standard clinical signs, such as heart rate and blood pressure, often remain within normal limits during the initial compensatory phase, thereby masking the early signs of shock.",
+      "evidence_id": "ev_ceb1333645d7f2fc7384d796",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ceb1333645d7f2fc7384d796"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd62e20fc6460857f3adaa7436c181fa2f4b888b96c430f05ae2ae4e1e58315b",
+        "response_sha256": "26008d41c40b49840919986955a3fc71748c000f8c619e74a2e0cf638f07867e",
+        "started_at": "2026-09-28T12:49:31.290401+00:00",
+        "completed_at": "2026-09-28T12:49:31.874590+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 190,
+        "end_char": 377
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ceb1333645d7f2fc7384d796.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ceb1333645d7f2fc7384d796.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8d9b40888089694a5e4b7496",
+      "text": "The Shock Index (SI), which is the ratio of heart rate to systolic blood pressure, is widely used to evaluate cardiovascular status; however, it may not accurately reflect tissue perfusion.",
+      "evidence_id": "ev_ceb1333645d7f2fc7384d796",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ceb1333645d7f2fc7384d796"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd62e20fc6460857f3adaa7436c181fa2f4b888b96c430f05ae2ae4e1e58315b",
+        "response_sha256": "26008d41c40b49840919986955a3fc71748c000f8c619e74a2e0cf638f07867e",
+        "started_at": "2026-09-28T12:49:31.290401+00:00",
+        "completed_at": "2026-09-28T12:49:31.874590+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 378,
+        "end_char": 567
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ceb1333645d7f2fc7384d796.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ceb1333645d7f2fc7384d796.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7535aeafc7ede0060de0c344",
+      "text": "To improve sensitivity, the Modified Shock Index (MSI) replaces systolic pressure with mean arterial pressure, offering a potentially more accurate measure of hemodynamic compromise.",
+      "evidence_id": "ev_ceb1333645d7f2fc7384d796",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ceb1333645d7f2fc7384d796"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd62e20fc6460857f3adaa7436c181fa2f4b888b96c430f05ae2ae4e1e58315b",
+        "response_sha256": "26008d41c40b49840919986955a3fc71748c000f8c619e74a2e0cf638f07867e",
+        "started_at": "2026-09-28T12:49:31.290401+00:00",
+        "completed_at": "2026-09-28T12:49:31.874590+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 568,
+        "end_char": 750
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ceb1333645d7f2fc7384d796.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ceb1333645d7f2fc7384d796.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_79d6ebf6d82df83d41d6486e",
+      "text": "Aim and objective The aim of our study was to assess the predictive value of MSI for early blood transfusion requirements in polytrauma patients and to evaluate its association with adverse outcomes, including ICU admission, need for mechanical ventilation, and mortality.",
+      "evidence_id": "ev_ceb1333645d7f2fc7384d796",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ceb1333645d7f2fc7384d796"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd62e20fc6460857f3adaa7436c181fa2f4b888b96c430f05ae2ae4e1e58315b",
+        "response_sha256": "26008d41c40b49840919986955a3fc71748c000f8c619e74a2e0cf638f07867e",
+        "started_at": "2026-09-28T12:49:31.290401+00:00",
+        "completed_at": "2026-09-28T12:49:31.874590+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 751,
+        "end_char": 1023
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ceb1333645d7f2fc7384d796.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ceb1333645d7f2fc7384d796.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_30a509d69a1104e734fb726c",
+      "text": "Methods This prospective observational study evaluated MSI as a predictor of transfusion requirements and clinical outcomes in 63 polytrauma patients.",
+      "evidence_id": "ev_ceb1333645d7f2fc7384d796",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ceb1333645d7f2fc7384d796"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd62e20fc6460857f3adaa7436c181fa2f4b888b96c430f05ae2ae4e1e58315b",
+        "response_sha256": "26008d41c40b49840919986955a3fc71748c000f8c619e74a2e0cf638f07867e",
+        "started_at": "2026-09-28T12:49:31.290401+00:00",
+        "completed_at": "2026-09-28T12:49:31.874590+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1024,
+        "end_char": 1174
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ceb1333645d7f2fc7384d796.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ceb1333645d7f2fc7384d796.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1671f17a88cc092049057027",
+      "text": "MSI was calculated at admission, and outcomes, including transfusion >1500 mL, ICU admission, mechanical ventilation, and mortality, were recorded.",
+      "evidence_id": "ev_ceb1333645d7f2fc7384d796",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ceb1333645d7f2fc7384d796"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd62e20fc6460857f3adaa7436c181fa2f4b888b96c430f05ae2ae4e1e58315b",
+        "response_sha256": "26008d41c40b49840919986955a3fc71748c000f8c619e74a2e0cf638f07867e",
+        "started_at": "2026-09-28T12:49:31.290401+00:00",
+        "completed_at": "2026-09-28T12:49:31.874590+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1175,
+        "end_char": 1322
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ceb1333645d7f2fc7384d796.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ceb1333645d7f2fc7384d796.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_713fc835797e014c4215fc92",
+      "text": "Results The mean MSI at admission was significantly higher in patients who required transfusion volumes greater than 1500 mL. An MSI >1.4 predicted massive transfusions with an AUROC (area under the receiver operating characteristic curve) of 0.890, a sensitivity of 82.5%, and a specificity of 95.65%.",
+      "evidence_id": "ev_ceb1333645d7f2fc7384d796",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ceb1333645d7f2fc7384d796"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd62e20fc6460857f3adaa7436c181fa2f4b888b96c430f05ae2ae4e1e58315b",
+        "response_sha256": "26008d41c40b49840919986955a3fc71748c000f8c619e74a2e0cf638f07867e",
+        "started_at": "2026-09-28T12:49:31.290401+00:00",
+        "completed_at": "2026-09-28T12:49:31.874590+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1323,
+        "end_char": 1625
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ceb1333645d7f2fc7384d796.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ceb1333645d7f2fc7384d796.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3611f0f0a10d7511743395d0",
+      "text": "Multivariate analysis confirmed MSI > 1.3 as an independent predictor of high transfusion needs (AOR 67.20; p < 0.001).",
+      "evidence_id": "ev_ceb1333645d7f2fc7384d796",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ceb1333645d7f2fc7384d796"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd62e20fc6460857f3adaa7436c181fa2f4b888b96c430f05ae2ae4e1e58315b",
+        "response_sha256": "26008d41c40b49840919986955a3fc71748c000f8c619e74a2e0cf638f07867e",
+        "started_at": "2026-09-28T12:49:31.290401+00:00",
+        "completed_at": "2026-09-28T12:49:31.874590+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1626,
+        "end_char": 1745
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ceb1333645d7f2fc7384d796.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ceb1333645d7f2fc7384d796.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c62f92a62b97a5333bcd617e",
+      "text": "Higher MSI also correlated with adverse outcomes.",
+      "evidence_id": "ev_ceb1333645d7f2fc7384d796",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ceb1333645d7f2fc7384d796"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd62e20fc6460857f3adaa7436c181fa2f4b888b96c430f05ae2ae4e1e58315b",
+        "response_sha256": "26008d41c40b49840919986955a3fc71748c000f8c619e74a2e0cf638f07867e",
+        "started_at": "2026-09-28T12:49:31.290401+00:00",
+        "completed_at": "2026-09-28T12:49:31.874590+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1746,
+        "end_char": 1795
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ceb1333645d7f2fc7384d796.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ceb1333645d7f2fc7384d796.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_12db43235d1f03a94492c388",
+      "text": "The preclinical diagnosis of shock is still based on the patient's history, the physical examination, the injury pattern and a few hemodynamic parameters available in the emergency set-up.",
+      "evidence_id": "ev_6f5ce0e128b2435ab34d2cba",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6f5ce0e128b2435ab34d2cba"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b9fd035759021db93858ec40f505f2bd529e037836ab6d5e86deb6c6b994d389",
+        "response_sha256": "b53f47f10c5067f2b65be3956a83503a6a7081ab98b68e1e95c3286f9e8a349a",
+        "started_at": "2026-09-28T12:49:31.880572+00:00",
+        "completed_at": "2026-09-28T12:49:32.442839+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 188
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6f5ce0e128b2435ab34d2cba.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6f5ce0e128b2435ab34d2cba.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_62597359a1a653ffbfcf4a30",
+      "text": "The clinical picture is characterised by hypotension and tachycardia, tachypnoe and dyspnoea as well as cerebral impairment.",
+      "evidence_id": "ev_6f5ce0e128b2435ab34d2cba",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6f5ce0e128b2435ab34d2cba"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b9fd035759021db93858ec40f505f2bd529e037836ab6d5e86deb6c6b994d389",
+        "response_sha256": "b53f47f10c5067f2b65be3956a83503a6a7081ab98b68e1e95c3286f9e8a349a",
+        "started_at": "2026-09-28T12:49:31.880572+00:00",
+        "completed_at": "2026-09-28T12:49:32.442839+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 189,
+        "end_char": 313
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6f5ce0e128b2435ab34d2cba.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6f5ce0e128b2435ab34d2cba.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9d4904f0535daabb05d99b3d",
+      "text": "Results from recent clinical trials indicate, that a adapted and specific therapeutic approach for the various shock forms is necessary.",
+      "evidence_id": "ev_6f5ce0e128b2435ab34d2cba",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6f5ce0e128b2435ab34d2cba"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b9fd035759021db93858ec40f505f2bd529e037836ab6d5e86deb6c6b994d389",
+        "response_sha256": "b53f47f10c5067f2b65be3956a83503a6a7081ab98b68e1e95c3286f9e8a349a",
+        "started_at": "2026-09-28T12:49:31.880572+00:00",
+        "completed_at": "2026-09-28T12:49:32.442839+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 314,
+        "end_char": 450
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6f5ce0e128b2435ab34d2cba.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6f5ce0e128b2435ab34d2cba.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_402fe99e1e2d174eadde7547",
+      "text": "In case of traumatic hypovolemic-hemorrhagic shock it is of particular relevance if penetrating trauma and/or uncontrolled bleeding exists.",
+      "evidence_id": "ev_6f5ce0e128b2435ab34d2cba",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6f5ce0e128b2435ab34d2cba"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b9fd035759021db93858ec40f505f2bd529e037836ab6d5e86deb6c6b994d389",
+        "response_sha256": "b53f47f10c5067f2b65be3956a83503a6a7081ab98b68e1e95c3286f9e8a349a",
+        "started_at": "2026-09-28T12:49:31.880572+00:00",
+        "completed_at": "2026-09-28T12:49:32.442839+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 451,
+        "end_char": 590
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6f5ce0e128b2435ab34d2cba.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6f5ce0e128b2435ab34d2cba.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1bb52aa9fbbaba90b5d3cee4",
+      "text": "Under these conditions an immediate definite surgical treatment is required (\"scoop and run\") and a moderate hypotension should be tolerated.",
+      "evidence_id": "ev_6f5ce0e128b2435ab34d2cba",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6f5ce0e128b2435ab34d2cba"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b9fd035759021db93858ec40f505f2bd529e037836ab6d5e86deb6c6b994d389",
+        "response_sha256": "b53f47f10c5067f2b65be3956a83503a6a7081ab98b68e1e95c3286f9e8a349a",
+        "started_at": "2026-09-28T12:49:31.880572+00:00",
+        "completed_at": "2026-09-28T12:49:32.442839+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 591,
+        "end_char": 732
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6f5ce0e128b2435ab34d2cba.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6f5ce0e128b2435ab34d2cba.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a619af3fa97f3fb166a1956f",
+      "text": "(\"treat and run\").",
+      "evidence_id": "ev_6f5ce0e128b2435ab34d2cba",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6f5ce0e128b2435ab34d2cba"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b9fd035759021db93858ec40f505f2bd529e037836ab6d5e86deb6c6b994d389",
+        "response_sha256": "b53f47f10c5067f2b65be3956a83503a6a7081ab98b68e1e95c3286f9e8a349a",
+        "started_at": "2026-09-28T12:49:31.880572+00:00",
+        "completed_at": "2026-09-28T12:49:32.442839+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 733,
+        "end_char": 751
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6f5ce0e128b2435ab34d2cba.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6f5ce0e128b2435ab34d2cba.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c93bed442016df1481f2e720",
+      "text": "Fluid substitution and therapy with catecholamines should be used conservatively.",
+      "evidence_id": "ev_6f5ce0e128b2435ab34d2cba",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6f5ce0e128b2435ab34d2cba"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b9fd035759021db93858ec40f505f2bd529e037836ab6d5e86deb6c6b994d389",
+        "response_sha256": "b53f47f10c5067f2b65be3956a83503a6a7081ab98b68e1e95c3286f9e8a349a",
+        "started_at": "2026-09-28T12:49:31.880572+00:00",
+        "completed_at": "2026-09-28T12:49:32.442839+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 752,
+        "end_char": 833
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6f5ce0e128b2435ab34d2cba.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6f5ce0e128b2435ab34d2cba.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5ecd438cb100e1d2428f4330",
+      "text": "In all other forms of shock the treatment approach can and should be more aggressive in order to improve microvascular perfusion as early as possible.",
+      "evidence_id": "ev_6f5ce0e128b2435ab34d2cba",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6f5ce0e128b2435ab34d2cba"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b9fd035759021db93858ec40f505f2bd529e037836ab6d5e86deb6c6b994d389",
+        "response_sha256": "b53f47f10c5067f2b65be3956a83503a6a7081ab98b68e1e95c3286f9e8a349a",
+        "started_at": "2026-09-28T12:49:31.880572+00:00",
+        "completed_at": "2026-09-28T12:49:32.442839+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 834,
+        "end_char": 984
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6f5ce0e128b2435ab34d2cba.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6f5ce0e128b2435ab34d2cba.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0663002c0153a0e3d9ae1bf5",
+      "text": "Besides adequate fluid resuscitation in a combination of crystalloid and colloid solutions catecholamines and-under specific circumstances-also vasopressin should be used.",
+      "evidence_id": "ev_6f5ce0e128b2435ab34d2cba",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6f5ce0e128b2435ab34d2cba"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b9fd035759021db93858ec40f505f2bd529e037836ab6d5e86deb6c6b994d389",
+        "response_sha256": "b53f47f10c5067f2b65be3956a83503a6a7081ab98b68e1e95c3286f9e8a349a",
+        "started_at": "2026-09-28T12:49:31.880572+00:00",
+        "completed_at": "2026-09-28T12:49:32.442839+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 985,
+        "end_char": 1156
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6f5ce0e128b2435ab34d2cba.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6f5ce0e128b2435ab34d2cba.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9097b3144e99e36334d82cbc",
+      "text": "Of utmost importance in the pre-clinical management of patients in shock is the optimal selection of the centre that the patient is referred to in order to establish the fastest and best possible definite treatment for the patient.",
+      "evidence_id": "ev_6f5ce0e128b2435ab34d2cba",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_6f5ce0e128b2435ab34d2cba"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b9fd035759021db93858ec40f505f2bd529e037836ab6d5e86deb6c6b994d389",
+        "response_sha256": "b53f47f10c5067f2b65be3956a83503a6a7081ab98b68e1e95c3286f9e8a349a",
+        "started_at": "2026-09-28T12:49:31.880572+00:00",
+        "completed_at": "2026-09-28T12:49:32.442839+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1157,
+        "end_char": 1388
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_6f5ce0e128b2435ab34d2cba.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_6f5ce0e128b2435ab34d2cba.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_938d51d7f0ec6f3c954384c8",
+      "text": "Background and aims Hemorrhage remains a leading cause of preventable mortality in trauma.",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 90
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_de2ae54dc4ee67df4ab90975",
+      "text": "Existing massive transfusion (MT) prediction scores are often context-specific and limited by resource availability.",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 91,
+        "end_char": 207
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8b14b5d5e30c4da56bf47ba7",
+      "text": "This study aimed to identify early transfusion predictors in a high-volume civilian trauma center and develop a simplified, locally applicable scoring system.",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 208,
+        "end_char": 366
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_129ec918131d1ea989afb028",
+      "text": "Patients and methods This retrospective cohort study analyzed trauma registry data from a level 1 trauma center over 2 years (July 2022-July 2024).",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 367,
+        "end_char": 514
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_572758042d0aa4e01bea3770",
+      "text": "All trauma patients with an Injury Severity Score (ISS) ≥16 were included.",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 515,
+        "end_char": 589
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_95644bf6ad945c67491e4e14",
+      "text": "Massive transfusion was defined using standard composite criteria.",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 590,
+        "end_char": 656
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0b8640e0464dec989cd43971",
+      "text": "Clinical variables, imaging findings, and laboratory parameters were analyzed using logistic regression.",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 657,
+        "end_char": 761
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7d3781d5d9f666f1d2d51407",
+      "text": "Significant predictors were incorporated into a regression coefficient-based scoring system, and diagnostic performance was assessed using receiver operating characteristic (ROC) analysis.",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 762,
+        "end_char": 950
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3acba137f35aa5580969ddc3",
+      "text": "Results Among 687 patients, 36 (5.2%) required MT.",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 951,
+        "end_char": 1001
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f8d6435a2ddb29d8c023101b",
+      "text": "On multivariable analysis, systolic blood pressure (SBP) ≤90 mm",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1002,
+        "end_char": 1065
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3d296b0d3051b929ad975040",
+      "text": "Hg [odds ratio (OR) = 8.15], heart rate (HR) >120 bpm (OR = 4.27), packed cell volume (PCV)",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1066,
+        "end_char": 1157
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_de27bc48112ed8cd97b10bde",
+      "text": "≤30 (OR = 3.76), base deficit (BD) ≥6",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1158,
+        "end_char": 1195
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1e5719bc9d0808e6d94d647b",
+      "text": "mmol/L (OR = 4.15), lactate ≥5 mmol/L (OR = 2.62), and mean arterial pressure (MAP) <70",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1196,
+        "end_char": 1283
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7999e93e386f426f28233eb4",
+      "text": "mm Hg (OR = 8.81) were significant predictors (all  p  < 0.01).",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1284,
+        "end_char": 1347
+      },
+      "l_node_id": "14",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9fa210677a9e51a03981f8f1",
+      "text": "Arterial pH was not predictive.",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1348,
+        "end_char": 1379
+      },
+      "l_node_id": "15",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_059164b6919de277e1d23bb8",
+      "text": "A model incorporating SBP, HR, and BD demonstrated good calibration and fair discrimination [area under the curve (AUC) = 0.753].",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1380,
+        "end_char": 1509
+      },
+      "l_node_id": "16",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_be95049abdb6d94a3bee38f1",
+      "text": "A simplified three-variable score demonstrated high sensitivity (98.5%) when two or more parameters were positive.",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1510,
+        "end_char": 1624
+      },
+      "l_node_id": "17",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_95e821a378568b96c2903911",
+      "text": "Conclusion A concise combination of physiological and biochemical parameters can reliably predict the need for MT.",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1625,
+        "end_char": 1739
+      },
+      "l_node_id": "18",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_727ea08a2d54f650049cabc1",
+      "text": "The proposed trauma transfusion trigger offers a pragmatic,",
+      "evidence_id": "ev_a8389ac578e2c405eef804fe",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a8389ac578e2c405eef804fe"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-484_175-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c20a2f9de485fb9311e8ef4b214b1c84de3740f509620adbfcf61e0505fe421e",
+        "response_sha256": "8203c08f1b351609af9be5f85288302226a6a0419ab5a62f48d6e7cb9aeff402",
+        "started_at": "2026-09-28T12:49:32.448261+00:00",
+        "completed_at": "2026-09-28T12:49:33.058051+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1740,
+        "end_char": 1799
+      },
+      "l_node_id": "19",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a8389ac578e2c405eef804fe.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a8389ac578e2c405eef804fe.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_785b9ab314347916966a9c94",
+      "text": "An 18-year-old man arrives at the hospital emergency department transported by a basic life support unit.",
+      "evidence_id": null,
+      "clinical_case_id": "484_175",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:00.456066+00:00",
+        "completed_at": "2026-10-03T19:35:00.759731+00:00",
+        "elapsed_seconds": 0.304,
+        "input_sha256": "6c1e1421c9f37ee30561078eaf89a47b4a5f720b824749a7e05da32070093a2a",
+        "response_sha256": "7e22e2d857fcf1d30bc14de64f1f0dfc0e299013aa4a2d0b79c4e31d2e4c961a",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 105
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_dc3f8084df4ce622e071c72a",
+      "text": "He has been hit by a car while riding a bicycle.",
+      "evidence_id": null,
+      "clinical_case_id": "484_175",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:00.456066+00:00",
+        "completed_at": "2026-10-03T19:35:00.759731+00:00",
+        "elapsed_seconds": 0.304,
+        "input_sha256": "6c1e1421c9f37ee30561078eaf89a47b4a5f720b824749a7e05da32070093a2a",
+        "response_sha256": "7e22e2d857fcf1d30bc14de64f1f0dfc0e299013aa4a2d0b79c4e31d2e4c961a",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 106,
+        "end_char": 154
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_0e20628307b2df8e7eece589",
+      "text": "On arrival he has a heart rate of 115 bpm, a blood pressure of 110/75 mmHg, a palpable radial pulse, a capillary refill of 2.5 seconds and a respiratory rate of 25 rpm.",
+      "evidence_id": null,
+      "clinical_case_id": "484_175",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:00.456066+00:00",
+        "completed_at": "2026-10-03T19:35:00.759731+00:00",
+        "elapsed_seconds": 0.304,
+        "input_sha256": "6c1e1421c9f37ee30561078eaf89a47b4a5f720b824749a7e05da32070093a2a",
+        "response_sha256": "7e22e2d857fcf1d30bc14de64f1f0dfc0e299013aa4a2d0b79c4e31d2e4c961a",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 155,
+        "end_char": 323
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

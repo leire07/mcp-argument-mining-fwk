@@ -1,0 +1,14 @@
+{
+  "case_id": "65_218",
+  "evidence_id": "ev_b2df93356e332c9d4d291321",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 56-year-old man, diabetic and moderately overweight, presents a discrete hepatomegaly.\nThe patient indicates that he is not a regular drinker, only exceptionally does he drink some wine.\nA liver biopsy shows accumulations of clear cytoplasmic vacuoles in 50% of the hepatocytes.\nMultiple inflammatory foci with neutrophils, Mallory's hyaline degeneration and fibrosis around the terminal hepatic venules.\n\nClinical question:\nPoint out the correct answer in this case:\n\nEvidence passage:\nwith an acceptable safety and tolerability profile. No MASH-targeted pharmacotherapy can currently be recommended for the cirrhotic stage. Management of MASH-related cirrhosis includes adaptations of metabolic drugs, nutritional counselling, surveillance for portal hypertension and HCC, as well as liver transplantation in decompensated cirrhosis.\n",
+  "prompt_sha256": "c08189279620a4ec6a6f4f1c32c6ba3c087249b7a3887dc804cd208fc528f20d",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTKjwouqhisXjUu7mmuS3nO97lp",
+  "timestamp": "2026-10-07T19:20:09.538803+00:00",
+  "elapsed_seconds": 2.917,
+  "gold_opened": false
+}

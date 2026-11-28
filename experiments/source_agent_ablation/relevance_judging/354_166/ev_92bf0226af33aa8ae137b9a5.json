@@ -1,0 +1,14 @@
+{
+  "case_id": "354_166",
+  "evidence_id": "ev_92bf0226af33aa8ae137b9a5",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA pregnant woman, 10 weeks pregnant, comes to the emergency room with a blood pressure of 160/105 mmHg.\nShe was in good general condition, with only mild headache, which was the reason for taking her blood pressure.\nAfter 4 hours of rest she presented with a blood pressure of 150/95mmHg.\nA complete blood count is normal and proteinuria is negative.\n\nClinical question:\nWhat type of hypertension is present?\n\nEvidence passage:\nPregnancies complicated by chronic hypertension are at increased risk for the development of superimposed preeclampsia, abruptio placentae, and poor perinatal outcome. The frequency of these complications is particularly increased in patients with severe hypertension and those with preexisting cardiovascular and renal disease. Such women should receive appropriate antihypertensive therapy and frequent evaluations of maternal and fetal well-being. In contrast, in patients with mild essential chronic hypertension, the maternal and perinatal benefits from antihypertensive medications are highly controversial. A review of the literature revealed two placebo-controlled studies, four trials comparing treatment versus no medication, and three comparisons of methyldopa and oxprenolol. In only one of these studies were subjects randomized in the first trimester. No differences in pregnancy outcome were found with the use of antihypertensive drugs. Evaluation of the woman with chronic hypertension who is considering pregnancy should begin before conception to establish the cause and severity of the hypertension. Appropriate management should include frequent evaluation of maternal and fetal well-being; antihypertensive medications may be useful in patients with severe disease as well as in those with target organ involvement.\n",
+  "prompt_sha256": "821b2cb6ad7e14de5743c13480c9a7a07e11d4ac52c43512c631208bd67760fd",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPkOqCtSMjnXsjL3riWxmySEg5g",
+  "timestamp": "2026-10-07T19:16:24.706850+00:00",
+  "elapsed_seconds": 0.75,
+  "gold_opened": false
+}

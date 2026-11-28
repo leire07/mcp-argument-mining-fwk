@@ -1,0 +1,14 @@
+{
+  "case_id": "87_54",
+  "evidence_id": "ev_f7efd65cfc5d69af472820fa",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nAn 81-year-old patient consults for an episode of syncope.\nHe reports dyspnea on exertion for a year.\nOn cardiac auscultation there is a 3/6 systolic murmur on the left sternal border radiating to the carotids and tip.\n\nClinical question:\nWhich pathology seems most likely?\n\nEvidence passage:\nLeft ventricular hypertrophy (LVH) is a not uncommon finding on cardiac imaging, seen in 10-20% of adults. LVH can represent a response to a physiological load on the heart (either by athletic training, hypertension, or structural heart issues) or it can represent a primary pathology (e.g. infiltrative disorders, including cardiac amyloidosis and sarcoidosis) or familial/genetic conditions (e.g. hypertrophic cardiomyopathy). LVH is an independent risk factor for adverse cardiovascular events, regardless of its etiology. In this review, we survey the etiologies, clinical approach, and use of multimodality imaging in those with LVH.\n",
+  "prompt_sha256": "2d5724835b1311d54d9cc068411783b79713d7066c852fa18c7b31cb5bf8cb6f",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQNxRjBzVzfOY3XGZSXWqQ7L7JC",
+  "timestamp": "2026-10-07T19:17:03.432830+00:00",
+  "elapsed_seconds": 0.601,
+  "gold_opened": false
+}

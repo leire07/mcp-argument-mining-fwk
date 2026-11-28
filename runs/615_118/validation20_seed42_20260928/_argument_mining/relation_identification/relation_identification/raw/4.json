@@ -1,0 +1,85 @@
+{
+  "AIF": {
+    "descriptorfulfillments": null,
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 3
+      },
+      {
+        "edgeID": 1,
+        "fromID": 3,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 1,
+        "toID": 5
+      },
+      {
+        "edgeID": 3,
+        "fromID": 5,
+        "toID": 4
+      },
+      {
+        "edgeID": 80000,
+        "fromID": 2,
+        "toID": 90000
+      },
+      {
+        "edgeID": 80001,
+        "fromID": 90000,
+        "toID": 4
+      }
+    ],
+    "locutions": [],
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "The Thessaly test at 20 degrees of knee flexion had a high diagnostic accuracy rate of 94% in the detection of tears of the medial meniscus and 96% in the detection of tears of the lateral meniscus, and it had a low rate of false-positive and false-negative recordings.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "Other traditional clinical examination tests, with the exception of joint-line tenderness, which presented a diagnostic accuracy rate of 89% in the detection of lateral meniscal tears, showed inferior rates.",
+        "type": "L"
+      },
+      {
+        "nodeID": 2,
+        "text": "The Thessaly test at 20 degrees of knee flexion had a high diagnostic accuracy rate of 94% in the detection of tears of the medial meniscus and 96% in the detection of tears of the lateral meniscus, and it had a low rate of false-positive and false-negative recordings.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 4,
+        "text": "Other traditional clinical examination tests, with the exception of joint-line tenderness, which presented a diagnostic accuracy rate of 89% in the detection of lateral meniscal tears, showed inferior rates.",
+        "type": "I"
+      },
+      {
+        "nodeID": 5,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 90000,
+        "scheme": "Default Conflict",
+        "schemeID": "71",
+        "text": "Default Conflict",
+        "timestamp": "",
+        "type": "CA"
+      }
+    ],
+    "participants": [],
+    "schemefulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "The Thessaly test at 20 degrees of knee flexion had a high diagnostic accuracy rate of 94% in the detection of tears of the medial meniscus and 96% in the detection of tears of the lateral meniscus, and it had a low rate of false-positive and false-negative recordings.\nOther traditional clinical examination tests, with the exception of joint-line tenderness, which presented a diagnostic accuracy rate of 89% in the detection of lateral meniscal tears, showed inferior rates."
+  }
+}

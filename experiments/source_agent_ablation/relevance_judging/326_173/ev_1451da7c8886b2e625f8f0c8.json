@@ -1,0 +1,14 @@
+{
+  "case_id": "326_173",
+  "evidence_id": "ev_1451da7c8886b2e625f8f0c8",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 35-year-old man suffers a high-voltage electrical burn (3000 volts) from direct contact with wire with his left hand.\n\nClinical question:\nOn admission he presents flexion contracture of the hand, pallor of the fingers and absence of radial and ulnar pulse on palpation What is the emergency invasive measure to be performed?\n\nEvidence passage:\nElectrical injuries are still cause of elevated morbidity and mortality, with high amputation rate. Predictors for amputation can support physicians in the surgical care and decision-making. Reconstruction remains challenging in this type of injury: the surgical management with early decompression, serial necrectomies and delayed early reconstruction remains the procedure of choice at our unit.\n",
+  "prompt_sha256": "e33856417f7970c9322e2ec2da7797e45c9c777f15e0eba015135f5e55c44ff6",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSk3nw9GHdGgq1gfvoDYSdw7NOB",
+  "timestamp": "2026-10-07T19:19:31.629219+00:00",
+  "elapsed_seconds": 1.101,
+  "gold_opened": false
+}

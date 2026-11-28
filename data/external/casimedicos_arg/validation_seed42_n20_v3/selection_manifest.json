@@ -1,0 +1,216 @@
+{
+  "dataset": "HiTZ/casimedicos-arg",
+  "configuration": "en",
+  "split": "validation",
+  "requested_split": "validation",
+  "test_rows_read_by_experiment": false,
+  "validation_size": 63,
+  "eligible_non_null_rows": 55,
+  "pre_sampling_exclusions": [
+    {
+      "validation_row_index": 2,
+      "case_id": "315_136",
+      "reason": "null_text"
+    },
+    {
+      "validation_row_index": 4,
+      "case_id": "429_114",
+      "reason": "null_text"
+    },
+    {
+      "validation_row_index": 5,
+      "case_id": "540_4",
+      "reason": "null_text"
+    },
+    {
+      "validation_row_index": 15,
+      "case_id": "444_104",
+      "reason": "null_text"
+    },
+    {
+      "validation_row_index": 22,
+      "case_id": "423_89",
+      "reason": "null_text"
+    },
+    {
+      "validation_row_index": 32,
+      "case_id": "288_227",
+      "reason": "null_text"
+    },
+    {
+      "validation_row_index": 41,
+      "case_id": "102_87",
+      "reason": "null_text"
+    },
+    {
+      "validation_row_index": 43,
+      "case_id": "218_123",
+      "reason": "null_text"
+    }
+  ],
+  "seed": 42,
+  "sample_size": 20,
+  "selection_algorithm": "random.Random(seed).sample(validation indices with non-null text, n)",
+  "selected": [
+    {
+      "selection_order": 1,
+      "validation_row_index": 48,
+      "case_id": "571_170",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/571_170.json",
+      "case_sha256": "c117577daa9bef8334952cc0ed936b784aa7140f49e8b1f33d24185c1bca8d91",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 2,
+      "validation_row_index": 10,
+      "case_id": "121_114",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/121_114.json",
+      "case_sha256": "1dd15a6cac9c6beb0af7ec6916fa8b86d12bf214018821c40bbaa478c702e8b9",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 3,
+      "validation_row_index": 1,
+      "case_id": "233_104",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/233_104.json",
+      "case_sha256": "3e3d76e3946ba7dff12c5d49fc5e5ec59130075a4c5afbe3177e17a46d3b1eb8",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 4,
+      "validation_row_index": 55,
+      "case_id": "354_166",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/354_166.json",
+      "case_sha256": "2f78174e9ce1be331d5db2207c14d88117bcc591a007579504e35be7f9f731e4",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 5,
+      "validation_row_index": 21,
+      "case_id": "467_92",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/467_92.json",
+      "case_sha256": "f3791a58058a301c722e3ea0429b743486519a491c0d35b286d1f6007e57a796",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 6,
+      "validation_row_index": 19,
+      "case_id": "617_119",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/617_119.json",
+      "case_sha256": "608cc66c682eb339b0adbb5498ef9dd38b341b867f3ac793f8c3a97b815aa0cc",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 7,
+      "validation_row_index": 18,
+      "case_id": "320_142",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/320_142.json",
+      "case_sha256": "9a8e118dbad564cfd58c4129e800e416ac03549b8c1155193ebb6e1bdd166197",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 8,
+      "validation_row_index": 11,
+      "case_id": "241_229",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/241_229.json",
+      "case_sha256": "88ee83385b2613b71356be09e1cae4e485f823455e1181d49c393baa7043c9e6",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 9,
+      "validation_row_index": 9,
+      "case_id": "16_131",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/16_131.json",
+      "case_sha256": "d5e731b8af531a84211933269a97430693cae838458186a4728a64cf3ee8cf37",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 10,
+      "validation_row_index": 51,
+      "case_id": "91_35",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/91_35.json",
+      "case_sha256": "867b4796c04a18bb8ca25efdc4e2f8c6311b7adc5e29069f2ae6dc3c2ef94f87",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 11,
+      "validation_row_index": 40,
+      "case_id": "87_54",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/87_54.json",
+      "case_sha256": "382bbd4416ce4b97a012a2d5f5414bdf771f2a1f3cb642b6e3d528e446c78938",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 12,
+      "validation_row_index": 8,
+      "case_id": "299_104",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/299_104.json",
+      "case_sha256": "b3c80d58427078b1ea31461a52587d661d6114e172fd14776460ab614cf2e444",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 13,
+      "validation_row_index": 45,
+      "case_id": "566_149",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/566_149.json",
+      "case_sha256": "831d5993b494554f35d632b9513439633ba36cc62ff7c02f26657b6038b78777",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 14,
+      "validation_row_index": 33,
+      "case_id": "460_174",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/460_174.json",
+      "case_sha256": "46de62fa7dbe4cf3e8f656e60db78854d02fb39497da57b3c4a5dcd15e311618",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 15,
+      "validation_row_index": 3,
+      "case_id": "235_107",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/235_107.json",
+      "case_sha256": "7905c1802e9328a3d2ff65093b736a2323367014a380d4c2afb0073df689f0f1",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 16,
+      "validation_row_index": 60,
+      "case_id": "615_118",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/615_118.json",
+      "case_sha256": "597420521a5356f1381648533e0b50cb7ccb0a3a5cb4388a92b91363adeacb3e",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 17,
+      "validation_row_index": 53,
+      "case_id": "50_160",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/50_160.json",
+      "case_sha256": "a8517a0ffaf37b9598def00b4893d72a0a26c8731b5280f7282cb30ea34aa600",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 18,
+      "validation_row_index": 17,
+      "case_id": "555_51",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/555_51.json",
+      "case_sha256": "7c261fc5e5bf4fa0153e27ad17d8e861dedd18fcab7c9e137644ddce64b25e9b",
+      "combined_vignette_question": false
+    },
+    {
+      "selection_order": 19,
+      "validation_row_index": 56,
+      "case_id": "531_58",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/531_58.json",
+      "case_sha256": "070189498cfdd780e0e604fb760a85f6edb950c4ce809eeaf7efd645a77e5608",
+      "combined_vignette_question": true
+    },
+    {
+      "selection_order": 20,
+      "validation_row_index": 38,
+      "case_id": "61_92",
+      "case_file": "data/external/casimedicos_arg/validation_seed42_n20_v3/cases/61_92.json",
+      "case_sha256": "0c92068fd99426a9e389157297ea05440ea746b69dcebf9a8f4bddfa2353f48e",
+      "combined_vignette_question": false
+    }
+  ]
+}

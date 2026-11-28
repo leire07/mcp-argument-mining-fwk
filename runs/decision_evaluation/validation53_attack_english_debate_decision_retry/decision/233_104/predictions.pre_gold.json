@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "233_104",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "1- Gynecological examination.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-233_104",
+    "timestamp": "2026-10-03T17:30:48.091718+00:00",
+    "prompt_sha256": "dba50fc933ce800706f970e5ae48ff6fd94c3b8b17b56d3c4103f16f5ee4414a",
+    "input_hashes": {
+      "case": "3e3d76e3946ba7dff12c5d49fc5e5ec59130075a4c5afbe3177e17a46d3b1eb8"
+    },
+    "provider_response_id": "chatcmpl-EUxrLgVBYIAJvsBqhv6gBFFyjbc61"
+  },
+  {
+    "case_id": "233_104",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "1- Gynecological examination.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-233_104",
+    "timestamp": "2026-10-03T17:30:48.930212+00:00",
+    "prompt_sha256": "465e3662709c43e00c9950cb9a88d67cd28c47beac488321b0db6ad152f17335",
+    "input_hashes": {
+      "case": "3e3d76e3946ba7dff12c5d49fc5e5ec59130075a4c5afbe3177e17a46d3b1eb8",
+      "evidence": "675fd8b586bffad404487c237ba44689ce0e3137d7a6ccfadcfe7afbb2b8c302"
+    },
+    "provider_response_id": "chatcmpl-EUxrMeh7Iwi2SkibRe2uDfE1xeO8m"
+  },
+  {
+    "case_id": "233_104",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "1- Gynecological examination.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-233_104",
+    "timestamp": "2026-10-03T17:30:49.804458+00:00",
+    "prompt_sha256": "a23a380010f9cf64a31e765db1120fbd74de3ece5abf3162a7363f23a1e6e827",
+    "input_hashes": {
+      "case": "3e3d76e3946ba7dff12c5d49fc5e5ec59130075a4c5afbe3177e17a46d3b1eb8",
+      "propositions": "91b365d40743facc4c62fe218246645c082146b295f8425e45e337421c42ee7a"
+    },
+    "provider_response_id": "chatcmpl-EUxrNRlRNz6xlK9frr6UEioqkbjd9"
+  },
+  {
+    "case_id": "233_104",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "1- Gynecological examination.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-233_104",
+    "timestamp": "2026-10-03T17:30:51.220408+00:00",
+    "prompt_sha256": "6047c7ef365b489d07d0cb40c1928c272e2b10fab87a64a7ee777d621a1db2fe",
+    "input_hashes": {
+      "case": "3e3d76e3946ba7dff12c5d49fc5e5ec59130075a4c5afbe3177e17a46d3b1eb8",
+      "xaif": "12db5d55e89a9f141eaa3075b8390293fde6256782f55e5b204764a24e720b25",
+      "provenance": "560c12cd8f086ac14bc7be1cf20214872477c6c6fc9dd8b2eed45099929ab16d"
+    },
+    "provider_response_id": "chatcmpl-EUxrOyuqPsFmc8TPkh0vlrWWNklUd"
+  }
+]

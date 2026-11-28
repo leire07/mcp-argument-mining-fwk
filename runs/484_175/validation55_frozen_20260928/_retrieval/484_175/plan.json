@@ -1,0 +1,31 @@
+{
+  "clinical_aspects": [
+    "Trauma-related hemorrhagic shock classification",
+    "Physiologic parameters in hypovolemia/hemorrhage (heart rate, blood pressure, respiratory rate, capillary refill, pulse)",
+    "ATLS classes of hemorrhage and estimated blood volume loss",
+    "Initial fluid and blood resuscitation thresholds in trauma"
+  ],
+  "rationale": "The question asks for interpretation of trauma vital signs in terms of percentage blood volume loss and corresponding resuscitation needs. Standard trauma and emergency medicine guidelines (especially ATLS-based hemorrhagic shock classification) are the primary evidence source. Complementary literature may help validate the predictive value and limitations of physiologic signs for estimating hemorrhage severity.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify trauma guidelines and hemorrhagic shock classifications that relate vital signs to estimated blood volume loss and initial resuscitation recommendations.",
+      "queries": [
+        "ATLS hemorrhagic shock classification blood volume loss vital signs",
+        "trauma hemorrhagic shock classes tachycardia blood pressure respiratory rate fluid resuscitation",
+        "Advanced Trauma Life Support class I II III IV hemorrhage",
+        "trauma guidelines estimated blood loss physiologic parameters blood replacement"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews or studies evaluating the accuracy and use of vital signs to classify hemorrhagic shock severity in trauma patients.",
+      "queries": [
+        "vital signs predicting blood loss trauma review",
+        "hemorrhagic shock classification physiologic parameters trauma patients",
+        "accuracy of ATLS hemorrhage classes systematic review",
+        "trauma hypovolemia heart rate blood pressure respiratory rate blood loss estimation"
+      ]
+    }
+  ]
+}

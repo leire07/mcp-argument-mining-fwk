@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "61_92",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "4- Place a cervical collar and refer to radiology for cervical spine and lower extremity imaging.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-61_92",
+    "timestamp": "2026-10-03T17:32:33.179095+00:00",
+    "prompt_sha256": "b86d1bf4c74169da3d2a1f4401d3724151f7e6300deb86b3892730dd91a0a747",
+    "input_hashes": {
+      "case": "0c92068fd99426a9e389157297ea05440ea746b69dcebf9a8f4bddfa2353f48e"
+    },
+    "provider_response_id": "chatcmpl-EUxt3Wpv1CQJm88pAakPJop0qdroP"
+  },
+  {
+    "case_id": "61_92",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "4- Place a cervical collar and refer to radiology for cervical spine and lower extremity imaging.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-61_92",
+    "timestamp": "2026-10-03T17:32:33.650320+00:00",
+    "prompt_sha256": "5517b0342684e345e41236706d1c671a116956ab79c0eb909545c390b42da8a5",
+    "input_hashes": {
+      "case": "0c92068fd99426a9e389157297ea05440ea746b69dcebf9a8f4bddfa2353f48e",
+      "evidence": "4e7e3f3c53a31d5dbd8c267d26a6c8d3edea5cf101075fac85d05b2cdd519adf"
+    },
+    "provider_response_id": "chatcmpl-EUxt3m0McEvIiYnE55yfv6NaATAKB"
+  },
+  {
+    "case_id": "61_92",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "4- Place a cervical collar and refer to radiology for cervical spine and lower extremity imaging.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-61_92",
+    "timestamp": "2026-10-03T17:32:34.158916+00:00",
+    "prompt_sha256": "edc32279d967611105c3a7779a6e34041ff38f8ed8c0dcd979065bf67e997176",
+    "input_hashes": {
+      "case": "0c92068fd99426a9e389157297ea05440ea746b69dcebf9a8f4bddfa2353f48e",
+      "propositions": "975db6ee34ccf941f1f8b2734e8a8e9b076de8692758749edaad21e5472ad024"
+    },
+    "provider_response_id": "chatcmpl-EUxt4I3f0uAxzz5u3CeoRTmSzPm1p"
+  },
+  {
+    "case_id": "61_92",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "4- Place a cervical collar and refer to radiology for cervical spine and lower extremity imaging.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-61_92",
+    "timestamp": "2026-10-03T17:32:34.703584+00:00",
+    "prompt_sha256": "190fbd21f2ed860610ee0a9ca07720c9b08d5ca70509cb1062aff6ae99881fe1",
+    "input_hashes": {
+      "case": "0c92068fd99426a9e389157297ea05440ea746b69dcebf9a8f4bddfa2353f48e",
+      "xaif": "8e137d665ce56b4951f51e5b560b4c7915de2bc0a9bb445ca1120f3c2ee2e21a",
+      "provenance": "cb6ef80e1fdcfc65a856bf500f0a422ff44a044811f40a399c59d072ed524489"
+    },
+    "provider_response_id": "chatcmpl-EUxt4AdBw7WWCw6FwXo0S7kmpWnZ5"
+  }
+]

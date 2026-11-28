@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Infant with prolonged high fever and generalized cephalocaudal rash",
+    "Conjunctivitis and cough associated with febrile exanthem",
+    "Whitish spots on buccal mucosa compatible with Koplik spots",
+    "Differential diagnosis among measles, Kawasaki disease, scarlet fever, drug eruption, and infectious mononucleosis",
+    "Diagnostic clinical criteria and distinguishing findings for measles in children"
+  ],
+  "rationale": "The question asks for the most probable diagnosis in a pediatric febrile exanthem case with classic measles-associated features. Evidence is needed on diagnostic criteria and distinguishing clinical signs versus competing diagnoses. Guidelines can provide authoritative diagnostic criteria and public health case definitions, while literature can support the specificity and differential diagnostic value of Koplik spots, conjunctivitis, cough, and rash progression.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify current guideline or public health diagnostic criteria for measles and differentiation from Kawasaki disease and other pediatric febrile exanthems.",
+      "queries": [
+        "measles clinical diagnosis Koplik spots conjunctivitis cough rash guideline",
+        "WHO measles case definition children",
+        "CDC measles clinical features differential diagnosis Kawasaki disease",
+        "pediatric febrile exanthem guideline measles scarlet fever drug eruption"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews or clinical studies describing the diagnostic accuracy and distinguishing clinical features of measles versus other causes of fever and rash in children.",
+      "queries": [
+        "measles Koplik spots diagnostic value review",
+        "clinical features differentiating measles from Kawasaki disease children",
+        "pediatric fever rash differential diagnosis measles review",
+        "measles conjunctivitis cough cephalocaudal rash clinical presentation study"
+      ]
+    }
+  ]
+}

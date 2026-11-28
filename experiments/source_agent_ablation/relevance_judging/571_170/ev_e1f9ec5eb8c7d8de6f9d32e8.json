@@ -1,0 +1,14 @@
+{
+  "case_id": "571_170",
+  "evidence_id": "ev_e1f9ec5eb8c7d8de6f9d32e8",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 75-year-old woman on sertraline treatment who comes to the emergency department with confusional symptoms.\nThere is no evidence of edema and blood pressure is 130/70.\nThe blood test shows Na 126 mEq/l and K 4 mEq/l, natriuria is 45 mEq/l and diuretic intake has been ruled out.\n\nClinical question:\nWhich of the following is the most correct approach?\n\nEvidence passage:\nNumerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred.\n",
+  "prompt_sha256": "a27099c325415a39473fcc8f1028b02616ccc99f4ea24e2c702df14b4ea3c994",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPS2GNagltVQL3U5cjKGTM2hLav",
+  "timestamp": "2026-10-07T19:16:07.102973+00:00",
+  "elapsed_seconds": 0.874,
+  "gold_opened": false
+}

@@ -1,0 +1,765 @@
+{
+  "schema_version": "1.0",
+  "case_id": "504_87",
+  "source_run": "C:/Users/leire/Escritorio/AAMAS/2027/FWK-MAS/runs/504_87/validation55_frozen_20260928/_retrieval/504_87",
+  "tool_events_raw": [
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "PANDAS guideline group A beta-hemolytic streptococcus OCD tics",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "Sydenham chorea guideline streptococcal infection neuropsychiatric",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.31300000000010186,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(PANDAS guideline group A beta-hemolytic streptococcus OCD tics) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/0c97f777883749628e68289bee959de1.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [\n      \"A\"\n    ],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.7350000000005821,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(Sydenham chorea guideline streptococcal infection neuropsychiatric) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/acebb22b7eb6465c98eac6be9e604a01.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "TITLE_ABS:(PANDAS OR PANS OR Sydenham chorea) AND TITLE_ABS:(group A streptococcal OR streptococcus OCD tics) AND PUB_TYPE:(guideline OR consensus)",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "TITLE_ABS:(acute onset OCD child tics chorea streptococcus) AND PUB_TYPE:(consensus OR guideline)",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.4680000000007567,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(TITLE_ABS:(acute onset OCD child tics chorea streptococcus) AND PUB_TYPE:(consensus OR guideline)) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n  \"raw_files\": [\n    \"raw/879eaf32e3114b8d84b850c28766d310.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.5930000000007567,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(TITLE_ABS:(PANDAS OR PANS OR Sydenham chorea) AND TITLE_ABS:(group A streptococcal OR streptococcus OCD tics) AND PUB_TYPE:(guideline OR consensus)) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n  \"raw_files\": [\n    \"raw/00900b1e14a1457397269000397aabb2.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "assess_evidence",
+      "args": {
+        "evidence_ids": [],
+        "relevance_scores": [],
+        "reasons": []
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "assess_evidence",
+      "seconds": 0.0,
+      "response": {
+        "recorded": 0
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "TITLE_ABS:(PANDAS group A beta-hemolytic streptococcal infection OCD tics children review)",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 1.0319999999992433,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [\n    {\n      \"evidence_id\": \"ev_4a2e3299a1479a322565a1dc\",\n      \"document_id\": \"PMID:25309889\",\n      \"title\": \"No Cases of PANDAS on Follow-Up of Patients Referred to a Pediatric Movement Disorders Clinic.\",\n      \"passage_text\": \"Introduction Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infection (PANDAS) remains a controversial diagnosis and it is unclear how frequently it is encountered in clinical practice. Our study aimed to determine how many children with acute-onset tics and/or Obsessive-Compulsive Disorder (OCD) met criteria for PANDAS. Materials and methods A retrospective review was performed on 39 children who presented to a movement disorders clinic with acute-onset tics or OCD from 2005 to 2012. Results Out of 284 patients seen over the course of 7 years, only 39 had acute-onset tics and/or OCD symptoms. None of the 39 children who presented to us acutely met full criteria for PANDAS. Thirty-eight percent had no association between their symptoms and group A beta-hemolytic streptococcal infection, while 54% had prior inconclusive laboratory testing done and no exacerbations during the course of the study. Only 8% of patients had an acute exacerbation after their initial visit; however, testing for GAHBS in these patients was negative Discussion: Our results support the notion that PANDAS, if it exists, is an exceedingly rare diagnosis encountered in a pediatric movement disorder clinic. While none of our patients met criteria for PANDAS, two with acute-onset OCD would have met criteria for pediatric acute-onset neuropsychiatric syndrome (PANS) indicating that PANS may be a more appropriate diagnosis.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/25309889\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"research-article\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.3389/fped.2014.00104\",\n      \"pmid\": \"25309889\",\n      \"pmcid\": \"PMC4174741\",\n      \"retrieval_query\": \"TITLE_ABS:(PANDAS group A beta-hemolytic streptococcal infection OCD tics children review)\",\n      \"retrieved_at\": \"2026-09-28T12:40:44.482975+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/7a9e995dab2842a7906786c76e8def89.json\"\n    }\n  ],\n  \"hit_count\": 1,\n  \"query\": \"TITLE_ABS:(PANDAS group A beta-hemolytic streptococcal infection OCD tics children review)\",\n  \"raw_files\": [\n    \"raw/7a9e995dab2842a7906786c76e8def89.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 2.3439999999991414,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [\n    {\n      \"evidence_id\": \"ev_ac477bcb55b4e18ef474972f\",\n      \"document_id\": \"PMID:39163422\",\n      \"title\": \"Pediatric Autoimmune Neuropsychiatric Disorders Associated With Streptococcal Infections (PANDAS)\",\n      \"passage_text\": \"Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (PANDAS) involve the sudden onset of neuropsychiatric symptoms, including obsessions, compulsions, and various tics. These conditions are characterized by the rapid development of severe behavioral symptoms in children triggered by infections, particularly streptococcal infections. PANDAS is a rare autoimmune disorder that was first described in 1998 by Swedo et al, and is characterized by the sudden onset of obsessive-compulsive or tic disorder symptoms following group A streptococcus infection. PANDAS is typically diagnosed in certain pediatric and prepubertal populations who have had a recent or currently have a group A beta-hemolytic streptococcus infection. PANDAS was initially categorized under postinfectious syndromes and defined as pediatric infection-triggered autoimmune neuropsychiatric disorders. Later, in 2010, these disorders were reclassified as pediatric acute-onset neuropsychiatric syndromes (PANS). PANS encompass acute-onset cases with obsessions, compulsions, and heterogeneous tics not solely triggered by infections but by other factors (eg, environmental factors, emotional stress, or exposure to oxidative toxins). PANS may involve severe eating restrictions in addition to at least 2 severe neuropsychiatric symptoms, including choreiform movements, sensory disturbances, and even hallucinations. PANS may also include somatic symptoms, ranging from sleep-related motor disruptions to mydriasis, enuresis, and urinary dysfunction. The classification of PANDAS and PANS as distinct clinical entities is debated. Some theories suggest that PANDAS may be a variant of Sydenham chorea due to overlapping features and genetic predispositions. Physical symptoms of PANDAS can\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/39163422\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2024\",\n      \"publication_types\": [\n        \"Study Guide\"\n      ],\n      \"doi\": \"\",\n      \"pmid\": \"39163422\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)\",\n      \"retrieved_at\": \"2026-09-28T12:40:44.485974+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/61fa3e598efa4217a57f507c0c30eafb.json\"\n    },\n    {\n      \"evidence_id\": \"ev_4eb883d6ee41546574091b95\",\n      \"document_id\": \"PMID:39163422\",\n      \"title\": \"Pediatric Autoimmune Neuropsychiatric Disorders Associated With Streptococcal Infections (PANDAS)\",\n      \"passage_text\": \"include tics, sensitivity to sensory inputs, motor skill deterioration, sleep disorders, and joint pain; psychological symptoms can encompass obsessive-compulsive behaviors, anxiety, emotional lability, developmental regression, and depression. The diagnosis of PANDAS relies on clinical criteria, including the presence of obsessive-compulsive disorders or tic disorders, sudden onset of symptoms in childhood, episodic symptom course, association with streptococcal infection, and neurological abnormalities. Despite being a diagnosis of exclusion, prompt identification and management are crucial for patient outcomes. Comprehensive diagnostic evaluation includes psychoneurological assessments, infectious disease testing, autoimmune and endocrine evaluations, imaging, and genetic tests. Confirmation of streptococcal infection involves throat cultures and antibody tests, though these are not definitive markers for PANDAS. Neuroimaging in PANDAS patients often reveals basal ganglia abnormalities and can help distinguish PANDAS from other conditions. Treatment primarily involves antibiotics to address streptococcal infections, with β-lactams and macrolides being common choices. These antibiotics also have immunomodulatory, neuroprotective, and anti-inflammatory properties. Antibiotic prophylaxis and potential vaccinations against streptococcal infections are also being explored to prevent recurrence and manage symptoms. Overall, understanding the epidemiology, neuropathophysiology, diagnosis, and treatment of PANDAS is essential for improving patient care and outcomes in this rare and complex condition.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/39163422\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2024\",\n      \"publication_types\": [\n        \"Study Guide\"\n      ],\n      \"doi\": \"\",\n      \"pmid\": \"39163422\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)\",\n      \"retrieved_at\": \"2026-09-28T12:40:44.485974+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/61fa3e598efa4217a57f507c0c30eafb.json\"\n    },\n    {\n      \"evidence_id\": \"ev_87c15bcc335ebeadfaa09a90\",\n      \"document_id\": \"PMID:25658702\",\n      \"title\": \"Antineuronal antibodies in a heterogeneous group of youth and young adults with tics and obsessive-compulsive disorder.\",\n      \"passage_text\": \"Background and objective Antineuronal antibodies have been implicated in tic and obsessive compulsive disorders (OCD) associated with group A streptococcal infections. We investigated antineuronal autoantibody levels as well as antibody-mediated neuronal cell signaling activity, as previously reported for Sydenham chorea and pediatric autoimmune neuropsychiatric disorder associated with streptococci (PANDAS), to determine immunological profiles for a large cohort of children with tics and/or OCD. Methods Study participants (n=311; ages 4-27 years, 66% male) were selected from a larger group of individuals with self-reported neuropsychiatric symptoms (n=742) and included only those with accurate knowledge of group A streptococcal infection status, except for four individuals in whom streptococcal infection status was unknown. Healthy control samples (n=16; ages 5-14 years, 81% male), came from the National Institute of Mental Health and Yale University. In addition to serum donations, participants and/or legal guardians provided neuropsychiatric and related medical histories of symptoms that had lasted >1 year. Antineuronal immunoglobulin G (IgG) titers were measured by standard enzyme-linked immunosorbent assay (ELISA) and compared with mean titers of normal age-matched sera against lysoganglioside, tubulin, and dopamine receptors (D1R and D2R). Antibody-mediated signaling of calcium calmodulin dependent protein kinase II (CaMKII) activity in a human neuronal cell line (SK-N-SH) was tested in serum. Results Of 311 individuals, 222 (71%) had evidence of group A streptococcal infection, which was associated with tics and/or OCD status (p=0.0087). Sera from individuals with tics and/or OCD (n=261) had evidence of elevated serum IgG antibodies against human D1R (p<0.0001)\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/25658702\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Research Support, Non-U.S. Gov't\",\n        \"research-article\",\n        \"Journal Article\",\n        \"Research Support, N.I.H., Extramural\"\n      ],\n      \"doi\": \"10.1089/cap.2014.0048\",\n      \"pmid\": \"25658702\",\n      \"pmcid\": \"PMC4340634\",\n      \"retrieval_query\": \"TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)\",\n      \"retrieved_at\": \"2026-09-28T12:40:44.485974+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/61fa3e598efa4217a57f507c0c30eafb.json\"\n    },\n    {\n      \"evidence_id\": \"ev_b3ee1a51dc31e8e7e02ad087\",\n      \"document_id\": \"PMID:25658702\",\n      \"title\": \"Antineuronal antibodies in a heterogeneous group of youth and young adults with tics and obsessive-compulsive disorder.\",\n      \"passage_text\": \"and lysoganglioside (p=0.0001), and higher serum activation of CaMKII activity (p<0.0001) in a human neuronal cell line compared with healthy controls (n=16). Furthermore, patients with tics and OCD had significantly increased activation of CaMKII activity compared with patients with only tics or only OCD (p<0.033 for each). Conclusion Our study suggested a significant correlation of streptococcal-associated tics and OCD with elevated anti-D1R and antilysoganglioside antineuronal antibodies in serum concomitant with higher activation of CaMKII in human neuronal cells. Youth and young adults with chronic tics and OCD may have underlying infectious/immunologic etiology.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/25658702\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Research Support, Non-U.S. Gov't\",\n        \"research-article\",\n        \"Journal Article\",\n        \"Research Support, N.I.H., Extramural\"\n      ],\n      \"doi\": \"10.1089/cap.2014.0048\",\n      \"pmid\": \"25658702\",\n      \"pmcid\": \"PMC4340634\",\n      \"retrieval_query\": \"TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)\",\n      \"retrieved_at\": \"2026-09-28T12:40:44.485974+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/61fa3e598efa4217a57f507c0c30eafb.json\"\n    },\n    {\n      \"evidence_id\": \"ev_dfd84dfb27d6e720825e8f52\",\n      \"document_id\": \"PMID:26866234\",\n      \"title\": \"Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS)\",\n      \"passage_text\": \"The inclusion of a chapter on pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (or PANDAS) is essential to provide a history of the disease and provide current information about its association with Streptococcus pyogenes (group A streptococci), tics, obsessive compulsive disorder (OCD) and its relationship to Sydenham chorea (SC), which is the neurologic manifestation of acute rheumatic fever. PANDAS has been misunderstood and confusing to doctors since its discovery, but the original group of the first 50 cases as described by Dr Susan Swedo (Swedo, et al., 1998) has a similarity to Sydenham chorea that distinguishes this initial group from tic and OCD cases. As this chapter will examine, the acute onset is an important feature of these disorders, as are their piano-playing choreiform movements, enuresis, night-time fears, separation anxiety, learning regression, and handwriting disabilities. The most current literature, which has been recently published in the Journal of Child and Adolescent Psychopharmacology (Murphy, et al., 2015b; Murphy, Parker-Athill, Lewin, Storch, & Mutch, 2015a; Toufexis, et al., 2015; Gerardi, Casadonte, Patel, & Murphy, 2015; Chang, et al., 2015), provides new insight into the clinical phenotype of PANDAS; namely, a subgroup of pediatric acute-onset neuropsychiatric syndrome (PANS), which has been proposed to have multiple etiologies, including those that are genetic and immunologic, and that present either with or without preceding infections, such as with Streptococcus pyogenes (Toufexis, et al., 2015). PANS is a subtype of obsessive compulsive disorder (OCD) that presents with an abrupt onset or exacerbation of neuropsychiatric symptoms (Murphy, et al., 2015b), including moderate or severe OCD.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/26866234\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2016\",\n      \"publication_types\": [\n        \"Review\"\n      ],\n      \"doi\": \"\",\n      \"pmid\": \"26866234\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)\",\n      \"retrieved_at\": \"2026-09-28T12:40:44.485974+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/61fa3e598efa4217a57f507c0c30eafb.json\"\n    },\n    {\n      \"evidence_id\": \"ev_d8086ead1f728b03285bfb01\",\n      \"document_id\": \"PMID:26866234\",\n      \"title\": \"Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS)\",\n      \"passage_text\": \"Elevated anti-streptococcal antibody titers tended to have higher OCD severity and the symptoms tended to lead to sudden and severe impairment, due to comorbidities, such as anxiety, behavioral regression, depression, and suicidality. Comorbid tics in PANS were associated with decline in school performance, visuomotor impairment, eating disorders, deterioration of handwriting skills, and lower quality of life, as compared to children without tics (Murphy, et al., 2015b). In addition, clinical evaluation of youth with PANS and PANDAS and recommendations for diagnosis were reported from the 2013 PANS conference held at Stanford University where a group of clinicians and researchers who were academicians with clinical and research interest in PANDAS and PANS (Chang, et al., 2015). PANDAS is clearly a subtype of PANS (Murphy, et al., 2015b; Murphy, Parker-Athill, Lewin, Storch, & Mutch, 2015a; Chang, et al., 2015) and not all PANS cases have an underlying streptococcal infection—but all PANDAS cases are associated with streptococcal infections, at least temporally. When these diseases appear, treatment with antibiotics can be successful, and a treatment trial of cefdinir by Murphy and colleagues indicated that therapy with cefdinir, a β lactam antibiotic, provided notable improvements in tic symptoms rated by the Yale Global Tic Severity Scale (YGTSS) and OCD symptoms rated by the Children’s Yale-Brown Obsessive Compulsive Scale (CY-BOCS). However, the differences within the groups as a whole were not significant. β-lactam antibiotics have been proposed to be neuroprotective above and beyond their antibiotic efficacy (Murphy, Parker-Athill, Lewin, Storch, & Mutch, 2015a). Anti-neuronal autoantibodies against the brain in SC and PANDAS react with brain antigens including\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/26866234\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2016\",\n      \"publication_types\": [\n        \"Review\"\n      ],\n      \"doi\": \"\",\n      \"pmid\": \"26866234\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)\",\n      \"retrieved_at\": \"2026-09-28T12:40:44.485974+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/61fa3e598efa4217a57f507c0c30eafb.json\"\n    },\n    {\n      \"evidence_id\": \"ev_83c37d40caeb8a88873baf60\",\n      \"document_id\": \"PMID:26866234\",\n      \"title\": \"Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS)\",\n      \"passage_text\": \"dopamine receptors (Cox, et al., 2013; Brimberg, et al., 2012), lysoganglioside (Kirvan, Swedo, Heuser, & Cunningham, 2003; Kirvan, Swedo, Snider, & Cunningham, 2006a), and tubulin (Kirvan, Cox, Swedo, & Cunningham, 2007), as well as the activation of the calcium calmodulin-dependent protein kinase II (CaM KII) in human neuronal cells (Kirvan, Swedo, Heuser, & Cunningham, 2003). Human anti-brain antibodies expressed in Tg mice targeted dopaminergic neurons and signaled the dopamine D2 receptor (D2R) (Cox, et al., 2013). Evidence strongly suggests that human anti-brain autoantibodies induced by Streptococcus pyogenes infections target the dopamine receptors (Cox, et al., 2013; Brimberg, et al., 2012) and that animal models immunized with the S. pyogenes antigen develop obsessive behaviors and movement problems, along with antibodies that react with the dopamine receptors and signal the CaMKII, similar to antibodies found in humans with SC and PANDAS (Brimberg, et al., 2012; Lotan, et al., 2014a).\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/26866234\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2016\",\n      \"publication_types\": [\n        \"Review\"\n      ],\n      \"doi\": \"\",\n      \"pmid\": \"26866234\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)\",\n      \"retrieved_at\": \"2026-09-28T12:40:44.485974+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/61fa3e598efa4217a57f507c0c30eafb.json\"\n    },\n    {\n      \"evidence_id\": \"ev_25e15242518429093523b802\",\n      \"document_id\": \"PMID:18262706\",\n      \"title\": \"Obsessive-compulsive disorder and immunology: a review.\",\n      \"passage_text\": \"Interest in the possibility of an immune-mediated pathophysiology of obsessive-compulsive disorder and related disorders has increased. In the late 1980s, the National Institute of Mental Health reported an increase in obsessive-compulsive symptoms (OCS) in patients with Sydenham chorea (SC). Subsequently, a precipitating streptococcal infection in children with sudden onset of OCS but no chorea led to the coining of PANDAS (Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infection). This association has furthered interest in biological measures for immune and genetic susceptibility in non-PANDAS obsessive-compulsive disorder patients (OCD). Furthermore, some studies are trying to demonstrate alterations of immune parameters in OCD patients, with few positive results. In this narrative review, our objective was to describe the immunologic findings in OCD, PANDAS, and their association with SC.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/18262706\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2008\",\n      \"publication_types\": [\n        \"Review\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1016/j.pnpbp.2007.12.026\",\n      \"pmid\": \"18262706\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)\",\n      \"retrieved_at\": \"2026-09-28T12:40:44.485974+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/61fa3e598efa4217a57f507c0c30eafb.json\"\n    },\n    {\n      \"evidence_id\": \"ev_3ce2c1b5520288958f5d76ac\",\n      \"document_id\": \"PMID:15377732\",\n      \"title\": \"A possible association of recurrent streptococcal infections and acute onset of obsessive-compulsive disorder.\",\n      \"passage_text\": \"Rheumatic fever is an immunologically mediated disease that follows infection by group A beta-hemolytic Streptococcus (GABHS). In rheumatic fever, antibodies generated against GABHS cross-react with the heart, joints, skin, and other sites, inducing an inflammatory, multisystem disease. Brain tissue-specific antibodies have been demonstrated in a subset of children with Sydenham chorea (a component of the Jones criteria for the diagnosis of rheumatic fever), and most Sydenham chorea patients manifest obsessive-compulsive symptoms very similar to those in traditional obsessive-compulsive disorder. The parallels drawn from the paradigm of Sydenham's chorea to Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS) is an area of active controversy. Newly emerging information on the role of GABHS superantigens in the pathogenesis of rheumatic fever is of particular interest. In this article, we review the microbial characteristics of GABHS and the subsequent immune responses to GABHS as a possible etiology of PANDAS.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/15377732\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2004\",\n      \"publication_types\": [\n        \"Review\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1176/jnp.16.3.252\",\n      \"pmid\": \"15377732\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)\",\n      \"retrieved_at\": \"2026-09-28T12:40:44.485974+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/61fa3e598efa4217a57f507c0c30eafb.json\"\n    }\n  ],\n  \"hit_count\": 7,\n  \"query\": \"TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)\",\n  \"raw_files\": [\n    \"raw/61fa3e598efa4217a57f507c0c30eafb.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "args": {
+        "evidence_ids": [
+          "ev_ac477bcb55b4e18ef474972f",
+          "ev_dfd84dfb27d6e720825e8f52",
+          "ev_3ce2c1b5520288958f5d76ac",
+          "ev_4a2e3299a1479a322565a1dc",
+          "ev_25e15242518429093523b802",
+          "ev_87c15bcc335ebeadfaa09a90"
+        ],
+        "relevance_scores": [
+          3,
+          3,
+          3,
+          2,
+          2,
+          2
+        ],
+        "reasons": [
+          "Resume el cuadro PANDAS con inicio súbito de TOC/tics tras infección por estreptococo beta-hemolítico del grupo A y menciona movimientos coreiformes; útil para vincular el caso clínico con GAS. Limitación: texto tipo overview/Study Guide y no estudio primario.",
+          "Revisión que relaciona PANDAS con Streptococcus pyogenes (grupo A), TOC, tics y corea de Sydenham; describe inicio agudo y fenotipo neurológico. Muy aplicable a la pregunta diagnóstica. Limitación: revisión narrativa.",
+          "Revisión sobre asociación entre infecciones recurrentes por estreptococo beta-hemolítico grupo A, TOC de inicio agudo y corea de Sydenham. Relevante para justificar descartar GAS en niños con TOC+tics/corea. Limitación: artículo antiguo y centrado en hipótesis inmunológica.",
+          "Serie retrospectiva de clínica de trastornos del movimiento que evalúa criterios PANDAS y asociación con infección estreptocócica grupo A. Aporta contexto clínico y controversia diagnóstica. Limitación: concluye rareza de PANDAS y no confirma causalidad.",
+          "Revisión inmunológica que describe aumento de síntomas obsesivo-compulsivos en corea de Sydenham y el concepto PANDAS tras infección estreptocócica. Relevancia parcial porque es más amplia sobre inmunología del TOC.",
+          "Estudio de anticuerpos antineuronales en jóvenes con tics/TOC asociados a infección estreptocócica grupo A. Aporta plausibilidad biológica. Limitación: no aborda directamente el algoritmo diagnóstico del caso ni específicamente corea aguda."
+        ]
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "seconds": 0.0,
+      "response": {
+        "recorded": 6
+      }
+    }
+  ],
+  "results_before_selection": [
+    {
+      "retrieval_result_id": "ev_4a2e3299a1479a322565a1dc",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(PANDAS group A beta-hemolytic streptococcal infection OCD tics children review)",
+      "source": "europe_pmc",
+      "title": "No Cases of PANDAS on Follow-Up of Patients Referred to a Pediatric Movement Disorders Clinic.",
+      "passage": "Introduction Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infection (PANDAS) remains a controversial diagnosis and it is unclear how frequently it is encountered in clinical practice. Our study aimed to determine how many children with acute-onset tics and/or Obsessive-Compulsive Disorder (OCD) met criteria for PANDAS. Materials and methods A retrospective review was performed on 39 children who presented to a movement disorders clinic with acute-onset tics or OCD from 2005 to 2012. Results Out of 284 patients seen over the course of 7 years, only 39 had acute-onset tics and/or OCD symptoms. None of the 39 children who presented to us acutely met full criteria for PANDAS. Thirty-eight percent had no association between their symptoms and group A beta-hemolytic streptococcal infection, while 54% had prior inconclusive laboratory testing done and no exacerbations during the course of the study. Only 8% of patients had an acute exacerbation after their initial visit; however, testing for GAHBS in these patients was negative Discussion: Our results support the notion that PANDAS, if it exists, is an exceedingly rare diagnosis encountered in a pediatric movement disorder clinic. While none of our patients met criteria for PANDAS, two with acute-onset OCD would have met criteria for pediatric acute-onset neuropsychiatric syndrome (PANS) indicating that PANS may be a more appropriate diagnosis.",
+      "document_id": "PMID:25309889",
+      "url": "https://europepmc.org/article/MED/25309889",
+      "pmid": "25309889",
+      "rank": 1,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/7a9e995dab2842a7906786c76e8def89.json",
+      "raw_metadata": {
+        "evidence_id": "ev_4a2e3299a1479a322565a1dc",
+        "document_id": "PMID:25309889",
+        "title": "No Cases of PANDAS on Follow-Up of Patients Referred to a Pediatric Movement Disorders Clinic.",
+        "passage_text": "Introduction Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infection (PANDAS) remains a controversial diagnosis and it is unclear how frequently it is encountered in clinical practice. Our study aimed to determine how many children with acute-onset tics and/or Obsessive-Compulsive Disorder (OCD) met criteria for PANDAS. Materials and methods A retrospective review was performed on 39 children who presented to a movement disorders clinic with acute-onset tics or OCD from 2005 to 2012. Results Out of 284 patients seen over the course of 7 years, only 39 had acute-onset tics and/or OCD symptoms. None of the 39 children who presented to us acutely met full criteria for PANDAS. Thirty-eight percent had no association between their symptoms and group A beta-hemolytic streptococcal infection, while 54% had prior inconclusive laboratory testing done and no exacerbations during the course of the study. Only 8% of patients had an acute exacerbation after their initial visit; however, testing for GAHBS in these patients was negative Discussion: Our results support the notion that PANDAS, if it exists, is an exceedingly rare diagnosis encountered in a pediatric movement disorder clinic. While none of our patients met criteria for PANDAS, two with acute-onset OCD would have met criteria for pediatric acute-onset neuropsychiatric syndrome (PANS) indicating that PANS may be a more appropriate diagnosis.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/25309889",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2014",
+        "publication_types": [
+          "research-article",
+          "Journal Article"
+        ],
+        "doi": "10.3389/fped.2014.00104",
+        "pmid": "25309889",
+        "pmcid": "PMC4174741",
+        "retrieval_query": "TITLE_ABS:(PANDAS group A beta-hemolytic streptococcal infection OCD tics children review)",
+        "retrieved_at": "2026-09-28T12:40:44.482975+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/7a9e995dab2842a7906786c76e8def89.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(PANDAS group A beta-hemolytic streptococcal infection OCD tics children review)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/25309889",
+            "retrieved_at": "2026-09-28T12:40:44.482975+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/7a9e995dab2842a7906786c76e8def89.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Serie retrospectiva de clínica de trastornos del movimiento que evalúa criterios PANDAS y asociación con infección estreptocócica grupo A. Aporta contexto clínico y controversia diagnóstica. Limitación: concluye rareza de PANDAS y no confirma causalidad."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+      "source": "europe_pmc",
+      "title": "Pediatric Autoimmune Neuropsychiatric Disorders Associated With Streptococcal Infections (PANDAS)",
+      "passage": "Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (PANDAS) involve the sudden onset of neuropsychiatric symptoms, including obsessions, compulsions, and various tics. These conditions are characterized by the rapid development of severe behavioral symptoms in children triggered by infections, particularly streptococcal infections. PANDAS is a rare autoimmune disorder that was first described in 1998 by Swedo et al, and is characterized by the sudden onset of obsessive-compulsive or tic disorder symptoms following group A streptococcus infection. PANDAS is typically diagnosed in certain pediatric and prepubertal populations who have had a recent or currently have a group A beta-hemolytic streptococcus infection. PANDAS was initially categorized under postinfectious syndromes and defined as pediatric infection-triggered autoimmune neuropsychiatric disorders. Later, in 2010, these disorders were reclassified as pediatric acute-onset neuropsychiatric syndromes (PANS). PANS encompass acute-onset cases with obsessions, compulsions, and heterogeneous tics not solely triggered by infections but by other factors (eg, environmental factors, emotional stress, or exposure to oxidative toxins). PANS may involve severe eating restrictions in addition to at least 2 severe neuropsychiatric symptoms, including choreiform movements, sensory disturbances, and even hallucinations. PANS may also include somatic symptoms, ranging from sleep-related motor disruptions to mydriasis, enuresis, and urinary dysfunction. The classification of PANDAS and PANS as distinct clinical entities is debated. Some theories suggest that PANDAS may be a variant of Sydenham chorea due to overlapping features and genetic predispositions. Physical symptoms of PANDAS can",
+      "document_id": "PMID:39163422",
+      "url": "https://europepmc.org/article/MED/39163422",
+      "pmid": "39163422",
+      "rank": 1,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+      "raw_metadata": {
+        "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+        "document_id": "PMID:39163422",
+        "title": "Pediatric Autoimmune Neuropsychiatric Disorders Associated With Streptococcal Infections (PANDAS)",
+        "passage_text": "Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (PANDAS) involve the sudden onset of neuropsychiatric symptoms, including obsessions, compulsions, and various tics. These conditions are characterized by the rapid development of severe behavioral symptoms in children triggered by infections, particularly streptococcal infections. PANDAS is a rare autoimmune disorder that was first described in 1998 by Swedo et al, and is characterized by the sudden onset of obsessive-compulsive or tic disorder symptoms following group A streptococcus infection. PANDAS is typically diagnosed in certain pediatric and prepubertal populations who have had a recent or currently have a group A beta-hemolytic streptococcus infection. PANDAS was initially categorized under postinfectious syndromes and defined as pediatric infection-triggered autoimmune neuropsychiatric disorders. Later, in 2010, these disorders were reclassified as pediatric acute-onset neuropsychiatric syndromes (PANS). PANS encompass acute-onset cases with obsessions, compulsions, and heterogeneous tics not solely triggered by infections but by other factors (eg, environmental factors, emotional stress, or exposure to oxidative toxins). PANS may involve severe eating restrictions in addition to at least 2 severe neuropsychiatric symptoms, including choreiform movements, sensory disturbances, and even hallucinations. PANS may also include somatic symptoms, ranging from sleep-related motor disruptions to mydriasis, enuresis, and urinary dysfunction. The classification of PANDAS and PANS as distinct clinical entities is debated. Some theories suggest that PANDAS may be a variant of Sydenham chorea due to overlapping features and genetic predispositions. Physical symptoms of PANDAS can",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/39163422",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2024",
+        "publication_types": [
+          "Study Guide"
+        ],
+        "doi": "",
+        "pmid": "39163422",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+        "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/39163422",
+            "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Resume el cuadro PANDAS con inicio súbito de TOC/tics tras infección por estreptococo beta-hemolítico del grupo A y menciona movimientos coreiformes; útil para vincular el caso clínico con GAS. Limitación: texto tipo overview/Study Guide y no estudio primario."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_4eb883d6ee41546574091b95",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+      "source": "europe_pmc",
+      "title": "Pediatric Autoimmune Neuropsychiatric Disorders Associated With Streptococcal Infections (PANDAS)",
+      "passage": "include tics, sensitivity to sensory inputs, motor skill deterioration, sleep disorders, and joint pain; psychological symptoms can encompass obsessive-compulsive behaviors, anxiety, emotional lability, developmental regression, and depression. The diagnosis of PANDAS relies on clinical criteria, including the presence of obsessive-compulsive disorders or tic disorders, sudden onset of symptoms in childhood, episodic symptom course, association with streptococcal infection, and neurological abnormalities. Despite being a diagnosis of exclusion, prompt identification and management are crucial for patient outcomes. Comprehensive diagnostic evaluation includes psychoneurological assessments, infectious disease testing, autoimmune and endocrine evaluations, imaging, and genetic tests. Confirmation of streptococcal infection involves throat cultures and antibody tests, though these are not definitive markers for PANDAS. Neuroimaging in PANDAS patients often reveals basal ganglia abnormalities and can help distinguish PANDAS from other conditions. Treatment primarily involves antibiotics to address streptococcal infections, with β-lactams and macrolides being common choices. These antibiotics also have immunomodulatory, neuroprotective, and anti-inflammatory properties. Antibiotic prophylaxis and potential vaccinations against streptococcal infections are also being explored to prevent recurrence and manage symptoms. Overall, understanding the epidemiology, neuropathophysiology, diagnosis, and treatment of PANDAS is essential for improving patient care and outcomes in this rare and complex condition.",
+      "document_id": "PMID:39163422",
+      "url": "https://europepmc.org/article/MED/39163422",
+      "pmid": "39163422",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+      "raw_metadata": {
+        "evidence_id": "ev_4eb883d6ee41546574091b95",
+        "document_id": "PMID:39163422",
+        "title": "Pediatric Autoimmune Neuropsychiatric Disorders Associated With Streptococcal Infections (PANDAS)",
+        "passage_text": "include tics, sensitivity to sensory inputs, motor skill deterioration, sleep disorders, and joint pain; psychological symptoms can encompass obsessive-compulsive behaviors, anxiety, emotional lability, developmental regression, and depression. The diagnosis of PANDAS relies on clinical criteria, including the presence of obsessive-compulsive disorders or tic disorders, sudden onset of symptoms in childhood, episodic symptom course, association with streptococcal infection, and neurological abnormalities. Despite being a diagnosis of exclusion, prompt identification and management are crucial for patient outcomes. Comprehensive diagnostic evaluation includes psychoneurological assessments, infectious disease testing, autoimmune and endocrine evaluations, imaging, and genetic tests. Confirmation of streptococcal infection involves throat cultures and antibody tests, though these are not definitive markers for PANDAS. Neuroimaging in PANDAS patients often reveals basal ganglia abnormalities and can help distinguish PANDAS from other conditions. Treatment primarily involves antibiotics to address streptococcal infections, with β-lactams and macrolides being common choices. These antibiotics also have immunomodulatory, neuroprotective, and anti-inflammatory properties. Antibiotic prophylaxis and potential vaccinations against streptococcal infections are also being explored to prevent recurrence and manage symptoms. Overall, understanding the epidemiology, neuropathophysiology, diagnosis, and treatment of PANDAS is essential for improving patient care and outcomes in this rare and complex condition.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/39163422",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2024",
+        "publication_types": [
+          "Study Guide"
+        ],
+        "doi": "",
+        "pmid": "39163422",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+        "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/39163422",
+            "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_87c15bcc335ebeadfaa09a90",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+      "source": "europe_pmc",
+      "title": "Antineuronal antibodies in a heterogeneous group of youth and young adults with tics and obsessive-compulsive disorder.",
+      "passage": "Background and objective Antineuronal antibodies have been implicated in tic and obsessive compulsive disorders (OCD) associated with group A streptococcal infections. We investigated antineuronal autoantibody levels as well as antibody-mediated neuronal cell signaling activity, as previously reported for Sydenham chorea and pediatric autoimmune neuropsychiatric disorder associated with streptococci (PANDAS), to determine immunological profiles for a large cohort of children with tics and/or OCD. Methods Study participants (n=311; ages 4-27 years, 66% male) were selected from a larger group of individuals with self-reported neuropsychiatric symptoms (n=742) and included only those with accurate knowledge of group A streptococcal infection status, except for four individuals in whom streptococcal infection status was unknown. Healthy control samples (n=16; ages 5-14 years, 81% male), came from the National Institute of Mental Health and Yale University. In addition to serum donations, participants and/or legal guardians provided neuropsychiatric and related medical histories of symptoms that had lasted >1 year. Antineuronal immunoglobulin G (IgG) titers were measured by standard enzyme-linked immunosorbent assay (ELISA) and compared with mean titers of normal age-matched sera against lysoganglioside, tubulin, and dopamine receptors (D1R and D2R). Antibody-mediated signaling of calcium calmodulin dependent protein kinase II (CaMKII) activity in a human neuronal cell line (SK-N-SH) was tested in serum. Results Of 311 individuals, 222 (71%) had evidence of group A streptococcal infection, which was associated with tics and/or OCD status (p=0.0087). Sera from individuals with tics and/or OCD (n=261) had evidence of elevated serum IgG antibodies against human D1R (p<0.0001)",
+      "document_id": "PMID:25658702",
+      "url": "https://europepmc.org/article/MED/25658702",
+      "pmid": "25658702",
+      "rank": 2,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+      "raw_metadata": {
+        "evidence_id": "ev_87c15bcc335ebeadfaa09a90",
+        "document_id": "PMID:25658702",
+        "title": "Antineuronal antibodies in a heterogeneous group of youth and young adults with tics and obsessive-compulsive disorder.",
+        "passage_text": "Background and objective Antineuronal antibodies have been implicated in tic and obsessive compulsive disorders (OCD) associated with group A streptococcal infections. We investigated antineuronal autoantibody levels as well as antibody-mediated neuronal cell signaling activity, as previously reported for Sydenham chorea and pediatric autoimmune neuropsychiatric disorder associated with streptococci (PANDAS), to determine immunological profiles for a large cohort of children with tics and/or OCD. Methods Study participants (n=311; ages 4-27 years, 66% male) were selected from a larger group of individuals with self-reported neuropsychiatric symptoms (n=742) and included only those with accurate knowledge of group A streptococcal infection status, except for four individuals in whom streptococcal infection status was unknown. Healthy control samples (n=16; ages 5-14 years, 81% male), came from the National Institute of Mental Health and Yale University. In addition to serum donations, participants and/or legal guardians provided neuropsychiatric and related medical histories of symptoms that had lasted >1 year. Antineuronal immunoglobulin G (IgG) titers were measured by standard enzyme-linked immunosorbent assay (ELISA) and compared with mean titers of normal age-matched sera against lysoganglioside, tubulin, and dopamine receptors (D1R and D2R). Antibody-mediated signaling of calcium calmodulin dependent protein kinase II (CaMKII) activity in a human neuronal cell line (SK-N-SH) was tested in serum. Results Of 311 individuals, 222 (71%) had evidence of group A streptococcal infection, which was associated with tics and/or OCD status (p=0.0087). Sera from individuals with tics and/or OCD (n=261) had evidence of elevated serum IgG antibodies against human D1R (p<0.0001)",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/25658702",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2015",
+        "publication_types": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "doi": "10.1089/cap.2014.0048",
+        "pmid": "25658702",
+        "pmcid": "PMC4340634",
+        "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+        "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/25658702",
+            "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Estudio de anticuerpos antineuronales en jóvenes con tics/TOC asociados a infección estreptocócica grupo A. Aporta plausibilidad biológica. Limitación: no aborda directamente el algoritmo diagnóstico del caso ni específicamente corea aguda."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_b3ee1a51dc31e8e7e02ad087",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+      "source": "europe_pmc",
+      "title": "Antineuronal antibodies in a heterogeneous group of youth and young adults with tics and obsessive-compulsive disorder.",
+      "passage": "and lysoganglioside (p=0.0001), and higher serum activation of CaMKII activity (p<0.0001) in a human neuronal cell line compared with healthy controls (n=16). Furthermore, patients with tics and OCD had significantly increased activation of CaMKII activity compared with patients with only tics or only OCD (p<0.033 for each). Conclusion Our study suggested a significant correlation of streptococcal-associated tics and OCD with elevated anti-D1R and antilysoganglioside antineuronal antibodies in serum concomitant with higher activation of CaMKII in human neuronal cells. Youth and young adults with chronic tics and OCD may have underlying infectious/immunologic etiology.",
+      "document_id": "PMID:25658702",
+      "url": "https://europepmc.org/article/MED/25658702",
+      "pmid": "25658702",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+      "raw_metadata": {
+        "evidence_id": "ev_b3ee1a51dc31e8e7e02ad087",
+        "document_id": "PMID:25658702",
+        "title": "Antineuronal antibodies in a heterogeneous group of youth and young adults with tics and obsessive-compulsive disorder.",
+        "passage_text": "and lysoganglioside (p=0.0001), and higher serum activation of CaMKII activity (p<0.0001) in a human neuronal cell line compared with healthy controls (n=16). Furthermore, patients with tics and OCD had significantly increased activation of CaMKII activity compared with patients with only tics or only OCD (p<0.033 for each). Conclusion Our study suggested a significant correlation of streptococcal-associated tics and OCD with elevated anti-D1R and antilysoganglioside antineuronal antibodies in serum concomitant with higher activation of CaMKII in human neuronal cells. Youth and young adults with chronic tics and OCD may have underlying infectious/immunologic etiology.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/25658702",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2015",
+        "publication_types": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "doi": "10.1089/cap.2014.0048",
+        "pmid": "25658702",
+        "pmcid": "PMC4340634",
+        "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+        "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/25658702",
+            "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_dfd84dfb27d6e720825e8f52",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+      "source": "europe_pmc",
+      "title": "Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS)",
+      "passage": "The inclusion of a chapter on pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (or PANDAS) is essential to provide a history of the disease and provide current information about its association with Streptococcus pyogenes (group A streptococci), tics, obsessive compulsive disorder (OCD) and its relationship to Sydenham chorea (SC), which is the neurologic manifestation of acute rheumatic fever. PANDAS has been misunderstood and confusing to doctors since its discovery, but the original group of the first 50 cases as described by Dr Susan Swedo (Swedo, et al., 1998) has a similarity to Sydenham chorea that distinguishes this initial group from tic and OCD cases. As this chapter will examine, the acute onset is an important feature of these disorders, as are their piano-playing choreiform movements, enuresis, night-time fears, separation anxiety, learning regression, and handwriting disabilities. The most current literature, which has been recently published in the Journal of Child and Adolescent Psychopharmacology (Murphy, et al., 2015b; Murphy, Parker-Athill, Lewin, Storch, & Mutch, 2015a; Toufexis, et al., 2015; Gerardi, Casadonte, Patel, & Murphy, 2015; Chang, et al., 2015), provides new insight into the clinical phenotype of PANDAS; namely, a subgroup of pediatric acute-onset neuropsychiatric syndrome (PANS), which has been proposed to have multiple etiologies, including those that are genetic and immunologic, and that present either with or without preceding infections, such as with Streptococcus pyogenes (Toufexis, et al., 2015). PANS is a subtype of obsessive compulsive disorder (OCD) that presents with an abrupt onset or exacerbation of neuropsychiatric symptoms (Murphy, et al., 2015b), including moderate or severe OCD.",
+      "document_id": "PMID:26866234",
+      "url": "https://europepmc.org/article/MED/26866234",
+      "pmid": "26866234",
+      "rank": 3,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+      "raw_metadata": {
+        "evidence_id": "ev_dfd84dfb27d6e720825e8f52",
+        "document_id": "PMID:26866234",
+        "title": "Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS)",
+        "passage_text": "The inclusion of a chapter on pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (or PANDAS) is essential to provide a history of the disease and provide current information about its association with Streptococcus pyogenes (group A streptococci), tics, obsessive compulsive disorder (OCD) and its relationship to Sydenham chorea (SC), which is the neurologic manifestation of acute rheumatic fever. PANDAS has been misunderstood and confusing to doctors since its discovery, but the original group of the first 50 cases as described by Dr Susan Swedo (Swedo, et al., 1998) has a similarity to Sydenham chorea that distinguishes this initial group from tic and OCD cases. As this chapter will examine, the acute onset is an important feature of these disorders, as are their piano-playing choreiform movements, enuresis, night-time fears, separation anxiety, learning regression, and handwriting disabilities. The most current literature, which has been recently published in the Journal of Child and Adolescent Psychopharmacology (Murphy, et al., 2015b; Murphy, Parker-Athill, Lewin, Storch, & Mutch, 2015a; Toufexis, et al., 2015; Gerardi, Casadonte, Patel, & Murphy, 2015; Chang, et al., 2015), provides new insight into the clinical phenotype of PANDAS; namely, a subgroup of pediatric acute-onset neuropsychiatric syndrome (PANS), which has been proposed to have multiple etiologies, including those that are genetic and immunologic, and that present either with or without preceding infections, such as with Streptococcus pyogenes (Toufexis, et al., 2015). PANS is a subtype of obsessive compulsive disorder (OCD) that presents with an abrupt onset or exacerbation of neuropsychiatric symptoms (Murphy, et al., 2015b), including moderate or severe OCD.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/26866234",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2016",
+        "publication_types": [
+          "Review"
+        ],
+        "doi": "",
+        "pmid": "26866234",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+        "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/26866234",
+            "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión que relaciona PANDAS con Streptococcus pyogenes (grupo A), TOC, tics y corea de Sydenham; describe inicio agudo y fenotipo neurológico. Muy aplicable a la pregunta diagnóstica. Limitación: revisión narrativa."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_d8086ead1f728b03285bfb01",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+      "source": "europe_pmc",
+      "title": "Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS)",
+      "passage": "Elevated anti-streptococcal antibody titers tended to have higher OCD severity and the symptoms tended to lead to sudden and severe impairment, due to comorbidities, such as anxiety, behavioral regression, depression, and suicidality. Comorbid tics in PANS were associated with decline in school performance, visuomotor impairment, eating disorders, deterioration of handwriting skills, and lower quality of life, as compared to children without tics (Murphy, et al., 2015b). In addition, clinical evaluation of youth with PANS and PANDAS and recommendations for diagnosis were reported from the 2013 PANS conference held at Stanford University where a group of clinicians and researchers who were academicians with clinical and research interest in PANDAS and PANS (Chang, et al., 2015). PANDAS is clearly a subtype of PANS (Murphy, et al., 2015b; Murphy, Parker-Athill, Lewin, Storch, & Mutch, 2015a; Chang, et al., 2015) and not all PANS cases have an underlying streptococcal infection—but all PANDAS cases are associated with streptococcal infections, at least temporally. When these diseases appear, treatment with antibiotics can be successful, and a treatment trial of cefdinir by Murphy and colleagues indicated that therapy with cefdinir, a β lactam antibiotic, provided notable improvements in tic symptoms rated by the Yale Global Tic Severity Scale (YGTSS) and OCD symptoms rated by the Children’s Yale-Brown Obsessive Compulsive Scale (CY-BOCS). However, the differences within the groups as a whole were not significant. β-lactam antibiotics have been proposed to be neuroprotective above and beyond their antibiotic efficacy (Murphy, Parker-Athill, Lewin, Storch, & Mutch, 2015a). Anti-neuronal autoantibodies against the brain in SC and PANDAS react with brain antigens including",
+      "document_id": "PMID:26866234",
+      "url": "https://europepmc.org/article/MED/26866234",
+      "pmid": "26866234",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+      "raw_metadata": {
+        "evidence_id": "ev_d8086ead1f728b03285bfb01",
+        "document_id": "PMID:26866234",
+        "title": "Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS)",
+        "passage_text": "Elevated anti-streptococcal antibody titers tended to have higher OCD severity and the symptoms tended to lead to sudden and severe impairment, due to comorbidities, such as anxiety, behavioral regression, depression, and suicidality. Comorbid tics in PANS were associated with decline in school performance, visuomotor impairment, eating disorders, deterioration of handwriting skills, and lower quality of life, as compared to children without tics (Murphy, et al., 2015b). In addition, clinical evaluation of youth with PANS and PANDAS and recommendations for diagnosis were reported from the 2013 PANS conference held at Stanford University where a group of clinicians and researchers who were academicians with clinical and research interest in PANDAS and PANS (Chang, et al., 2015). PANDAS is clearly a subtype of PANS (Murphy, et al., 2015b; Murphy, Parker-Athill, Lewin, Storch, & Mutch, 2015a; Chang, et al., 2015) and not all PANS cases have an underlying streptococcal infection—but all PANDAS cases are associated with streptococcal infections, at least temporally. When these diseases appear, treatment with antibiotics can be successful, and a treatment trial of cefdinir by Murphy and colleagues indicated that therapy with cefdinir, a β lactam antibiotic, provided notable improvements in tic symptoms rated by the Yale Global Tic Severity Scale (YGTSS) and OCD symptoms rated by the Children’s Yale-Brown Obsessive Compulsive Scale (CY-BOCS). However, the differences within the groups as a whole were not significant. β-lactam antibiotics have been proposed to be neuroprotective above and beyond their antibiotic efficacy (Murphy, Parker-Athill, Lewin, Storch, & Mutch, 2015a). Anti-neuronal autoantibodies against the brain in SC and PANDAS react with brain antigens including",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/26866234",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2016",
+        "publication_types": [
+          "Review"
+        ],
+        "doi": "",
+        "pmid": "26866234",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+        "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/26866234",
+            "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_83c37d40caeb8a88873baf60",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+      "source": "europe_pmc",
+      "title": "Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS)",
+      "passage": "dopamine receptors (Cox, et al., 2013; Brimberg, et al., 2012), lysoganglioside (Kirvan, Swedo, Heuser, & Cunningham, 2003; Kirvan, Swedo, Snider, & Cunningham, 2006a), and tubulin (Kirvan, Cox, Swedo, & Cunningham, 2007), as well as the activation of the calcium calmodulin-dependent protein kinase II (CaM KII) in human neuronal cells (Kirvan, Swedo, Heuser, & Cunningham, 2003). Human anti-brain antibodies expressed in Tg mice targeted dopaminergic neurons and signaled the dopamine D2 receptor (D2R) (Cox, et al., 2013). Evidence strongly suggests that human anti-brain autoantibodies induced by Streptococcus pyogenes infections target the dopamine receptors (Cox, et al., 2013; Brimberg, et al., 2012) and that animal models immunized with the S. pyogenes antigen develop obsessive behaviors and movement problems, along with antibodies that react with the dopamine receptors and signal the CaMKII, similar to antibodies found in humans with SC and PANDAS (Brimberg, et al., 2012; Lotan, et al., 2014a).",
+      "document_id": "PMID:26866234",
+      "url": "https://europepmc.org/article/MED/26866234",
+      "pmid": "26866234",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+      "raw_metadata": {
+        "evidence_id": "ev_83c37d40caeb8a88873baf60",
+        "document_id": "PMID:26866234",
+        "title": "Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS)",
+        "passage_text": "dopamine receptors (Cox, et al., 2013; Brimberg, et al., 2012), lysoganglioside (Kirvan, Swedo, Heuser, & Cunningham, 2003; Kirvan, Swedo, Snider, & Cunningham, 2006a), and tubulin (Kirvan, Cox, Swedo, & Cunningham, 2007), as well as the activation of the calcium calmodulin-dependent protein kinase II (CaM KII) in human neuronal cells (Kirvan, Swedo, Heuser, & Cunningham, 2003). Human anti-brain antibodies expressed in Tg mice targeted dopaminergic neurons and signaled the dopamine D2 receptor (D2R) (Cox, et al., 2013). Evidence strongly suggests that human anti-brain autoantibodies induced by Streptococcus pyogenes infections target the dopamine receptors (Cox, et al., 2013; Brimberg, et al., 2012) and that animal models immunized with the S. pyogenes antigen develop obsessive behaviors and movement problems, along with antibodies that react with the dopamine receptors and signal the CaMKII, similar to antibodies found in humans with SC and PANDAS (Brimberg, et al., 2012; Lotan, et al., 2014a).",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/26866234",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2016",
+        "publication_types": [
+          "Review"
+        ],
+        "doi": "",
+        "pmid": "26866234",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+        "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/26866234",
+            "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_25e15242518429093523b802",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+      "source": "europe_pmc",
+      "title": "Obsessive-compulsive disorder and immunology: a review.",
+      "passage": "Interest in the possibility of an immune-mediated pathophysiology of obsessive-compulsive disorder and related disorders has increased. In the late 1980s, the National Institute of Mental Health reported an increase in obsessive-compulsive symptoms (OCS) in patients with Sydenham chorea (SC). Subsequently, a precipitating streptococcal infection in children with sudden onset of OCS but no chorea led to the coining of PANDAS (Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infection). This association has furthered interest in biological measures for immune and genetic susceptibility in non-PANDAS obsessive-compulsive disorder patients (OCD). Furthermore, some studies are trying to demonstrate alterations of immune parameters in OCD patients, with few positive results. In this narrative review, our objective was to describe the immunologic findings in OCD, PANDAS, and their association with SC.",
+      "document_id": "PMID:18262706",
+      "url": "https://europepmc.org/article/MED/18262706",
+      "pmid": "18262706",
+      "rank": 4,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+      "raw_metadata": {
+        "evidence_id": "ev_25e15242518429093523b802",
+        "document_id": "PMID:18262706",
+        "title": "Obsessive-compulsive disorder and immunology: a review.",
+        "passage_text": "Interest in the possibility of an immune-mediated pathophysiology of obsessive-compulsive disorder and related disorders has increased. In the late 1980s, the National Institute of Mental Health reported an increase in obsessive-compulsive symptoms (OCS) in patients with Sydenham chorea (SC). Subsequently, a precipitating streptococcal infection in children with sudden onset of OCS but no chorea led to the coining of PANDAS (Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infection). This association has furthered interest in biological measures for immune and genetic susceptibility in non-PANDAS obsessive-compulsive disorder patients (OCD). Furthermore, some studies are trying to demonstrate alterations of immune parameters in OCD patients, with few positive results. In this narrative review, our objective was to describe the immunologic findings in OCD, PANDAS, and their association with SC.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/18262706",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2008",
+        "publication_types": [
+          "Review",
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.pnpbp.2007.12.026",
+        "pmid": "18262706",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+        "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/18262706",
+            "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión inmunológica que describe aumento de síntomas obsesivo-compulsivos en corea de Sydenham y el concepto PANDAS tras infección estreptocócica. Relevancia parcial porque es más amplia sobre inmunología del TOC."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_3ce2c1b5520288958f5d76ac",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+      "source": "europe_pmc",
+      "title": "A possible association of recurrent streptococcal infections and acute onset of obsessive-compulsive disorder.",
+      "passage": "Rheumatic fever is an immunologically mediated disease that follows infection by group A beta-hemolytic Streptococcus (GABHS). In rheumatic fever, antibodies generated against GABHS cross-react with the heart, joints, skin, and other sites, inducing an inflammatory, multisystem disease. Brain tissue-specific antibodies have been demonstrated in a subset of children with Sydenham chorea (a component of the Jones criteria for the diagnosis of rheumatic fever), and most Sydenham chorea patients manifest obsessive-compulsive symptoms very similar to those in traditional obsessive-compulsive disorder. The parallels drawn from the paradigm of Sydenham's chorea to Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS) is an area of active controversy. Newly emerging information on the role of GABHS superantigens in the pathogenesis of rheumatic fever is of particular interest. In this article, we review the microbial characteristics of GABHS and the subsequent immune responses to GABHS as a possible etiology of PANDAS.",
+      "document_id": "PMID:15377732",
+      "url": "https://europepmc.org/article/MED/15377732",
+      "pmid": "15377732",
+      "rank": 5,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+      "raw_metadata": {
+        "evidence_id": "ev_3ce2c1b5520288958f5d76ac",
+        "document_id": "PMID:15377732",
+        "title": "A possible association of recurrent streptococcal infections and acute onset of obsessive-compulsive disorder.",
+        "passage_text": "Rheumatic fever is an immunologically mediated disease that follows infection by group A beta-hemolytic Streptococcus (GABHS). In rheumatic fever, antibodies generated against GABHS cross-react with the heart, joints, skin, and other sites, inducing an inflammatory, multisystem disease. Brain tissue-specific antibodies have been demonstrated in a subset of children with Sydenham chorea (a component of the Jones criteria for the diagnosis of rheumatic fever), and most Sydenham chorea patients manifest obsessive-compulsive symptoms very similar to those in traditional obsessive-compulsive disorder. The parallels drawn from the paradigm of Sydenham's chorea to Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS) is an area of active controversy. Newly emerging information on the role of GABHS superantigens in the pathogenesis of rheumatic fever is of particular interest. In this article, we review the microbial characteristics of GABHS and the subsequent immune responses to GABHS as a possible etiology of PANDAS.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/15377732",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2004",
+        "publication_types": [
+          "Review",
+          "Journal Article"
+        ],
+        "doi": "10.1176/jnp.16.3.252",
+        "pmid": "15377732",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+        "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(Sydenham chorea obsessive compulsive symptoms streptococcal infection children)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/15377732",
+            "retrieved_at": "2026-09-28T12:40:44.485974+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/61fa3e598efa4217a57f507c0c30eafb.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión sobre asociación entre infecciones recurrentes por estreptococo beta-hemolítico grupo A, TOC de inicio agudo y corea de Sydenham. Relevante para justificar descartar GAS en niños con TOC+tics/corea. Limitación: artículo antiguo y centrado en hipótesis inmunológica."
+          }
+        ]
+      }
+    }
+  ],
+  "result_count": 10,
+  "selection_rule": "max_agent_relevance_then_source_rank; uncalibrated LLM scores"
+}

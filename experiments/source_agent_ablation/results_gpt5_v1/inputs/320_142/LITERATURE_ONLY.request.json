@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 40-year-old man, with no history of interest, presents with acute arthritis of the right knee of 5 days of evolution as well as fever up to 37.7°C.\nHe has no history of trauma.\nHe presented with joint effusion, warmth on palpation and functional limitation due to pain.\nDiagnostic arthrocentesis was performed and showed 30000 cels/microliter with predominance of neutrophils.\nPolarized light examination revealed rhomboidal and cylindrical crystals with weakly positive birefringence.\nOn plain radiograph of the knee, radiodense deposits are found in the external meniscus of the knee.\n\nQUESTION:\nMark the FALSE answer:\n\nOPTIONS:\n1- Initial treatment will consist of non-steroidal anti-inflammatory drugs, as well as aspiration of synovial fluid.\n2- It is advisable to perform a synovial fluid culture to rule out infectious synovitis.\n3- Once the acute flare-up has passed, treatment with allopurinol should be started to reduce the incidence of new arthritis flare-ups in the future.\n4- The most likely diagnosis is acute arthritis due to calcium pyrophosphate crystal deposition (pseudogout).\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n[E001] evidence_id=ev_ed453b0cf735d0ef2a285dc1\nTitle: Approach to septic arthritis.\nPassage: Prompt diagnosis and treatment of infectious arthritis can help prevent significant morbidity and mortality. The acute onset of monoarticular joint pain, erythema, heat, and immobility should raise suspicion of sepsis. Constitutional symptoms such as fever, chills, and rigors are poorly sensitive for septic arthritis. In the absence of peripheral leukopenia or prosthetic joint replacement, synovial fluid white blood cell count in patients with septic arthritis is usually greater than 50,000 per mm3. Isolation of the causative agent through synovial fluid culture is not only definitive but also essential before selecting antibiotic therapy. Synovial fluid analysis is also useful to help distinguish crystal arthropathy from infectious arthritis, although the two occasionally coexist. Almost any microorganism can be pathogenic in septic arthritis; however, septic arthritis is caused by nongonococcal pathogens (most commonly Staphylococcus species) in more than 80 percent of patients. Gram stain results should guide initial antibiotic choice. Vancomycin can be used for gram-positive cocci, ceftriaxone for gram-negative cocci, and ceftazidime for gram-negative rods. If the Gram stain is negative, but there is strong clinical suspicion for bacterial arthritis, treatment with vancomycin plus ceftazidime or an aminoglycoside is appropriate. Evacuation of purulent material with arthrocentesis or surgical methods is necessary. Special consideration should be given to patients with prosthetic joint infection. In this population, the intraarticular cutoff values for infection may be as low as 1,100 white blood cells per mm3 with a neutrophil differential of greater than 64 percent.\nSource: pubmed; document_id=PMID:21916390; url=https://pubmed.ncbi.nlm.nih.gov/21916390/\n\n[E002] evidence_id=ev_8bf1933fcd62035cebff559b\nTitle: Prevalence and characteristics of concomitant septic and crystal-induced arthritis: A hospital database and literature review.\nPassage: The prevalence of concomitant septic and crystal-induced arthritis was 4% among patients with crystal-induced arthritis, especially among those with acute fever and high synovial WBC counts. The chance of concomitant septic and crystal-induced arthritis is very low in cases with synovial WBC < 12,000 cells/μL.\nSource: pubmed; document_id=PMID:41050478; url=https://pubmed.ncbi.nlm.nih.gov/41050478/\n\n[E003] evidence_id=ev_a52fed9064dda42a299ccb29\nTitle: Prevalence and characteristics of concomitant septic and crystal-induced arthritis: A hospital database and literature review.\nPassage: A retrospective study included patients diagnosed with concomitant septic and crystal-induced arthritis confirmed by positive bacterial culture and intracellular crystals in synovial fluid of the same joint, from January 1, 2015, to July 31 ,2024.\nSource: pubmed; document_id=PMID:41050478; url=https://pubmed.ncbi.nlm.nih.gov/41050478/\n\n[E004] evidence_id=ev_e269ff53924886190371f1be\nTitle: Prevalence and characteristics of concomitant septic and crystal-induced arthritis: A hospital database and literature review.\nPassage: Concomitant septic and crystal-induced arthritis is a rare condition. Failure to diagnose this condition can result in significant harm to the patient. This study aims to investigate the prevalence and characteristics of concomitant septic and crystal-induced arthritis.\nSource: pubmed; document_id=PMID:41050478; url=https://pubmed.ncbi.nlm.nih.gov/41050478/\n\n[E005] evidence_id=ev_d884e4c5ba445ac911c58925\nTitle: Diagnosis and management of gout in total knee arthroplasty.\nPassage: Gout is a common arthritic condition that continues to increase in prevalence. Symptoms of gout include a rapid onset of pain, erythema, swelling, and warmth in the affected joint. These symptoms may mimic cellulitis, thrombophlebitis, and septic arthritis (); however, a definitive diagnosis can be obtained through joint aspiration and subsequent fluid analysis to assess for the presence of monosodium urate crystals. Gout can also be present after total joint replacement. Because of the similarity of symptoms to septic arthritis, the diagnosis may be missed. Gout may be present in a prosthetic knee or may coexist with septic arthritis. Therefore, analysis of knee aspirations should include cell count, gram stain, cultures, and an examination of the synovial fluid for crystals. The following case study discusses the complex issues involved in treating coexistent gout and infection in a prosthetic knee.\nSource: pubmed; document_id=PMID:24457388; url=https://pubmed.ncbi.nlm.nih.gov/24457388/\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1366 @@
+{
+  "schema_version": "1.0",
+  "indices": {
+    "spans": {
+      "sp_eb33a6702eb0e8425fe7fbee": "ev_9a4b9529c312e7a4ec282513",
+      "sp_33685e5252985f7bbc3886c2": "ev_9a4b9529c312e7a4ec282513",
+      "sp_a09b88d1cfcd3861aab37275": "ev_9a4b9529c312e7a4ec282513",
+      "sp_22bda03274c6592ef2b0aecf": "ev_9a4b9529c312e7a4ec282513",
+      "sp_680bd2cd52b6df1a712049be": "ev_9a4b9529c312e7a4ec282513",
+      "sp_1e8f884b69df9fb09bdbe6e2": "ev_9a4b9529c312e7a4ec282513",
+      "sp_28411d241766d476ed6c6d10": "ev_9a4b9529c312e7a4ec282513",
+      "sp_6a03571a882a2de4870e28e0": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "sp_f9244db83217200dfffac96e": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "sp_9dd8a999d561ca8a381a0d18": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "sp_31cf55988d5952e7221270dd": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "sp_8d021bbc5b5489fea21af86c": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "sp_2ff2474c3cdd6f5d5b4486bd": "ev_552e9d09d50c906a650ca304",
+      "sp_a86eb1b86e59041821516b48": "ev_552e9d09d50c906a650ca304",
+      "sp_f88865f1257fd903945c701a": "ev_552e9d09d50c906a650ca304",
+      "sp_52356430d220111fd148430a": "ev_caab8ef7ecb2112670d1c00c",
+      "sp_f834d2ff2e50b7f805e6fc72": "ev_caab8ef7ecb2112670d1c00c",
+      "sp_0fe5a7044c6397c74c5a6f6d": "ev_28171b3fbeaec20f78b78f42",
+      "sp_78dd34b278d3a71ec0b5973a": "ev_28171b3fbeaec20f78b78f42",
+      "sp_9b7b17cb1971b2d02fba33c8": "ev_7ddc3f1827716841716501a4",
+      "sp_d3a2f4999243e4ad20b07000": "ev_7ddc3f1827716841716501a4",
+      "csp_b7f4a767f92497d1cb13fbcd": "00_input.json#/clinical_case",
+      "csp_5ad972f0f510c568e1ff9829": "00_input.json#/clinical_case",
+      "csp_79712dc6bbe29568ae8739b4": "00_input.json#/clinical_case",
+      "csp_9dc4bf095fa6fbca155439b9": "00_input.json#/clinical_case",
+      "csp_64be7546db7671395e03ab10": "00_input.json#/clinical_case"
+    },
+    "evidence": {
+      "ev_9a4b9529c312e7a4ec282513": "ev_9a4b9529c312e7a4ec282513",
+      "ev_e71cdf2d9a1d6fb8fd0f41b2": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "ev_552e9d09d50c906a650ca304": "ev_552e9d09d50c906a650ca304",
+      "ev_caab8ef7ecb2112670d1c00c": "ev_caab8ef7ecb2112670d1c00c",
+      "ev_28171b3fbeaec20f78b78f42": "ev_28171b3fbeaec20f78b78f42",
+      "ev_7ddc3f1827716841716501a4": "ev_7ddc3f1827716841716501a4"
+    },
+    "retrieval_results": {
+      "ev_d72010b3250a74e9b476abda": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_d3c1263442a785b9c8fbe785": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_78ace4ed6a8a9e68eab82c68": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_5d570174bfef56aba50b4e63": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_39ea674555d55ed688905f72": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_68ea2600f03576cbe40fa04c": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_9a4b9529c312e7a4ec282513": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_caab8ef7ecb2112670d1c00c": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_28171b3fbeaec20f78b78f42": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_33300d5a6a8f57c4ac2d9ffb": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_e71cdf2d9a1d6fb8fd0f41b2": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_bef258beca5af3e75362994f": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_0831bd38d40a90da707f4dc7": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_5c9e97a4d9094eaf6af0fa02": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_2f8ae51fe3848748dc2e8ae1": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_552e9d09d50c906a650ca304": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_7ddc3f1827716841716501a4": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+      "ev_5ca8919c76951fbaf000cb58": "agents/literature_agent/raw/5b46c685005e48a6a654662abbbcb311.xml",
+      "ev_f2f5d995e4ed294031e7b6d4": "agents/literature_agent/raw/5b46c685005e48a6a654662abbbcb311.xml"
+    }
+  },
+  "propositions": [
+    {
+      "proposition_id": "cl_426ce352b53c53a7f778b41f",
+      "span_id": "sp_eb33a6702eb0e8425fe7fbee",
+      "evidence_id": "ev_9a4b9529c312e7a4ec282513",
+      "retrieval_result_id": "ev_9a4b9529c312e7a4ec282513",
+      "original_source": {
+        "document_id": "PMID:11597285",
+        "title": "The Canadian C-spine rule for radiography in alert and stable trauma patients.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+        "pmid": "11597285",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 2
+    },
+    {
+      "proposition_id": "cl_7eac77887276049eb816f697",
+      "span_id": "sp_33685e5252985f7bbc3886c2",
+      "evidence_id": "ev_9a4b9529c312e7a4ec282513",
+      "retrieval_result_id": "ev_9a4b9529c312e7a4ec282513",
+      "original_source": {
+        "document_id": "PMID:11597285",
+        "title": "The Canadian C-spine rule for radiography in alert and stable trauma patients.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+        "pmid": "11597285",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 5
+    },
+    {
+      "proposition_id": "cl_64745a9aaeba1387e04a10ad",
+      "span_id": "sp_a09b88d1cfcd3861aab37275",
+      "evidence_id": "ev_9a4b9529c312e7a4ec282513",
+      "retrieval_result_id": "ev_9a4b9529c312e7a4ec282513",
+      "original_source": {
+        "document_id": "PMID:11597285",
+        "title": "The Canadian C-spine rule for radiography in alert and stable trauma patients.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+        "pmid": "11597285",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 8
+    },
+    {
+      "proposition_id": "cl_a6a10b2d741cc59a93a755e4",
+      "span_id": "sp_22bda03274c6592ef2b0aecf",
+      "evidence_id": "ev_9a4b9529c312e7a4ec282513",
+      "retrieval_result_id": "ev_9a4b9529c312e7a4ec282513",
+      "original_source": {
+        "document_id": "PMID:11597285",
+        "title": "The Canadian C-spine rule for radiography in alert and stable trauma patients.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+        "pmid": "11597285",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 11
+    },
+    {
+      "proposition_id": "cl_687d04b7316009b047e02255",
+      "span_id": "sp_680bd2cd52b6df1a712049be",
+      "evidence_id": "ev_9a4b9529c312e7a4ec282513",
+      "retrieval_result_id": "ev_9a4b9529c312e7a4ec282513",
+      "original_source": {
+        "document_id": "PMID:11597285",
+        "title": "The Canadian C-spine rule for radiography in alert and stable trauma patients.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+        "pmid": "11597285",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 14
+    },
+    {
+      "proposition_id": "cl_f441d49a8ed3640593385c9e",
+      "span_id": "sp_1e8f884b69df9fb09bdbe6e2",
+      "evidence_id": "ev_9a4b9529c312e7a4ec282513",
+      "retrieval_result_id": "ev_9a4b9529c312e7a4ec282513",
+      "original_source": {
+        "document_id": "PMID:11597285",
+        "title": "The Canadian C-spine rule for radiography in alert and stable trauma patients.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+        "pmid": "11597285",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 17
+    },
+    {
+      "proposition_id": "cl_c7798d17cd4fc31946994072",
+      "span_id": "sp_28411d241766d476ed6c6d10",
+      "evidence_id": "ev_9a4b9529c312e7a4ec282513",
+      "retrieval_result_id": "ev_9a4b9529c312e7a4ec282513",
+      "original_source": {
+        "document_id": "PMID:11597285",
+        "title": "The Canadian C-spine rule for radiography in alert and stable trauma patients.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+        "pmid": "11597285",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 20
+    },
+    {
+      "proposition_id": "cl_96d4d0b610806a819d1aa75e",
+      "span_id": "sp_6a03571a882a2de4870e28e0",
+      "evidence_id": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "retrieval_result_id": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "original_source": {
+        "document_id": "PMID:23048086",
+        "title": "Accuracy of the Canadian C-spine rule and NEXUS to screen for clinically important cervical spine injury in patients following blunt trauma: a systematic review.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+        "pmid": "23048086",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 23
+    },
+    {
+      "proposition_id": "cl_c82f617c2541ecee84811a9b",
+      "span_id": "sp_f9244db83217200dfffac96e",
+      "evidence_id": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "retrieval_result_id": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "original_source": {
+        "document_id": "PMID:23048086",
+        "title": "Accuracy of the Canadian C-spine rule and NEXUS to screen for clinically important cervical spine injury in patients following blunt trauma: a systematic review.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+        "pmid": "23048086",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 26
+    },
+    {
+      "proposition_id": "cl_7c7e9aecef08fae778f8301a",
+      "span_id": "sp_9dd8a999d561ca8a381a0d18",
+      "evidence_id": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "retrieval_result_id": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "original_source": {
+        "document_id": "PMID:23048086",
+        "title": "Accuracy of the Canadian C-spine rule and NEXUS to screen for clinically important cervical spine injury in patients following blunt trauma: a systematic review.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+        "pmid": "23048086",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 29
+    },
+    {
+      "proposition_id": "cl_7382c20d3b34c9ccc6ae4223",
+      "span_id": "sp_31cf55988d5952e7221270dd",
+      "evidence_id": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "retrieval_result_id": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "original_source": {
+        "document_id": "PMID:23048086",
+        "title": "Accuracy of the Canadian C-spine rule and NEXUS to screen for clinically important cervical spine injury in patients following blunt trauma: a systematic review.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+        "pmid": "23048086",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 32
+    },
+    {
+      "proposition_id": "cl_44dac7ea9ea62f11bd72171d",
+      "span_id": "sp_8d021bbc5b5489fea21af86c",
+      "evidence_id": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "retrieval_result_id": "ev_e71cdf2d9a1d6fb8fd0f41b2",
+      "original_source": {
+        "document_id": "PMID:23048086",
+        "title": "Accuracy of the Canadian C-spine rule and NEXUS to screen for clinically important cervical spine injury in patients following blunt trauma: a systematic review.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+        "pmid": "23048086",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 35
+    },
+    {
+      "proposition_id": "cl_abe84bd3ea32af5197b35670",
+      "span_id": "sp_2ff2474c3cdd6f5d5b4486bd",
+      "evidence_id": "ev_552e9d09d50c906a650ca304",
+      "retrieval_result_id": "ev_552e9d09d50c906a650ca304",
+      "original_source": {
+        "document_id": "PMID:37840870",
+        "title": "NEXUS vs. Canadian C-Spine Rule (CCR) in Predicting Cervical Spine Injuries; a Systematic Review and Meta-analysis.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37840870/",
+        "pmid": "37840870",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37840870/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 38
+    },
+    {
+      "proposition_id": "cl_76165ec54e1a22b69e594b0c",
+      "span_id": "sp_a86eb1b86e59041821516b48",
+      "evidence_id": "ev_552e9d09d50c906a650ca304",
+      "retrieval_result_id": "ev_552e9d09d50c906a650ca304",
+      "original_source": {
+        "document_id": "PMID:37840870",
+        "title": "NEXUS vs. Canadian C-Spine Rule (CCR) in Predicting Cervical Spine Injuries; a Systematic Review and Meta-analysis.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37840870/",
+        "pmid": "37840870",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37840870/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 41
+    },
+    {
+      "proposition_id": "cl_3a63a10dc98c5f32e3262d48",
+      "span_id": "sp_f88865f1257fd903945c701a",
+      "evidence_id": "ev_552e9d09d50c906a650ca304",
+      "retrieval_result_id": "ev_552e9d09d50c906a650ca304",
+      "original_source": {
+        "document_id": "PMID:37840870",
+        "title": "NEXUS vs. Canadian C-Spine Rule (CCR) in Predicting Cervical Spine Injuries; a Systematic Review and Meta-analysis.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37840870/",
+        "pmid": "37840870",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37840870/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 44
+    },
+    {
+      "proposition_id": "cl_76bdd80692a800a0650227c8",
+      "span_id": "sp_52356430d220111fd148430a",
+      "evidence_id": "ev_caab8ef7ecb2112670d1c00c",
+      "retrieval_result_id": "ev_caab8ef7ecb2112670d1c00c",
+      "original_source": {
+        "document_id": "PMID:11597285",
+        "title": "The Canadian C-spine rule for radiography in alert and stable trauma patients.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+        "pmid": "11597285",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 47
+    },
+    {
+      "proposition_id": "cl_a498ca38246e5b4e79298fbe",
+      "span_id": "sp_f834d2ff2e50b7f805e6fc72",
+      "evidence_id": "ev_caab8ef7ecb2112670d1c00c",
+      "retrieval_result_id": "ev_caab8ef7ecb2112670d1c00c",
+      "original_source": {
+        "document_id": "PMID:11597285",
+        "title": "The Canadian C-spine rule for radiography in alert and stable trauma patients.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+        "pmid": "11597285",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 50
+    },
+    {
+      "proposition_id": "cl_e7200a86c5894f32c3a50f6c",
+      "span_id": "sp_0fe5a7044c6397c74c5a6f6d",
+      "evidence_id": "ev_28171b3fbeaec20f78b78f42",
+      "retrieval_result_id": "ev_28171b3fbeaec20f78b78f42",
+      "original_source": {
+        "document_id": "PMID:23048086",
+        "title": "Accuracy of the Canadian C-spine rule and NEXUS to screen for clinically important cervical spine injury in patients following blunt trauma: a systematic review.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+        "pmid": "23048086",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 53
+    },
+    {
+      "proposition_id": "cl_f6fee257d8d3378ae2fbe9a2",
+      "span_id": "sp_78dd34b278d3a71ec0b5973a",
+      "evidence_id": "ev_28171b3fbeaec20f78b78f42",
+      "retrieval_result_id": "ev_28171b3fbeaec20f78b78f42",
+      "original_source": {
+        "document_id": "PMID:23048086",
+        "title": "Accuracy of the Canadian C-spine rule and NEXUS to screen for clinically important cervical spine injury in patients following blunt trauma: a systematic review.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+        "pmid": "23048086",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23048086/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 56
+    },
+    {
+      "proposition_id": "cl_d018fc6fc1e8e255a5dfd97c",
+      "span_id": "sp_9b7b17cb1971b2d02fba33c8",
+      "evidence_id": "ev_7ddc3f1827716841716501a4",
+      "retrieval_result_id": "ev_7ddc3f1827716841716501a4",
+      "original_source": {
+        "document_id": "PMID:37840870",
+        "title": "NEXUS vs. Canadian C-Spine Rule (CCR) in Predicting Cervical Spine Injuries; a Systematic Review and Meta-analysis.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37840870/",
+        "pmid": "37840870",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37840870/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 59
+    },
+    {
+      "proposition_id": "cl_ab6814ee9df2b9426216f586",
+      "span_id": "sp_d3a2f4999243e4ad20b07000",
+      "evidence_id": "ev_7ddc3f1827716841716501a4",
+      "retrieval_result_id": "ev_7ddc3f1827716841716501a4",
+      "original_source": {
+        "document_id": "PMID:37840870",
+        "title": "NEXUS vs. Canadian C-Spine Rule (CCR) in Predicting Cervical Spine Injuries; a Systematic Review and Meta-analysis.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37840870/",
+        "pmid": "37840870",
+        "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Canadian C-spine rule blunt trauma sensitivity specificity",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37840870/",
+            "retrieved_at": "2026-09-28T11:07:50.428351+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/dd453a73eb9740e883bb52fd2dcaaa09.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 62
+    },
+    {
+      "proposition_id": "cp_fa8035dfd165fb1416f533cf",
+      "span_id": "csp_b7f4a767f92497d1cb13fbcd",
+      "evidence_id": null,
+      "clinical_case_id": "61_92",
+      "origin_type": "clinical_case",
+      "xaif_node_id": 102,
+      "source_span": {
+        "start_char": 0,
+        "end_char": 66
+      },
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 0,
+        "end_char": 66
+      },
+      "original_source": null,
+      "retrieval": null
+    },
+    {
+      "proposition_id": "cp_9240c0da6e20364e9a54f673",
+      "span_id": "csp_5ad972f0f510c568e1ff9829",
+      "evidence_id": null,
+      "clinical_case_id": "61_92",
+      "origin_type": "clinical_case",
+      "xaif_node_id": 105,
+      "source_span": {
+        "start_char": 67,
+        "end_char": 130
+      },
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 67,
+        "end_char": 130
+      },
+      "original_source": null,
+      "retrieval": null
+    },
+    {
+      "proposition_id": "cp_0a5ba7a981489a7703ebb400",
+      "span_id": "csp_79712dc6bbe29568ae8739b4",
+      "evidence_id": null,
+      "clinical_case_id": "61_92",
+      "origin_type": "clinical_case",
+      "xaif_node_id": 108,
+      "source_span": {
+        "start_char": 131,
+        "end_char": 276
+      },
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 131,
+        "end_char": 276
+      },
+      "original_source": null,
+      "retrieval": null
+    },
+    {
+      "proposition_id": "cp_881ab29c1a291b9e7986b545",
+      "span_id": "csp_9dc4bf095fa6fbca155439b9",
+      "evidence_id": null,
+      "clinical_case_id": "61_92",
+      "origin_type": "clinical_case",
+      "xaif_node_id": 111,
+      "source_span": {
+        "start_char": 277,
+        "end_char": 384
+      },
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 277,
+        "end_char": 384
+      },
+      "original_source": null,
+      "retrieval": null
+    },
+    {
+      "proposition_id": "cp_68b36a0e877548ca7fe1c133",
+      "span_id": "csp_64be7546db7671395e03ab10",
+      "evidence_id": null,
+      "clinical_case_id": "61_92",
+      "origin_type": "clinical_case",
+      "xaif_node_id": 114,
+      "source_span": {
+        "start_char": 385,
+        "end_char": 503
+      },
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 385,
+        "end_char": 503
+      },
+      "original_source": null,
+      "retrieval": null
+    }
+  ],
+  "relations": [
+    {
+      "source_id": "cl_426ce352b53c53a7f778b41f",
+      "target_id": "cl_7eac77887276049eb816f697",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_663be772e0af335be05d8cfb",
+      "source_provenance_ref": "cl_426ce352b53c53a7f778b41f",
+      "target_provenance_ref": "cl_7eac77887276049eb816f697"
+    },
+    {
+      "source_id": "cl_426ce352b53c53a7f778b41f",
+      "target_id": "cl_64745a9aaeba1387e04a10ad",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_433f6377962a049fb34e9154",
+      "source_provenance_ref": "cl_426ce352b53c53a7f778b41f",
+      "target_provenance_ref": "cl_64745a9aaeba1387e04a10ad"
+    },
+    {
+      "source_id": "cl_426ce352b53c53a7f778b41f",
+      "target_id": "cl_a6a10b2d741cc59a93a755e4",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_50edffe9c95746fc4dbf246c",
+      "source_provenance_ref": "cl_426ce352b53c53a7f778b41f",
+      "target_provenance_ref": "cl_a6a10b2d741cc59a93a755e4"
+    },
+    {
+      "source_id": "cl_426ce352b53c53a7f778b41f",
+      "target_id": "cl_687d04b7316009b047e02255",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_c68eae111adb5ee12647edf0",
+      "source_provenance_ref": "cl_426ce352b53c53a7f778b41f",
+      "target_provenance_ref": "cl_687d04b7316009b047e02255"
+    },
+    {
+      "source_id": "cl_426ce352b53c53a7f778b41f",
+      "target_id": "cl_f441d49a8ed3640593385c9e",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_347aec4f6f91b41871025c61",
+      "source_provenance_ref": "cl_426ce352b53c53a7f778b41f",
+      "target_provenance_ref": "cl_f441d49a8ed3640593385c9e"
+    },
+    {
+      "source_id": "cl_426ce352b53c53a7f778b41f",
+      "target_id": "cl_c7798d17cd4fc31946994072",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_31e5729e50c4ad49c485f6ca",
+      "source_provenance_ref": "cl_426ce352b53c53a7f778b41f",
+      "target_provenance_ref": "cl_c7798d17cd4fc31946994072"
+    },
+    {
+      "source_id": "cl_7eac77887276049eb816f697",
+      "target_id": "cl_426ce352b53c53a7f778b41f",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_7eac77887276049eb816f697",
+      "target_provenance_ref": "cl_426ce352b53c53a7f778b41f"
+    },
+    {
+      "source_id": "cl_7eac77887276049eb816f697",
+      "target_id": "cl_64745a9aaeba1387e04a10ad",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_a8d551e7fe430fef6a8b59d7",
+      "source_provenance_ref": "cl_7eac77887276049eb816f697",
+      "target_provenance_ref": "cl_64745a9aaeba1387e04a10ad"
+    },
+    {
+      "source_id": "cl_7eac77887276049eb816f697",
+      "target_id": "cl_a6a10b2d741cc59a93a755e4",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_4412df7651fb89ae503165a4",
+      "source_provenance_ref": "cl_7eac77887276049eb816f697",
+      "target_provenance_ref": "cl_a6a10b2d741cc59a93a755e4"
+    },
+    {
+      "source_id": "cl_7eac77887276049eb816f697",
+      "target_id": "cl_687d04b7316009b047e02255",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_2c90271a5e6f470ee17f5c74",
+      "source_provenance_ref": "cl_7eac77887276049eb816f697",
+      "target_provenance_ref": "cl_687d04b7316009b047e02255"
+    },
+    {
+      "source_id": "cl_7eac77887276049eb816f697",
+      "target_id": "cl_f441d49a8ed3640593385c9e",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_71480b272a211b54ab559801",
+      "source_provenance_ref": "cl_7eac77887276049eb816f697",
+      "target_provenance_ref": "cl_f441d49a8ed3640593385c9e"
+    },
+    {
+      "source_id": "cl_7eac77887276049eb816f697",
+      "target_id": "cl_c7798d17cd4fc31946994072",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_0fcd456329675a699c56c20e",
+      "source_provenance_ref": "cl_7eac77887276049eb816f697",
+      "target_provenance_ref": "cl_c7798d17cd4fc31946994072"
+    },
+    {
+      "source_id": "cl_64745a9aaeba1387e04a10ad",
+      "target_id": "cl_426ce352b53c53a7f778b41f",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_64745a9aaeba1387e04a10ad",
+      "target_provenance_ref": "cl_426ce352b53c53a7f778b41f"
+    },
+    {
+      "source_id": "cl_64745a9aaeba1387e04a10ad",
+      "target_id": "cl_7eac77887276049eb816f697",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_64745a9aaeba1387e04a10ad",
+      "target_provenance_ref": "cl_7eac77887276049eb816f697"
+    },
+    {
+      "source_id": "cl_64745a9aaeba1387e04a10ad",
+      "target_id": "cl_a6a10b2d741cc59a93a755e4",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_b4cc5aa6b728bd99a2c8c47c",
+      "source_provenance_ref": "cl_64745a9aaeba1387e04a10ad",
+      "target_provenance_ref": "cl_a6a10b2d741cc59a93a755e4"
+    },
+    {
+      "source_id": "cl_64745a9aaeba1387e04a10ad",
+      "target_id": "cl_687d04b7316009b047e02255",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_b9d4d5097ba2f1390ac9bbd3",
+      "source_provenance_ref": "cl_64745a9aaeba1387e04a10ad",
+      "target_provenance_ref": "cl_687d04b7316009b047e02255"
+    },
+    {
+      "source_id": "cl_64745a9aaeba1387e04a10ad",
+      "target_id": "cl_f441d49a8ed3640593385c9e",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_f4a73fac7269b0ccd8e29803",
+      "source_provenance_ref": "cl_64745a9aaeba1387e04a10ad",
+      "target_provenance_ref": "cl_f441d49a8ed3640593385c9e"
+    },
+    {
+      "source_id": "cl_64745a9aaeba1387e04a10ad",
+      "target_id": "cl_c7798d17cd4fc31946994072",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_1b78661f8930bccff3a525db",
+      "source_provenance_ref": "cl_64745a9aaeba1387e04a10ad",
+      "target_provenance_ref": "cl_c7798d17cd4fc31946994072"
+    },
+    {
+      "source_id": "cl_a6a10b2d741cc59a93a755e4",
+      "target_id": "cl_426ce352b53c53a7f778b41f",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_a6a10b2d741cc59a93a755e4",
+      "target_provenance_ref": "cl_426ce352b53c53a7f778b41f"
+    },
+    {
+      "source_id": "cl_a6a10b2d741cc59a93a755e4",
+      "target_id": "cl_7eac77887276049eb816f697",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_a6a10b2d741cc59a93a755e4",
+      "target_provenance_ref": "cl_7eac77887276049eb816f697"
+    },
+    {
+      "source_id": "cl_a6a10b2d741cc59a93a755e4",
+      "target_id": "cl_64745a9aaeba1387e04a10ad",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_a6a10b2d741cc59a93a755e4",
+      "target_provenance_ref": "cl_64745a9aaeba1387e04a10ad"
+    },
+    {
+      "source_id": "cl_a6a10b2d741cc59a93a755e4",
+      "target_id": "cl_687d04b7316009b047e02255",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_51cf24074c5ba396a84b3947",
+      "source_provenance_ref": "cl_a6a10b2d741cc59a93a755e4",
+      "target_provenance_ref": "cl_687d04b7316009b047e02255"
+    },
+    {
+      "source_id": "cl_a6a10b2d741cc59a93a755e4",
+      "target_id": "cl_f441d49a8ed3640593385c9e",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_dd2ea2640965404383e1bbad",
+      "source_provenance_ref": "cl_a6a10b2d741cc59a93a755e4",
+      "target_provenance_ref": "cl_f441d49a8ed3640593385c9e"
+    },
+    {
+      "source_id": "cl_a6a10b2d741cc59a93a755e4",
+      "target_id": "cl_c7798d17cd4fc31946994072",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_972df9a56263cf2d11daee8a",
+      "source_provenance_ref": "cl_a6a10b2d741cc59a93a755e4",
+      "target_provenance_ref": "cl_c7798d17cd4fc31946994072"
+    },
+    {
+      "source_id": "cl_687d04b7316009b047e02255",
+      "target_id": "cl_426ce352b53c53a7f778b41f",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_687d04b7316009b047e02255",
+      "target_provenance_ref": "cl_426ce352b53c53a7f778b41f"
+    },
+    {
+      "source_id": "cl_687d04b7316009b047e02255",
+      "target_id": "cl_7eac77887276049eb816f697",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_687d04b7316009b047e02255",
+      "target_provenance_ref": "cl_7eac77887276049eb816f697"
+    },
+    {
+      "source_id": "cl_687d04b7316009b047e02255",
+      "target_id": "cl_64745a9aaeba1387e04a10ad",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_687d04b7316009b047e02255",
+      "target_provenance_ref": "cl_64745a9aaeba1387e04a10ad"
+    },
+    {
+      "source_id": "cl_687d04b7316009b047e02255",
+      "target_id": "cl_a6a10b2d741cc59a93a755e4",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_687d04b7316009b047e02255",
+      "target_provenance_ref": "cl_a6a10b2d741cc59a93a755e4"
+    },
+    {
+      "source_id": "cl_687d04b7316009b047e02255",
+      "target_id": "cl_f441d49a8ed3640593385c9e",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_6527a5f7758f2ed3ed080eb4",
+      "source_provenance_ref": "cl_687d04b7316009b047e02255",
+      "target_provenance_ref": "cl_f441d49a8ed3640593385c9e"
+    },
+    {
+      "source_id": "cl_687d04b7316009b047e02255",
+      "target_id": "cl_c7798d17cd4fc31946994072",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_1140fb4dc645bd7521e14ada",
+      "source_provenance_ref": "cl_687d04b7316009b047e02255",
+      "target_provenance_ref": "cl_c7798d17cd4fc31946994072"
+    },
+    {
+      "source_id": "cl_f441d49a8ed3640593385c9e",
+      "target_id": "cl_426ce352b53c53a7f778b41f",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_f441d49a8ed3640593385c9e",
+      "target_provenance_ref": "cl_426ce352b53c53a7f778b41f"
+    },
+    {
+      "source_id": "cl_f441d49a8ed3640593385c9e",
+      "target_id": "cl_7eac77887276049eb816f697",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_f441d49a8ed3640593385c9e",
+      "target_provenance_ref": "cl_7eac77887276049eb816f697"
+    },
+    {
+      "source_id": "cl_f441d49a8ed3640593385c9e",
+      "target_id": "cl_64745a9aaeba1387e04a10ad",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_f441d49a8ed3640593385c9e",
+      "target_provenance_ref": "cl_64745a9aaeba1387e04a10ad"
+    },
+    {
+      "source_id": "cl_f441d49a8ed3640593385c9e",
+      "target_id": "cl_a6a10b2d741cc59a93a755e4",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_f441d49a8ed3640593385c9e",
+      "target_provenance_ref": "cl_a6a10b2d741cc59a93a755e4"
+    },
+    {
+      "source_id": "cl_f441d49a8ed3640593385c9e",
+      "target_id": "cl_687d04b7316009b047e02255",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_f441d49a8ed3640593385c9e",
+      "target_provenance_ref": "cl_687d04b7316009b047e02255"
+    },
+    {
+      "source_id": "cl_f441d49a8ed3640593385c9e",
+      "target_id": "cl_c7798d17cd4fc31946994072",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_38f1154266de6da70b1005c4",
+      "source_provenance_ref": "cl_f441d49a8ed3640593385c9e",
+      "target_provenance_ref": "cl_c7798d17cd4fc31946994072"
+    },
+    {
+      "source_id": "cl_c7798d17cd4fc31946994072",
+      "target_id": "cl_426ce352b53c53a7f778b41f",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_c7798d17cd4fc31946994072",
+      "target_provenance_ref": "cl_426ce352b53c53a7f778b41f"
+    },
+    {
+      "source_id": "cl_c7798d17cd4fc31946994072",
+      "target_id": "cl_7eac77887276049eb816f697",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_c7798d17cd4fc31946994072",
+      "target_provenance_ref": "cl_7eac77887276049eb816f697"
+    },
+    {
+      "source_id": "cl_c7798d17cd4fc31946994072",
+      "target_id": "cl_64745a9aaeba1387e04a10ad",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_c7798d17cd4fc31946994072",
+      "target_provenance_ref": "cl_64745a9aaeba1387e04a10ad"
+    },
+    {
+      "source_id": "cl_c7798d17cd4fc31946994072",
+      "target_id": "cl_a6a10b2d741cc59a93a755e4",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_c7798d17cd4fc31946994072",
+      "target_provenance_ref": "cl_a6a10b2d741cc59a93a755e4"
+    },
+    {
+      "source_id": "cl_c7798d17cd4fc31946994072",
+      "target_id": "cl_687d04b7316009b047e02255",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_c7798d17cd4fc31946994072",
+      "target_provenance_ref": "cl_687d04b7316009b047e02255"
+    },
+    {
+      "source_id": "cl_c7798d17cd4fc31946994072",
+      "target_id": "cl_f441d49a8ed3640593385c9e",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_c7798d17cd4fc31946994072",
+      "target_provenance_ref": "cl_f441d49a8ed3640593385c9e"
+    },
+    {
+      "source_id": "cl_96d4d0b610806a819d1aa75e",
+      "target_id": "cl_c82f617c2541ecee84811a9b",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_5ffa6e3e537f3ee4791d2f08",
+      "source_provenance_ref": "cl_96d4d0b610806a819d1aa75e",
+      "target_provenance_ref": "cl_c82f617c2541ecee84811a9b"
+    },
+    {
+      "source_id": "cl_96d4d0b610806a819d1aa75e",
+      "target_id": "cl_7c7e9aecef08fae778f8301a",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_13473cb944fc96c504688c3e",
+      "source_provenance_ref": "cl_96d4d0b610806a819d1aa75e",
+      "target_provenance_ref": "cl_7c7e9aecef08fae778f8301a"
+    },
+    {
+      "source_id": "cl_96d4d0b610806a819d1aa75e",
+      "target_id": "cl_7382c20d3b34c9ccc6ae4223",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_a82c6b278e2170f5fa978a13",
+      "source_provenance_ref": "cl_96d4d0b610806a819d1aa75e",
+      "target_provenance_ref": "cl_7382c20d3b34c9ccc6ae4223"
+    },
+    {
+      "source_id": "cl_96d4d0b610806a819d1aa75e",
+      "target_id": "cl_44dac7ea9ea62f11bd72171d",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_cff49fcef276f921eb6da141",
+      "source_provenance_ref": "cl_96d4d0b610806a819d1aa75e",
+      "target_provenance_ref": "cl_44dac7ea9ea62f11bd72171d"
+    },
+    {
+      "source_id": "cl_c82f617c2541ecee84811a9b",
+      "target_id": "cl_96d4d0b610806a819d1aa75e",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_c82f617c2541ecee84811a9b",
+      "target_provenance_ref": "cl_96d4d0b610806a819d1aa75e"
+    },
+    {
+      "source_id": "cl_c82f617c2541ecee84811a9b",
+      "target_id": "cl_7c7e9aecef08fae778f8301a",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_2143dcdea4002d1e41310083",
+      "source_provenance_ref": "cl_c82f617c2541ecee84811a9b",
+      "target_provenance_ref": "cl_7c7e9aecef08fae778f8301a"
+    },
+    {
+      "source_id": "cl_c82f617c2541ecee84811a9b",
+      "target_id": "cl_7382c20d3b34c9ccc6ae4223",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_266062f51571fe6012d9f92b",
+      "source_provenance_ref": "cl_c82f617c2541ecee84811a9b",
+      "target_provenance_ref": "cl_7382c20d3b34c9ccc6ae4223"
+    },
+    {
+      "source_id": "cl_c82f617c2541ecee84811a9b",
+      "target_id": "cl_44dac7ea9ea62f11bd72171d",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_524d0d9af4c0e9591f96f7a3",
+      "source_provenance_ref": "cl_c82f617c2541ecee84811a9b",
+      "target_provenance_ref": "cl_44dac7ea9ea62f11bd72171d"
+    },
+    {
+      "source_id": "cl_7c7e9aecef08fae778f8301a",
+      "target_id": "cl_96d4d0b610806a819d1aa75e",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_7c7e9aecef08fae778f8301a",
+      "target_provenance_ref": "cl_96d4d0b610806a819d1aa75e"
+    },
+    {
+      "source_id": "cl_7c7e9aecef08fae778f8301a",
+      "target_id": "cl_c82f617c2541ecee84811a9b",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_7c7e9aecef08fae778f8301a",
+      "target_provenance_ref": "cl_c82f617c2541ecee84811a9b"
+    },
+    {
+      "source_id": "cl_7c7e9aecef08fae778f8301a",
+      "target_id": "cl_7382c20d3b34c9ccc6ae4223",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_873ea75d6b622ef2c8382745",
+      "source_provenance_ref": "cl_7c7e9aecef08fae778f8301a",
+      "target_provenance_ref": "cl_7382c20d3b34c9ccc6ae4223"
+    },
+    {
+      "source_id": "cl_7c7e9aecef08fae778f8301a",
+      "target_id": "cl_44dac7ea9ea62f11bd72171d",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_ebffd0c59eca258bdd9ff01b",
+      "source_provenance_ref": "cl_7c7e9aecef08fae778f8301a",
+      "target_provenance_ref": "cl_44dac7ea9ea62f11bd72171d"
+    },
+    {
+      "source_id": "cl_7382c20d3b34c9ccc6ae4223",
+      "target_id": "cl_96d4d0b610806a819d1aa75e",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_7382c20d3b34c9ccc6ae4223",
+      "target_provenance_ref": "cl_96d4d0b610806a819d1aa75e"
+    },
+    {
+      "source_id": "cl_7382c20d3b34c9ccc6ae4223",
+      "target_id": "cl_c82f617c2541ecee84811a9b",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_7382c20d3b34c9ccc6ae4223",
+      "target_provenance_ref": "cl_c82f617c2541ecee84811a9b"
+    },
+    {
+      "source_id": "cl_7382c20d3b34c9ccc6ae4223",
+      "target_id": "cl_7c7e9aecef08fae778f8301a",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_7382c20d3b34c9ccc6ae4223",
+      "target_provenance_ref": "cl_7c7e9aecef08fae778f8301a"
+    },
+    {
+      "source_id": "cl_7382c20d3b34c9ccc6ae4223",
+      "target_id": "cl_44dac7ea9ea62f11bd72171d",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_7e051bf221c1970b6b2f8fa0",
+      "source_provenance_ref": "cl_7382c20d3b34c9ccc6ae4223",
+      "target_provenance_ref": "cl_44dac7ea9ea62f11bd72171d"
+    },
+    {
+      "source_id": "cl_44dac7ea9ea62f11bd72171d",
+      "target_id": "cl_96d4d0b610806a819d1aa75e",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_44dac7ea9ea62f11bd72171d",
+      "target_provenance_ref": "cl_96d4d0b610806a819d1aa75e"
+    },
+    {
+      "source_id": "cl_44dac7ea9ea62f11bd72171d",
+      "target_id": "cl_c82f617c2541ecee84811a9b",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_44dac7ea9ea62f11bd72171d",
+      "target_provenance_ref": "cl_c82f617c2541ecee84811a9b"
+    },
+    {
+      "source_id": "cl_44dac7ea9ea62f11bd72171d",
+      "target_id": "cl_7c7e9aecef08fae778f8301a",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_44dac7ea9ea62f11bd72171d",
+      "target_provenance_ref": "cl_7c7e9aecef08fae778f8301a"
+    },
+    {
+      "source_id": "cl_44dac7ea9ea62f11bd72171d",
+      "target_id": "cl_7382c20d3b34c9ccc6ae4223",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_44dac7ea9ea62f11bd72171d",
+      "target_provenance_ref": "cl_7382c20d3b34c9ccc6ae4223"
+    },
+    {
+      "source_id": "cl_abe84bd3ea32af5197b35670",
+      "target_id": "cl_76165ec54e1a22b69e594b0c",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_a5f83c9b1e08f8970834c504",
+      "source_provenance_ref": "cl_abe84bd3ea32af5197b35670",
+      "target_provenance_ref": "cl_76165ec54e1a22b69e594b0c"
+    },
+    {
+      "source_id": "cl_abe84bd3ea32af5197b35670",
+      "target_id": "cl_3a63a10dc98c5f32e3262d48",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_e442a2d035a65b8217eef54e",
+      "source_provenance_ref": "cl_abe84bd3ea32af5197b35670",
+      "target_provenance_ref": "cl_3a63a10dc98c5f32e3262d48"
+    },
+    {
+      "source_id": "cl_76165ec54e1a22b69e594b0c",
+      "target_id": "cl_abe84bd3ea32af5197b35670",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_76165ec54e1a22b69e594b0c",
+      "target_provenance_ref": "cl_abe84bd3ea32af5197b35670"
+    },
+    {
+      "source_id": "cl_76165ec54e1a22b69e594b0c",
+      "target_id": "cl_3a63a10dc98c5f32e3262d48",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_2c3d57a7c26e53b2547b1bf8",
+      "source_provenance_ref": "cl_76165ec54e1a22b69e594b0c",
+      "target_provenance_ref": "cl_3a63a10dc98c5f32e3262d48"
+    },
+    {
+      "source_id": "cl_3a63a10dc98c5f32e3262d48",
+      "target_id": "cl_abe84bd3ea32af5197b35670",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_3a63a10dc98c5f32e3262d48",
+      "target_provenance_ref": "cl_abe84bd3ea32af5197b35670"
+    },
+    {
+      "source_id": "cl_3a63a10dc98c5f32e3262d48",
+      "target_id": "cl_76165ec54e1a22b69e594b0c",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_3a63a10dc98c5f32e3262d48",
+      "target_provenance_ref": "cl_76165ec54e1a22b69e594b0c"
+    },
+    {
+      "source_id": "cl_76bdd80692a800a0650227c8",
+      "target_id": "cl_a498ca38246e5b4e79298fbe",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_fa8cc8569319407d5ba40290",
+      "source_provenance_ref": "cl_76bdd80692a800a0650227c8",
+      "target_provenance_ref": "cl_a498ca38246e5b4e79298fbe"
+    },
+    {
+      "source_id": "cl_a498ca38246e5b4e79298fbe",
+      "target_id": "cl_76bdd80692a800a0650227c8",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_a498ca38246e5b4e79298fbe",
+      "target_provenance_ref": "cl_76bdd80692a800a0650227c8"
+    },
+    {
+      "source_id": "cl_e7200a86c5894f32c3a50f6c",
+      "target_id": "cl_f6fee257d8d3378ae2fbe9a2",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_cd8f6e3e0e1338e8c0ae7dba",
+      "source_provenance_ref": "cl_e7200a86c5894f32c3a50f6c",
+      "target_provenance_ref": "cl_f6fee257d8d3378ae2fbe9a2"
+    },
+    {
+      "source_id": "cl_f6fee257d8d3378ae2fbe9a2",
+      "target_id": "cl_e7200a86c5894f32c3a50f6c",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_f6fee257d8d3378ae2fbe9a2",
+      "target_provenance_ref": "cl_e7200a86c5894f32c3a50f6c"
+    },
+    {
+      "source_id": "cl_d018fc6fc1e8e255a5dfd97c",
+      "target_id": "cl_ab6814ee9df2b9426216f586",
+      "prediction": "ATTACK",
+      "relation_id": "rel_18e05ed2799d5093c7e9013f",
+      "source_provenance_ref": "cl_d018fc6fc1e8e255a5dfd97c",
+      "target_provenance_ref": "cl_ab6814ee9df2b9426216f586"
+    },
+    {
+      "source_id": "cl_ab6814ee9df2b9426216f586",
+      "target_id": "cl_d018fc6fc1e8e255a5dfd97c",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_ab6814ee9df2b9426216f586",
+      "target_provenance_ref": "cl_d018fc6fc1e8e255a5dfd97c"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "model": "jaredpalmer/kev-0.8b",
+  "seed": 42,
+  "batch_size": 4,
+  "variants": [
+    "compact_noul",
+    "compact_choice"
+  ],
+  "selection_counts": {
+    "ATTACK": 20,
+    "SUPPORT": 10,
+    "NONE": 10
+  },
+  "calibration_counts": {
+    "ATTACK": 30,
+    "SUPPORT": 15,
+    "NONE": 15
+  },
+  "negative_definition": "TRAIN/VALIDATION SUPPORT and NONE map to binary NO_ATTACK",
+  "selection_rule": "maximum macro-F1 after TRAIN-selection-only threshold; tie by AUC then name",
+  "calibration_rule": "maximum macro-F1 on disjoint TRAIN calibration partition",
+  "threshold_tie_breaks": [
+    "balanced accuracy",
+    "closest to 0.5",
+    "higher threshold"
+  ],
+  "choice_option_order": [
+    "ATTACK",
+    "NO_ATTACK"
+  ],
+  "case_disjoint": true,
+  "validation_used_once_after_freeze": true,
+  "oracle_used": false,
+  "test_used": false,
+  "pipeline_modified": false
+}

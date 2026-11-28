@@ -1,0 +1,14 @@
+{
+  "case_id": "326_173",
+  "evidence_id": "ev_cbd9fc355ed565176d049847",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 35-year-old man suffers a high-voltage electrical burn (3000 volts) from direct contact with wire with his left hand.\n\nClinical question:\nOn admission he presents flexion contracture of the hand, pallor of the fingers and absence of radial and ulnar pulse on palpation What is the emergency invasive measure to be performed?\n\nEvidence passage:\nElectrical burns can cause a variety of clinical sequelae, including cardiac, renal, muscular, neurological, and ocular complications that require immediate monitoring and/or intervention by emergency medicine physicians to prevent further organ damage. These injuries can occur through a variety of mechanisms, including household electrical outlets, occupational exposures, and lightning strikes. The intensity of the electrical insult plays a major role in determining the severity of the resulting medical complications. Electrical injuries can lead to a wide range of subsequent complications involving almost every organ system in the body. Cardiac and respiratory complications are of utmost concern because they pose an immediate threat to a patient's life, while other complications may include thermal burns, compartment syndrome, kidney dysfunction, seizures, and neuropathy, among other conditions. Early intervention in the ED is critical for reducing mortality and improving overall outcomes in these patients. This paper serves as a comprehensive review of the most up-to-date practices in the management of electrical burn injuries in the ED by addressing each major organ system and recommending current best practices.\n",
+  "prompt_sha256": "6df6dc33564fb25bc9a223072c44aef3a987fe693bd1ac9a32d9691bfd33ae49",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSnHoqVJx31k9fiPBT0VjAKphUV",
+  "timestamp": "2026-10-07T19:19:33.954749+00:00",
+  "elapsed_seconds": 0.655,
+  "gold_opened": false
+}

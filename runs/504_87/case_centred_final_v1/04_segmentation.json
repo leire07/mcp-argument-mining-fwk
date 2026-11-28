@@ -1,0 +1,1775 @@
+{
+  "schema_version": "1.1",
+  "count": 48,
+  "external_count": 47,
+  "clinical_count": 1,
+  "spans": [
+    {
+      "span_id": "sp_bd8b684904ad24c54251d8c3",
+      "text": "Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (PANDAS) involve the sudden onset of neuropsychiatric symptoms, including obsessions, compulsions, and various tics.",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 205
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7baa3e03762dec83aa61be41",
+      "text": "These conditions are characterized by the rapid development of severe behavioral symptoms in children triggered by infections, particularly streptococcal infections.",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 206,
+        "end_char": 371
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e1c8e52bc5dc212424d9780a",
+      "text": "PANDAS is a rare autoimmune disorder that was first described in 1998 by Swedo et al, and is characterized by the sudden onset of obsessive-compulsive or tic disorder symptoms following group A streptococcus infection.",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 372,
+        "end_char": 590
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b3d6f8aac2e3b8dd293f8fb4",
+      "text": "PANDAS is typically diagnosed in certain pediatric and prepubertal populations who have had a recent or currently have a group",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 591,
+        "end_char": 717
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_da8e43450b69f8b30aa93081",
+      "text": "A beta-hemolytic streptococcus infection.",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 718,
+        "end_char": 759
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_162716aba2832eae06b3521c",
+      "text": "PANDAS was initially categorized under postinfectious syndromes and defined as pediatric infection-triggered autoimmune neuropsychiatric disorders.",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 760,
+        "end_char": 907
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_666720f666fcae039a1fab0d",
+      "text": "Later, in 2010, these disorders were reclassified as pediatric acute-onset neuropsychiatric syndromes (PANS).",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 908,
+        "end_char": 1017
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_75425bba23b271ff49ed05c3",
+      "text": "PANS encompass acute-onset cases with obsessions, compulsions, and heterogeneous tics not solely triggered by infections but by other factors (eg, environmental factors, emotional stress, or exposure to oxidative toxins).",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1018,
+        "end_char": 1239
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e3148dc60b8cd74955894429",
+      "text": "PANS may involve severe eating restrictions in addition to at least 2 severe neuropsychiatric symptoms, including choreiform movements, sensory disturbances, and even hallucinations.",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1240,
+        "end_char": 1422
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_407e765bda9435565198475a",
+      "text": "PANS may also include somatic symptoms, ranging from sleep-related motor disruptions to mydriasis, enuresis, and urinary dysfunction.",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1423,
+        "end_char": 1556
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8fdf044db3809e409194b4f8",
+      "text": "The classification of PANDAS and PANS as distinct clinical entities is debated.",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1557,
+        "end_char": 1636
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_12cc0df9ccce527ae740a5a7",
+      "text": "Some theories suggest that PANDAS may be a variant of Sydenham chorea due to overlapping features and genetic predispositions.",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1637,
+        "end_char": 1763
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cc39a81fc46f76d0b1c7c52a",
+      "text": "Physical symptoms of PANDAS can",
+      "evidence_id": "ev_ac477bcb55b4e18ef474972f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ac477bcb55b4e18ef474972f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9286268115b592b95c83cefca4ae36bfcf581d675c9aa0f8dcbd354bc1e1fd2d",
+        "response_sha256": "12d8a8a2c571a70a130deb3b214277898eeace393ec0ea9383e592231382b1b2",
+        "started_at": "2026-09-28T12:41:01.130994+00:00",
+        "completed_at": "2026-09-28T12:41:01.834117+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1764,
+        "end_char": 1795
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ac477bcb55b4e18ef474972f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ac477bcb55b4e18ef474972f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_425c193527402b660f5daa4f",
+      "text": "The inclusion of a chapter on pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (or PANDAS) is essential to provide a history of the disease and provide current information about its association with Streptococcus pyogenes (group A streptococci), tics, obsessive compulsive disorder (OCD) and its relationship to Sydenham chorea (SC), which is the neurologic manifestation of acute rheumatic fever.",
+      "evidence_id": "ev_dfd84dfb27d6e720825e8f52",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dfd84dfb27d6e720825e8f52"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "38cfac889416ebba59deeb3f7c7cce878f79162f6a9a9454a8a03f80df66a67c",
+        "response_sha256": "de05b60cb48772872d3d29fa023e33d1c24d2a5c24ad3e6b411a93982f34213d",
+        "started_at": "2026-09-28T12:41:01.840674+00:00",
+        "completed_at": "2026-09-28T12:41:02.547355+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 437
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dfd84dfb27d6e720825e8f52.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dfd84dfb27d6e720825e8f52.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e3c741f78bb67f775dc950e4",
+      "text": "PANDAS has been misunderstood and confusing to doctors since its discovery, but the original group of the first 50 cases as described by Dr Susan Swedo (Swedo, et al., 1998) has a similarity to Sydenham chorea that distinguishes this initial group from tic and OCD cases.",
+      "evidence_id": "ev_dfd84dfb27d6e720825e8f52",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dfd84dfb27d6e720825e8f52"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "38cfac889416ebba59deeb3f7c7cce878f79162f6a9a9454a8a03f80df66a67c",
+        "response_sha256": "de05b60cb48772872d3d29fa023e33d1c24d2a5c24ad3e6b411a93982f34213d",
+        "started_at": "2026-09-28T12:41:01.840674+00:00",
+        "completed_at": "2026-09-28T12:41:02.547355+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 438,
+        "end_char": 709
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dfd84dfb27d6e720825e8f52.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dfd84dfb27d6e720825e8f52.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4747a520e4af51d886708b2f",
+      "text": "As this chapter will examine, the acute onset is an important feature of these disorders, as are their piano-playing choreiform movements, enuresis, night-time fears, separation anxiety, learning regression, and handwriting disabilities.",
+      "evidence_id": "ev_dfd84dfb27d6e720825e8f52",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dfd84dfb27d6e720825e8f52"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "38cfac889416ebba59deeb3f7c7cce878f79162f6a9a9454a8a03f80df66a67c",
+        "response_sha256": "de05b60cb48772872d3d29fa023e33d1c24d2a5c24ad3e6b411a93982f34213d",
+        "started_at": "2026-09-28T12:41:01.840674+00:00",
+        "completed_at": "2026-09-28T12:41:02.547355+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 710,
+        "end_char": 947
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dfd84dfb27d6e720825e8f52.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dfd84dfb27d6e720825e8f52.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_97080f1f144ec4820e5f21cc",
+      "text": "The most current literature, which has been recently published in the Journal of Child and Adolescent Psychopharmacology (Murphy, et al., 2015b; Murphy, Parker-Athill, Lewin, Storch, & Mutch, 2015a; Toufexis, et al., 2015; Gerardi, Casadonte, Patel, & Murphy, 2015; Chang, et al., 2015), provides new insight into the clinical phenotype of PANDAS; namely, a subgroup of pediatric acute-onset neuropsychiatric syndrome (PANS), which has been proposed to have multiple etiologies, including those that are genetic and immunologic, and that present either with or without preceding infections, such as with Streptococcus pyogenes (Toufexis, et al., 2015).",
+      "evidence_id": "ev_dfd84dfb27d6e720825e8f52",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dfd84dfb27d6e720825e8f52"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "38cfac889416ebba59deeb3f7c7cce878f79162f6a9a9454a8a03f80df66a67c",
+        "response_sha256": "de05b60cb48772872d3d29fa023e33d1c24d2a5c24ad3e6b411a93982f34213d",
+        "started_at": "2026-09-28T12:41:01.840674+00:00",
+        "completed_at": "2026-09-28T12:41:02.547355+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 948,
+        "end_char": 1600
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dfd84dfb27d6e720825e8f52.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dfd84dfb27d6e720825e8f52.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_458f31d83f4adb69668ddbab",
+      "text": "PANS is a subtype of obsessive compulsive disorder (OCD) that presents with an abrupt onset or exacerbation of neuropsychiatric symptoms (Murphy, et al., 2015b), including moderate or severe OCD.",
+      "evidence_id": "ev_dfd84dfb27d6e720825e8f52",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dfd84dfb27d6e720825e8f52"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "38cfac889416ebba59deeb3f7c7cce878f79162f6a9a9454a8a03f80df66a67c",
+        "response_sha256": "de05b60cb48772872d3d29fa023e33d1c24d2a5c24ad3e6b411a93982f34213d",
+        "started_at": "2026-09-28T12:41:01.840674+00:00",
+        "completed_at": "2026-09-28T12:41:02.547355+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1601,
+        "end_char": 1796
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dfd84dfb27d6e720825e8f52.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dfd84dfb27d6e720825e8f52.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_28a5d0cbc6631af9cb408e43",
+      "text": "Rheumatic fever is an immunologically mediated disease that follows infection by group A beta-hemolytic Streptococcus (GABHS).",
+      "evidence_id": "ev_3ce2c1b5520288958f5d76ac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3ce2c1b5520288958f5d76ac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6d29034e475b5ec23cad26a939c9c30592eeaa025fd3bc872176e7dd4c5faf4d",
+        "response_sha256": "d2f0f29071b5224739c5b6b5c9072810f57a8ec06743eac316aa71612df6c3d3",
+        "started_at": "2026-09-28T12:41:02.554442+00:00",
+        "completed_at": "2026-09-28T12:41:03.178785+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 126
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3ce2c1b5520288958f5d76ac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3ce2c1b5520288958f5d76ac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_83f218dfdb9c898294a0b917",
+      "text": "In rheumatic fever, antibodies generated against GABHS cross-react with the heart, joints, skin, and other sites, inducing an inflammatory, multisystem disease.",
+      "evidence_id": "ev_3ce2c1b5520288958f5d76ac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3ce2c1b5520288958f5d76ac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6d29034e475b5ec23cad26a939c9c30592eeaa025fd3bc872176e7dd4c5faf4d",
+        "response_sha256": "d2f0f29071b5224739c5b6b5c9072810f57a8ec06743eac316aa71612df6c3d3",
+        "started_at": "2026-09-28T12:41:02.554442+00:00",
+        "completed_at": "2026-09-28T12:41:03.178785+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 127,
+        "end_char": 287
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3ce2c1b5520288958f5d76ac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3ce2c1b5520288958f5d76ac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5672999835c89ac96595756d",
+      "text": "Brain tissue-specific antibodies have been demonstrated in a subset of children with Sydenham chorea (a component of the Jones criteria for the diagnosis of rheumatic fever), and most Sydenham chorea patients manifest obsessive-compulsive symptoms very similar to those in traditional obsessive-compulsive disorder.",
+      "evidence_id": "ev_3ce2c1b5520288958f5d76ac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3ce2c1b5520288958f5d76ac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6d29034e475b5ec23cad26a939c9c30592eeaa025fd3bc872176e7dd4c5faf4d",
+        "response_sha256": "d2f0f29071b5224739c5b6b5c9072810f57a8ec06743eac316aa71612df6c3d3",
+        "started_at": "2026-09-28T12:41:02.554442+00:00",
+        "completed_at": "2026-09-28T12:41:03.178785+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 288,
+        "end_char": 603
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3ce2c1b5520288958f5d76ac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3ce2c1b5520288958f5d76ac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_728988eea51890dbf0d1ade4",
+      "text": "The parallels drawn from the paradigm of Sydenham's chorea to Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS) is an area of active controversy.",
+      "evidence_id": "ev_3ce2c1b5520288958f5d76ac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3ce2c1b5520288958f5d76ac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6d29034e475b5ec23cad26a939c9c30592eeaa025fd3bc872176e7dd4c5faf4d",
+        "response_sha256": "d2f0f29071b5224739c5b6b5c9072810f57a8ec06743eac316aa71612df6c3d3",
+        "started_at": "2026-09-28T12:41:02.554442+00:00",
+        "completed_at": "2026-09-28T12:41:03.178785+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 604,
+        "end_char": 797
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3ce2c1b5520288958f5d76ac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3ce2c1b5520288958f5d76ac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_79e1044e757b452847b91444",
+      "text": "Newly emerging information on the role of GABHS superantigens in the pathogenesis of rheumatic fever is of particular interest.",
+      "evidence_id": "ev_3ce2c1b5520288958f5d76ac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3ce2c1b5520288958f5d76ac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6d29034e475b5ec23cad26a939c9c30592eeaa025fd3bc872176e7dd4c5faf4d",
+        "response_sha256": "d2f0f29071b5224739c5b6b5c9072810f57a8ec06743eac316aa71612df6c3d3",
+        "started_at": "2026-09-28T12:41:02.554442+00:00",
+        "completed_at": "2026-09-28T12:41:03.178785+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 798,
+        "end_char": 925
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3ce2c1b5520288958f5d76ac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3ce2c1b5520288958f5d76ac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fd6e9c8ad3e7cf2c2a285624",
+      "text": "In this article, we review the microbial characteristics of GABHS and the subsequent immune responses to GABHS as a possible etiology of PANDAS.",
+      "evidence_id": "ev_3ce2c1b5520288958f5d76ac",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3ce2c1b5520288958f5d76ac"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6d29034e475b5ec23cad26a939c9c30592eeaa025fd3bc872176e7dd4c5faf4d",
+        "response_sha256": "d2f0f29071b5224739c5b6b5c9072810f57a8ec06743eac316aa71612df6c3d3",
+        "started_at": "2026-09-28T12:41:02.554442+00:00",
+        "completed_at": "2026-09-28T12:41:03.178785+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 926,
+        "end_char": 1070
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3ce2c1b5520288958f5d76ac.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3ce2c1b5520288958f5d76ac.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_572c0d81788290d43fba160c",
+      "text": "Introduction Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infection (PANDAS) remains a controversial diagnosis and it is unclear how frequently it is encountered in clinical practice.",
+      "evidence_id": "ev_4a2e3299a1479a322565a1dc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4a2e3299a1479a322565a1dc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d2ebc2fb3f49e5a0354403d297037cac28cb35e4236916f294b9e809f074777c",
+        "response_sha256": "c8cb595dc039a60a5498f630aeafd96b5ef6ddf4951d9b216acf4a389a3d95ba",
+        "started_at": "2026-09-28T12:41:03.185790+00:00",
+        "completed_at": "2026-09-28T12:41:03.780711+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 216
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4a2e3299a1479a322565a1dc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4a2e3299a1479a322565a1dc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c7307b22184990d4026ef329",
+      "text": "Our study aimed to determine how many children with acute-onset tics and/or Obsessive-Compulsive Disorder (OCD) met criteria for PANDAS.",
+      "evidence_id": "ev_4a2e3299a1479a322565a1dc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4a2e3299a1479a322565a1dc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d2ebc2fb3f49e5a0354403d297037cac28cb35e4236916f294b9e809f074777c",
+        "response_sha256": "c8cb595dc039a60a5498f630aeafd96b5ef6ddf4951d9b216acf4a389a3d95ba",
+        "started_at": "2026-09-28T12:41:03.185790+00:00",
+        "completed_at": "2026-09-28T12:41:03.780711+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 217,
+        "end_char": 353
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4a2e3299a1479a322565a1dc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4a2e3299a1479a322565a1dc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2c82bf9d32b056839d3120a8",
+      "text": "Materials and methods A retrospective review was performed on 39 children who presented to a movement disorders clinic with acute-onset tics or OCD from 2005 to 2012.",
+      "evidence_id": "ev_4a2e3299a1479a322565a1dc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4a2e3299a1479a322565a1dc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d2ebc2fb3f49e5a0354403d297037cac28cb35e4236916f294b9e809f074777c",
+        "response_sha256": "c8cb595dc039a60a5498f630aeafd96b5ef6ddf4951d9b216acf4a389a3d95ba",
+        "started_at": "2026-09-28T12:41:03.185790+00:00",
+        "completed_at": "2026-09-28T12:41:03.780711+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 354,
+        "end_char": 520
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4a2e3299a1479a322565a1dc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4a2e3299a1479a322565a1dc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_dbea460b682e77d4af18aee4",
+      "text": "Results Out of 284 patients seen over the course of 7 years, only 39 had acute-onset tics and/or OCD symptoms.",
+      "evidence_id": "ev_4a2e3299a1479a322565a1dc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4a2e3299a1479a322565a1dc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d2ebc2fb3f49e5a0354403d297037cac28cb35e4236916f294b9e809f074777c",
+        "response_sha256": "c8cb595dc039a60a5498f630aeafd96b5ef6ddf4951d9b216acf4a389a3d95ba",
+        "started_at": "2026-09-28T12:41:03.185790+00:00",
+        "completed_at": "2026-09-28T12:41:03.780711+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 521,
+        "end_char": 631
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4a2e3299a1479a322565a1dc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4a2e3299a1479a322565a1dc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0f983428c6d23d648410a986",
+      "text": "None of the 39 children who presented to us acutely met full criteria for PANDAS.",
+      "evidence_id": "ev_4a2e3299a1479a322565a1dc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4a2e3299a1479a322565a1dc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d2ebc2fb3f49e5a0354403d297037cac28cb35e4236916f294b9e809f074777c",
+        "response_sha256": "c8cb595dc039a60a5498f630aeafd96b5ef6ddf4951d9b216acf4a389a3d95ba",
+        "started_at": "2026-09-28T12:41:03.185790+00:00",
+        "completed_at": "2026-09-28T12:41:03.780711+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 632,
+        "end_char": 713
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4a2e3299a1479a322565a1dc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4a2e3299a1479a322565a1dc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_08169f941256a808f037e1fd",
+      "text": "Thirty-eight percent had no association between their symptoms and group A beta-hemolytic streptococcal infection, while 54% had prior inconclusive laboratory testing done and no exacerbations during the course of the study.",
+      "evidence_id": "ev_4a2e3299a1479a322565a1dc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4a2e3299a1479a322565a1dc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d2ebc2fb3f49e5a0354403d297037cac28cb35e4236916f294b9e809f074777c",
+        "response_sha256": "c8cb595dc039a60a5498f630aeafd96b5ef6ddf4951d9b216acf4a389a3d95ba",
+        "started_at": "2026-09-28T12:41:03.185790+00:00",
+        "completed_at": "2026-09-28T12:41:03.780711+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 714,
+        "end_char": 938
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4a2e3299a1479a322565a1dc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4a2e3299a1479a322565a1dc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7932cb2d8ded8d1718084043",
+      "text": "Only 8% of patients had an acute exacerbation after their initial visit; however, testing for GAHBS in these patients was negative Discussion: Our results support the notion that PANDAS, if it exists, is an exceedingly rare diagnosis encountered in a pediatric movement disorder clinic.",
+      "evidence_id": "ev_4a2e3299a1479a322565a1dc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4a2e3299a1479a322565a1dc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d2ebc2fb3f49e5a0354403d297037cac28cb35e4236916f294b9e809f074777c",
+        "response_sha256": "c8cb595dc039a60a5498f630aeafd96b5ef6ddf4951d9b216acf4a389a3d95ba",
+        "started_at": "2026-09-28T12:41:03.185790+00:00",
+        "completed_at": "2026-09-28T12:41:03.780711+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 939,
+        "end_char": 1225
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4a2e3299a1479a322565a1dc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4a2e3299a1479a322565a1dc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_730e4124d2a3a9b1e7399c6a",
+      "text": "While none of our patients met criteria for PANDAS, two with acute-onset OCD would have met criteria for pediatric acute-onset neuropsychiatric syndrome (PANS) indicating that PANS may be a more appropriate diagnosis.",
+      "evidence_id": "ev_4a2e3299a1479a322565a1dc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4a2e3299a1479a322565a1dc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "d2ebc2fb3f49e5a0354403d297037cac28cb35e4236916f294b9e809f074777c",
+        "response_sha256": "c8cb595dc039a60a5498f630aeafd96b5ef6ddf4951d9b216acf4a389a3d95ba",
+        "started_at": "2026-09-28T12:41:03.185790+00:00",
+        "completed_at": "2026-09-28T12:41:03.780711+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1226,
+        "end_char": 1443
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4a2e3299a1479a322565a1dc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4a2e3299a1479a322565a1dc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7794dd5573b4864a30c51340",
+      "text": "Background and objective Antineuronal antibodies have been implicated in tic and obsessive compulsive disorders (OCD) associated with group A streptococcal infections.",
+      "evidence_id": "ev_87c15bcc335ebeadfaa09a90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_87c15bcc335ebeadfaa09a90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "41ae71113984647be25eb59e449f095c76198dac01555ecef0d0f48190b3ab52",
+        "response_sha256": "39d04ee30460179e14825ddd742942507c69bbc74f87a911813a88b47fc9f9c8",
+        "started_at": "2026-09-28T12:41:03.785196+00:00",
+        "completed_at": "2026-09-28T12:41:04.395282+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 167
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_87c15bcc335ebeadfaa09a90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_87c15bcc335ebeadfaa09a90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cb91cfff77f0ee1ef942809e",
+      "text": "We investigated antineuronal autoantibody levels as well as antibody-mediated neuronal cell signaling activity, as previously reported for Sydenham chorea and pediatric autoimmune neuropsychiatric disorder associated with streptococci (PANDAS), to determine immunological profiles for a large cohort of children with tics and/or OCD.",
+      "evidence_id": "ev_87c15bcc335ebeadfaa09a90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_87c15bcc335ebeadfaa09a90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "41ae71113984647be25eb59e449f095c76198dac01555ecef0d0f48190b3ab52",
+        "response_sha256": "39d04ee30460179e14825ddd742942507c69bbc74f87a911813a88b47fc9f9c8",
+        "started_at": "2026-09-28T12:41:03.785196+00:00",
+        "completed_at": "2026-09-28T12:41:04.395282+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 168,
+        "end_char": 501
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_87c15bcc335ebeadfaa09a90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_87c15bcc335ebeadfaa09a90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_16a790f36743194065c8b1af",
+      "text": "Methods Study participants (n=311; ages 4-27 years, 66% male) were selected from a larger group of individuals with self-reported neuropsychiatric symptoms (n=742) and included only those with accurate knowledge of group A streptococcal infection status, except for four individuals in whom streptococcal infection status was unknown.",
+      "evidence_id": "ev_87c15bcc335ebeadfaa09a90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_87c15bcc335ebeadfaa09a90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "41ae71113984647be25eb59e449f095c76198dac01555ecef0d0f48190b3ab52",
+        "response_sha256": "39d04ee30460179e14825ddd742942507c69bbc74f87a911813a88b47fc9f9c8",
+        "started_at": "2026-09-28T12:41:03.785196+00:00",
+        "completed_at": "2026-09-28T12:41:04.395282+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 502,
+        "end_char": 836
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_87c15bcc335ebeadfaa09a90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_87c15bcc335ebeadfaa09a90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cb8d4766d270b94fe7fc58b5",
+      "text": "Healthy control samples (n=16; ages 5-14 years, 81% male), came from the National Institute of Mental Health and Yale University.",
+      "evidence_id": "ev_87c15bcc335ebeadfaa09a90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_87c15bcc335ebeadfaa09a90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "41ae71113984647be25eb59e449f095c76198dac01555ecef0d0f48190b3ab52",
+        "response_sha256": "39d04ee30460179e14825ddd742942507c69bbc74f87a911813a88b47fc9f9c8",
+        "started_at": "2026-09-28T12:41:03.785196+00:00",
+        "completed_at": "2026-09-28T12:41:04.395282+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 837,
+        "end_char": 966
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_87c15bcc335ebeadfaa09a90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_87c15bcc335ebeadfaa09a90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e3634c955e12862ea6b301b3",
+      "text": "In addition to serum donations, participants and/or legal guardians provided neuropsychiatric and related medical histories of symptoms that had lasted >1 year.",
+      "evidence_id": "ev_87c15bcc335ebeadfaa09a90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_87c15bcc335ebeadfaa09a90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "41ae71113984647be25eb59e449f095c76198dac01555ecef0d0f48190b3ab52",
+        "response_sha256": "39d04ee30460179e14825ddd742942507c69bbc74f87a911813a88b47fc9f9c8",
+        "started_at": "2026-09-28T12:41:03.785196+00:00",
+        "completed_at": "2026-09-28T12:41:04.395282+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 967,
+        "end_char": 1127
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_87c15bcc335ebeadfaa09a90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_87c15bcc335ebeadfaa09a90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6f13e9ac4d05d64c0f8ae6b5",
+      "text": "Antineuronal immunoglobulin G (IgG) titers were measured by standard enzyme-linked immunosorbent assay (ELISA) and compared with mean titers of normal age-matched sera against lysoganglioside, tubulin, and dopamine receptors (D1R and D2R).",
+      "evidence_id": "ev_87c15bcc335ebeadfaa09a90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_87c15bcc335ebeadfaa09a90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "41ae71113984647be25eb59e449f095c76198dac01555ecef0d0f48190b3ab52",
+        "response_sha256": "39d04ee30460179e14825ddd742942507c69bbc74f87a911813a88b47fc9f9c8",
+        "started_at": "2026-09-28T12:41:03.785196+00:00",
+        "completed_at": "2026-09-28T12:41:04.395282+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1128,
+        "end_char": 1367
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_87c15bcc335ebeadfaa09a90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_87c15bcc335ebeadfaa09a90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7a1f7d8402fccde4d84596ec",
+      "text": "Antibody-mediated signaling of calcium calmodulin dependent protein kinase II (CaMKII) activity in a human neuronal cell line (SK-N-SH) was tested in serum.",
+      "evidence_id": "ev_87c15bcc335ebeadfaa09a90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_87c15bcc335ebeadfaa09a90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "41ae71113984647be25eb59e449f095c76198dac01555ecef0d0f48190b3ab52",
+        "response_sha256": "39d04ee30460179e14825ddd742942507c69bbc74f87a911813a88b47fc9f9c8",
+        "started_at": "2026-09-28T12:41:03.785196+00:00",
+        "completed_at": "2026-09-28T12:41:04.395282+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1368,
+        "end_char": 1524
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_87c15bcc335ebeadfaa09a90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_87c15bcc335ebeadfaa09a90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_21d9dcf3b07030cb4b8b7055",
+      "text": "Results Of 311 individuals, 222 (71%) had evidence of group A streptococcal infection, which was associated with tics and/or OCD status (p=0.0087).",
+      "evidence_id": "ev_87c15bcc335ebeadfaa09a90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_87c15bcc335ebeadfaa09a90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "41ae71113984647be25eb59e449f095c76198dac01555ecef0d0f48190b3ab52",
+        "response_sha256": "39d04ee30460179e14825ddd742942507c69bbc74f87a911813a88b47fc9f9c8",
+        "started_at": "2026-09-28T12:41:03.785196+00:00",
+        "completed_at": "2026-09-28T12:41:04.395282+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1525,
+        "end_char": 1672
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_87c15bcc335ebeadfaa09a90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_87c15bcc335ebeadfaa09a90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0d5d24a7b6b6a47ff95a23e3",
+      "text": "Sera from individuals with tics and/or OCD (n=261) had evidence of elevated serum IgG antibodies against human D1R (p<0.0001)",
+      "evidence_id": "ev_87c15bcc335ebeadfaa09a90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_87c15bcc335ebeadfaa09a90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "41ae71113984647be25eb59e449f095c76198dac01555ecef0d0f48190b3ab52",
+        "response_sha256": "39d04ee30460179e14825ddd742942507c69bbc74f87a911813a88b47fc9f9c8",
+        "started_at": "2026-09-28T12:41:03.785196+00:00",
+        "completed_at": "2026-09-28T12:41:04.395282+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1673,
+        "end_char": 1798
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_87c15bcc335ebeadfaa09a90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_87c15bcc335ebeadfaa09a90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_224e23662c995a4f1752e106",
+      "text": "Interest in the possibility of an immune-mediated pathophysiology of obsessive-compulsive disorder and related disorders has increased.",
+      "evidence_id": "ev_25e15242518429093523b802",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_25e15242518429093523b802"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9c794dd2cc49b2e5bbf79fcde487e7f704ef04c71a0156d5f47ef34ac4a6cd2d",
+        "response_sha256": "9c31078c38623b8ab65c9894b7905a73c5eea014043066d9fb40c0a3962d2ecc",
+        "started_at": "2026-09-28T12:41:04.398276+00:00",
+        "completed_at": "2026-09-28T12:41:04.926037+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 135
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_25e15242518429093523b802.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_25e15242518429093523b802.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f86c1e61649ae5eac6d5fc87",
+      "text": "In the late 1980s, the National Institute of Mental Health reported an increase in obsessive-compulsive symptoms (OCS) in patients with Sydenham chorea (SC).",
+      "evidence_id": "ev_25e15242518429093523b802",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_25e15242518429093523b802"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9c794dd2cc49b2e5bbf79fcde487e7f704ef04c71a0156d5f47ef34ac4a6cd2d",
+        "response_sha256": "9c31078c38623b8ab65c9894b7905a73c5eea014043066d9fb40c0a3962d2ecc",
+        "started_at": "2026-09-28T12:41:04.398276+00:00",
+        "completed_at": "2026-09-28T12:41:04.926037+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 136,
+        "end_char": 293
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_25e15242518429093523b802.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_25e15242518429093523b802.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_51d6c566741a52e47e2533dc",
+      "text": "Subsequently, a precipitating streptococcal infection in children with sudden onset of OCS but no chorea led to the coining of PANDAS (Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infection).",
+      "evidence_id": "ev_25e15242518429093523b802",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_25e15242518429093523b802"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9c794dd2cc49b2e5bbf79fcde487e7f704ef04c71a0156d5f47ef34ac4a6cd2d",
+        "response_sha256": "9c31078c38623b8ab65c9894b7905a73c5eea014043066d9fb40c0a3962d2ecc",
+        "started_at": "2026-09-28T12:41:04.398276+00:00",
+        "completed_at": "2026-09-28T12:41:04.926037+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 294,
+        "end_char": 518
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_25e15242518429093523b802.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_25e15242518429093523b802.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_10dab61edb18d5c9110422e1",
+      "text": "This association has furthered interest in biological measures for immune and genetic susceptibility in non-PANDAS obsessive-compulsive disorder patients (OCD).",
+      "evidence_id": "ev_25e15242518429093523b802",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_25e15242518429093523b802"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9c794dd2cc49b2e5bbf79fcde487e7f704ef04c71a0156d5f47ef34ac4a6cd2d",
+        "response_sha256": "9c31078c38623b8ab65c9894b7905a73c5eea014043066d9fb40c0a3962d2ecc",
+        "started_at": "2026-09-28T12:41:04.398276+00:00",
+        "completed_at": "2026-09-28T12:41:04.926037+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 519,
+        "end_char": 679
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_25e15242518429093523b802.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_25e15242518429093523b802.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_891efb8e529fe810a1333424",
+      "text": "Furthermore, some studies are trying to demonstrate alterations of immune parameters in OCD patients, with few positive results.",
+      "evidence_id": "ev_25e15242518429093523b802",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_25e15242518429093523b802"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9c794dd2cc49b2e5bbf79fcde487e7f704ef04c71a0156d5f47ef34ac4a6cd2d",
+        "response_sha256": "9c31078c38623b8ab65c9894b7905a73c5eea014043066d9fb40c0a3962d2ecc",
+        "started_at": "2026-09-28T12:41:04.398276+00:00",
+        "completed_at": "2026-09-28T12:41:04.926037+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 680,
+        "end_char": 808
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_25e15242518429093523b802.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_25e15242518429093523b802.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_bcd6226912eb4c92a67f529a",
+      "text": "In this narrative review, our objective was to describe the immunologic findings in OCD, PANDAS, and their association with SC.",
+      "evidence_id": "ev_25e15242518429093523b802",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_25e15242518429093523b802"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-504_87-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9c794dd2cc49b2e5bbf79fcde487e7f704ef04c71a0156d5f47ef34ac4a6cd2d",
+        "response_sha256": "9c31078c38623b8ab65c9894b7905a73c5eea014043066d9fb40c0a3962d2ecc",
+        "started_at": "2026-09-28T12:41:04.398276+00:00",
+        "completed_at": "2026-09-28T12:41:04.926037+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 809,
+        "end_char": 936
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_25e15242518429093523b802.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_25e15242518429093523b802.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_3ec60dad8bdf5f79133d7b77",
+      "text": "Given sudden-onset obsessive-compulsive disorder (OCD) in a 9-year-old boy who also has tics and chorea as neurologic manifestations, an infection by should be ruled out:",
+      "evidence_id": null,
+      "clinical_case_id": "504_87",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:34:16.802388+00:00",
+        "completed_at": "2026-10-03T19:34:17.201785+00:00",
+        "elapsed_seconds": 0.399,
+        "input_sha256": "dacf028461e833646cb2e0e1f7842486174a8c67506afc971f8a2c984ac6c078",
+        "response_sha256": "c705533c5f96a4ea5131f5389c8303cee6fe9a054a96b6aaddc931f0ab50605c",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 170
+      },
+      "l_node_id": "0",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

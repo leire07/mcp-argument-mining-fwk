@@ -1,0 +1,292 @@
+{
+  "dataset": {
+    "name": "HiTZ/casimedicos-arg",
+    "configuration": "en",
+    "split": "validation",
+    "validation_cases": 63,
+    "eligible_cases": 55,
+    "completed_cases": 53,
+    "failed_cases": 2,
+    "excluded_null_text": [
+      {
+        "validation_row_index": 2,
+        "case_id": "315_136",
+        "reason": "null_text"
+      },
+      {
+        "validation_row_index": 4,
+        "case_id": "429_114",
+        "reason": "null_text"
+      },
+      {
+        "validation_row_index": 5,
+        "case_id": "540_4",
+        "reason": "null_text"
+      },
+      {
+        "validation_row_index": 15,
+        "case_id": "444_104",
+        "reason": "null_text"
+      },
+      {
+        "validation_row_index": 22,
+        "case_id": "423_89",
+        "reason": "null_text"
+      },
+      {
+        "validation_row_index": 32,
+        "case_id": "288_227",
+        "reason": "null_text"
+      },
+      {
+        "validation_row_index": 41,
+        "case_id": "102_87",
+        "reason": "null_text"
+      },
+      {
+        "validation_row_index": 43,
+        "case_id": "218_123",
+        "reason": "null_text"
+      }
+    ],
+    "test_used": false
+  },
+  "metrics": {
+    "CASE_ONLY": {
+      "n": 53,
+      "correct": 47,
+      "incorrect": 6,
+      "accuracy": 0.8867924528301887
+    },
+    "CASE_EVIDENCE": {
+      "n": 53,
+      "correct": 49,
+      "incorrect": 4,
+      "accuracy": 0.9245283018867925
+    },
+    "CASE_PROPOSITIONS": {
+      "n": 53,
+      "correct": 49,
+      "incorrect": 4,
+      "accuracy": 0.9245283018867925
+    },
+    "CASE_XAIF": {
+      "n": 53,
+      "correct": 49,
+      "incorrect": 4,
+      "accuracy": 0.9245283018867925
+    }
+  },
+  "accuracy_differences_percentage_points": {
+    "EVIDENCE_minus_CASE_ONLY": 3.7735849056603765,
+    "PROPOSITIONS_minus_EVIDENCE": 0.0,
+    "XAIF_minus_PROPOSITIONS": 0.0,
+    "XAIF_minus_CASE_ONLY": 3.7735849056603765
+  },
+  "transitions": {
+    "CASE_ONLY_incorrect_to_CASE_EVIDENCE_correct": {
+      "count": 3,
+      "case_ids": [
+        "235_107",
+        "296_17",
+        "266_138"
+      ]
+    },
+    "CASE_ONLY_correct_to_CASE_EVIDENCE_incorrect": {
+      "count": 1,
+      "case_ids": [
+        "231_180"
+      ]
+    },
+    "CASE_EVIDENCE_incorrect_to_CASE_PROPOSITIONS_correct": {
+      "count": 1,
+      "case_ids": [
+        "597_180"
+      ]
+    },
+    "CASE_EVIDENCE_correct_to_CASE_PROPOSITIONS_incorrect": {
+      "count": 1,
+      "case_ids": [
+        "159_111"
+      ]
+    },
+    "CASE_PROPOSITIONS_incorrect_to_CASE_XAIF_correct": {
+      "count": 0,
+      "case_ids": []
+    },
+    "CASE_PROPOSITIONS_correct_to_CASE_XAIF_incorrect": {
+      "count": 0,
+      "case_ids": []
+    }
+  },
+  "agreement": {
+    "all_conditions_same": {
+      "count": 47,
+      "case_ids": [
+        "571_170",
+        "121_114",
+        "233_104",
+        "354_166",
+        "467_92",
+        "617_119",
+        "320_142",
+        "241_229",
+        "16_131",
+        "91_35",
+        "87_54",
+        "299_104",
+        "566_149",
+        "460_174",
+        "615_118",
+        "50_160",
+        "555_51",
+        "531_58",
+        "61_92",
+        "171_226",
+        "74_63",
+        "493_107",
+        "114_96",
+        "449_151",
+        "577_105",
+        "297_50",
+        "274_73",
+        "52_144",
+        "76_87",
+        "175_53",
+        "504_87",
+        "333_90",
+        "13_150",
+        "326_173",
+        "484_175",
+        "185_66",
+        "65_218",
+        "466_91",
+        "576_103",
+        "433_118",
+        "512_153",
+        "456_200",
+        "390_188",
+        "146_231",
+        "367_119",
+        "93_31",
+        "107_206"
+      ]
+    },
+    "any_prediction_changed": {
+      "count": 6,
+      "case_ids": [
+        "235_107",
+        "597_180",
+        "296_17",
+        "266_138",
+        "231_180",
+        "159_111"
+      ]
+    },
+    "consecutive_changes": {
+      "CASE_ONLY_to_CASE_EVIDENCE": {
+        "count": 4,
+        "case_ids": [
+          "235_107",
+          "296_17",
+          "266_138",
+          "231_180"
+        ]
+      },
+      "CASE_EVIDENCE_to_CASE_PROPOSITIONS": {
+        "count": 2,
+        "case_ids": [
+          "597_180",
+          "159_111"
+        ]
+      },
+      "CASE_PROPOSITIONS_to_CASE_XAIF": {
+        "count": 0,
+        "case_ids": []
+      }
+    }
+  },
+  "execution": {
+    "reused_cases": 20,
+    "reused_case_ids": [
+      "571_170",
+      "121_114",
+      "233_104",
+      "354_166",
+      "467_92",
+      "617_119",
+      "320_142",
+      "241_229",
+      "16_131",
+      "91_35",
+      "87_54",
+      "299_104",
+      "566_149",
+      "460_174",
+      "235_107",
+      "615_118",
+      "50_160",
+      "555_51",
+      "531_58",
+      "61_92"
+    ],
+    "newly_executed_complete_cases": 33,
+    "newly_executed_case_ids": [
+      "597_180",
+      "171_226",
+      "74_63",
+      "493_107",
+      "114_96",
+      "449_151",
+      "577_105",
+      "297_50",
+      "274_73",
+      "52_144",
+      "76_87",
+      "175_53",
+      "504_87",
+      "333_90",
+      "13_150",
+      "326_173",
+      "296_17",
+      "266_138",
+      "484_175",
+      "185_66",
+      "65_218",
+      "466_91",
+      "231_180",
+      "576_103",
+      "433_118",
+      "512_153",
+      "456_200",
+      "390_188",
+      "146_231",
+      "367_119",
+      "93_31",
+      "159_111",
+      "107_206"
+    ],
+    "failed_case_ids": [
+      "254_89",
+      "337_31"
+    ],
+    "replacement_cases": []
+  },
+  "errors": {
+    "fatal_count": 2,
+    "partial_pipeline_error_count": 36,
+    "partial_error_case_count": 28,
+    "partial_error_counts_by_type": {
+      "external_http_503": 10,
+      "agent_no_evidence_assessment": 22,
+      "external_http_500": 4
+    },
+    "decision_agent_error_count": 0
+  },
+  "gold_isolation": {
+    "gold_answer_exposed_to_pipeline": false,
+    "gold_answer_exposed_to_decision_agent": false,
+    "gold_loaded_only_after_prediction": true,
+    "prompt_audits_passed": 212
+  }
+}

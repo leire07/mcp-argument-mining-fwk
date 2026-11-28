@@ -1,0 +1,14 @@
+{
+  "case_id": "577_105",
+  "evidence_id": "ev_88bcb75f03f1c4c3246a4258",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 45-year-old male brought to the consultation by his relatives for a one-year history of memory loss, which has progressed to the point of needing help with some activities of daily living.\nHe has a history of migraines and some episode of self-limited neurological focality for which he has never consulted.\nThe neuropsychological examination is compatible with an initial dementia and the brain MRI shows a severe leukoencephalopathy.\n\nClinical question:\nWhich test should be ordered?\n\nEvidence passage:\nOften the presence of white matter lesions causes uncertainty for physicians and anxiety for patients and may lead to a variety of diagnostic tests and treatments. Occasionally, white matter lesions may represent a secondary cause for headaches such as CADASIL (cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy). CADASIL is underrecognized and underdiagnosed; it should be suggested by (i) 1 or more of recurrent subcortical ischemic strokes (especially before age 60 and in the absence of vascular risk factors), migraine (especially with aura, including atypical or prolonged auras) and/or early cognitive decline or subcortical dementia; (ii) bilateral, multifocal, T2/FLAIR hyperintensities in the deep white matter and periventricular white matter with lesions involving the anterior temporal pole, external capsule, basal ganglia, and/or pons; and (iii) an autosomal-dominant family history of migraine, early-onset stroke, or dementia. The clinical spectrum of CADASIL is broad, and there is a poor genotype-phenotype correlation. In certain individuals or families, migraine may be the only clinical manifestation.\n",
+  "prompt_sha256": "d5ddb15a175132601eaf54fa3c51fd5566b52456020b34d27ea310937207e1eb",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRlQGub3u5R3Tcs4nKFHnLcpngW",
+  "timestamp": "2026-10-07T19:18:29.895310+00:00",
+  "elapsed_seconds": 1.044,
+  "gold_opened": false
+}

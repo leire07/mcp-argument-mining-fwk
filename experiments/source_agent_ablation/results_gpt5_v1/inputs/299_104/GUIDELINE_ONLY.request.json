@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 46-year-old male parenteral drug user came to the emergency department with fever with chills, mental confusion, diffuse myalgias and intense pain in the left hand of 24 hours of evolution without clear local phlogosis signs.\nShe does not refer any traumatic history.\nExamination revealed: temperature 38.9°C, 120 beats per minute, respiratory rate 30/min, blood pressure 90/54 mm Hg.\nLaboratory tests showed leukocytosis with left deviation (25,000 leukocytes/mm3, 80% neutrophils); increased creatinine (1.6 mg/dL) and CK (138 U/L).\n\nQUESTION:\nAmong the following, which is the most likely diagnosis:\n\nOPTIONS:\n1- Streptococcal necrotizing fasciitis.\n2- Gangrene due to Clostridium spp.\n3- Mycobacterial cellulitis.\n4- Erysipelas.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

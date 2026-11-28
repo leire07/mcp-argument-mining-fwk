@@ -1,0 +1,14 @@
+{
+  "case_id": "231_180",
+  "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 1-month-old infant comes to the hospital emergency department referred by his pediatrician for jaundice.\nHe reports jaundice for 10 days and it has been increasing.\nThe blood test showed a total bilirubin of 7mg/dl with an indirect bilirubin of 1.5mg/dl.\n\nClinical question:\nThe most probable cause, among the following, of this jaundice is:\n\nEvidence passage:\nBiliary atresia (BA) is a condition unique to infancy. It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts. It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age. Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful. Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment. Success of surgery depends on the age at which it is performed. With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%. The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review.\n",
+  "prompt_sha256": "801110bebcc71a2268fff93e3b0d48e6bdbb912d90374da2ecf844483642b47c",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTW8gbQuyrb4Vj56FHwt6Qbrfhn",
+  "timestamp": "2026-10-07T19:20:18.920911+00:00",
+  "elapsed_seconds": 0.677,
+  "gold_opened": false
+}

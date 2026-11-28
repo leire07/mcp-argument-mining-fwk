@@ -1,0 +1,2290 @@
+{
+  "schema_version": "1.0",
+  "case_id": "460_174",
+  "source_run": "C:/Users/leire/Escritorio/AAMAS/2027/FWK-MAS/runs/460_174/validation20_seed42_20260928/_retrieval/460_174",
+  "tool_events_raw": [
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "adhesive capsulitis clinical diagnosis guideline shoulder stiffness diabetes",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "frozen shoulder guideline passive and active range of motion restriction",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.5149999999994179,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(adhesive capsulitis clinical diagnosis guideline shoulder stiffness diabetes) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/c7960c8da1014b4f8507204cf1e99866.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.9369999999998981,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(frozen shoulder guideline passive and active range of motion restriction) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/7156ef6759234ec58aa4b0ad4c7cfafc.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [\n      \"and\"\n    ],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "TITLE_ABS:(adhesive capsulitis OR frozen shoulder) AND TITLE_ABS:(active passive range of motion) AND PUB_TYPE:guideline",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "TITLE_ABS:(shoulder pain stiffness differential diagnosis) AND PUB_TYPE:guideline",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 3.7659999999996217,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"error\": \"Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%28adhesive+capsulitis+OR+frozen+shoulder%29+AND+TITLE_ABS%3A%28active+passive+range+of+motion%29+AND+PUB_TYPE%3Aguideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503\",\n  \"source\": \"europe_pmc\",\n  \"query\": \"TITLE_ABS:(adhesive capsulitis OR frozen shoulder) AND TITLE_ABS:(active passive range of motion) AND PUB_TYPE:guideline\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 3.7659999999996217,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"error\": \"Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%28shoulder+pain+stiffness+differential+diagnosis%29+AND+PUB_TYPE%3Aguideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503\",\n  \"source\": \"europe_pmc\",\n  \"query\": \"TITLE_ABS:(shoulder pain stiffness differential diagnosis) AND PUB_TYPE:guideline\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "adhesive capsulitis clinical presentation nocturnal shoulder pain diabetes review",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "frozen shoulder active and passive range of motion limitation review",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.39100000000053114,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"adhesive capsulitis clinical presentation nocturnal shoulder pain diabetes review\",\n  \"raw_files\": [\n    \"raw/891bce8dee0b49018e88afa1b0a9709d.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 1.3280000000004293,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [\n    {\n      \"evidence_id\": \"ev_2c2cb869cc7e52205d2cbc35\",\n      \"document_id\": \"PMID:30632986\",\n      \"title\": \"Treatment of Adhesive Capsulitis of the Shoulder.\",\n      \"passage_text\": \"Adhesive capsulitis presents clinically as limited, active and passive range of motion caused by the formation of adhesions of the glenohumeral joint capsule. Radiographically, it is thickening of the capsule and rotator interval. The pathology of the disease, and its classification, relates to inflammation and formation of extensive scar tissue. Risk factors include diabetes, hyperthyroidism, and previous cervical spine surgery. Nonsurgical management includes physical therapy, corticosteroid injections, extracorporeal shock wave therapy, calcitonin, ultrasonography-guided hydrodissection, and hyaluronic acid injections. Most patients will see complete resolution of symptoms with nonsurgical management, and there appears to be a role of early corticosteroid injection in shortening the overall duration of symptoms. Surgical intervention, including manipulation under anesthesia, arthroscopic capsular release both limited and circumferential, and the authors' technique are described in this article. Complications include fracture, glenoid and labral injuries, neurapraxia, and rotator cuff pathology. Postoperative care should always include early physical therapy.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/30632986/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2019\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Review\"\n      ],\n      \"doi\": \"10.5435/JAAOS-D-17-00606\",\n      \"pmid\": \"30632986\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_89593e5fe10f62a71532a130\",\n      \"document_id\": \"PMID:37003663\",\n      \"title\": \"Adhesive Capsulitis.\",\n      \"passage_text\": \"Adhesive capsulitis, colloquially known as \\\"frozen shoulder,\\\" is a relatively common disorder, affecting approximately 2% to 5% of the general population. The incidence may be higher as the condition can be relatively mild and self-limited and thus many patients who experience it may never present for treatment. It involves a pathologic process of gradual fibrosis of the glenohumeral joint that leads to limited active and passive range of motion, contracture of the joint capsule, and shoulder pain.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/37003663/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2023\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Review\"\n      ],\n      \"doi\": \"10.1016/j.pmr.2022.12.009\",\n      \"pmid\": \"37003663\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_0144b0cd484b11b3d41e52a8\",\n      \"document_id\": \"PMID:25157702\",\n      \"title\": \"Manual therapy and exercise for adhesive capsulitis (frozen shoulder).\",\n      \"passage_text\": \"Adhesive capsulitis (also termed frozen shoulder) is commonly treated by manual therapy and exercise, usually delivered together as components of a physical therapy intervention. This review is one of a series of reviews that form an update of the Cochrane review, 'Physiotherapy interventions for shoulder pain.'\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25157702/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"BACKGROUND\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Meta-Analysis\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.1002/14651858.CD011275\",\n      \"pmid\": \"25157702\",\n      \"pmcid\": \"PMC10882424\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_9fdb0c2fac719326c315d718\",\n      \"document_id\": \"PMID:25157702\",\n      \"title\": \"Manual therapy and exercise for adhesive capsulitis (frozen shoulder).\",\n      \"passage_text\": \"To synthesise available evidence regarding the benefits and harms of manual therapy and exercise, alone or in combination, for the treatment of patients with adhesive capsulitis.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25157702/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"OBJECTIVES\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Meta-Analysis\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.1002/14651858.CD011275\",\n      \"pmid\": \"25157702\",\n      \"pmcid\": \"PMC10882424\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_4c411e04c810a0b64a74132d\",\n      \"document_id\": \"PMID:25157702\",\n      \"title\": \"Manual therapy and exercise for adhesive capsulitis (frozen shoulder).\",\n      \"passage_text\": \"We searched the Cochrane Central Register of Controlled Trials, MEDLINE, EMBASE, CINAHL Plus, ClinicalTrials.gov and the WHO ICTRP clinical trials registries up to May 2013, unrestricted by language, and reviewed the reference lists of review articles and retrieved trials, to identify potentially relevant trials.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25157702/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"SEARCH METHODS\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Meta-Analysis\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.1002/14651858.CD011275\",\n      \"pmid\": \"25157702\",\n      \"pmcid\": \"PMC10882424\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_8e0f0ce4f1346e765d5ff43f\",\n      \"document_id\": \"PMID:25157702\",\n      \"title\": \"Manual therapy and exercise for adhesive capsulitis (frozen shoulder).\",\n      \"passage_text\": \"We included randomised controlled trials (RCTs) and quasi-randomised trials, including adults with adhesive capsulitis, and comparing any manual therapy or exercise intervention versus placebo, no intervention, a different type of manual therapy or exercise or any other intervention. Interventions included mobilisation, manipulation and supervised or home exercise, delivered alone or in combination. Trials investigating the primary or adjunct effect of a combination of manual therapy and exercise were the main comparisons of interest. Main outcomes of interest were participant-reported pain relief of 30% or greater, overall pain (mean or mean change), function, global assessment of treatment success, active shoulder abduction, quality of life and the number of participants experiencing adverse events.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25157702/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"SELECTION CRITERIA\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Meta-Analysis\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.1002/14651858.CD011275\",\n      \"pmid\": \"25157702\",\n      \"pmcid\": \"PMC10882424\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_ec800216c59a71b80f321e57\",\n      \"document_id\": \"PMID:25157702\",\n      \"title\": \"Manual therapy and exercise for adhesive capsulitis (frozen shoulder).\",\n      \"passage_text\": \"Two review authors independently selected trials for inclusion, extracted the data, performed a risk of bias assessment and assessed the quality of the body of evidence for the main outcomes using the GRADE approach.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25157702/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"DATA COLLECTION AND ANALYSIS\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Meta-Analysis\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.1002/14651858.CD011275\",\n      \"pmid\": \"25157702\",\n      \"pmcid\": \"PMC10882424\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_fc2b4020619ad6bf8a4df326\",\n      \"document_id\": \"PMID:25157702\",\n      \"title\": \"Manual therapy and exercise for adhesive capsulitis (frozen shoulder).\",\n      \"passage_text\": \"We included 32 trials (1836 participants). No trial compared a combination of manual therapy and exercise versus placebo or no intervention. Seven trials compared a combination of manual therapy and exercise versus other interventions but were clinically heterogeneous, so opportunities for meta-analysis were limited. The overall impression gained from these trials is that the few outcome differences between interventions that were clinically important were detected only up to seven weeks. Evidence of moderate quality shows that a combination of manual therapy and exercise for six weeks probably results in less improvement at seven weeks but a similar number of adverse events compared with glucocorticoid injection. The mean change in pain with glucocorticoid injection was 58 points on a 100-point scale, and 32 points with manual therapy and exercise (mean difference (MD) 26 points, 95% confidence interval (CI) 15 points to 37 points; one RCT, 107 participants), for an absolute difference of 26% (15% to 37%). Mean change in function with glucocorticoid injection was 39 points on a 100-point scale, and 14 points with manual therapy and exercise (MD 25 points, 95% CI 35 points to 15 points; one RCT, 107 participants), for an absolute difference of 25% (15% to 35%). Forty-six per cent (26/56) of participants reported treatment success with manual therapy and exercise compared with 77% (40/52) of participants receiving glucocorticoid injection (risk ratio (RR) 0.6, 95% CI 0.44 to 0.83; one RCT, 108 participants), with an absolute risk difference of 30% (13% to 48%). The number reporting adverse events did not differ between groups: 56% (32/57) reported events with manual therapy and exercise, and 53% (30/57) with glucocorticoid injection (RR 1.07, 95% CI 0.76 to 1.49; one\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25157702/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"MAIN RESULTS\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Meta-Analysis\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.1002/14651858.CD011275\",\n      \"pmid\": \"25157702\",\n      \"pmcid\": \"PMC10882424\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_8e557786437117840acea96b\",\n      \"document_id\": \"PMID:25157702\",\n      \"title\": \"Manual therapy and exercise for adhesive capsulitis (frozen shoulder).\",\n      \"passage_text\": \"RCT, 114 participants), with an absolute risk difference of 4% (-15% to 22%). Group differences in improvement in overall pain and function at six months and 12 months were not clinically important.We are uncertain of the effect of other combinations of manual therapy and exercise, as most evidence is of low quality. Meta-analysis of two trials (86 participants) suggested no clinically important differences between a combination of manual therapy, exercise, and electrotherapy for four weeks and placebo injection compared with glucocorticoid injection alone or placebo injection alone in terms of overall pain, function, active range of motion and quality of life at six weeks, six months and 12 months (though the 95% CI suggested function may be better with glucocorticoid injection at six weeks). The same two trials found that adding a combination of manual therapy, exercise and electrotherapy for four weeks to glucocorticoid injection did not confer clinically important benefits over glucocorticoid injection alone at each time point. Based on one high quality trial (148 participants), following arthrographic joint distension with glucocorticoid and saline, a combination of manual therapy and supervised exercise for six weeks conferred similar effects to those of sham ultrasound in terms of overall pain, function and quality of life at six weeks and at six months, but provided greater patient-reported treatment success and active shoulder abduction at six weeks. One trial (119 participants) found that a combination of manual therapy, exercise, electrotherapy and oral non-steroidal anti-inflammatory drug (NSAID) for three weeks did not confer clinically important benefits over oral NSAID alone in terms of function and patient-reported treatment success at three weeks.On\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25157702/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"MAIN RESULTS\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Meta-Analysis\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.1002/14651858.CD011275\",\n      \"pmid\": \"25157702\",\n      \"pmcid\": \"PMC10882424\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_6cf861a3c69a99d68a9ed0e8\",\n      \"document_id\": \"PMID:25157702\",\n      \"title\": \"Manual therapy and exercise for adhesive capsulitis (frozen shoulder).\",\n      \"passage_text\": \"the basis of 25 clinically heterogeneous trials, we are uncertain of the effect of manual therapy or exercise when not delivered together, or one type of manual therapy or exercise versus another, as most reported differences between groups were not clinically or statistically significant, and the evidence is mostly of low quality.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25157702/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"MAIN RESULTS\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Meta-Analysis\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.1002/14651858.CD011275\",\n      \"pmid\": \"25157702\",\n      \"pmcid\": \"PMC10882424\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_175cfa762b949a87e6b738d9\",\n      \"document_id\": \"PMID:25157702\",\n      \"title\": \"Manual therapy and exercise for adhesive capsulitis (frozen shoulder).\",\n      \"passage_text\": \"The best available data show that a combination of manual therapy and exercise may not be as effective as glucocorticoid injection in the short-term. It is unclear whether a combination of manual therapy, exercise and electrotherapy is an effective adjunct to glucocorticoid injection or oral NSAID. Following arthrographic joint distension with glucocorticoid and saline, manual therapy and exercise may confer effects similar to those of sham ultrasound in terms of overall pain, function and quality of life, but may provide greater patient-reported treatment success and active range of motion. High-quality RCTs are needed to establish the benefits and harms of manual therapy and exercise interventions that reflect actual practice, compared with placebo, no intervention and active interventions with evidence of benefit (e.g. glucocorticoid injection).\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25157702/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"AUTHORS' CONCLUSIONS\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Meta-Analysis\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.1002/14651858.CD011275\",\n      \"pmid\": \"25157702\",\n      \"pmcid\": \"PMC10882424\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_0c33395fd4d0485005104c48\",\n      \"document_id\": \"PMID:33185587\",\n      \"title\": \"The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.\",\n      \"passage_text\": \"Adhesive capsulitis is a debilitating condition which causes the capsule of the gleno-humeral joint to thicken and contract progressively. The effectiveness of various non-operative methods has been demonstrated to improve the pain, range of motion (ROM) and functional status of patients with adhesive capsulitis.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/33185587/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"BACKGROUND\",\n      \"publication_year\": \"2021\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.3233/BMR-200186\",\n      \"pmid\": \"33185587\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_3aa24a1843d8281846eb273e\",\n      \"document_id\": \"PMID:33185587\",\n      \"title\": \"The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.\",\n      \"passage_text\": \"This study aims to review recent evidence on the efficacy of physiotherapy interventions in the treatment of adhesive capsulitis.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/33185587/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"OBJECTIVE\",\n      \"publication_year\": \"2021\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.3233/BMR-200186\",\n      \"pmid\": \"33185587\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_af1518120d4e9d7475901360\",\n      \"document_id\": \"PMID:33185587\",\n      \"title\": \"The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.\",\n      \"passage_text\": \"PubMed, Physiotherapy Evidence Database (PEDro), Science Direct and Cochrane databases were searched for studies published since 2013. The search terms included: Frozen shoulder, adhesive capsulitis, physical therapy, rehabilitation, manual therapy, mobilization, exercise, education, and electrotherapy. The search was limited to studies published in English and studies that used human subjects.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/33185587/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"METHODS\",\n      \"publication_year\": \"2021\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.3233/BMR-200186\",\n      \"pmid\": \"33185587\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_0e03930831361e24b9e52fca\",\n      \"document_id\": \"PMID:33185587\",\n      \"title\": \"The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.\",\n      \"passage_text\": \"Quality scores of 33 articles were reviewed according to the Sackett's critical appraisal criteria and the grades of recommendation were determined for physiotherapy interventions used in the studies.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/33185587/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"RESULTS\",\n      \"publication_year\": \"2021\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.3233/BMR-200186\",\n      \"pmid\": \"33185587\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_3c051770ecbcd74303db14c4\",\n      \"document_id\": \"PMID:33185587\",\n      \"title\": \"The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.\",\n      \"passage_text\": \"The empirical evidence suggests that certain physical therapy techniques and modalities are strongly recommended for pain relief, improvement of ROM, and functional status in patients with adhesive capsulitis, while others are either moderately or mildly recommended. However, the efficacy of one treatment modality over another is uncertain. The poor methodological rigors demonstrated in most of the reviewed studies emphasize the urgent need of properly conducted, adequately sampled randomized controlled trials with adequate follow up to determine the superior combination of treatment.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/33185587/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"CONCLUSION\",\n      \"publication_year\": \"2021\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Systematic Review\"\n      ],\n      \"doi\": \"10.3233/BMR-200186\",\n      \"pmid\": \"33185587\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_71d62e93c9787df1fd01c5a2\",\n      \"document_id\": \"PMID:40545326\",\n      \"title\": \"Adhesive Capsulitis of the Shoulder.\",\n      \"passage_text\": \"Adhesive capsulitis is characterized by limited range of motion (ROM) due to adhesions within the glenohumeral joint capsule. The pathophysiology is suspected to involve an inflammatory reaction progressing to fibrotic contracture. Active fibroblastic proliferation can be found on histologic analysis, with some transformation to myofibroblasts, ultimately creating collagen in the form of a thick band. Clinically, adhesive capsulitis is classified into phases: freezing, frozen, and thawing. Risk factors include diabetes, hyperthyroidism, prior fractures, shoulder and cervical spine surgery, and radiation therapy. The condition affects 2% to 5% of individuals, with higher rates in women. While plain radiographs are often unremarkable, magnetic resonance imaging may reveal a thickened capsule, synovial hypertrophy, and joint capsule edema. Nonsurgical treatment focuses on pain relief and restoring ROM and includes physical therapy (PT), oral anti-inflammatory medications, corticosteroid injections, extracorporeal shock wave therapy, and ultrasonography-guided hydrodistention. Early corticosteroid injections are associated with shortened symptom duration and improved functional scores. Both a rotator interval approach, compared with a posterior approach, and lower dosages (10 mg vs 40 mg) of corticosteroid may lead to better pain relief and functional improvement. Ultrasound-guided hydrodilatation with hyaluronic acid combined with PT has also shown superior outcomes compared with PT alone. For patients with diabetes, extracorporeal shock wave therapy avoids potential metabolic complications from steroids. Adhesive capsulitis is self-limiting, with most patients achieving symptom resolution without surgery. Surgical intervention, typically considered after 9 to 12 months\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/40545326/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2025\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Review\"\n      ],\n      \"doi\": \"10.1016/j.arthro.2025.03.027\",\n      \"pmid\": \"40545326\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_0c0fe7b278667b119e0fab1d\",\n      \"document_id\": \"PMID:40545326\",\n      \"title\": \"Adhesive Capsulitis of the Shoulder.\",\n      \"passage_text\": \"of failed nonsurgical management, includes arthroscopic capsular release, manipulation under anesthesia (MUA), or both. Both approaches are efficacious, with improved pain, ROM, and functional scores. Although MUA may be more cost-effective, arthroscopy allows direct visualization and treatment of pathology while reducing the risk of complications from MUA, such as fracture, dislocation, or nerve injury. Postoperative protocols emphasize early PT supplemented by multimodal pain management to maintain and improve ROM.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/40545326/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2025\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Review\"\n      ],\n      \"doi\": \"10.1016/j.arthro.2025.03.027\",\n      \"pmid\": \"40545326\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"frozen shoulder active and passive range of motion limitation review\",\n      \"retrieved_at\": \"2026-09-28T10:56:39.087201+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n    }\n  ],\n  \"hit_count\": 36,\n  \"query\": \"frozen shoulder active and passive range of motion limitation review\",\n  \"raw_files\": [\n    \"raw/6ac162706f70436995038c901921e0cc.json\",\n    \"raw/9797fc11480b46dc8260ec4ceea04d56.xml\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "differential diagnosis shoulder pain stiffness septic arthritis tumor acromioclavicular osteoarthritis review",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.8589999999994689,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"differential diagnosis shoulder pain stiffness septic arthritis tumor acromioclavicular osteoarthritis review\",\n  \"raw_files\": [\n    \"raw/3f94967505ae4d8fac53748d2fc406be.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 1.1869999999998981,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [\n    {\n      \"evidence_id\": \"ev_692df25fa50fc512db2f82f5\",\n      \"document_id\": \"PMID:24438046\",\n      \"title\": \"Case control study of risk factors for frozen shoulder in China.\",\n      \"passage_text\": \"Frozen shoulder is a common self-limiting regional skeletal problem of unclear pathogenesis. It usually has an insidious onset and follows a protracted course. The aim of this study was to assess the prevalence and related risk factors for frozen shoulder in Shanghai, China.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/24438046/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"AIM\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.1111/1756-185X.12246\",\n      \"pmid\": \"24438046\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_b37a7445e10c0ad961b29729\",\n      \"document_id\": \"PMID:24438046\",\n      \"title\": \"Case control study of risk factors for frozen shoulder in China.\",\n      \"passage_text\": \"We performed a hospital-based case-control study involving 182 patients with pathologically diagnosed frozen shoulder and 196 patients hospitalized during the same time period with non-shoulder related complaints who were recruited as controls. Information on potential risk factors was collected on both case and control groups through questionnaires and face-to-face interview. Univariate and multivariate logistic regression analyses were performed.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/24438046/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"METHODS\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.1111/1756-185X.12246\",\n      \"pmid\": \"24438046\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_dd091fc0465592bba44a6a24\",\n      \"document_id\": \"PMID:24438046\",\n      \"title\": \"Case control study of risk factors for frozen shoulder in China.\",\n      \"passage_text\": \"Among the frozen shoulder patients, 24.2% had diabetes and 16.5% had history of shoulder trauma. Multivariate analysis suggested that diabetes and history of slight trauma were independent risk factors for the disease. The frozen shoulder patients also had a higher prevalence of thyroid disease, increased body mass index and cervical spondylosis than the controls. The incidence of frozen shoulder was higher in female compared to male patients. No significant difference was found in occupations, physical exercise, cholecystitis, history of surgical and ischemic heart disease between the frozen shoulder group and the control group.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/24438046/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"RESULTS\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.1111/1756-185X.12246\",\n      \"pmid\": \"24438046\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_a6d2abd730ecbff8d79829d7\",\n      \"document_id\": \"PMID:24438046\",\n      \"title\": \"Case control study of risk factors for frozen shoulder in China.\",\n      \"passage_text\": \"The findings in the present study indicate that diabetes, history of slight shoulder trauma, thyroid disease, increased body mass index and cervical spondylosis are factors significantly associated with increased frozen shoulder risk among individuals within the area of Shanghai, China.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/24438046/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"CONCLUSIONS\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.1111/1756-185X.12246\",\n      \"pmid\": \"24438046\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_613fd7432b4c32aa6cee18ca\",\n      \"document_id\": \"PMID:18475240\",\n      \"title\": \"The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.\",\n      \"passage_text\": \"Adhesive capsulitis is characterized by a progressive and painful loss of shoulder motion of unknown etiology. Previous studies have found the prevalence of adhesive capsulitis to be slightly greater than 2% in the general population. However, the relationship between adhesive capsulitis and diabetes mellitus (DM) is well documented, with the incidence of adhesive capsulitis being two to four times higher in diabetics than in the general population. It affects about 20% of people with diabetes and has been described as the most disabling of the common musculoskeletal manifestations of diabetes.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/18475240/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"OBJECTIVES\",\n      \"publication_year\": \"2008\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Multicenter Study\"\n      ],\n      \"doi\": \"10.1097/SMJ.0b013e3181705d39\",\n      \"pmid\": \"18475240\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_58e14f896f2aa158ce858b49\",\n      \"document_id\": \"PMID:18475240\",\n      \"title\": \"The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.\",\n      \"passage_text\": \"Consented patients presenting with adhesive capsulitis reporting no history of DM had blood testing for diabetes and prediabetes. An anonymous database was analyzed for a diabetic condition.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/18475240/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"METHODS\",\n      \"publication_year\": \"2008\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Multicenter Study\"\n      ],\n      \"doi\": \"10.1097/SMJ.0b013e3181705d39\",\n      \"pmid\": \"18475240\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_0210b24ed437ec1b19f4cf41\",\n      \"document_id\": \"PMID:18475240\",\n      \"title\": \"The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.\",\n      \"passage_text\": \"The prevalence of diabetes in patients with adhesive capsulitis was 38.6% (34 of 88). The prevalence of prediabetes was 32.95% (29 of 88). The total prevalence of a diabetic condition in patients with adhesive capsulitis was 71.5% (63 of 88). Previous literature fails to reveal the incidence of newly diagnosed diabetes, 2 of 88 (2%), and prediabetes, 25 of 88 (28.4%) in patients presenting with adhesive capsulitis. Early diagnosis and effective management of DM reduces the risk of microvascular complications. DM is believed to play a role in the development of musculoskeletal complications.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/18475240/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"RESULTS\",\n      \"publication_year\": \"2008\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Multicenter Study\"\n      ],\n      \"doi\": \"10.1097/SMJ.0b013e3181705d39\",\n      \"pmid\": \"18475240\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_df4fdda75db4b8eccb9258fb\",\n      \"document_id\": \"PMID:18475240\",\n      \"title\": \"The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.\",\n      \"passage_text\": \"Awareness of these findings alerts the practitioner to the risk of diabetes and prediabetes in patients presenting with adhesive capsulitis of the shoulder.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/18475240/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"CONCLUSIONS\",\n      \"publication_year\": \"2008\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Multicenter Study\"\n      ],\n      \"doi\": \"10.1097/SMJ.0b013e3181705d39\",\n      \"pmid\": \"18475240\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_9fe78fdf831b8b515480d998\",\n      \"document_id\": \"PMID:24402858\",\n      \"title\": \"Prevalence and risk factors of five most common upper extremity disorders in diabetics.\",\n      \"passage_text\": \"In addition to macrovascular and along with other microvascular complications, diabetic patients suffer from some common musculoskeletal complications. The aim of this study was to assess the prevalence of five musculoskeletal disorders of upper extremity including shoulder capsulitis (SC), limited joint mobility (LJM), Dupuytren's contracture (DC), carpal tunnel syndrome (CTS), and trigger finger (TF) as well as identify their related risk factors in diabetic patients.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/24402858/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"BACKGROUND\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"\",\n      \"pmid\": \"24402858\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_27f6a7b2d31c078424427cdc\",\n      \"document_id\": \"PMID:24402858\",\n      \"title\": \"Prevalence and risk factors of five most common upper extremity disorders in diabetics.\",\n      \"passage_text\": \"We recruited 432 types 1 or 2 diabetic patients and evaluated them for the presence of musculoskeletal disorders and their-related risk factors in 2012-13. The patients were examined by an endocrinologist and then suspected subjects evaluated by a rheumatologist for defining final diagnosis.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/24402858/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"METHODS\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"\",\n      \"pmid\": \"24402858\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_7c40c6e5a244acf7f89058b8\",\n      \"document_id\": \"PMID:24402858\",\n      \"title\": \"Prevalence and risk factors of five most common upper extremity disorders in diabetics.\",\n      \"passage_text\": \"The most prevalent musculoskeletal disorder of upper extremity was SC (8.79%), followed by CTS (8.56%), LJM (6.94%), DC (7.4%), and TF (6.71%). Advanced age, female sex, smoking, and duration of diabetes were associated with the appearance of SC; female sex and duration of diabetes with CTS; advanced age and smoking with LJM; advanced age, duration of diabetes and history of foot ulcer with DC; and history of laser photocoagulation was associated with TF.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/24402858/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"RESULTS\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"\",\n      \"pmid\": \"24402858\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_964db86de5802e91a61be83e\",\n      \"document_id\": \"PMID:24402858\",\n      \"title\": \"Prevalence and risk factors of five most common upper extremity disorders in diabetics.\",\n      \"passage_text\": \"The results show lower prevalence of upper musculoskeletal disorders and different associated risk factors in our diabetic population in comparison with previous studies on other populations.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/24402858/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"CONCLUSIONS\",\n      \"publication_year\": \"2014\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"\",\n      \"pmid\": \"24402858\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_27783b128cd13d58486e65a1\",\n      \"document_id\": \"PMID:36695221\",\n      \"title\": \"Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?\",\n      \"passage_text\": \"Shoulder capsulitis (SC) is a common musculoskeletal complication in patients with diabetes. It can be particularly disabling. It is often overlooked by clinicians. The aim of this study is to evaluate the prevalence of retractile capsulitis and to identify the risk factors in a population of Moroccan diabetic patients.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/36695221/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"INTRODUCTION\",\n      \"publication_year\": \"2023\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4103/aam.aam_211_21\",\n      \"pmid\": \"36695221\",\n      \"pmcid\": \"PMC10064901\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_911e42abad5676d8e150a9e4\",\n      \"document_id\": \"PMID:36695221\",\n      \"title\": \"Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?\",\n      \"passage_text\": \"We realised a cross-sectional study including patients with diabetes mellitus (DM). We recorded the demographic and diabetic characteristics of our patients. SC and vascular complications were assessed by clinical and para-clinical investigations. The prevalence of SC was calculated. The factors associated with SC were evaluated by suitable statistical tests.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/36695221/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"MATERIALS AND METHODS\",\n      \"publication_year\": \"2023\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4103/aam.aam_211_21\",\n      \"pmid\": \"36695221\",\n      \"pmcid\": \"PMC10064901\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_7cf95d8555dcd35f0b4b3e7d\",\n      \"document_id\": \"PMID:36695221\",\n      \"title\": \"Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?\",\n      \"passage_text\": \"Three hundred and Sixty-five patients were included; 84.9% had Type 2 DM (T2DM). The mean age of the participants was 52.6 ± 13.6. Shoulder capsulitis was present in 12.6% of patients. In statistical analysis, age >50 years (P = 0.001), T2DM (P = 0.03), duration of progression >10 years (P = 0.03), dyslipidemia (P = 0.013) and macrovascular complications (P = 0.009) were associated with an increased frequency of SC.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/36695221/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"RESULTS\",\n      \"publication_year\": \"2023\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4103/aam.aam_211_21\",\n      \"pmid\": \"36695221\",\n      \"pmcid\": \"PMC10064901\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_5a8750a0b6bf62ee9f01c6ef\",\n      \"document_id\": \"PMID:36695221\",\n      \"title\": \"Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?\",\n      \"passage_text\": \"This study shows that the prevalence of SC is higher in diabetic patients. Therefore, inclusion of this pathology in the global management of the diabetic patient is necessary.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/36695221/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"CONCLUSION\",\n      \"publication_year\": \"2023\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4103/aam.aam_211_21\",\n      \"pmid\": \"36695221\",\n      \"pmcid\": \"PMC10064901\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_15a5f159501a6ddf1828d88a\",\n      \"document_id\": \"PMID:17414530\",\n      \"title\": \"Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.\",\n      \"passage_text\": \"Pes anserinus tendinitis/bursitis (PATB) is a frequent cause of knee pain. Its predisposing factors are still controversial.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/17414530/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"BACKGROUND\",\n      \"publication_year\": \"2007\",\n      \"publication_types\": [\n        \"Comparative Study\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1097/01.rhu.0000262082.84624.37\",\n      \"pmid\": \"17414530\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_f8a30df0f10847bbaf1ba7dc\",\n      \"document_id\": \"PMID:17414530\",\n      \"title\": \"Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.\",\n      \"passage_text\": \"Assess the effect of a set of demographic, clinical, somatometric, and biomechanical factors on the risk for PATB.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/17414530/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"OBJECTIVES\",\n      \"publication_year\": \"2007\",\n      \"publication_types\": [\n        \"Comparative Study\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1097/01.rhu.0000262082.84624.37\",\n      \"pmid\": \"17414530\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_e9bf52245623d12849935184\",\n      \"document_id\": \"PMID:17414530\",\n      \"title\": \"Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.\",\n      \"passage_text\": \"A case control design was used to evaluate the association between clinically diagnosed PATB and the presence of diabetes; knee osteoarthritis (and its radiographic severity); obesity; knee collateral, and anteroposterior instability; and knee or hindfoot malalignment.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/17414530/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"METHODS\",\n      \"publication_year\": \"2007\",\n      \"publication_types\": [\n        \"Comparative Study\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1097/01.rhu.0000262082.84624.37\",\n      \"pmid\": \"17414530\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_64f5dfa19c87dcd35c340778\",\n      \"document_id\": \"PMID:17414530\",\n      \"title\": \"Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.\",\n      \"passage_text\": \"Twenty-two consecutive, incident PATB patients were included; all were females 62.1 +/- 11.5-year-old (limits 45-82). Thirty-eight sex- and age-matched (59.8 +/- 9.4-year-old; P = 0.41) subjects were used as controls; these had asymptomatic osteoporosis (20) and a series of rheumatic syndromes (18). There was no difference in prevalence of diabetes, knee osteoarthritis, obesity, knee instability, varus knee deformity, and hindfoot malalignment between cases and controls. Furthermore, no difference in overall, lateral, medial, and patellofemoral knee osteoarthritis radiographic severity mean score was found between study groups. The presence of valgus knee deformity alone (OR: 5.2; 95% CI: 1.1-25.5), or in combination with collateral instability (OR: 6.0; 95% CI: 1.4-26.0), was identified as associated with PATB.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/17414530/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"RESULTS\",\n      \"publication_year\": \"2007\",\n      \"publication_types\": [\n        \"Comparative Study\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1097/01.rhu.0000262082.84624.37\",\n      \"pmid\": \"17414530\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_a0d66b2c12b2d6801a46bb91\",\n      \"document_id\": \"PMID:17414530\",\n      \"title\": \"Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.\",\n      \"passage_text\": \"Valgus knee deformity, alone or in association with collateral instability, seems to be a risk factor for PATB. No association was found between PATB and some conditions previously reported as predisposing factors such as diabetes, knee osteoarthritis, and obesity. PATB should be kept in mind as a highly probable diagnosis in mature women with medial knee pain and valgus knee deformity.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/17414530/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"CONCLUSIONS\",\n      \"publication_year\": \"2007\",\n      \"publication_types\": [\n        \"Comparative Study\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1097/01.rhu.0000262082.84624.37\",\n      \"pmid\": \"17414530\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n      \"retrieved_at\": \"2026-09-28T10:56:41.977005+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n    }\n  ],\n  \"hit_count\": 13,\n  \"query\": \"adhesive capsulitis risk factors diabetes prevalence study\",\n  \"raw_files\": [\n    \"raw/4fdecb4d2ea64d3e818fbc5bff9bfd17.json\",\n    \"raw/ac34a0cf749e4d038beee80ce212f3d6.xml\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "args": {
+        "evidence_ids": [
+          "ev_2c2cb869cc7e52205d2cbc35",
+          "ev_89593e5fe10f62a71532a130",
+          "ev_71d62e93c9787df1fd01c5a2",
+          "ev_dd091fc0465592bba44a6a24",
+          "ev_613fd7432b4c32aa6cee18ca",
+          "ev_0210b24ed437ec1b19f4cf41"
+        ],
+        "relevance_scores": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        "reasons": [
+          "Revisión que describe la presentación clínica típica de capsulitis adhesiva con limitación de movilidad activa y pasiva y menciona diabetes como factor de riesgo. Útil para diferenciarla de procesos degenerativos aislados. Limitación: no aborda explícitamente el dolor nocturno ni el diagnóstico diferencial completo.",
+          "Revisión clínica que resume fibrosis glenohumeral con dolor y limitación activa y pasiva del rango articular, rasgo clave del caso clínico. Limitación: resumen breve y sin comparación directa con artritis séptica o tumor.",
+          "Revisión reciente que resume fases clínicas, limitación del ROM y factores de riesgo como diabetes; coherente con mujer diabética con hombro rígido doloroso. Limitación: revisión narrativa y parcialmente enfocada en tratamiento.",
+          "Estudio caso-control que identifica diabetes como factor de riesgo independiente para frozen shoulder/capsulitis adhesiva. Aplicable al contexto del caso por la diabetes insulinodependiente. Limitación: población hospitalaria china y no centrado en manifestaciones clínicas.",
+          "Estudio multicéntrico que resume la fuerte asociación epidemiológica entre diabetes y capsulitis adhesiva, incluyendo mayor incidencia en diabéticos. Refuerza plausibilidad diagnóstica. Limitación: enfocado en prevalencia de diabetes más que en diagnóstico diferencial clínico.",
+          "Estudio observacional sobre prevalencia de diabetes/prediabetes en pacientes con capsulitis adhesiva. Relevancia parcial porque aporta asociación metabólica pero no describe presentación clínica ni diferencial."
+        ]
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "seconds": 0.0,
+      "response": {
+        "recorded": 6
+      }
+    }
+  ],
+  "results_before_selection": [
+    {
+      "retrieval_result_id": "ev_2c2cb869cc7e52205d2cbc35",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Treatment of Adhesive Capsulitis of the Shoulder.",
+      "passage": "Adhesive capsulitis presents clinically as limited, active and passive range of motion caused by the formation of adhesions of the glenohumeral joint capsule. Radiographically, it is thickening of the capsule and rotator interval. The pathology of the disease, and its classification, relates to inflammation and formation of extensive scar tissue. Risk factors include diabetes, hyperthyroidism, and previous cervical spine surgery. Nonsurgical management includes physical therapy, corticosteroid injections, extracorporeal shock wave therapy, calcitonin, ultrasonography-guided hydrodissection, and hyaluronic acid injections. Most patients will see complete resolution of symptoms with nonsurgical management, and there appears to be a role of early corticosteroid injection in shortening the overall duration of symptoms. Surgical intervention, including manipulation under anesthesia, arthroscopic capsular release both limited and circumferential, and the authors' technique are described in this article. Complications include fracture, glenoid and labral injuries, neurapraxia, and rotator cuff pathology. Postoperative care should always include early physical therapy.",
+      "document_id": "PMID:30632986",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30632986/",
+      "pmid": "30632986",
+      "rank": 1,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_2c2cb869cc7e52205d2cbc35",
+        "document_id": "PMID:30632986",
+        "title": "Treatment of Adhesive Capsulitis of the Shoulder.",
+        "passage_text": "Adhesive capsulitis presents clinically as limited, active and passive range of motion caused by the formation of adhesions of the glenohumeral joint capsule. Radiographically, it is thickening of the capsule and rotator interval. The pathology of the disease, and its classification, relates to inflammation and formation of extensive scar tissue. Risk factors include diabetes, hyperthyroidism, and previous cervical spine surgery. Nonsurgical management includes physical therapy, corticosteroid injections, extracorporeal shock wave therapy, calcitonin, ultrasonography-guided hydrodissection, and hyaluronic acid injections. Most patients will see complete resolution of symptoms with nonsurgical management, and there appears to be a role of early corticosteroid injection in shortening the overall duration of symptoms. Surgical intervention, including manipulation under anesthesia, arthroscopic capsular release both limited and circumferential, and the authors' technique are described in this article. Complications include fracture, glenoid and labral injuries, neurapraxia, and rotator cuff pathology. Postoperative care should always include early physical therapy.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30632986/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2019",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.5435/JAAOS-D-17-00606",
+        "pmid": "30632986",
+        "pmcid": "",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30632986/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión que describe la presentación clínica típica de capsulitis adhesiva con limitación de movilidad activa y pasiva y menciona diabetes como factor de riesgo. Útil para diferenciarla de procesos degenerativos aislados. Limitación: no aborda explícitamente el dolor nocturno ni el diagnóstico diferencial completo."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_89593e5fe10f62a71532a130",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Adhesive Capsulitis.",
+      "passage": "Adhesive capsulitis, colloquially known as \"frozen shoulder,\" is a relatively common disorder, affecting approximately 2% to 5% of the general population. The incidence may be higher as the condition can be relatively mild and self-limited and thus many patients who experience it may never present for treatment. It involves a pathologic process of gradual fibrosis of the glenohumeral joint that leads to limited active and passive range of motion, contracture of the joint capsule, and shoulder pain.",
+      "document_id": "PMID:37003663",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37003663/",
+      "pmid": "37003663",
+      "rank": 2,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_89593e5fe10f62a71532a130",
+        "document_id": "PMID:37003663",
+        "title": "Adhesive Capsulitis.",
+        "passage_text": "Adhesive capsulitis, colloquially known as \"frozen shoulder,\" is a relatively common disorder, affecting approximately 2% to 5% of the general population. The incidence may be higher as the condition can be relatively mild and self-limited and thus many patients who experience it may never present for treatment. It involves a pathologic process of gradual fibrosis of the glenohumeral joint that leads to limited active and passive range of motion, contracture of the joint capsule, and shoulder pain.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37003663/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.1016/j.pmr.2022.12.009",
+        "pmid": "37003663",
+        "pmcid": "",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37003663/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión clínica que resume fibrosis glenohumeral con dolor y limitación activa y pasiva del rango articular, rasgo clave del caso clínico. Limitación: resumen breve y sin comparación directa con artritis séptica o tumor."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_0144b0cd484b11b3d41e52a8",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+      "passage": "Adhesive capsulitis (also termed frozen shoulder) is commonly treated by manual therapy and exercise, usually delivered together as components of a physical therapy intervention. This review is one of a series of reviews that form an update of the Cochrane review, 'Physiotherapy interventions for shoulder pain.'",
+      "document_id": "PMID:25157702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+      "pmid": "25157702",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_0144b0cd484b11b3d41e52a8",
+        "document_id": "PMID:25157702",
+        "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+        "passage_text": "Adhesive capsulitis (also termed frozen shoulder) is commonly treated by manual therapy and exercise, usually delivered together as components of a physical therapy intervention. This review is one of a series of reviews that form an update of the Cochrane review, 'Physiotherapy interventions for shoulder pain.'",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+        "content_type": "abstract",
+        "section": "BACKGROUND",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "doi": "10.1002/14651858.CD011275",
+        "pmid": "25157702",
+        "pmcid": "PMC10882424",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_9fdb0c2fac719326c315d718",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+      "passage": "To synthesise available evidence regarding the benefits and harms of manual therapy and exercise, alone or in combination, for the treatment of patients with adhesive capsulitis.",
+      "document_id": "PMID:25157702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+      "pmid": "25157702",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_9fdb0c2fac719326c315d718",
+        "document_id": "PMID:25157702",
+        "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+        "passage_text": "To synthesise available evidence regarding the benefits and harms of manual therapy and exercise, alone or in combination, for the treatment of patients with adhesive capsulitis.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+        "content_type": "abstract",
+        "section": "OBJECTIVES",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "doi": "10.1002/14651858.CD011275",
+        "pmid": "25157702",
+        "pmcid": "PMC10882424",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_4c411e04c810a0b64a74132d",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+      "passage": "We searched the Cochrane Central Register of Controlled Trials, MEDLINE, EMBASE, CINAHL Plus, ClinicalTrials.gov and the WHO ICTRP clinical trials registries up to May 2013, unrestricted by language, and reviewed the reference lists of review articles and retrieved trials, to identify potentially relevant trials.",
+      "document_id": "PMID:25157702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+      "pmid": "25157702",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_4c411e04c810a0b64a74132d",
+        "document_id": "PMID:25157702",
+        "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+        "passage_text": "We searched the Cochrane Central Register of Controlled Trials, MEDLINE, EMBASE, CINAHL Plus, ClinicalTrials.gov and the WHO ICTRP clinical trials registries up to May 2013, unrestricted by language, and reviewed the reference lists of review articles and retrieved trials, to identify potentially relevant trials.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+        "content_type": "abstract",
+        "section": "SEARCH METHODS",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "doi": "10.1002/14651858.CD011275",
+        "pmid": "25157702",
+        "pmcid": "PMC10882424",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_8e0f0ce4f1346e765d5ff43f",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+      "passage": "We included randomised controlled trials (RCTs) and quasi-randomised trials, including adults with adhesive capsulitis, and comparing any manual therapy or exercise intervention versus placebo, no intervention, a different type of manual therapy or exercise or any other intervention. Interventions included mobilisation, manipulation and supervised or home exercise, delivered alone or in combination. Trials investigating the primary or adjunct effect of a combination of manual therapy and exercise were the main comparisons of interest. Main outcomes of interest were participant-reported pain relief of 30% or greater, overall pain (mean or mean change), function, global assessment of treatment success, active shoulder abduction, quality of life and the number of participants experiencing adverse events.",
+      "document_id": "PMID:25157702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+      "pmid": "25157702",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_8e0f0ce4f1346e765d5ff43f",
+        "document_id": "PMID:25157702",
+        "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+        "passage_text": "We included randomised controlled trials (RCTs) and quasi-randomised trials, including adults with adhesive capsulitis, and comparing any manual therapy or exercise intervention versus placebo, no intervention, a different type of manual therapy or exercise or any other intervention. Interventions included mobilisation, manipulation and supervised or home exercise, delivered alone or in combination. Trials investigating the primary or adjunct effect of a combination of manual therapy and exercise were the main comparisons of interest. Main outcomes of interest were participant-reported pain relief of 30% or greater, overall pain (mean or mean change), function, global assessment of treatment success, active shoulder abduction, quality of life and the number of participants experiencing adverse events.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+        "content_type": "abstract",
+        "section": "SELECTION CRITERIA",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "doi": "10.1002/14651858.CD011275",
+        "pmid": "25157702",
+        "pmcid": "PMC10882424",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_ec800216c59a71b80f321e57",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+      "passage": "Two review authors independently selected trials for inclusion, extracted the data, performed a risk of bias assessment and assessed the quality of the body of evidence for the main outcomes using the GRADE approach.",
+      "document_id": "PMID:25157702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+      "pmid": "25157702",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_ec800216c59a71b80f321e57",
+        "document_id": "PMID:25157702",
+        "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+        "passage_text": "Two review authors independently selected trials for inclusion, extracted the data, performed a risk of bias assessment and assessed the quality of the body of evidence for the main outcomes using the GRADE approach.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+        "content_type": "abstract",
+        "section": "DATA COLLECTION AND ANALYSIS",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "doi": "10.1002/14651858.CD011275",
+        "pmid": "25157702",
+        "pmcid": "PMC10882424",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_fc2b4020619ad6bf8a4df326",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+      "passage": "We included 32 trials (1836 participants). No trial compared a combination of manual therapy and exercise versus placebo or no intervention. Seven trials compared a combination of manual therapy and exercise versus other interventions but were clinically heterogeneous, so opportunities for meta-analysis were limited. The overall impression gained from these trials is that the few outcome differences between interventions that were clinically important were detected only up to seven weeks. Evidence of moderate quality shows that a combination of manual therapy and exercise for six weeks probably results in less improvement at seven weeks but a similar number of adverse events compared with glucocorticoid injection. The mean change in pain with glucocorticoid injection was 58 points on a 100-point scale, and 32 points with manual therapy and exercise (mean difference (MD) 26 points, 95% confidence interval (CI) 15 points to 37 points; one RCT, 107 participants), for an absolute difference of 26% (15% to 37%). Mean change in function with glucocorticoid injection was 39 points on a 100-point scale, and 14 points with manual therapy and exercise (MD 25 points, 95% CI 35 points to 15 points; one RCT, 107 participants), for an absolute difference of 25% (15% to 35%). Forty-six per cent (26/56) of participants reported treatment success with manual therapy and exercise compared with 77% (40/52) of participants receiving glucocorticoid injection (risk ratio (RR) 0.6, 95% CI 0.44 to 0.83; one RCT, 108 participants), with an absolute risk difference of 30% (13% to 48%). The number reporting adverse events did not differ between groups: 56% (32/57) reported events with manual therapy and exercise, and 53% (30/57) with glucocorticoid injection (RR 1.07, 95% CI 0.76 to 1.49; one",
+      "document_id": "PMID:25157702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+      "pmid": "25157702",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_fc2b4020619ad6bf8a4df326",
+        "document_id": "PMID:25157702",
+        "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+        "passage_text": "We included 32 trials (1836 participants). No trial compared a combination of manual therapy and exercise versus placebo or no intervention. Seven trials compared a combination of manual therapy and exercise versus other interventions but were clinically heterogeneous, so opportunities for meta-analysis were limited. The overall impression gained from these trials is that the few outcome differences between interventions that were clinically important were detected only up to seven weeks. Evidence of moderate quality shows that a combination of manual therapy and exercise for six weeks probably results in less improvement at seven weeks but a similar number of adverse events compared with glucocorticoid injection. The mean change in pain with glucocorticoid injection was 58 points on a 100-point scale, and 32 points with manual therapy and exercise (mean difference (MD) 26 points, 95% confidence interval (CI) 15 points to 37 points; one RCT, 107 participants), for an absolute difference of 26% (15% to 37%). Mean change in function with glucocorticoid injection was 39 points on a 100-point scale, and 14 points with manual therapy and exercise (MD 25 points, 95% CI 35 points to 15 points; one RCT, 107 participants), for an absolute difference of 25% (15% to 35%). Forty-six per cent (26/56) of participants reported treatment success with manual therapy and exercise compared with 77% (40/52) of participants receiving glucocorticoid injection (risk ratio (RR) 0.6, 95% CI 0.44 to 0.83; one RCT, 108 participants), with an absolute risk difference of 30% (13% to 48%). The number reporting adverse events did not differ between groups: 56% (32/57) reported events with manual therapy and exercise, and 53% (30/57) with glucocorticoid injection (RR 1.07, 95% CI 0.76 to 1.49; one",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+        "content_type": "abstract",
+        "section": "MAIN RESULTS",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "doi": "10.1002/14651858.CD011275",
+        "pmid": "25157702",
+        "pmcid": "PMC10882424",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_8e557786437117840acea96b",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+      "passage": "RCT, 114 participants), with an absolute risk difference of 4% (-15% to 22%). Group differences in improvement in overall pain and function at six months and 12 months were not clinically important.We are uncertain of the effect of other combinations of manual therapy and exercise, as most evidence is of low quality. Meta-analysis of two trials (86 participants) suggested no clinically important differences between a combination of manual therapy, exercise, and electrotherapy for four weeks and placebo injection compared with glucocorticoid injection alone or placebo injection alone in terms of overall pain, function, active range of motion and quality of life at six weeks, six months and 12 months (though the 95% CI suggested function may be better with glucocorticoid injection at six weeks). The same two trials found that adding a combination of manual therapy, exercise and electrotherapy for four weeks to glucocorticoid injection did not confer clinically important benefits over glucocorticoid injection alone at each time point. Based on one high quality trial (148 participants), following arthrographic joint distension with glucocorticoid and saline, a combination of manual therapy and supervised exercise for six weeks conferred similar effects to those of sham ultrasound in terms of overall pain, function and quality of life at six weeks and at six months, but provided greater patient-reported treatment success and active shoulder abduction at six weeks. One trial (119 participants) found that a combination of manual therapy, exercise, electrotherapy and oral non-steroidal anti-inflammatory drug (NSAID) for three weeks did not confer clinically important benefits over oral NSAID alone in terms of function and patient-reported treatment success at three weeks.On",
+      "document_id": "PMID:25157702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+      "pmid": "25157702",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_8e557786437117840acea96b",
+        "document_id": "PMID:25157702",
+        "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+        "passage_text": "RCT, 114 participants), with an absolute risk difference of 4% (-15% to 22%). Group differences in improvement in overall pain and function at six months and 12 months were not clinically important.We are uncertain of the effect of other combinations of manual therapy and exercise, as most evidence is of low quality. Meta-analysis of two trials (86 participants) suggested no clinically important differences between a combination of manual therapy, exercise, and electrotherapy for four weeks and placebo injection compared with glucocorticoid injection alone or placebo injection alone in terms of overall pain, function, active range of motion and quality of life at six weeks, six months and 12 months (though the 95% CI suggested function may be better with glucocorticoid injection at six weeks). The same two trials found that adding a combination of manual therapy, exercise and electrotherapy for four weeks to glucocorticoid injection did not confer clinically important benefits over glucocorticoid injection alone at each time point. Based on one high quality trial (148 participants), following arthrographic joint distension with glucocorticoid and saline, a combination of manual therapy and supervised exercise for six weeks conferred similar effects to those of sham ultrasound in terms of overall pain, function and quality of life at six weeks and at six months, but provided greater patient-reported treatment success and active shoulder abduction at six weeks. One trial (119 participants) found that a combination of manual therapy, exercise, electrotherapy and oral non-steroidal anti-inflammatory drug (NSAID) for three weeks did not confer clinically important benefits over oral NSAID alone in terms of function and patient-reported treatment success at three weeks.On",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+        "content_type": "abstract",
+        "section": "MAIN RESULTS",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "doi": "10.1002/14651858.CD011275",
+        "pmid": "25157702",
+        "pmcid": "PMC10882424",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_6cf861a3c69a99d68a9ed0e8",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+      "passage": "the basis of 25 clinically heterogeneous trials, we are uncertain of the effect of manual therapy or exercise when not delivered together, or one type of manual therapy or exercise versus another, as most reported differences between groups were not clinically or statistically significant, and the evidence is mostly of low quality.",
+      "document_id": "PMID:25157702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+      "pmid": "25157702",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_6cf861a3c69a99d68a9ed0e8",
+        "document_id": "PMID:25157702",
+        "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+        "passage_text": "the basis of 25 clinically heterogeneous trials, we are uncertain of the effect of manual therapy or exercise when not delivered together, or one type of manual therapy or exercise versus another, as most reported differences between groups were not clinically or statistically significant, and the evidence is mostly of low quality.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+        "content_type": "abstract",
+        "section": "MAIN RESULTS",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "doi": "10.1002/14651858.CD011275",
+        "pmid": "25157702",
+        "pmcid": "PMC10882424",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_175cfa762b949a87e6b738d9",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+      "passage": "The best available data show that a combination of manual therapy and exercise may not be as effective as glucocorticoid injection in the short-term. It is unclear whether a combination of manual therapy, exercise and electrotherapy is an effective adjunct to glucocorticoid injection or oral NSAID. Following arthrographic joint distension with glucocorticoid and saline, manual therapy and exercise may confer effects similar to those of sham ultrasound in terms of overall pain, function and quality of life, but may provide greater patient-reported treatment success and active range of motion. High-quality RCTs are needed to establish the benefits and harms of manual therapy and exercise interventions that reflect actual practice, compared with placebo, no intervention and active interventions with evidence of benefit (e.g. glucocorticoid injection).",
+      "document_id": "PMID:25157702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+      "pmid": "25157702",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_175cfa762b949a87e6b738d9",
+        "document_id": "PMID:25157702",
+        "title": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder).",
+        "passage_text": "The best available data show that a combination of manual therapy and exercise may not be as effective as glucocorticoid injection in the short-term. It is unclear whether a combination of manual therapy, exercise and electrotherapy is an effective adjunct to glucocorticoid injection or oral NSAID. Following arthrographic joint distension with glucocorticoid and saline, manual therapy and exercise may confer effects similar to those of sham ultrasound in terms of overall pain, function and quality of life, but may provide greater patient-reported treatment success and active range of motion. High-quality RCTs are needed to establish the benefits and harms of manual therapy and exercise interventions that reflect actual practice, compared with placebo, no intervention and active interventions with evidence of benefit (e.g. glucocorticoid injection).",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+        "content_type": "abstract",
+        "section": "AUTHORS' CONCLUSIONS",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "doi": "10.1002/14651858.CD011275",
+        "pmid": "25157702",
+        "pmcid": "PMC10882424",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25157702/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_0c33395fd4d0485005104c48",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.",
+      "passage": "Adhesive capsulitis is a debilitating condition which causes the capsule of the gleno-humeral joint to thicken and contract progressively. The effectiveness of various non-operative methods has been demonstrated to improve the pain, range of motion (ROM) and functional status of patients with adhesive capsulitis.",
+      "document_id": "PMID:33185587",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+      "pmid": "33185587",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_0c33395fd4d0485005104c48",
+        "document_id": "PMID:33185587",
+        "title": "The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.",
+        "passage_text": "Adhesive capsulitis is a debilitating condition which causes the capsule of the gleno-humeral joint to thicken and contract progressively. The effectiveness of various non-operative methods has been demonstrated to improve the pain, range of motion (ROM) and functional status of patients with adhesive capsulitis.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+        "content_type": "abstract",
+        "section": "BACKGROUND",
+        "publication_year": "2021",
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "doi": "10.3233/BMR-200186",
+        "pmid": "33185587",
+        "pmcid": "",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_3aa24a1843d8281846eb273e",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.",
+      "passage": "This study aims to review recent evidence on the efficacy of physiotherapy interventions in the treatment of adhesive capsulitis.",
+      "document_id": "PMID:33185587",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+      "pmid": "33185587",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_3aa24a1843d8281846eb273e",
+        "document_id": "PMID:33185587",
+        "title": "The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.",
+        "passage_text": "This study aims to review recent evidence on the efficacy of physiotherapy interventions in the treatment of adhesive capsulitis.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+        "content_type": "abstract",
+        "section": "OBJECTIVE",
+        "publication_year": "2021",
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "doi": "10.3233/BMR-200186",
+        "pmid": "33185587",
+        "pmcid": "",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_af1518120d4e9d7475901360",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.",
+      "passage": "PubMed, Physiotherapy Evidence Database (PEDro), Science Direct and Cochrane databases were searched for studies published since 2013. The search terms included: Frozen shoulder, adhesive capsulitis, physical therapy, rehabilitation, manual therapy, mobilization, exercise, education, and electrotherapy. The search was limited to studies published in English and studies that used human subjects.",
+      "document_id": "PMID:33185587",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+      "pmid": "33185587",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_af1518120d4e9d7475901360",
+        "document_id": "PMID:33185587",
+        "title": "The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.",
+        "passage_text": "PubMed, Physiotherapy Evidence Database (PEDro), Science Direct and Cochrane databases were searched for studies published since 2013. The search terms included: Frozen shoulder, adhesive capsulitis, physical therapy, rehabilitation, manual therapy, mobilization, exercise, education, and electrotherapy. The search was limited to studies published in English and studies that used human subjects.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+        "content_type": "abstract",
+        "section": "METHODS",
+        "publication_year": "2021",
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "doi": "10.3233/BMR-200186",
+        "pmid": "33185587",
+        "pmcid": "",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_0e03930831361e24b9e52fca",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.",
+      "passage": "Quality scores of 33 articles were reviewed according to the Sackett's critical appraisal criteria and the grades of recommendation were determined for physiotherapy interventions used in the studies.",
+      "document_id": "PMID:33185587",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+      "pmid": "33185587",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_0e03930831361e24b9e52fca",
+        "document_id": "PMID:33185587",
+        "title": "The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.",
+        "passage_text": "Quality scores of 33 articles were reviewed according to the Sackett's critical appraisal criteria and the grades of recommendation were determined for physiotherapy interventions used in the studies.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2021",
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "doi": "10.3233/BMR-200186",
+        "pmid": "33185587",
+        "pmcid": "",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_3c051770ecbcd74303db14c4",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.",
+      "passage": "The empirical evidence suggests that certain physical therapy techniques and modalities are strongly recommended for pain relief, improvement of ROM, and functional status in patients with adhesive capsulitis, while others are either moderately or mildly recommended. However, the efficacy of one treatment modality over another is uncertain. The poor methodological rigors demonstrated in most of the reviewed studies emphasize the urgent need of properly conducted, adequately sampled randomized controlled trials with adequate follow up to determine the superior combination of treatment.",
+      "document_id": "PMID:33185587",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+      "pmid": "33185587",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_3c051770ecbcd74303db14c4",
+        "document_id": "PMID:33185587",
+        "title": "The efficacy of physiotherapy interventions in the treatment of adhesive capsulitis: A systematic review.",
+        "passage_text": "The empirical evidence suggests that certain physical therapy techniques and modalities are strongly recommended for pain relief, improvement of ROM, and functional status in patients with adhesive capsulitis, while others are either moderately or mildly recommended. However, the efficacy of one treatment modality over another is uncertain. The poor methodological rigors demonstrated in most of the reviewed studies emphasize the urgent need of properly conducted, adequately sampled randomized controlled trials with adequate follow up to determine the superior combination of treatment.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+        "content_type": "abstract",
+        "section": "CONCLUSION",
+        "publication_year": "2021",
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "doi": "10.3233/BMR-200186",
+        "pmid": "33185587",
+        "pmcid": "",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33185587/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_71d62e93c9787df1fd01c5a2",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Adhesive Capsulitis of the Shoulder.",
+      "passage": "Adhesive capsulitis is characterized by limited range of motion (ROM) due to adhesions within the glenohumeral joint capsule. The pathophysiology is suspected to involve an inflammatory reaction progressing to fibrotic contracture. Active fibroblastic proliferation can be found on histologic analysis, with some transformation to myofibroblasts, ultimately creating collagen in the form of a thick band. Clinically, adhesive capsulitis is classified into phases: freezing, frozen, and thawing. Risk factors include diabetes, hyperthyroidism, prior fractures, shoulder and cervical spine surgery, and radiation therapy. The condition affects 2% to 5% of individuals, with higher rates in women. While plain radiographs are often unremarkable, magnetic resonance imaging may reveal a thickened capsule, synovial hypertrophy, and joint capsule edema. Nonsurgical treatment focuses on pain relief and restoring ROM and includes physical therapy (PT), oral anti-inflammatory medications, corticosteroid injections, extracorporeal shock wave therapy, and ultrasonography-guided hydrodistention. Early corticosteroid injections are associated with shortened symptom duration and improved functional scores. Both a rotator interval approach, compared with a posterior approach, and lower dosages (10 mg vs 40 mg) of corticosteroid may lead to better pain relief and functional improvement. Ultrasound-guided hydrodilatation with hyaluronic acid combined with PT has also shown superior outcomes compared with PT alone. For patients with diabetes, extracorporeal shock wave therapy avoids potential metabolic complications from steroids. Adhesive capsulitis is self-limiting, with most patients achieving symptom resolution without surgery. Surgical intervention, typically considered after 9 to 12 months",
+      "document_id": "PMID:40545326",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40545326/",
+      "pmid": "40545326",
+      "rank": 5,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_71d62e93c9787df1fd01c5a2",
+        "document_id": "PMID:40545326",
+        "title": "Adhesive Capsulitis of the Shoulder.",
+        "passage_text": "Adhesive capsulitis is characterized by limited range of motion (ROM) due to adhesions within the glenohumeral joint capsule. The pathophysiology is suspected to involve an inflammatory reaction progressing to fibrotic contracture. Active fibroblastic proliferation can be found on histologic analysis, with some transformation to myofibroblasts, ultimately creating collagen in the form of a thick band. Clinically, adhesive capsulitis is classified into phases: freezing, frozen, and thawing. Risk factors include diabetes, hyperthyroidism, prior fractures, shoulder and cervical spine surgery, and radiation therapy. The condition affects 2% to 5% of individuals, with higher rates in women. While plain radiographs are often unremarkable, magnetic resonance imaging may reveal a thickened capsule, synovial hypertrophy, and joint capsule edema. Nonsurgical treatment focuses on pain relief and restoring ROM and includes physical therapy (PT), oral anti-inflammatory medications, corticosteroid injections, extracorporeal shock wave therapy, and ultrasonography-guided hydrodistention. Early corticosteroid injections are associated with shortened symptom duration and improved functional scores. Both a rotator interval approach, compared with a posterior approach, and lower dosages (10 mg vs 40 mg) of corticosteroid may lead to better pain relief and functional improvement. Ultrasound-guided hydrodilatation with hyaluronic acid combined with PT has also shown superior outcomes compared with PT alone. For patients with diabetes, extracorporeal shock wave therapy avoids potential metabolic complications from steroids. Adhesive capsulitis is self-limiting, with most patients achieving symptom resolution without surgery. Surgical intervention, typically considered after 9 to 12 months",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40545326/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2025",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.1016/j.arthro.2025.03.027",
+        "pmid": "40545326",
+        "pmcid": "",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40545326/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión reciente que resume fases clínicas, limitación del ROM y factores de riesgo como diabetes; coherente con mujer diabética con hombro rígido doloroso. Limitación: revisión narrativa y parcialmente enfocada en tratamiento."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_0c0fe7b278667b119e0fab1d",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "frozen shoulder active and passive range of motion limitation review",
+      "source": "pubmed",
+      "title": "Adhesive Capsulitis of the Shoulder.",
+      "passage": "of failed nonsurgical management, includes arthroscopic capsular release, manipulation under anesthesia (MUA), or both. Both approaches are efficacious, with improved pain, ROM, and functional scores. Although MUA may be more cost-effective, arthroscopy allows direct visualization and treatment of pathology while reducing the risk of complications from MUA, such as fracture, dislocation, or nerve injury. Postoperative protocols emphasize early PT supplemented by multimodal pain management to maintain and improve ROM.",
+      "document_id": "PMID:40545326",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40545326/",
+      "pmid": "40545326",
+      "rank": 5,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_0c0fe7b278667b119e0fab1d",
+        "document_id": "PMID:40545326",
+        "title": "Adhesive Capsulitis of the Shoulder.",
+        "passage_text": "of failed nonsurgical management, includes arthroscopic capsular release, manipulation under anesthesia (MUA), or both. Both approaches are efficacious, with improved pain, ROM, and functional scores. Although MUA may be more cost-effective, arthroscopy allows direct visualization and treatment of pathology while reducing the risk of complications from MUA, such as fracture, dislocation, or nerve injury. Postoperative protocols emphasize early PT supplemented by multimodal pain management to maintain and improve ROM.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40545326/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2025",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.1016/j.arthro.2025.03.027",
+        "pmid": "40545326",
+        "pmcid": "",
+        "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+        "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "frozen shoulder active and passive range of motion limitation review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40545326/",
+            "retrieved_at": "2026-09-28T10:56:39.087201+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/9797fc11480b46dc8260ec4ceea04d56.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_692df25fa50fc512db2f82f5",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Case control study of risk factors for frozen shoulder in China.",
+      "passage": "Frozen shoulder is a common self-limiting regional skeletal problem of unclear pathogenesis. It usually has an insidious onset and follows a protracted course. The aim of this study was to assess the prevalence and related risk factors for frozen shoulder in Shanghai, China.",
+      "document_id": "PMID:24438046",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+      "pmid": "24438046",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_692df25fa50fc512db2f82f5",
+        "document_id": "PMID:24438046",
+        "title": "Case control study of risk factors for frozen shoulder in China.",
+        "passage_text": "Frozen shoulder is a common self-limiting regional skeletal problem of unclear pathogenesis. It usually has an insidious onset and follows a protracted course. The aim of this study was to assess the prevalence and related risk factors for frozen shoulder in Shanghai, China.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+        "content_type": "abstract",
+        "section": "AIM",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.1111/1756-185X.12246",
+        "pmid": "24438046",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_b37a7445e10c0ad961b29729",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Case control study of risk factors for frozen shoulder in China.",
+      "passage": "We performed a hospital-based case-control study involving 182 patients with pathologically diagnosed frozen shoulder and 196 patients hospitalized during the same time period with non-shoulder related complaints who were recruited as controls. Information on potential risk factors was collected on both case and control groups through questionnaires and face-to-face interview. Univariate and multivariate logistic regression analyses were performed.",
+      "document_id": "PMID:24438046",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+      "pmid": "24438046",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_b37a7445e10c0ad961b29729",
+        "document_id": "PMID:24438046",
+        "title": "Case control study of risk factors for frozen shoulder in China.",
+        "passage_text": "We performed a hospital-based case-control study involving 182 patients with pathologically diagnosed frozen shoulder and 196 patients hospitalized during the same time period with non-shoulder related complaints who were recruited as controls. Information on potential risk factors was collected on both case and control groups through questionnaires and face-to-face interview. Univariate and multivariate logistic regression analyses were performed.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+        "content_type": "abstract",
+        "section": "METHODS",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.1111/1756-185X.12246",
+        "pmid": "24438046",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_dd091fc0465592bba44a6a24",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Case control study of risk factors for frozen shoulder in China.",
+      "passage": "Among the frozen shoulder patients, 24.2% had diabetes and 16.5% had history of shoulder trauma. Multivariate analysis suggested that diabetes and history of slight trauma were independent risk factors for the disease. The frozen shoulder patients also had a higher prevalence of thyroid disease, increased body mass index and cervical spondylosis than the controls. The incidence of frozen shoulder was higher in female compared to male patients. No significant difference was found in occupations, physical exercise, cholecystitis, history of surgical and ischemic heart disease between the frozen shoulder group and the control group.",
+      "document_id": "PMID:24438046",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+      "pmid": "24438046",
+      "rank": 1,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_dd091fc0465592bba44a6a24",
+        "document_id": "PMID:24438046",
+        "title": "Case control study of risk factors for frozen shoulder in China.",
+        "passage_text": "Among the frozen shoulder patients, 24.2% had diabetes and 16.5% had history of shoulder trauma. Multivariate analysis suggested that diabetes and history of slight trauma were independent risk factors for the disease. The frozen shoulder patients also had a higher prevalence of thyroid disease, increased body mass index and cervical spondylosis than the controls. The incidence of frozen shoulder was higher in female compared to male patients. No significant difference was found in occupations, physical exercise, cholecystitis, history of surgical and ischemic heart disease between the frozen shoulder group and the control group.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.1111/1756-185X.12246",
+        "pmid": "24438046",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio caso-control que identifica diabetes como factor de riesgo independiente para frozen shoulder/capsulitis adhesiva. Aplicable al contexto del caso por la diabetes insulinodependiente. Limitación: población hospitalaria china y no centrado en manifestaciones clínicas."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_a6d2abd730ecbff8d79829d7",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Case control study of risk factors for frozen shoulder in China.",
+      "passage": "The findings in the present study indicate that diabetes, history of slight shoulder trauma, thyroid disease, increased body mass index and cervical spondylosis are factors significantly associated with increased frozen shoulder risk among individuals within the area of Shanghai, China.",
+      "document_id": "PMID:24438046",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+      "pmid": "24438046",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_a6d2abd730ecbff8d79829d7",
+        "document_id": "PMID:24438046",
+        "title": "Case control study of risk factors for frozen shoulder in China.",
+        "passage_text": "The findings in the present study indicate that diabetes, history of slight shoulder trauma, thyroid disease, increased body mass index and cervical spondylosis are factors significantly associated with increased frozen shoulder risk among individuals within the area of Shanghai, China.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+        "content_type": "abstract",
+        "section": "CONCLUSIONS",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.1111/1756-185X.12246",
+        "pmid": "24438046",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24438046/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_613fd7432b4c32aa6cee18ca",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.",
+      "passage": "Adhesive capsulitis is characterized by a progressive and painful loss of shoulder motion of unknown etiology. Previous studies have found the prevalence of adhesive capsulitis to be slightly greater than 2% in the general population. However, the relationship between adhesive capsulitis and diabetes mellitus (DM) is well documented, with the incidence of adhesive capsulitis being two to four times higher in diabetics than in the general population. It affects about 20% of people with diabetes and has been described as the most disabling of the common musculoskeletal manifestations of diabetes.",
+      "document_id": "PMID:18475240",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+      "pmid": "18475240",
+      "rank": 2,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_613fd7432b4c32aa6cee18ca",
+        "document_id": "PMID:18475240",
+        "title": "The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.",
+        "passage_text": "Adhesive capsulitis is characterized by a progressive and painful loss of shoulder motion of unknown etiology. Previous studies have found the prevalence of adhesive capsulitis to be slightly greater than 2% in the general population. However, the relationship between adhesive capsulitis and diabetes mellitus (DM) is well documented, with the incidence of adhesive capsulitis being two to four times higher in diabetics than in the general population. It affects about 20% of people with diabetes and has been described as the most disabling of the common musculoskeletal manifestations of diabetes.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+        "content_type": "abstract",
+        "section": "OBJECTIVES",
+        "publication_year": "2008",
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study"
+        ],
+        "doi": "10.1097/SMJ.0b013e3181705d39",
+        "pmid": "18475240",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio multicéntrico que resume la fuerte asociación epidemiológica entre diabetes y capsulitis adhesiva, incluyendo mayor incidencia en diabéticos. Refuerza plausibilidad diagnóstica. Limitación: enfocado en prevalencia de diabetes más que en diagnóstico diferencial clínico."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_58e14f896f2aa158ce858b49",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.",
+      "passage": "Consented patients presenting with adhesive capsulitis reporting no history of DM had blood testing for diabetes and prediabetes. An anonymous database was analyzed for a diabetic condition.",
+      "document_id": "PMID:18475240",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+      "pmid": "18475240",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_58e14f896f2aa158ce858b49",
+        "document_id": "PMID:18475240",
+        "title": "The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.",
+        "passage_text": "Consented patients presenting with adhesive capsulitis reporting no history of DM had blood testing for diabetes and prediabetes. An anonymous database was analyzed for a diabetic condition.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+        "content_type": "abstract",
+        "section": "METHODS",
+        "publication_year": "2008",
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study"
+        ],
+        "doi": "10.1097/SMJ.0b013e3181705d39",
+        "pmid": "18475240",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_0210b24ed437ec1b19f4cf41",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.",
+      "passage": "The prevalence of diabetes in patients with adhesive capsulitis was 38.6% (34 of 88). The prevalence of prediabetes was 32.95% (29 of 88). The total prevalence of a diabetic condition in patients with adhesive capsulitis was 71.5% (63 of 88). Previous literature fails to reveal the incidence of newly diagnosed diabetes, 2 of 88 (2%), and prediabetes, 25 of 88 (28.4%) in patients presenting with adhesive capsulitis. Early diagnosis and effective management of DM reduces the risk of microvascular complications. DM is believed to play a role in the development of musculoskeletal complications.",
+      "document_id": "PMID:18475240",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+      "pmid": "18475240",
+      "rank": 2,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_0210b24ed437ec1b19f4cf41",
+        "document_id": "PMID:18475240",
+        "title": "The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.",
+        "passage_text": "The prevalence of diabetes in patients with adhesive capsulitis was 38.6% (34 of 88). The prevalence of prediabetes was 32.95% (29 of 88). The total prevalence of a diabetic condition in patients with adhesive capsulitis was 71.5% (63 of 88). Previous literature fails to reveal the incidence of newly diagnosed diabetes, 2 of 88 (2%), and prediabetes, 25 of 88 (28.4%) in patients presenting with adhesive capsulitis. Early diagnosis and effective management of DM reduces the risk of microvascular complications. DM is believed to play a role in the development of musculoskeletal complications.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2008",
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study"
+        ],
+        "doi": "10.1097/SMJ.0b013e3181705d39",
+        "pmid": "18475240",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Estudio observacional sobre prevalencia de diabetes/prediabetes en pacientes con capsulitis adhesiva. Relevancia parcial porque aporta asociación metabólica pero no describe presentación clínica ni diferencial."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_df4fdda75db4b8eccb9258fb",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.",
+      "passage": "Awareness of these findings alerts the practitioner to the risk of diabetes and prediabetes in patients presenting with adhesive capsulitis of the shoulder.",
+      "document_id": "PMID:18475240",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+      "pmid": "18475240",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_df4fdda75db4b8eccb9258fb",
+        "document_id": "PMID:18475240",
+        "title": "The prevalence of a diabetic condition and adhesive capsulitis of the shoulder.",
+        "passage_text": "Awareness of these findings alerts the practitioner to the risk of diabetes and prediabetes in patients presenting with adhesive capsulitis of the shoulder.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+        "content_type": "abstract",
+        "section": "CONCLUSIONS",
+        "publication_year": "2008",
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study"
+        ],
+        "doi": "10.1097/SMJ.0b013e3181705d39",
+        "pmid": "18475240",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18475240/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_9fe78fdf831b8b515480d998",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Prevalence and risk factors of five most common upper extremity disorders in diabetics.",
+      "passage": "In addition to macrovascular and along with other microvascular complications, diabetic patients suffer from some common musculoskeletal complications. The aim of this study was to assess the prevalence of five musculoskeletal disorders of upper extremity including shoulder capsulitis (SC), limited joint mobility (LJM), Dupuytren's contracture (DC), carpal tunnel syndrome (CTS), and trigger finger (TF) as well as identify their related risk factors in diabetic patients.",
+      "document_id": "PMID:24402858",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+      "pmid": "24402858",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_9fe78fdf831b8b515480d998",
+        "document_id": "PMID:24402858",
+        "title": "Prevalence and risk factors of five most common upper extremity disorders in diabetics.",
+        "passage_text": "In addition to macrovascular and along with other microvascular complications, diabetic patients suffer from some common musculoskeletal complications. The aim of this study was to assess the prevalence of five musculoskeletal disorders of upper extremity including shoulder capsulitis (SC), limited joint mobility (LJM), Dupuytren's contracture (DC), carpal tunnel syndrome (CTS), and trigger finger (TF) as well as identify their related risk factors in diabetic patients.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+        "content_type": "abstract",
+        "section": "BACKGROUND",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "",
+        "pmid": "24402858",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_27f6a7b2d31c078424427cdc",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Prevalence and risk factors of five most common upper extremity disorders in diabetics.",
+      "passage": "We recruited 432 types 1 or 2 diabetic patients and evaluated them for the presence of musculoskeletal disorders and their-related risk factors in 2012-13. The patients were examined by an endocrinologist and then suspected subjects evaluated by a rheumatologist for defining final diagnosis.",
+      "document_id": "PMID:24402858",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+      "pmid": "24402858",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_27f6a7b2d31c078424427cdc",
+        "document_id": "PMID:24402858",
+        "title": "Prevalence and risk factors of five most common upper extremity disorders in diabetics.",
+        "passage_text": "We recruited 432 types 1 or 2 diabetic patients and evaluated them for the presence of musculoskeletal disorders and their-related risk factors in 2012-13. The patients were examined by an endocrinologist and then suspected subjects evaluated by a rheumatologist for defining final diagnosis.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+        "content_type": "abstract",
+        "section": "METHODS",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "",
+        "pmid": "24402858",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_7c40c6e5a244acf7f89058b8",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Prevalence and risk factors of five most common upper extremity disorders in diabetics.",
+      "passage": "The most prevalent musculoskeletal disorder of upper extremity was SC (8.79%), followed by CTS (8.56%), LJM (6.94%), DC (7.4%), and TF (6.71%). Advanced age, female sex, smoking, and duration of diabetes were associated with the appearance of SC; female sex and duration of diabetes with CTS; advanced age and smoking with LJM; advanced age, duration of diabetes and history of foot ulcer with DC; and history of laser photocoagulation was associated with TF.",
+      "document_id": "PMID:24402858",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+      "pmid": "24402858",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_7c40c6e5a244acf7f89058b8",
+        "document_id": "PMID:24402858",
+        "title": "Prevalence and risk factors of five most common upper extremity disorders in diabetics.",
+        "passage_text": "The most prevalent musculoskeletal disorder of upper extremity was SC (8.79%), followed by CTS (8.56%), LJM (6.94%), DC (7.4%), and TF (6.71%). Advanced age, female sex, smoking, and duration of diabetes were associated with the appearance of SC; female sex and duration of diabetes with CTS; advanced age and smoking with LJM; advanced age, duration of diabetes and history of foot ulcer with DC; and history of laser photocoagulation was associated with TF.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "",
+        "pmid": "24402858",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_964db86de5802e91a61be83e",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Prevalence and risk factors of five most common upper extremity disorders in diabetics.",
+      "passage": "The results show lower prevalence of upper musculoskeletal disorders and different associated risk factors in our diabetic population in comparison with previous studies on other populations.",
+      "document_id": "PMID:24402858",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+      "pmid": "24402858",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_964db86de5802e91a61be83e",
+        "document_id": "PMID:24402858",
+        "title": "Prevalence and risk factors of five most common upper extremity disorders in diabetics.",
+        "passage_text": "The results show lower prevalence of upper musculoskeletal disorders and different associated risk factors in our diabetic population in comparison with previous studies on other populations.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+        "content_type": "abstract",
+        "section": "CONCLUSIONS",
+        "publication_year": "2014",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "",
+        "pmid": "24402858",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24402858/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_27783b128cd13d58486e65a1",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?",
+      "passage": "Shoulder capsulitis (SC) is a common musculoskeletal complication in patients with diabetes. It can be particularly disabling. It is often overlooked by clinicians. The aim of this study is to evaluate the prevalence of retractile capsulitis and to identify the risk factors in a population of Moroccan diabetic patients.",
+      "document_id": "PMID:36695221",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+      "pmid": "36695221",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_27783b128cd13d58486e65a1",
+        "document_id": "PMID:36695221",
+        "title": "Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?",
+        "passage_text": "Shoulder capsulitis (SC) is a common musculoskeletal complication in patients with diabetes. It can be particularly disabling. It is often overlooked by clinicians. The aim of this study is to evaluate the prevalence of retractile capsulitis and to identify the risk factors in a population of Moroccan diabetic patients.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+        "content_type": "abstract",
+        "section": "INTRODUCTION",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4103/aam.aam_211_21",
+        "pmid": "36695221",
+        "pmcid": "PMC10064901",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_911e42abad5676d8e150a9e4",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?",
+      "passage": "We realised a cross-sectional study including patients with diabetes mellitus (DM). We recorded the demographic and diabetic characteristics of our patients. SC and vascular complications were assessed by clinical and para-clinical investigations. The prevalence of SC was calculated. The factors associated with SC were evaluated by suitable statistical tests.",
+      "document_id": "PMID:36695221",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+      "pmid": "36695221",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_911e42abad5676d8e150a9e4",
+        "document_id": "PMID:36695221",
+        "title": "Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?",
+        "passage_text": "We realised a cross-sectional study including patients with diabetes mellitus (DM). We recorded the demographic and diabetic characteristics of our patients. SC and vascular complications were assessed by clinical and para-clinical investigations. The prevalence of SC was calculated. The factors associated with SC were evaluated by suitable statistical tests.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+        "content_type": "abstract",
+        "section": "MATERIALS AND METHODS",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4103/aam.aam_211_21",
+        "pmid": "36695221",
+        "pmcid": "PMC10064901",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_7cf95d8555dcd35f0b4b3e7d",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?",
+      "passage": "Three hundred and Sixty-five patients were included; 84.9% had Type 2 DM (T2DM). The mean age of the participants was 52.6 ± 13.6. Shoulder capsulitis was present in 12.6% of patients. In statistical analysis, age >50 years (P = 0.001), T2DM (P = 0.03), duration of progression >10 years (P = 0.03), dyslipidemia (P = 0.013) and macrovascular complications (P = 0.009) were associated with an increased frequency of SC.",
+      "document_id": "PMID:36695221",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+      "pmid": "36695221",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_7cf95d8555dcd35f0b4b3e7d",
+        "document_id": "PMID:36695221",
+        "title": "Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?",
+        "passage_text": "Three hundred and Sixty-five patients were included; 84.9% had Type 2 DM (T2DM). The mean age of the participants was 52.6 ± 13.6. Shoulder capsulitis was present in 12.6% of patients. In statistical analysis, age >50 years (P = 0.001), T2DM (P = 0.03), duration of progression >10 years (P = 0.03), dyslipidemia (P = 0.013) and macrovascular complications (P = 0.009) were associated with an increased frequency of SC.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4103/aam.aam_211_21",
+        "pmid": "36695221",
+        "pmcid": "PMC10064901",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_5a8750a0b6bf62ee9f01c6ef",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?",
+      "passage": "This study shows that the prevalence of SC is higher in diabetic patients. Therefore, inclusion of this pathology in the global management of the diabetic patient is necessary.",
+      "document_id": "PMID:36695221",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+      "pmid": "36695221",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_5a8750a0b6bf62ee9f01c6ef",
+        "document_id": "PMID:36695221",
+        "title": "Shoulder capsulitis: What relation with diabetes mellitus in a moroccan population?",
+        "passage_text": "This study shows that the prevalence of SC is higher in diabetic patients. Therefore, inclusion of this pathology in the global management of the diabetic patient is necessary.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+        "content_type": "abstract",
+        "section": "CONCLUSION",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4103/aam.aam_211_21",
+        "pmid": "36695221",
+        "pmcid": "PMC10064901",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36695221/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_15a5f159501a6ddf1828d88a",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.",
+      "passage": "Pes anserinus tendinitis/bursitis (PATB) is a frequent cause of knee pain. Its predisposing factors are still controversial.",
+      "document_id": "PMID:17414530",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+      "pmid": "17414530",
+      "rank": 5,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_15a5f159501a6ddf1828d88a",
+        "document_id": "PMID:17414530",
+        "title": "Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.",
+        "passage_text": "Pes anserinus tendinitis/bursitis (PATB) is a frequent cause of knee pain. Its predisposing factors are still controversial.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+        "content_type": "abstract",
+        "section": "BACKGROUND",
+        "publication_year": "2007",
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article"
+        ],
+        "doi": "10.1097/01.rhu.0000262082.84624.37",
+        "pmid": "17414530",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_f8a30df0f10847bbaf1ba7dc",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.",
+      "passage": "Assess the effect of a set of demographic, clinical, somatometric, and biomechanical factors on the risk for PATB.",
+      "document_id": "PMID:17414530",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+      "pmid": "17414530",
+      "rank": 5,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_f8a30df0f10847bbaf1ba7dc",
+        "document_id": "PMID:17414530",
+        "title": "Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.",
+        "passage_text": "Assess the effect of a set of demographic, clinical, somatometric, and biomechanical factors on the risk for PATB.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+        "content_type": "abstract",
+        "section": "OBJECTIVES",
+        "publication_year": "2007",
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article"
+        ],
+        "doi": "10.1097/01.rhu.0000262082.84624.37",
+        "pmid": "17414530",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_e9bf52245623d12849935184",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.",
+      "passage": "A case control design was used to evaluate the association between clinically diagnosed PATB and the presence of diabetes; knee osteoarthritis (and its radiographic severity); obesity; knee collateral, and anteroposterior instability; and knee or hindfoot malalignment.",
+      "document_id": "PMID:17414530",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+      "pmid": "17414530",
+      "rank": 5,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_e9bf52245623d12849935184",
+        "document_id": "PMID:17414530",
+        "title": "Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.",
+        "passage_text": "A case control design was used to evaluate the association between clinically diagnosed PATB and the presence of diabetes; knee osteoarthritis (and its radiographic severity); obesity; knee collateral, and anteroposterior instability; and knee or hindfoot malalignment.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+        "content_type": "abstract",
+        "section": "METHODS",
+        "publication_year": "2007",
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article"
+        ],
+        "doi": "10.1097/01.rhu.0000262082.84624.37",
+        "pmid": "17414530",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_64f5dfa19c87dcd35c340778",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.",
+      "passage": "Twenty-two consecutive, incident PATB patients were included; all were females 62.1 +/- 11.5-year-old (limits 45-82). Thirty-eight sex- and age-matched (59.8 +/- 9.4-year-old; P = 0.41) subjects were used as controls; these had asymptomatic osteoporosis (20) and a series of rheumatic syndromes (18). There was no difference in prevalence of diabetes, knee osteoarthritis, obesity, knee instability, varus knee deformity, and hindfoot malalignment between cases and controls. Furthermore, no difference in overall, lateral, medial, and patellofemoral knee osteoarthritis radiographic severity mean score was found between study groups. The presence of valgus knee deformity alone (OR: 5.2; 95% CI: 1.1-25.5), or in combination with collateral instability (OR: 6.0; 95% CI: 1.4-26.0), was identified as associated with PATB.",
+      "document_id": "PMID:17414530",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+      "pmid": "17414530",
+      "rank": 5,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_64f5dfa19c87dcd35c340778",
+        "document_id": "PMID:17414530",
+        "title": "Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.",
+        "passage_text": "Twenty-two consecutive, incident PATB patients were included; all were females 62.1 +/- 11.5-year-old (limits 45-82). Thirty-eight sex- and age-matched (59.8 +/- 9.4-year-old; P = 0.41) subjects were used as controls; these had asymptomatic osteoporosis (20) and a series of rheumatic syndromes (18). There was no difference in prevalence of diabetes, knee osteoarthritis, obesity, knee instability, varus knee deformity, and hindfoot malalignment between cases and controls. Furthermore, no difference in overall, lateral, medial, and patellofemoral knee osteoarthritis radiographic severity mean score was found between study groups. The presence of valgus knee deformity alone (OR: 5.2; 95% CI: 1.1-25.5), or in combination with collateral instability (OR: 6.0; 95% CI: 1.4-26.0), was identified as associated with PATB.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2007",
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article"
+        ],
+        "doi": "10.1097/01.rhu.0000262082.84624.37",
+        "pmid": "17414530",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_a0d66b2c12b2d6801a46bb91",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "adhesive capsulitis risk factors diabetes prevalence study",
+      "source": "pubmed",
+      "title": "Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.",
+      "passage": "Valgus knee deformity, alone or in association with collateral instability, seems to be a risk factor for PATB. No association was found between PATB and some conditions previously reported as predisposing factors such as diabetes, knee osteoarthritis, and obesity. PATB should be kept in mind as a highly probable diagnosis in mature women with medial knee pain and valgus knee deformity.",
+      "document_id": "PMID:17414530",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+      "pmid": "17414530",
+      "rank": 5,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_a0d66b2c12b2d6801a46bb91",
+        "document_id": "PMID:17414530",
+        "title": "Risk factors for pes anserinus tendinitis/bursitis syndrome: a case control study.",
+        "passage_text": "Valgus knee deformity, alone or in association with collateral instability, seems to be a risk factor for PATB. No association was found between PATB and some conditions previously reported as predisposing factors such as diabetes, knee osteoarthritis, and obesity. PATB should be kept in mind as a highly probable diagnosis in mature women with medial knee pain and valgus knee deformity.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+        "content_type": "abstract",
+        "section": "CONCLUSIONS",
+        "publication_year": "2007",
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article"
+        ],
+        "doi": "10.1097/01.rhu.0000262082.84624.37",
+        "pmid": "17414530",
+        "pmcid": "",
+        "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+        "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "adhesive capsulitis risk factors diabetes prevalence study",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17414530/",
+            "retrieved_at": "2026-09-28T10:56:41.977005+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/ac34a0cf749e4d038beee80ce212f3d6.xml"
+          }
+        ],
+        "assessments": []
+      }
+    }
+  ],
+  "result_count": 39,
+  "selection_rule": "max_agent_relevance_then_source_rank; uncalibrated LLM scores"
+}

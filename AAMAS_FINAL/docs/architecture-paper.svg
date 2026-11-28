@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1680" viewBox="0 0 2600 1680" role="img" aria-labelledby="title description">
+<title id="title">Technology-agnostic multi-agent framework for traceable clinical argument graphs</title>
+<desc id="description">Ports-and-adapters architecture, canonical contracts, external and clinical provenance, reproducible artifacts, and downstream evaluation.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="context-stroke" stroke-width="2"/></marker></defs>
+<rect width="100%" height="100%" fill="#f7f9fc"/>
+<rect x="50" y="150" width="1860" height="1460" rx="18" fill="#ffffff" stroke="#cfd7e3" stroke-width="2"/>
+<rect x="1940" y="150" width="610" height="1460" rx="18" fill="#fbfcfe" stroke="#cfd7e3" stroke-width="2"/>
+<line x1="260" y1="258" x2="1865" y2="258" stroke="#d7dde7" stroke-width="1"/>
+<line x1="260" y1="408" x2="1865" y2="408" stroke="#d7dde7" stroke-width="1"/>
+<line x1="260" y1="558" x2="1865" y2="558" stroke="#d7dde7" stroke-width="1"/>
+<line x1="260" y1="668" x2="1865" y2="668" stroke="#d7dde7" stroke-width="1"/>
+<line x1="412" y1="330" x2="412" y2="370" stroke="#6847c7" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="412" y1="470" x2="412" y2="515" stroke="#2e6fae" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="525" y1="277" x2="555" y2="277" stroke="#6847c7" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="667" y1="330" x2="667" y2="370" stroke="#6847c7" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="667" y1="470" x2="667" y2="515" stroke="#2e6fae" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="780" y1="277" x2="810" y2="277" stroke="#6847c7" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="922" y1="330" x2="922" y2="370" stroke="#6847c7" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="922" y1="470" x2="922" y2="515" stroke="#2e6fae" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1035" y1="277" x2="1065" y2="277" stroke="#6847c7" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1177" y1="330" x2="1177" y2="370" stroke="#6847c7" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1177" y1="470" x2="1177" y2="515" stroke="#2e6fae" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1290" y1="277" x2="1320" y2="277" stroke="#6847c7" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1432" y1="330" x2="1432" y2="370" stroke="#6847c7" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1432" y1="470" x2="1432" y2="515" stroke="#2e6fae" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1545" y1="277" x2="1575" y2="277" stroke="#6847c7" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1687" y1="330" x2="1687" y2="370" stroke="#6847c7" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1687" y1="470" x2="1687" y2="515" stroke="#2e6fae" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="295" y1="739" x2="340" y2="739" stroke="#b6791f" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="545" y1="739" x2="590" y2="739" stroke="#b6791f" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="795" y1="739" x2="840" y2="739" stroke="#b6791f" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1045" y1="739" x2="1090" y2="739" stroke="#b6791f" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1295" y1="739" x2="1340" y2="739" stroke="#b6791f" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1545" y1="739" x2="1590" y2="739" stroke="#b6791f" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="445" y1="952" x2="485" y2="952" stroke="#3e8051" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="665" y1="952" x2="705" y2="952" stroke="#3e8051" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="885" y1="952" x2="925" y2="952" stroke="#3e8051" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1105" y1="952" x2="1145" y2="952" stroke="#3e8051" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1325" y1="952" x2="1365" y2="952" stroke="#3e8051" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1545" y1="952" x2="1585" y2="952" stroke="#3e8051" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="485" y1="1082" x2="535" y2="1082" stroke="#b95b45" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="755" y1="1082" x2="805" y2="1082" stroke="#b95b45" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1025" y1="1082" x2="1075" y2="1082" stroke="#b95b45" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="610" y1="1270" x2="720" y2="1270" stroke="#7a8798" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1170" y1="1270" x2="1280" y2="1270" stroke="#7a8798" stroke-width="2" marker-end="url(#arrow)"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="bold" fill="#17233b" text-anchor="start"><tspan x="70" y="80.0">Technology-Agnostic Multi-Agent Framework for Traceable Clinical Argument Graphs</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" fill="#5f6f85" text-anchor="start"><tspan x="70" y="117.0">Ports-and-adapters architecture  •  stable data contracts  •  end-to-end provenance  •  reproducible runs</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" fill="#2e6fae" text-anchor="start"><tspan x="85" y="199.0">A  MODULAR PIPELINE</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" fill="#6847c7" text-anchor="start"><tspan x="1975" y="199.0">B  REPRODUCIBILITY BOUNDARY</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#6847c7" text-anchor="start"><tspan x="80" y="262.0">CORE / AGENTS</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#2e6fae" text-anchor="start"><tspan x="80" y="412.0">PORTS</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#188476" text-anchor="start"><tspan x="80" y="562.0">ADAPTERS</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#b6791f" text-anchor="start"><tspan x="80" y="672.0">CANONICAL DATA FLOW</tspan></text>
+<rect x="300" y="225" width="225" height="105" rx="18" fill="#eee9ff" stroke="#6847c7" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="412.5" y="258.0">Coordinator</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="412.5" y="290.18">plans information needs</tspan></text>
+<rect x="300" y="370" width="225" height="100" rx="18" fill="#e8f2ff" stroke="#2e6fae" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="412.5" y="402.0">RetrievalPlanning</tspan><tspan x="412.5" y="423.96">Port</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="412.5" y="454.92">stable interface</tspan></text>
+<rect x="300" y="515" width="225" height="110" rx="18" fill="#e4f6f1" stroke="#188476" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="412.5" y="547.0">Configurable planner</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="412.5" y="578.96">user-supplied backend</tspan></text>
+<rect x="555" y="225" width="225" height="105" rx="18" fill="#eee9ff" stroke="#6847c7" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="667.5" y="258.0">Evidence Agents</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="667.5" y="290.18">retrieve and assess</tspan></text>
+<rect x="555" y="370" width="225" height="100" rx="18" fill="#e8f2ff" stroke="#2e6fae" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="667.5" y="402.0">Retrieval</tspan><tspan x="667.5" y="423.96">Port</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="667.5" y="454.92">stable interface</tspan></text>
+<rect x="555" y="515" width="225" height="110" rx="18" fill="#e4f6f1" stroke="#188476" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="667.5" y="547.0">MCP retrieval</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="667.5" y="578.96">PubMed • Europe PMC</tspan></text>
+<rect x="810" y="225" width="225" height="105" rx="18" fill="#eee9ff" stroke="#6847c7" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="922.5" y="258.0">Segmentation Agent</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="922.5" y="290.18">delegates segmentation</tspan></text>
+<rect x="810" y="370" width="225" height="100" rx="18" fill="#e8f2ff" stroke="#2e6fae" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="922.5" y="402.0">Segmentation</tspan><tspan x="922.5" y="423.96">Port</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="922.5" y="454.92">stable interface</tspan></text>
+<rect x="810" y="515" width="225" height="110" rx="18" fill="#e4f6f1" stroke="#188476" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="922.5" y="547.0">oAMF DSG</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="922.5" y="578.96">current segmentation</tspan></text>
+<rect x="1065" y="225" width="225" height="105" rx="18" fill="#eee9ff" stroke="#6847c7" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1177.5" y="258.0">Proposition Agent</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1177.5" y="290.18">constructs propositions</tspan></text>
+<rect x="1065" y="370" width="225" height="100" rx="18" fill="#e8f2ff" stroke="#2e6fae" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1177.5" y="402.0">PropositionConstruction</tspan><tspan x="1177.5" y="423.96">Port</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1177.5" y="454.92">stable interface</tspan></text>
+<rect x="1065" y="515" width="225" height="110" rx="18" fill="#e4f6f1" stroke="#188476" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1177.5" y="547.0">oAMF SPG</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1177.5" y="578.96">current construction</tspan></text>
+<rect x="1320" y="225" width="225" height="105" rx="18" fill="#eee9ff" stroke="#6847c7" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1432.5" y="258.0">Relation Agent</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1432.5" y="290.18">classifies directed pairs</tspan></text>
+<rect x="1320" y="370" width="225" height="100" rx="18" fill="#e8f2ff" stroke="#2e6fae" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1432.5" y="402.0">RelationIdentification</tspan><tspan x="1432.5" y="423.96">Port</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1432.5" y="454.92">stable interface</tspan></text>
+<rect x="1320" y="515" width="225" height="110" rx="18" fill="#fff0ee" stroke="#c5534c" stroke-width="2" stroke-dasharray="10 7"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1432.5" y="547.0">oAMF SARIM</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1432.5" y="578.96">EXPERIMENTAL baseline</tspan></text>
+<rect x="1575" y="225" width="225" height="105" rx="18" fill="#eee9ff" stroke="#6847c7" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1687.5" y="258.0">Graph Service</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1687.5" y="290.18">builds final graph</tspan></text>
+<rect x="1575" y="370" width="225" height="100" rx="18" fill="#e8f2ff" stroke="#2e6fae" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1687.5" y="402.0">ArgumentGraph</tspan><tspan x="1687.5" y="423.96">Port</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1687.5" y="454.92">stable interface</tspan></text>
+<rect x="1575" y="515" width="225" height="110" rx="18" fill="#e4f6f1" stroke="#188476" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1687.5" y="547.0">xAIF adapter</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1687.5" y="578.96">current serializer</tspan></text>
+<rect x="90" y="700" width="205" height="78" rx="18" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="192.5" y="731.0">ClinicalCase</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="192.5" y="760.74">canonical contract</tspan></text>
+<rect x="340" y="700" width="205" height="78" rx="18" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="442.5" y="731.0">RetrievalPlan</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="442.5" y="760.74">canonical contract</tspan></text>
+<rect x="590" y="700" width="205" height="78" rx="18" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="692.5" y="731.0">EvidenceRecord[]</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="692.5" y="760.74">canonical contract</tspan></text>
+<rect x="840" y="700" width="205" height="78" rx="18" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="942.5" y="731.0">SourceSpan[]</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="942.5" y="760.74">canonical contract</tspan></text>
+<rect x="1090" y="700" width="205" height="78" rx="18" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1192.5" y="731.0">Proposition[]</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1192.5" y="760.74">canonical contract</tspan></text>
+<rect x="1340" y="700" width="205" height="78" rx="18" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1442.5" y="731.0">ArgumentRelation[]</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1442.5" y="760.74">canonical contract</tspan></text>
+<rect x="1590" y="700" width="205" height="78" rx="18" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1692.5" y="731.0">ArgumentGraph</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1692.5" y="760.74">canonical contract</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" fill="#3e8051" text-anchor="start"><tspan x="85" y="850.0">C  END-TO-END TRACEABILITY</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" fill="#5f6f85" text-anchor="start"><tspan x="85" y="884.0">Traceability records origin; it does not establish semantic correctness of SUPPORT / ATTACK.</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#3e8051" text-anchor="start"><tspan x="95" y="952.0">EXTERNAL</tspan></text>
+<rect x="265" y="915" width="180" height="75" rx="18" fill="#e8f4e9" stroke="#3e8051" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="355.0" y="945.0">I-node</tspan></text>
+<rect x="485" y="915" width="180" height="75" rx="18" fill="#e8f4e9" stroke="#3e8051" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="575.0" y="945.0">Proposition</tspan></text>
+<rect x="705" y="915" width="180" height="75" rx="18" fill="#e8f4e9" stroke="#3e8051" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="795.0" y="945.0">SourceSpan</tspan></text>
+<rect x="925" y="915" width="180" height="75" rx="18" fill="#e8f4e9" stroke="#3e8051" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1015.0" y="945.0">EvidenceRecord</tspan></text>
+<rect x="1145" y="915" width="180" height="75" rx="18" fill="#e8f4e9" stroke="#3e8051" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1235.0" y="945.0">Passage</tspan></text>
+<rect x="1365" y="915" width="180" height="75" rx="18" fill="#e8f4e9" stroke="#3e8051" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1455.0" y="945.0">Document / source</tspan></text>
+<rect x="1585" y="915" width="180" height="75" rx="18" fill="#e8f4e9" stroke="#3e8051" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1675.0" y="945.0">Agent / tool</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#b95b45" text-anchor="start"><tspan x="95" y="1082.0">CLINICAL</tspan></text>
+<rect x="265" y="1045" width="220" height="75" rx="18" fill="#ffe9e3" stroke="#b95b45" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="375.0" y="1076.0">I-node</tspan></text>
+<rect x="535" y="1045" width="220" height="75" rx="18" fill="#ffe9e3" stroke="#b95b45" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="645.0" y="1076.0">Proposition</tspan></text>
+<rect x="805" y="1045" width="220" height="75" rx="18" fill="#ffe9e3" stroke="#b95b45" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="915.0" y="1076.0">SourceSpan</tspan></text>
+<rect x="1075" y="1045" width="220" height="75" rx="18" fill="#ffe9e3" stroke="#b95b45" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1185.0" y="1076.0">ClinicalCase</tspan></text>
+<rect x="160" y="1210" width="450" height="120" rx="18" fill="#f2f4f7" stroke="#7a8798" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="385.0" y="1245.0">traceability.json</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="385.0" y="1278.62">lightweight index</tspan><tspan x="385.0" y="1298.1399999999999">IDs + references + nulls</tspan></text>
+<rect x="720" y="1210" width="450" height="120" rx="18" fill="#f2f4f7" stroke="#7a8798" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="945.0" y="1245.0">RunManifest</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="945.0" y="1278.62">port + adapter + backend</tspan><tspan x="945.0" y="1298.1399999999999">model/config + artifacts + hashes</tspan></text>
+<rect x="1280" y="1210" width="450" height="120" rx="18" fill="#f2f4f7" stroke="#7a8798" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="1505.0" y="1245.0">TraceabilityValidator</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="1505.0" y="1278.62">deterministic coverage metrics</tspan><tspan x="1505.0" y="1298.1399999999999">no LLM and no semantic grading</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#17233b" text-anchor="middle"><tspan x="945.0" y="1381.0">Every run is auditable: graph node → proposition → origin, with independent metadata for each relation.</tspan></text>
+<rect x="360" y="1430" width="1160" height="100" rx="18" fill="#edf2f8" stroke="#45627d" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="940.0" y="1464.0">ARCHITECTURAL INVARIANT</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="940.0" y="1498.4">CORE depends on PORTS • ADAPTERS implement PORTS • technologies can be replaced without changing provenance or orchestration</tspan></text>
+<rect x="1980" y="230" width="530" height="180" rx="18" fill="#f2effd" stroke="#6847c7" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="2245.0" y="265.0">Current reproducible configuration</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="2245.0" y="298.62">Planning: user-supplied adapter</tspan><tspan x="2245.0" y="318.14">Retrieval: MCP + PubMed / Europe PMC</tspan><tspan x="2245.0" y="337.66">Segmentation: DSG • Propositions: SPG</tspan><tspan x="2245.0" y="357.18">Relations: SARIM (experimental) • Graph: xAIF</tspan></text>
+<rect x="1980" y="450" width="530" height="250" rx="18" fill="#f2f4f7" stroke="#7a8798" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="2245.0" y="485.0">Per-run artifacts</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="2245.0" y="518.62">00  ClinicalCase</tspan><tspan x="2245.0" y="538.14">01  RetrievalPlan</tspan><tspan x="2245.0" y="557.66">03  EvidenceRecord[]</tspan><tspan x="2245.0" y="577.1800000000001">04  SourceSpan[]</tspan><tspan x="2245.0" y="596.7">05  Proposition[]</tspan><tspan x="2245.0" y="616.22">07  ArgumentRelation[]</tspan><tspan x="2245.0" y="635.74">08  ArgumentGraph</tspan><tspan x="2245.0" y="655.26">     traceability.json + run_manifest.json</tspan></text>
+<rect x="1980" y="740" width="530" height="210" rx="18" fill="#eef6ff" stroke="#2e6fae" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="2245.0" y="775.0">Frozen downstream evaluation</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="2245.0" y="808.62">CASE_ONLY            50 / 55  (0.9091)</tspan><tspan x="2245.0" y="828.14">CASE_EVIDENCE        51 / 55  (0.9273)</tspan><tspan x="2245.0" y="847.66">CASE_PROPOSITIONS    51 / 55  (0.9273)</tspan><tspan x="2245.0" y="867.1800000000001">CASE_XAIF            51 / 55  (0.9273)</tspan><tspan x="2245.0" y="886.7"></tspan><tspan x="2245.0" y="906.22">Results are outside the framework core.</tspan></text>
+<rect x="1980" y="990" width="530" height="185" rx="18" fill="#fff6e6" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="2245.0" y="1025.0">Scope boundary</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="2245.0" y="1058.62">Output: traceable argument graph</tspan><tspan x="2245.0" y="1078.1399999999999">Downstream reasoning / decision is separate</tspan><tspan x="2245.0" y="1097.6599999999999">No AF/QBAF reasoning in this component</tspan><tspan x="2245.0" y="1117.1799999999998">No claim that SARIM is optimal</tspan></text>
+<rect x="1980" y="1215" width="530" height="300" rx="18" fill="#ffffff" stroke="#aab4c2" stroke-width="2"/>
+<text font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#182536" text-anchor="middle"><tspan x="2245.0" y="1250.0">Visual legend</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#455468" text-anchor="middle"><tspan x="2245.0" y="1283.62">PURPLE   agent responsibility</tspan><tspan x="2245.0" y="1303.1399999999999">BLUE       stable port / contract</tspan><tspan x="2245.0" y="1322.6599999999999">GREEN    technology adapter</tspan><tspan x="2245.0" y="1342.1799999999998">ORANGE  canonical data object</tspan><tspan x="2245.0" y="1361.6999999999998">GREEN    external provenance</tspan><tspan x="2245.0" y="1381.2199999999998">CORAL     clinical-case provenance</tspan><tspan x="2245.0" y="1400.7399999999998">DASHED  experimental implementation</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#6847c7" text-anchor="middle"><tspan x="2245.0" y="1563.0">Framework contribution</tspan></text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" fill="#17233b" text-anchor="middle"><tspan x="2245.0" y="1598.0">Modularity + traceability</tspan></text>
+</svg>

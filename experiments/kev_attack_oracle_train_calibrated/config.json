@@ -1,0 +1,25 @@
+{
+  "purpose": "TRAIN-only threshold calibration for the fixed Kev oracle experiment",
+  "model": "jaredpalmer/kev-0.8b",
+  "seed": 42,
+  "calibration_per_class": 30,
+  "calibration_labels": {
+    "ATTACK": "TRAIN Attack",
+    "NO_ATTACK": "TRAIN Support"
+  },
+  "sampling": "one relation per case; balanced; deterministic shuffle; primer cases excluded",
+  "prompt_and_primer_changed": false,
+  "checkpoint_changed": false,
+  "oracle_inference_repeated": false,
+  "oracle_probabilities_source": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\experiments\\kev_attack_oracle\\predictions.json",
+  "threshold_objective": "maximum binary macro-F1 on TRAIN calibration sample",
+  "threshold_tie_breaks": [
+    "maximum balanced accuracy",
+    "closest to 0.5",
+    "higher threshold"
+  ],
+  "selected_threshold": 0.361793652176857,
+  "test_used": false,
+  "validation_used_for_calibration": false,
+  "main_pipeline_modified": false
+}

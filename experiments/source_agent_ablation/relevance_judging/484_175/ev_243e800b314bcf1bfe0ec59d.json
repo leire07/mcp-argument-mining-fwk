@@ -1,0 +1,14 @@
+{
+  "case_id": "484_175",
+  "evidence_id": "ev_243e800b314bcf1bfe0ec59d",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nAn 18-year-old man arrives at the hospital emergency department transported by a basic life support unit.\nHe has been hit by a car while riding a bicycle.\nOn arrival he has a heart rate of 115 bpm, a blood pressure of 110/75 mmHg, a palpable radial pulse, a capillary refill of 2.5 seconds and a respiratory rate of 25 rpm.\n\nClinical question:\nWhat do these data tell us:\n\nEvidence passage:\nlower in patients who required blood product replacement due to traumatic shock compared to those who did not. These results suggest that PPI measurements may serve as an effective assessment method for predicting the need for blood product replacement, particularly in patients in the Class II shock group according to the ATLS shock classification.\n",
+  "prompt_sha256": "b32acd55e2821179f4612c3eceff1ca902dca0f1045fa4a973ffa1c19f2a9778",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSx3GAYJFj1gCiS5oHQIPYAEhqI",
+  "timestamp": "2026-10-07T19:19:44.056242+00:00",
+  "elapsed_seconds": 0.934,
+  "gold_opened": false
+}

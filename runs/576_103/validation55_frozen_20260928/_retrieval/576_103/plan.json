@@ -1,0 +1,31 @@
+{
+  "clinical_aspects": [
+    "Clinical presentation compatible with cluster headache (severe unilateral periocular pain, autonomic symptoms, short recurrent attacks)",
+    "Question focused on preventive/prophylactic treatment for cluster headache",
+    "Need to identify first-line preventive therapy and role of transitional corticosteroid treatment",
+    "Need to distinguish cluster headache management from treatments used for trigeminal neuralgia or paroxysmal hemicrania"
+  ],
+  "rationale": "The key issue is identifying evidence-based preventive therapy for cluster headache. Current guidelines are likely sufficient to determine recommended first-line prophylaxis and transitional therapies, while targeted literature can support comparative efficacy and dosing of verapamil and corticosteroids.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Retrieve guideline recommendations for preventive treatment of cluster headache, including first-line prophylaxis and use of corticosteroid bridging therapy.",
+      "queries": [
+        "cluster headache preventive treatment guideline verapamil prednisone",
+        "European Academy of Neurology guideline cluster headache prophylaxis",
+        "American Headache Society cluster headache treatment guideline",
+        "NICE cluster headache management verapamil corticosteroids"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve key reviews or trials evaluating verapamil and corticosteroids for prevention/transitional treatment of cluster headache and differentiating from indomethacin- or carbamazepine-responsive syndromes.",
+      "queries": [
+        "cluster headache verapamil randomized trial prednisone transitional therapy",
+        "systematic review cluster headache preventive treatment verapamil corticosteroids",
+        "cluster headache prophylaxis verapamil dose review",
+        "indomethacin responsive headache paroxysmal hemicrania differential cluster headache"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "20-year-old woman with ovarian tumor of 15 cm, solid-cystic, detected by ultrasound after presenting with unspecific abdominal symptoms.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 2,
+        "text": "20-year-old woman with ovarian tumor of 15 cm, solid-cystic, detected by ultrasound after presenting with unspecific abdominal symptoms.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "In the histopathological study of the corresponding specimen, teeth, hairs, areas of intestinal epithelium, areas of squamous epithelium (15%) and bronchial epithelium, as well as neuroectodermal and embryonic elements are found in several of the histological preparations.",
+        "type": "L"
+      },
+      {
+        "nodeID": 4,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 5,
+        "text": "In the histopathological study of the corresponding specimen, teeth, hairs, areas of intestinal epithelium, areas of squamous epithelium (15%) and bronchial epithelium, as well as neuroectodermal and embryonic elements are found in several of the histological preparations.",
+        "type": "I"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 1
+      },
+      {
+        "edgeID": 1,
+        "fromID": 1,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 3,
+        "toID": 4
+      },
+      {
+        "edgeID": 3,
+        "fromID": 4,
+        "toID": 5
+      }
+    ],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "20-year-old woman with ovarian tumor of 15 cm, solid-cystic, detected by ultrasound after presenting with unspecific abdominal symptoms.\nIn the histopathological study of the corresponding specimen, teeth, hairs, areas of intestinal epithelium, areas of squamous epithelium (15%) and bronchial epithelium, as well as neuroectodermal and embryonic elements are found in several of the histological preparations."
+  },
+  "oamfTrace": {
+    "schemaVersion": "1.0",
+    "experiment_id": "historical-empty",
+    "claim_mappings": []
+  },
+  "frameworkTrace": {
+    "schemaVersion": "1.1",
+    "case_id": "337_31",
+    "construction": "append_clinical_propositions_preserve_historical_external_graph_v1",
+    "proposition_mappings": [
+      {
+        "proposition_id": "cp_25af7a573bc05fcb1ce70a9d",
+        "i_node_id": 2,
+        "span_id": "csp_e3292f55abb859c8d9207869",
+        "origin_type": "clinical_case",
+        "evidence_id": null,
+        "clinical_case_id": "337_31"
+      },
+      {
+        "proposition_id": "cp_bb971be932dd1544aa25239d",
+        "i_node_id": 5,
+        "span_id": "csp_f5039a0d3579e67da130869e",
+        "origin_type": "clinical_case",
+        "evidence_id": null,
+        "clinical_case_id": "337_31"
+      }
+    ],
+    "relation_mappings": [],
+    "new_relations_generated": 0,
+    "sarim_called": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "ablation_condition": "LITERATURE_ONLY",
+  "decision_input": {
+    "case_id": "65_218",
+    "clinical_case": "A 56-year-old man, diabetic and moderately overweight, presents a discrete hepatomegaly.\nThe patient indicates that he is not a regular drinker, only exceptionally does he drink some wine.\nA liver biopsy shows accumulations of clear cytoplasmic vacuoles in 50% of the hepatocytes.\nMultiple inflammatory foci with neutrophils, Mallory's hyaline degeneration and fibrosis around the terminal hepatic venules.",
+    "question": "Point out the correct answer in this case:",
+    "options": [
+      "1- Biopsy should be repeated to see if the changes are diffuse.",
+      "2- Diagnosis is hepatic glycogenosis associated with diabetes.",
+      "3- Histological changes are irreversible and will eventually lead to cirrhosis.",
+      "4- The injury is clearly caused by alcohol despite the patient's refusal.",
+      "5- It is important to reduce weight and adequately control diabetes to avoid the possible development of cirrhosis."
+    ],
+    "condition": "CASE_EVIDENCE",
+    "condition_context": "EXTERNAL EVIDENCE:\n[E001] evidence_id=ev_28d04f529c92f0016e9e6470\nTitle: Non-alcoholic steatohepatitis.\nPassage: Non-alcoholic steatohepatitis (NASH) represents only a part of a wide spectrum of non-alcoholic fatty liver disease (NAFLD) and its prevalence is only 2 - 3% in the general population. Obesity, diabetes, hyperlipidemia and female sex are important risk factors for NASH. Two hit theory describes very well the pathogenesis of NASH wherein hepatic steatosis, the first hit is followed up by the second hit, one of which may be reactive oxygen species. Mitochondria is the main source of reactive oxygen species which may trigger steatohepatitis by lipid peroxidation, cytokine induction or induction of fas-ligand. Insulin resistance syndrome is the only metabolic syndrome that has been consistently associated with NASH. The diagnosis rests on the hallmark histological features and rigorous exclusion of significant alcohol consumption. Most patients are asymptomatic, have mild-to-moderate elevations of serum aminotransferase levels, clinical hepatomegaly and features of fatty liver on imaging. Liver biopsy is essential for positive diagnosis and prognostication of NASH. Histologically, fat deposition is typically macrovesicular and inflammation of steatohepatitis is predominantly lobular. Neutrophilic cells in lobular inflammatory infilterate are a distinguishing feature of steatohepatitis and differentiate it from other chronic hepatitis. The pattern of collagen deposition is perivenular & peri-sinusoidal spaces in zone 3. NASH is a progressive disease in more than one in four and has spontaneous regression in less than one in six. Therapy options include weight reduction in obese, good control in diabetics and exercise. Ursodeoxycholic acid has membrane stabilizing, cytoprotective and immunological effect and normalizes raised transaminases. Liver transplantation has been\nSource: pubmed; document_id=PMID:15926603; url=https://pubmed.ncbi.nlm.nih.gov/15926603/\n\n[E002] evidence_id=ev_795de40bfffbaef9b697f882\nTitle: Histopathology of Alcohol-Related Liver Diseases.\nPassage: Excessive alcohol consumption can lead to a spectrum of liver histopathology, including steatosis, steatohepatitis, foamy degeneration, fatty liver with cholestasis, and cirrhosis. Although variability in sampling and pathologist interpretation are of some concern, liver biopsy remains the gold standard for distinguishing between steatohepatitis and noninflammatory histologic patterns of injury that can also cause the clinical syndrome of alcohol-related hepatitis. Liver biopsy is not routinely recommended to ascertain a diagnosis of alcohol-related liver disease in patients with an uncertain alcohol history, because the histologic features of alcohol-related liver diseases can be found in other diseases, including nonalcoholic steatohepatitis and drug-induced liver injury.\nSource: pubmed; document_id=PMID:30454825; url=https://pubmed.ncbi.nlm.nih.gov/30454825/",
+    "input_artifacts": {
+      "case": "074660ff0d4a4e6a39261f98cb8675284905578bfa760eb1122170c5fd894320",
+      "frozen_evidence_file": "d11be344a4545d06f7f5c4e02d5de515879c2dff78e391eb006d09fa9994a4dd",
+      "evidence_subset": "c2452001798eeded6585af12acfdd9ba4e8bb10f1d5b90a3c82e4f014ea2093b"
+    }
+  },
+  "num_evidence_records": 2,
+  "included_evidence_ids": [
+    "ev_28d04f529c92f0016e9e6470",
+    "ev_795de40bfffbaef9b697f882"
+  ],
+  "frozen_evidence_path": "runs/65_218/case_centred_final_v1/03_evidence_records.json"
+}

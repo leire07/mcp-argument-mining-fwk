@@ -1,0 +1,14 @@
+{
+  "case_id": "61_92",
+  "evidence_id": "ev_28171b3fbeaec20f78b78f42",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 30-year-old man suffers fall from a standing height of 2 meters.\nOn arrival at the ER, he is cyo, catheterized with clear urine.\nHe shows swelling of the left heel, as well as mild tingling in the anterior aspect of the right thigh and scrotum, and dysesthesia in both feet.\nThe patient says goodbye to the stretcher-bearer with a handshake, with a simultaneous pat on the shoulder.\nRotation of the MMII on the stretcher grasped by the ankles is painless and compression of the pelvis is asymptomatic.\n\nClinical question:\nNext:\n\nEvidence passage:\nThere is uncertainty about the optimal approach to screen for clinically important cervical spine (C-spine) injury following blunt trauma. We conducted a systematic review to investigate the diagnostic accuracy of the Canadian C-spine rule and the National Emergency X-Radiography Utilization Study (NEXUS) criteria, 2 rules that are available to assist emergency physicians to assess the need for cervical spine imaging.\n",
+  "prompt_sha256": "d2edd3b1b491c94faae5af9995d3198cc61e165940e2f16d621d0a99503d0640",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "NOT_RELEVANT",
+  "parsed_label": "NOT_RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRIQV6Lg3H0JZsFkVJi3dx7qIpL",
+  "timestamp": "2026-10-07T19:18:00.636184+00:00",
+  "elapsed_seconds": 0.771,
+  "gold_opened": false
+}

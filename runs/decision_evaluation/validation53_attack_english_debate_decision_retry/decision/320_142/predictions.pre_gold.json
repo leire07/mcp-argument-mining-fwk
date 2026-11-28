@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "320_142",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- Once the acute flare-up has passed, treatment with allopurinol should be started to reduce the incidence of new arthritis flare-ups in the future.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-320_142",
+    "timestamp": "2026-10-03T17:31:09.126980+00:00",
+    "prompt_sha256": "9240c60e724f0d8f156afd462ef87b08b874431e82fccdefe8b31883286e4903",
+    "input_hashes": {
+      "case": "9a8e118dbad564cfd58c4129e800e416ac03549b8c1155193ebb6e1bdd166197"
+    },
+    "provider_response_id": "chatcmpl-EUxrgbMVcyS0p26ucIGJNfxBugjCh"
+  },
+  {
+    "case_id": "320_142",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- Once the acute flare-up has passed, treatment with allopurinol should be started to reduce the incidence of new arthritis flare-ups in the future.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-320_142",
+    "timestamp": "2026-10-03T17:31:09.971009+00:00",
+    "prompt_sha256": "6a25013b6eb4918e6e59de2e4c00bfaba203bae12990c83a9f9ec1e4670a33d9",
+    "input_hashes": {
+      "case": "9a8e118dbad564cfd58c4129e800e416ac03549b8c1155193ebb6e1bdd166197",
+      "evidence": "a1a77c2fb2858069d685084e31798a58f88f6074788a45836243350e70b2ff9a"
+    },
+    "provider_response_id": "chatcmpl-EUxrhQJ9Aq7ZJGKaLQaUPXUJM2Tcl"
+  },
+  {
+    "case_id": "320_142",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "3- Once the acute flare-up has passed, treatment with allopurinol should be started to reduce the incidence of new arthritis flare-ups in the future.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-320_142",
+    "timestamp": "2026-10-03T17:31:10.885487+00:00",
+    "prompt_sha256": "179a32bf83e06c9b99475bab44821034137a8af51fc4aacd5d1de3674b02dd3f",
+    "input_hashes": {
+      "case": "9a8e118dbad564cfd58c4129e800e416ac03549b8c1155193ebb6e1bdd166197",
+      "propositions": "2bc5e94cbc45c5609b7e8acd4a87fb844c8850e403bfef5984edb71340e84641"
+    },
+    "provider_response_id": "chatcmpl-EUxrinENNFKFcWXnLoa42wmXPmSEe"
+  },
+  {
+    "case_id": "320_142",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "3- Once the acute flare-up has passed, treatment with allopurinol should be started to reduce the incidence of new arthritis flare-ups in the future.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-320_142",
+    "timestamp": "2026-10-03T17:31:11.938048+00:00",
+    "prompt_sha256": "7e488c067f878b9564359021ce8a35b5eca8e348eed3bc00111b4cd106efc505",
+    "input_hashes": {
+      "case": "9a8e118dbad564cfd58c4129e800e416ac03549b8c1155193ebb6e1bdd166197",
+      "xaif": "df92665d31fdfa05fca4742229347c5fa1691d01f42518cfc276c1d2a6dc99c8",
+      "provenance": "c9b6716727840d900dabf25db469f166ec1603dbbab52c0a238f6e3a7f49c9d7"
+    },
+    "provider_response_id": "chatcmpl-EUxrj1drSDU6Qg1AtFhk9b5uyrq8a"
+  }
+]

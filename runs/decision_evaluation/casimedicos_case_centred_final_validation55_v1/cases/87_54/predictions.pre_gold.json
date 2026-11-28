@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "87_54",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "2- Degenerative aortic stenosis.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-87_54",
+    "timestamp": "2026-10-03T19:31:33.903839+00:00",
+    "prompt_sha256": "ba401cd791dfa61f478c299947491b0a84d431f0f4c6ce7ea4a9d9b40a0a8bd2",
+    "input_hashes": {
+      "case": "382bbd4416ce4b97a012a2d5f5414bdf771f2a1f3cb642b6e3d528e446c78938"
+    },
+    "provider_response_id": "chatcmpl-EUzkDCDUyPjF85SsNTUwTInJxTYad"
+  },
+  {
+    "case_id": "87_54",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "2- Degenerative aortic stenosis.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-87_54",
+    "timestamp": "2026-10-03T19:31:34.643352+00:00",
+    "prompt_sha256": "baa064e4225ce5ed7cd29972e319ce3577f4949ca5ce783d027d038f14788a42",
+    "input_hashes": {
+      "case": "382bbd4416ce4b97a012a2d5f5414bdf771f2a1f3cb642b6e3d528e446c78938",
+      "evidence": "6f450eb689d72958ac15949eca9e47eb185ebab4880f9ea33cd3160dc1a9a2d9"
+    },
+    "provider_response_id": "chatcmpl-EUzkEUmQJbHMuuRFXgcTJxO3a2QMe"
+  },
+  {
+    "case_id": "87_54",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "2- Degenerative aortic stenosis.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-87_54",
+    "timestamp": "2026-10-03T19:31:35.478717+00:00",
+    "prompt_sha256": "11ec3dda4ca6c4b1290d042e2cb509167b9774e8a1cbf9650f13c48ceb9e1a95",
+    "input_hashes": {
+      "case": "382bbd4416ce4b97a012a2d5f5414bdf771f2a1f3cb642b6e3d528e446c78938",
+      "propositions": "0025e02a20ab9f33c00aeab0968ad9d2d7472cdc20b5f773785a61e5ad6674a7"
+    },
+    "provider_response_id": "chatcmpl-EUzkF9jeVuvMTAF3TeigwDHDAUZVT"
+  },
+  {
+    "case_id": "87_54",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "2- Degenerative aortic stenosis.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-87_54",
+    "timestamp": "2026-10-03T19:31:36.815176+00:00",
+    "prompt_sha256": "0e6d2b55a981ff4ae9a5b6d07391d33f8468182a42fa274d81c2a7e0ea738840",
+    "input_hashes": {
+      "case": "382bbd4416ce4b97a012a2d5f5414bdf771f2a1f3cb642b6e3d528e446c78938",
+      "xaif": "7b56ae10423cb91c2e014b163d342341f42444dc8ec97214c7f28fed77a432aa",
+      "provenance": "a9488f5e49d53f375d1b45e554bf51fe639851b3e92161c239d052b1003c7f5a"
+    },
+    "provider_response_id": "chatcmpl-EUzkG9nAN9JHzy8aOBtNAuRwWWhIw"
+  }
+]

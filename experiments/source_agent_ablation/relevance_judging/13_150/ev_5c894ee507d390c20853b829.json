@@ -1,0 +1,14 @@
+{
+  "case_id": "13_150",
+  "evidence_id": "ev_5c894ee507d390c20853b829",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA one-and-a-half-year-old boy presents to the emergency department with abdominal pain and jaundice.\nOn examination, an abdominal mass is palpated.\nAn ultrasound shows the presence of a common bile duct cyst.\n\nClinical question:\nWhat therapeutic approach should we adopt?\n\nEvidence passage:\nVisualization rates of PBM, CBD, PD, and IHBD were 57%, 100%, 64%, and 100% for MRCP; 82%, 77%, 95%, and 32% for ERCP; 25%, 75%, 21%, and 85% for DIC-CT; and 87%, 100%, 87%, and 100% for IOCP, respectively. Combination of MRCP and IOCP achieved rates of 89%, 100%, 91%, and 100%, respectively. Sensitivity, specificity, and accuracy for detecting stenosis were 86%, 68%, and 71% for MRCP, and 100%, 89%, and 91% for IOCP, respectively.\n",
+  "prompt_sha256": "d6e7e25ad55507dc592b6a3681fcf438a8143ecb41ca3e1a2222895e8dbb5031",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "NOT_RELEVANT",
+  "parsed_label": "NOT_RELEVANT",
+  "provider_response_id": "chatcmpl-EWRScl5KvTTHmATwgt718TekqEqoO",
+  "timestamp": "2026-10-07T19:19:23.067209+00:00",
+  "elapsed_seconds": 0.95,
+  "gold_opened": false
+}

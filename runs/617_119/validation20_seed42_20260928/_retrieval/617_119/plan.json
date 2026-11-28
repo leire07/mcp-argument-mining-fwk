@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Adolescent idiopathic scoliosis",
+    "Thoracolumbar Cobb angle 35 degrees",
+    "Skeletal immaturity with Risser 0",
+    "Recent menarche indicating growth potential",
+    "Management thresholds for bracing versus observation or physiotherapy"
+  ],
+  "rationale": "The key decision is optimal management of adolescent idiopathic scoliosis in a skeletally immature adolescent with a 35-degree curve and high remaining growth potential. Current clinical practice guidelines are essential to identify accepted treatment thresholds for bracing and follow-up. Complementary literature is useful to assess effectiveness of bracing compared with observation or exercise-based interventions in preventing progression.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations for management of adolescent idiopathic scoliosis according to Cobb angle and skeletal maturity, especially indications for bracing in curves around 25-40 degrees with Risser 0.",
+      "queries": [
+        "adolescent idiopathic scoliosis guideline bracing Cobb 25-40 Risser 0",
+        "SRS guideline adolescent idiopathic scoliosis brace indications",
+        "SOSORT recommendations brace treatment adolescent idiopathic scoliosis",
+        "NICE adolescent idiopathic scoliosis management brace observation"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve evidence on effectiveness of bracing versus observation or physiotherapy/exercise in adolescents with idiopathic scoliosis and curves around 30-40 degrees.",
+      "queries": [
+        "adolescent idiopathic scoliosis bracing versus observation randomized trial",
+        "BRAIST trial adolescent idiopathic scoliosis brace effectiveness",
+        "systematic review physiotherapy exercise versus bracing adolescent idiopathic scoliosis",
+        "thoracolumbar adolescent idiopathic scoliosis 35 degree brace outcomes"
+      ]
+    }
+  ]
+}

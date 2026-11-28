@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Nonvariceal upper gastrointestinal bleeding",
+    "Duodenal ulcer with visible vessel (Forrest IIa stigma)",
+    "Role of endoscopic hemostatic therapy in ulcers without active bleeding but high-risk stigmata",
+    "Use of high-dose intravenous proton pump inhibitor after endoscopic therapy",
+    "Effects on rebleeding and mortality"
+  ],
+  "rationale": "The question focuses on evidence-based management of a bleeding duodenal ulcer with a visible vessel, specifically whether endoscopic therapy is indicated and whether adjunctive high-dose intravenous proton pump inhibitor therapy improves outcomes. Current guideline recommendations and supporting randomized trials/meta-analyses are complementary and necessary to determine the correct statement.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify current guideline recommendations for management of nonvariceal upper gastrointestinal bleeding with a duodenal ulcer showing a visible vessel, including indications for endoscopic hemostasis and post-endoscopic proton pump inhibitor therapy.",
+      "queries": [
+        "nonvariceal upper gastrointestinal bleeding guideline visible vessel endoscopic therapy proton pump inhibitor",
+        "duodenal ulcer Forrest IIa guideline endoscopic hemostasis IV PPI",
+        "ACG guideline upper GI bleeding visible vessel proton pump inhibitor",
+        "ESGE guideline nonvariceal upper gastrointestinal hemorrhage endoscopic therapy high-dose PPI"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve randomized trials and systematic reviews evaluating endoscopic therapy and high-dose intravenous proton pump inhibitor therapy after endoscopic hemostasis for peptic ulcer bleeding with high-risk stigmata, focusing on rebleeding and mortality.",
+      "queries": [
+        "peptic ulcer bleeding visible vessel endoscopic therapy randomized trial",
+        "high-dose intravenous proton pump inhibitor after endoscopic hemostasis meta-analysis peptic ulcer bleeding",
+        "Forrest IIa ulcer proton pump inhibitor rebleeding mortality",
+        "nonvariceal upper GI bleeding endoscopic therapy plus PPI versus endoscopic therapy alone"
+      ]
+    }
+  ]
+}

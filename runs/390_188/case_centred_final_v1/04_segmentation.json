@@ -1,0 +1,1113 @@
+{
+  "schema_version": "1.1",
+  "count": 34,
+  "external_count": 17,
+  "clinical_count": 17,
+  "spans": [
+    {
+      "span_id": "sp_fd175068401f72ef25ceb54e",
+      "text": "Introduction Assessment of decision-making capacity (DMC) is essential in daily life as well as for defining a person-centred care plan.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 136
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_233ffed1b15bd8564762252c",
+      "text": "Nevertheless, in ageing, especially if signs of dementia appear, it becomes difficult to assess decision-making ability and raises ethical questions.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 137,
+        "end_char": 286
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cb0797e9ab23ce4887678ac0",
+      "text": "Currently, the assessment of DMC is based on the clinician's evaluation, completed by neuropsychological tests.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 287,
+        "end_char": 398
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fec6c411c705aee5e3ebac76",
+      "text": "Functional MRI (fMRI) could bring added value to the diagnosis of DMC in difficult situations.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 399,
+        "end_char": 493
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5a42bcc61f7927a00ba09f1c",
+      "text": "Methods and analysis IMAGISION is a prospective, monocentric, single-arm study evaluating fMRI compared with clinical assessment of DMC.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 494,
+        "end_char": 630
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_56d4a8bfe7bde80a27ce96c5",
+      "text": "The study will begin during Fall 2021 and should be completed by Spring 2023.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 631,
+        "end_char": 708
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a2c54408834fb51f4eec98af",
+      "text": "Participants will be recruited from a memory clinic where they will come for an assessment of their cognitive abilities due to decision-making needs to support ageing in place.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 709,
+        "end_char": 885
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_890d7319617d89c55be13dfd",
+      "text": "They will be older people over 70 years of age, living at home, presenting with a diagnosis of mild dementia, and no exclusion criteria of MRI.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 886,
+        "end_char": 1029
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4e8aa1b1767616f7ba355e2b",
+      "text": "They will be clinically assessed by a geriatrician on their DMC, based on the neuropsychological tests usually performed.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1030,
+        "end_char": 1151
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b446abbf4c1c609933cad883",
+      "text": "Participants will then perform a behavioural task in fMRI (Balloon Analogue Risk Task) to analyse the activation areas.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1152,
+        "end_char": 1271
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_65fd403ebb0a31828f00090b",
+      "text": "Additional semistructured interviews will be conducted to explore real life implications.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1272,
+        "end_char": 1361
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_88872a8e63af574bb2e8da87",
+      "text": "The main analysis will study concordance/discordance between the clinical classification and the activation of fMRI regions of interest.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1362,
+        "end_char": 1498
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_99312085617153f73a848a3b",
+      "text": "Reclassification as 'capable', based on fMRI, of patients for whom clinical diagnosis is 'questionable' will be considered as a diagnostic gain.",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1499,
+        "end_char": 1643
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a5db483a119539a2f2cc1fc5",
+      "text": "Ethics and dissemination IMAGISION has been authorised by a research ethics board (Comité de Protection des Personnes, Bordeaux, II) in France, in",
+      "evidence_id": "ev_94d765a1688b4914bc7719f3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_94d765a1688b4914bc7719f3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "690ceaba3d82d717ed01e0c714387853194b041f5e92a8f8aa04087d1ae19708",
+        "response_sha256": "7446835e8b682e59b39f7b56965f9b8805975960852156367d0d2156cf26a5c5",
+        "started_at": "2026-09-28T13:03:44.251151+00:00",
+        "completed_at": "2026-09-28T13:03:44.952975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1644,
+        "end_char": 1790
+      },
+      "l_node_id": "14",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_94d765a1688b4914bc7719f3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_94d765a1688b4914bc7719f3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_90401ccf7124fd18208738c8",
+      "text": "remaining significant even after accounting for emotional symptoms.",
+      "evidence_id": "ev_d7aa592d5a5b1c63c3ae39e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d7aa592d5a5b1c63c3ae39e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "1240ba9c02b9f5a9ef0609897d58a85edcb2b55f5ed3aed13fd3882d1c348305",
+        "response_sha256": "2111b7bffa9d33f73560177d1e1514c4db5abd8b56dfef9fa2556fa10d0dbeb7",
+        "started_at": "2026-09-28T13:03:44.958199+00:00",
+        "completed_at": "2026-09-28T13:03:45.486679+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 67
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d7aa592d5a5b1c63c3ae39e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d7aa592d5a5b1c63c3ae39e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9e54d743fd21f0390a376069",
+      "text": "While anxiety and depression are important concurrent factors requiring clinical attention, the fundamental role of cognitive decision-making capacity suggests that interventions targeting judgment enhancement should be considered as a primary approach in suicide prevention efforts for this population.",
+      "evidence_id": "ev_d7aa592d5a5b1c63c3ae39e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d7aa592d5a5b1c63c3ae39e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "1240ba9c02b9f5a9ef0609897d58a85edcb2b55f5ed3aed13fd3882d1c348305",
+        "response_sha256": "2111b7bffa9d33f73560177d1e1514c4db5abd8b56dfef9fa2556fa10d0dbeb7",
+        "started_at": "2026-09-28T13:03:44.958199+00:00",
+        "completed_at": "2026-09-28T13:03:45.486679+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 68,
+        "end_char": 371
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d7aa592d5a5b1c63c3ae39e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d7aa592d5a5b1c63c3ae39e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_83cd11410d4e43d55222c62c",
+      "text": "Further research is needed to develop and validate interventions specifically targeting judgment enhancement while concurrently managing emotional symptoms in the context of dementia care.",
+      "evidence_id": "ev_d7aa592d5a5b1c63c3ae39e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d7aa592d5a5b1c63c3ae39e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-390_188-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "1240ba9c02b9f5a9ef0609897d58a85edcb2b55f5ed3aed13fd3882d1c348305",
+        "response_sha256": "2111b7bffa9d33f73560177d1e1514c4db5abd8b56dfef9fa2556fa10d0dbeb7",
+        "started_at": "2026-09-28T13:03:44.958199+00:00",
+        "completed_at": "2026-09-28T13:03:45.486679+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 372,
+        "end_char": 560
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d7aa592d5a5b1c63c3ae39e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d7aa592d5a5b1c63c3ae39e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_768c337a05cdaecf89f00d33",
+      "text": "An 80-year-old man is brought to the ER by the police to find him at night, on the street, several blocks from his home, somewhat lost.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 135
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_20ff088e5da2ae1baa00f314",
+      "text": "He tells the ER doctor \"I feel fine, I was walking and I got lost\".",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 136,
+        "end_char": 203
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_720f8dbcf5088bf9e22e0046",
+      "text": "The examination, by systems, is anodyne.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 204,
+        "end_char": 244
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_84cbafcf54374e8e8b87ecfa",
+      "text": "When asked about his medication, he does not remember.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 245,
+        "end_char": 299
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_6894f76fddc5467ff6f81ecf",
+      "text": "His history includes glipizide, atenolol and acenocoumarol.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 300,
+        "end_char": 359
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_442923cf93cf234b6392eb03",
+      "text": "She has been to the ER 3 times in the last three months for \"dizziness\", low back pain and an INR of 5.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 360,
+        "end_char": 463
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_f98f795f5b3911592ed67b51",
+      "text": "She reports independence in basic and instrumental activities of daily living.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 464,
+        "end_char": 542
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_eed74158ee52a1539fdb83d3",
+      "text": "There is no evidence of family or close friends.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 543,
+        "end_char": 591
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_9ec4482f7fdb40942b3ea33f",
+      "text": "Several references from the social work in the area indicate that she refuses medical or nursing aids or visits.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 592,
+        "end_char": 704
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_a330c8150f588c521af00207",
+      "text": "In the physical examination, only temperature of 37.7, BMI of 16, BP of 160/90, HR of 90 and SO2 of 99% stand out.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 705,
+        "end_char": 819
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_4f458dd8f0ff8d3c819226cf",
+      "text": "He has global loss of muscle mass.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 820,
+        "end_char": 854
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_51ce55dc7740ed079985b384",
+      "text": "He is dressed in his robe and smells of urine.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 855,
+        "end_char": 901
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_887c828781bc3eda5e372969",
+      "text": "He refuses to answer Minimental's questions.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 902,
+        "end_char": 946
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_ed8757ccd722aec956bfeb15",
+      "text": "Laboratory tests include 13,000 leukocytes, blood glucose 300, glycosylated hemoglobin 11%, INR 0.9, urine over 50 leukocytes/field, nitrites+ and urine culture > 100,000 Gram negative bacilli.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 947,
+        "end_char": 1140
+      },
+      "l_node_id": "14",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_835e44732d7a5d103aea6eac",
+      "text": "He is admitted to the hospital, receives antibiotics, insulin and restarts acenocoumarol with good evolution.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 1141,
+        "end_char": 1250
+      },
+      "l_node_id": "15",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_bde71f7e94171e69bb5edc58",
+      "text": "He is stable and wants to go home.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 1251,
+        "end_char": 1285
+      },
+      "l_node_id": "16",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_4b36d6eb4d75568731d45b65",
+      "text": "The ward nurse says he is unable to self-administer insulin.",
+      "evidence_id": null,
+      "clinical_case_id": "390_188",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:53.457285+00:00",
+        "completed_at": "2026-10-03T19:35:53.843813+00:00",
+        "elapsed_seconds": 0.387,
+        "input_sha256": "3fe899fd9f341f2e970bdeab9a603f92de82c5bebace11dc0429d3a39a63a933",
+        "response_sha256": "3bfe1304d00281e51c309ffb11f91a8be21d7433ab66d7555e4bb3aec9262dfc",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 1286,
+        "end_char": 1346
+      },
+      "l_node_id": "17",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

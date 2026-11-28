@@ -1,0 +1,1855 @@
+{
+  "schema_version": "1.0",
+  "claims": [
+    {
+      "claim_id": "cl_3a0ba66332169f0d39641f17",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "span_id": "sp_a1cd5be9f2093c42f13857df",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 143,
+        "text": "Chagas disease, which is caused by infection with the parasite Trypanosoma cruzi, is a leading neglected tropical disease in the United States."
+      },
+      "passage_text": "Chagas disease, which is caused by infection with the parasite Trypanosoma cruzi, is a leading neglected tropical disease in the United States. An estimated 240 000 to 350 000 persons in the United States are infected, primarily immigrants from Mexico, Central America, and South America, where the disease is endemic. The parasite is transmitted by the triatomine bug but can also be passed through blood transfusion, via organ transplant, or congenitally. Approximately 30% of infected persons later develop cardiac and/or gastrointestinal complications. Health care providers should consider screening at-risk patients with serologic testing. Early diagnosis and treatment with benznidazole or nifurtimox can help prevent complications.",
+      "document": {
+        "document_id": "PMID:36780647",
+        "title": "Chagas Disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.7326/AITC202302210",
+        "pmid": "36780647",
+        "pmcid": "PMC10442057"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Artículo de revisión que afirma que la enfermedad de Chagas es causada por el parásito Trypanosoma cruzi y que una proporción de pacientes desarrolla complicaciones cardíacas. Relevante para identificar el agente etiológico y la relación con cardiopatía; limitación: centrado parcialmente en epidemiología de EE. UU."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a768d5be6bbb4a859b24404c851f52ba2932930fc80fc4dc5a42343111629641",
+        "response_sha256": "c2527b6c42a8ab867cd3509446d9801bd4366e89255c1a043890a78b116bebe9",
+        "started_at": "2026-09-28T10:38:00.071445+00:00",
+        "completed_at": "2026-09-28T10:38:00.546845+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_fcaab1f80b1a37c756a0fee0",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "span_id": "sp_43049d344b25815dd2e43165",
+      "source_span": {
+        "start_char": 144,
+        "end_char": 318,
+        "text": "An estimated 240 000 to 350 000 persons in the United States are infected, primarily immigrants from Mexico, Central America, and South America, where the disease is endemic."
+      },
+      "passage_text": "Chagas disease, which is caused by infection with the parasite Trypanosoma cruzi, is a leading neglected tropical disease in the United States. An estimated 240 000 to 350 000 persons in the United States are infected, primarily immigrants from Mexico, Central America, and South America, where the disease is endemic. The parasite is transmitted by the triatomine bug but can also be passed through blood transfusion, via organ transplant, or congenitally. Approximately 30% of infected persons later develop cardiac and/or gastrointestinal complications. Health care providers should consider screening at-risk patients with serologic testing. Early diagnosis and treatment with benznidazole or nifurtimox can help prevent complications.",
+      "document": {
+        "document_id": "PMID:36780647",
+        "title": "Chagas Disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.7326/AITC202302210",
+        "pmid": "36780647",
+        "pmcid": "PMC10442057"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Artículo de revisión que afirma que la enfermedad de Chagas es causada por el parásito Trypanosoma cruzi y que una proporción de pacientes desarrolla complicaciones cardíacas. Relevante para identificar el agente etiológico y la relación con cardiopatía; limitación: centrado parcialmente en epidemiología de EE. UU."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a768d5be6bbb4a859b24404c851f52ba2932930fc80fc4dc5a42343111629641",
+        "response_sha256": "c2527b6c42a8ab867cd3509446d9801bd4366e89255c1a043890a78b116bebe9",
+        "started_at": "2026-09-28T10:38:00.071445+00:00",
+        "completed_at": "2026-09-28T10:38:00.546845+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_88f0c16ae6778bf83b4aa052",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "span_id": "sp_dbad1f5ce66d9c2fdbb34e67",
+      "source_span": {
+        "start_char": 319,
+        "end_char": 457,
+        "text": "The parasite is transmitted by the triatomine bug but can also be passed through blood transfusion, via organ transplant, or congenitally."
+      },
+      "passage_text": "Chagas disease, which is caused by infection with the parasite Trypanosoma cruzi, is a leading neglected tropical disease in the United States. An estimated 240 000 to 350 000 persons in the United States are infected, primarily immigrants from Mexico, Central America, and South America, where the disease is endemic. The parasite is transmitted by the triatomine bug but can also be passed through blood transfusion, via organ transplant, or congenitally. Approximately 30% of infected persons later develop cardiac and/or gastrointestinal complications. Health care providers should consider screening at-risk patients with serologic testing. Early diagnosis and treatment with benznidazole or nifurtimox can help prevent complications.",
+      "document": {
+        "document_id": "PMID:36780647",
+        "title": "Chagas Disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.7326/AITC202302210",
+        "pmid": "36780647",
+        "pmcid": "PMC10442057"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Artículo de revisión que afirma que la enfermedad de Chagas es causada por el parásito Trypanosoma cruzi y que una proporción de pacientes desarrolla complicaciones cardíacas. Relevante para identificar el agente etiológico y la relación con cardiopatía; limitación: centrado parcialmente en epidemiología de EE. UU."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a768d5be6bbb4a859b24404c851f52ba2932930fc80fc4dc5a42343111629641",
+        "response_sha256": "c2527b6c42a8ab867cd3509446d9801bd4366e89255c1a043890a78b116bebe9",
+        "started_at": "2026-09-28T10:38:00.071445+00:00",
+        "completed_at": "2026-09-28T10:38:00.546845+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_02e7216d2531dc474451bc49",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "span_id": "sp_e0ea7ca8cadf9d04e7269e99",
+      "source_span": {
+        "start_char": 458,
+        "end_char": 556,
+        "text": "Approximately 30% of infected persons later develop cardiac and/or gastrointestinal complications."
+      },
+      "passage_text": "Chagas disease, which is caused by infection with the parasite Trypanosoma cruzi, is a leading neglected tropical disease in the United States. An estimated 240 000 to 350 000 persons in the United States are infected, primarily immigrants from Mexico, Central America, and South America, where the disease is endemic. The parasite is transmitted by the triatomine bug but can also be passed through blood transfusion, via organ transplant, or congenitally. Approximately 30% of infected persons later develop cardiac and/or gastrointestinal complications. Health care providers should consider screening at-risk patients with serologic testing. Early diagnosis and treatment with benznidazole or nifurtimox can help prevent complications.",
+      "document": {
+        "document_id": "PMID:36780647",
+        "title": "Chagas Disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.7326/AITC202302210",
+        "pmid": "36780647",
+        "pmcid": "PMC10442057"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Artículo de revisión que afirma que la enfermedad de Chagas es causada por el parásito Trypanosoma cruzi y que una proporción de pacientes desarrolla complicaciones cardíacas. Relevante para identificar el agente etiológico y la relación con cardiopatía; limitación: centrado parcialmente en epidemiología de EE. UU."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a768d5be6bbb4a859b24404c851f52ba2932930fc80fc4dc5a42343111629641",
+        "response_sha256": "c2527b6c42a8ab867cd3509446d9801bd4366e89255c1a043890a78b116bebe9",
+        "started_at": "2026-09-28T10:38:00.071445+00:00",
+        "completed_at": "2026-09-28T10:38:00.546845+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_12e5190f0eb440a4d17e4533",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "span_id": "sp_19cab25b083d6c55589ad8ea",
+      "source_span": {
+        "start_char": 557,
+        "end_char": 645,
+        "text": "Health care providers should consider screening at-risk patients with serologic testing."
+      },
+      "passage_text": "Chagas disease, which is caused by infection with the parasite Trypanosoma cruzi, is a leading neglected tropical disease in the United States. An estimated 240 000 to 350 000 persons in the United States are infected, primarily immigrants from Mexico, Central America, and South America, where the disease is endemic. The parasite is transmitted by the triatomine bug but can also be passed through blood transfusion, via organ transplant, or congenitally. Approximately 30% of infected persons later develop cardiac and/or gastrointestinal complications. Health care providers should consider screening at-risk patients with serologic testing. Early diagnosis and treatment with benznidazole or nifurtimox can help prevent complications.",
+      "document": {
+        "document_id": "PMID:36780647",
+        "title": "Chagas Disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.7326/AITC202302210",
+        "pmid": "36780647",
+        "pmcid": "PMC10442057"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Artículo de revisión que afirma que la enfermedad de Chagas es causada por el parásito Trypanosoma cruzi y que una proporción de pacientes desarrolla complicaciones cardíacas. Relevante para identificar el agente etiológico y la relación con cardiopatía; limitación: centrado parcialmente en epidemiología de EE. UU."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a768d5be6bbb4a859b24404c851f52ba2932930fc80fc4dc5a42343111629641",
+        "response_sha256": "c2527b6c42a8ab867cd3509446d9801bd4366e89255c1a043890a78b116bebe9",
+        "started_at": "2026-09-28T10:38:00.071445+00:00",
+        "completed_at": "2026-09-28T10:38:00.546845+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_93b0553e209578b4983bd809",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "span_id": "sp_015522cb7b9c371e664c94a3",
+      "source_span": {
+        "start_char": 646,
+        "end_char": 739,
+        "text": "Early diagnosis and treatment with benznidazole or nifurtimox can help prevent complications."
+      },
+      "passage_text": "Chagas disease, which is caused by infection with the parasite Trypanosoma cruzi, is a leading neglected tropical disease in the United States. An estimated 240 000 to 350 000 persons in the United States are infected, primarily immigrants from Mexico, Central America, and South America, where the disease is endemic. The parasite is transmitted by the triatomine bug but can also be passed through blood transfusion, via organ transplant, or congenitally. Approximately 30% of infected persons later develop cardiac and/or gastrointestinal complications. Health care providers should consider screening at-risk patients with serologic testing. Early diagnosis and treatment with benznidazole or nifurtimox can help prevent complications.",
+      "document": {
+        "document_id": "PMID:36780647",
+        "title": "Chagas Disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.7326/AITC202302210",
+        "pmid": "36780647",
+        "pmcid": "PMC10442057"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36780647/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Artículo de revisión que afirma que la enfermedad de Chagas es causada por el parásito Trypanosoma cruzi y que una proporción de pacientes desarrolla complicaciones cardíacas. Relevante para identificar el agente etiológico y la relación con cardiopatía; limitación: centrado parcialmente en epidemiología de EE. UU."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a768d5be6bbb4a859b24404c851f52ba2932930fc80fc4dc5a42343111629641",
+        "response_sha256": "c2527b6c42a8ab867cd3509446d9801bd4366e89255c1a043890a78b116bebe9",
+        "started_at": "2026-09-28T10:38:00.071445+00:00",
+        "completed_at": "2026-09-28T10:38:00.546845+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_685e81ea1eee6c7a5d0fea8e",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_0f2ac9ac577b508c617e6cad",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 116,
+        "text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_93ddae1c2e02597854b62e94",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_788bbf19368e7fe6e37aef5f",
+      "source_span": {
+        "start_char": 117,
+        "end_char": 211,
+        "text": "The important modes of transmission are by the bite of the reduviid bug and blood transfusion."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_0ffc5bbfced2d8d4aef5e8d2",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_65f7e00382e98e273a82c165",
+      "source_span": {
+        "start_char": 212,
+        "end_char": 310,
+        "text": "The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_12b30c48032e0c5df4e554fb",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_9534902ba6863bdca1f26101",
+      "source_span": {
+        "start_char": 311,
+        "end_char": 474,
+        "text": "The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_62a5a4f0a139d14b9f20b7f5",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_6351906495d0b4c73c7b0e0e",
+      "source_span": {
+        "start_char": 475,
+        "end_char": 621,
+        "text": "Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_cfcb6c2725bda0033f8797cc",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_ca360866779d886bc57b0a0e",
+      "source_span": {
+        "start_char": 622,
+        "end_char": 690,
+        "text": "Two clinical forms of the disease are recognized, acute and chronic."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_7c4239663e3854861c3ec206",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_032bc1960c2ad7985f566de7",
+      "source_span": {
+        "start_char": 691,
+        "end_char": 831,
+        "text": "During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_5410915d35be09602c0eee93",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_7ed6b07ec0ce507fd51b9aae",
+      "source_span": {
+        "start_char": 832,
+        "end_char": 980,
+        "text": "In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_fadae4102ae3d51ab4d541d3",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_c969256ad690c46ea0f2ec0b",
+      "source_span": {
+        "start_char": 981,
+        "end_char": 1075,
+        "text": "The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_ce06c273bc4225792c6fda48",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_7ca9768eaad70514a72992f6",
+      "source_span": {
+        "start_char": 1076,
+        "end_char": 1185,
+        "text": "Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_331664dfa030b9ffcf582ec3",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_7d1ddf982f58ab62216946fb",
+      "source_span": {
+        "start_char": 1186,
+        "end_char": 1289,
+        "text": "The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_355b16d851d2c492158617f0",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_e45eff35f1e0904f75597291",
+      "source_span": {
+        "start_char": 1290,
+        "end_char": 1370,
+        "text": "The diagnosis and treatment of this infection are active areas of investigation."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_1f00e5cc641d0f00767b312e",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_1ccd7ab246ba704b1b660d20",
+      "source_span": {
+        "start_char": 1371,
+        "end_char": 1472,
+        "text": "New serological and molecular biological techniques have improved the diagnosis of chronic infection."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_ee24096e6bfb5c8b0647cd5a",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "span_id": "sp_2f9a5307ae663bea26ecb43c",
+      "source_span": {
+        "start_char": 1473,
+        "end_char": 1602,
+        "text": "Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS."
+      },
+      "passage_text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "document": {
+        "document_id": "PMID:1423218",
+        "title": "Chagas' disease.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1992",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "doi": "10.1128/CMR.5.4.400",
+        "pmid": "1423218",
+        "pmcid": "PMC358257"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "American trypanosomiasis causative organism",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423218/",
+          "retrieved_at": "2026-09-28T10:37:25.065159+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/7df348a0de0548128bf2ca8c427efefa.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión clásica que describe que la enfermedad de Chagas es causada por Trypanosoma cruzi y resume las manifestaciones de cardiomiopatía crónica. Relevante para el agente etiológico y la asociación cardíaca; limitación: publicación antigua con posibles cambios posteriores en conocimiento epidemiológico y terapéutico."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "4ffad4c5311b8a6d033e90ecb28d5456f9ef9a90c95f65dba1fc8d312811dea9",
+        "response_sha256": "cbd6b775325477899310088a04ace516877b4ad77c87984523130e880cbe77eb",
+        "started_at": "2026-09-28T10:38:00.552725+00:00",
+        "completed_at": "2026-09-28T10:38:01.076380+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_130c70f37494133b6a032ea2",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "span_id": "sp_873b7a08c3a280418c8cb3ce",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 73,
+        "text": "American trypanosomiasis is caused by a parasite endemic of the Americas."
+      },
+      "passage_text": "American trypanosomiasis is caused by a parasite endemic of the Americas. Current migration has globalized Chagas disease. Acute infection usually resolves spontaneously. Nonetheless, 20% to 40% develop cardiomyopathy 20 to 30 years later. Progression to cardiomyopathy is devastatingly rapid, manifesting with heart failure and sudden death. Etiologic treatment is highly effective and recommended in those with acute infections, congenital infections, and parasite reactivation, and women of childbearing age, but in asymptomatic Trypanosoma cruzi carriers and patients with early cardiomyopathy remains controversial and under investigation. Progression of heart failure is rapid and accounts for most of the morbidity and related mortality.",
+      "document": {
+        "document_id": "PMID:30712757",
+        "title": "American Trypanosomiasis (Chagas Disease).",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2019",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "doi": "10.1016/j.idc.2018.10.015",
+        "pmid": "30712757",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "Chagas disease etiologic agent Trypanosoma cruzi",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+          "retrieved_at": "2026-09-28T10:37:25.060246+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/933482a068bc4a4fa047ec9704dca017.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión sobre tripanosomiasis americana que indica explícitamente que la cardiomiopatía de Chagas se asocia a infección por Trypanosoma cruzi y describe progresión a insuficiencia cardíaca. Muy aplicable al caso clínico; limitación: es una revisión narrativa y no una guía."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "ca9314fad3734e8d98bfa418edb5881220e331812042b3b959df3855b2f7709f",
+        "response_sha256": "81c18d39442bb7e8e0bd3fe4be2bdb5634c77fd869d2ed940a024cb0d0b6e9c4",
+        "started_at": "2026-09-28T10:38:01.083295+00:00",
+        "completed_at": "2026-09-28T10:38:01.585993+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_1198d47cf9dd27244834b6a7",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "span_id": "sp_2fe65bf8f993df3dc8939fae",
+      "source_span": {
+        "start_char": 74,
+        "end_char": 122,
+        "text": "Current migration has globalized Chagas disease."
+      },
+      "passage_text": "American trypanosomiasis is caused by a parasite endemic of the Americas. Current migration has globalized Chagas disease. Acute infection usually resolves spontaneously. Nonetheless, 20% to 40% develop cardiomyopathy 20 to 30 years later. Progression to cardiomyopathy is devastatingly rapid, manifesting with heart failure and sudden death. Etiologic treatment is highly effective and recommended in those with acute infections, congenital infections, and parasite reactivation, and women of childbearing age, but in asymptomatic Trypanosoma cruzi carriers and patients with early cardiomyopathy remains controversial and under investigation. Progression of heart failure is rapid and accounts for most of the morbidity and related mortality.",
+      "document": {
+        "document_id": "PMID:30712757",
+        "title": "American Trypanosomiasis (Chagas Disease).",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2019",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "doi": "10.1016/j.idc.2018.10.015",
+        "pmid": "30712757",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "Chagas disease etiologic agent Trypanosoma cruzi",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+          "retrieved_at": "2026-09-28T10:37:25.060246+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/933482a068bc4a4fa047ec9704dca017.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión sobre tripanosomiasis americana que indica explícitamente que la cardiomiopatía de Chagas se asocia a infección por Trypanosoma cruzi y describe progresión a insuficiencia cardíaca. Muy aplicable al caso clínico; limitación: es una revisión narrativa y no una guía."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "ca9314fad3734e8d98bfa418edb5881220e331812042b3b959df3855b2f7709f",
+        "response_sha256": "81c18d39442bb7e8e0bd3fe4be2bdb5634c77fd869d2ed940a024cb0d0b6e9c4",
+        "started_at": "2026-09-28T10:38:01.083295+00:00",
+        "completed_at": "2026-09-28T10:38:01.585993+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_5327c89e20e77348178254f1",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "span_id": "sp_78c08281ab65ff890994af0b",
+      "source_span": {
+        "start_char": 123,
+        "end_char": 170,
+        "text": "Acute infection usually resolves spontaneously."
+      },
+      "passage_text": "American trypanosomiasis is caused by a parasite endemic of the Americas. Current migration has globalized Chagas disease. Acute infection usually resolves spontaneously. Nonetheless, 20% to 40% develop cardiomyopathy 20 to 30 years later. Progression to cardiomyopathy is devastatingly rapid, manifesting with heart failure and sudden death. Etiologic treatment is highly effective and recommended in those with acute infections, congenital infections, and parasite reactivation, and women of childbearing age, but in asymptomatic Trypanosoma cruzi carriers and patients with early cardiomyopathy remains controversial and under investigation. Progression of heart failure is rapid and accounts for most of the morbidity and related mortality.",
+      "document": {
+        "document_id": "PMID:30712757",
+        "title": "American Trypanosomiasis (Chagas Disease).",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2019",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "doi": "10.1016/j.idc.2018.10.015",
+        "pmid": "30712757",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "Chagas disease etiologic agent Trypanosoma cruzi",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+          "retrieved_at": "2026-09-28T10:37:25.060246+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/933482a068bc4a4fa047ec9704dca017.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión sobre tripanosomiasis americana que indica explícitamente que la cardiomiopatía de Chagas se asocia a infección por Trypanosoma cruzi y describe progresión a insuficiencia cardíaca. Muy aplicable al caso clínico; limitación: es una revisión narrativa y no una guía."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "ca9314fad3734e8d98bfa418edb5881220e331812042b3b959df3855b2f7709f",
+        "response_sha256": "81c18d39442bb7e8e0bd3fe4be2bdb5634c77fd869d2ed940a024cb0d0b6e9c4",
+        "started_at": "2026-09-28T10:38:01.083295+00:00",
+        "completed_at": "2026-09-28T10:38:01.585993+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_12e939ae55b534d394a04c35",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "span_id": "sp_a46a5827191608121ec2d2bb",
+      "source_span": {
+        "start_char": 171,
+        "end_char": 239,
+        "text": "Nonetheless, 20% to 40% develop cardiomyopathy 20 to 30 years later."
+      },
+      "passage_text": "American trypanosomiasis is caused by a parasite endemic of the Americas. Current migration has globalized Chagas disease. Acute infection usually resolves spontaneously. Nonetheless, 20% to 40% develop cardiomyopathy 20 to 30 years later. Progression to cardiomyopathy is devastatingly rapid, manifesting with heart failure and sudden death. Etiologic treatment is highly effective and recommended in those with acute infections, congenital infections, and parasite reactivation, and women of childbearing age, but in asymptomatic Trypanosoma cruzi carriers and patients with early cardiomyopathy remains controversial and under investigation. Progression of heart failure is rapid and accounts for most of the morbidity and related mortality.",
+      "document": {
+        "document_id": "PMID:30712757",
+        "title": "American Trypanosomiasis (Chagas Disease).",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2019",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "doi": "10.1016/j.idc.2018.10.015",
+        "pmid": "30712757",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "Chagas disease etiologic agent Trypanosoma cruzi",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+          "retrieved_at": "2026-09-28T10:37:25.060246+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/933482a068bc4a4fa047ec9704dca017.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión sobre tripanosomiasis americana que indica explícitamente que la cardiomiopatía de Chagas se asocia a infección por Trypanosoma cruzi y describe progresión a insuficiencia cardíaca. Muy aplicable al caso clínico; limitación: es una revisión narrativa y no una guía."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "ca9314fad3734e8d98bfa418edb5881220e331812042b3b959df3855b2f7709f",
+        "response_sha256": "81c18d39442bb7e8e0bd3fe4be2bdb5634c77fd869d2ed940a024cb0d0b6e9c4",
+        "started_at": "2026-09-28T10:38:01.083295+00:00",
+        "completed_at": "2026-09-28T10:38:01.585993+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_b14636897b5ca2ca3178cd8f",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "span_id": "sp_21ebf489542ded89425f334f",
+      "source_span": {
+        "start_char": 240,
+        "end_char": 342,
+        "text": "Progression to cardiomyopathy is devastatingly rapid, manifesting with heart failure and sudden death."
+      },
+      "passage_text": "American trypanosomiasis is caused by a parasite endemic of the Americas. Current migration has globalized Chagas disease. Acute infection usually resolves spontaneously. Nonetheless, 20% to 40% develop cardiomyopathy 20 to 30 years later. Progression to cardiomyopathy is devastatingly rapid, manifesting with heart failure and sudden death. Etiologic treatment is highly effective and recommended in those with acute infections, congenital infections, and parasite reactivation, and women of childbearing age, but in asymptomatic Trypanosoma cruzi carriers and patients with early cardiomyopathy remains controversial and under investigation. Progression of heart failure is rapid and accounts for most of the morbidity and related mortality.",
+      "document": {
+        "document_id": "PMID:30712757",
+        "title": "American Trypanosomiasis (Chagas Disease).",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2019",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "doi": "10.1016/j.idc.2018.10.015",
+        "pmid": "30712757",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "Chagas disease etiologic agent Trypanosoma cruzi",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+          "retrieved_at": "2026-09-28T10:37:25.060246+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/933482a068bc4a4fa047ec9704dca017.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión sobre tripanosomiasis americana que indica explícitamente que la cardiomiopatía de Chagas se asocia a infección por Trypanosoma cruzi y describe progresión a insuficiencia cardíaca. Muy aplicable al caso clínico; limitación: es una revisión narrativa y no una guía."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "ca9314fad3734e8d98bfa418edb5881220e331812042b3b959df3855b2f7709f",
+        "response_sha256": "81c18d39442bb7e8e0bd3fe4be2bdb5634c77fd869d2ed940a024cb0d0b6e9c4",
+        "started_at": "2026-09-28T10:38:01.083295+00:00",
+        "completed_at": "2026-09-28T10:38:01.585993+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_a7f7285c0a837a899091985f",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "span_id": "sp_1eaeb0cef569e4f62568767c",
+      "source_span": {
+        "start_char": 343,
+        "end_char": 644,
+        "text": "Etiologic treatment is highly effective and recommended in those with acute infections, congenital infections, and parasite reactivation, and women of childbearing age, but in asymptomatic Trypanosoma cruzi carriers and patients with early cardiomyopathy remains controversial and under investigation."
+      },
+      "passage_text": "American trypanosomiasis is caused by a parasite endemic of the Americas. Current migration has globalized Chagas disease. Acute infection usually resolves spontaneously. Nonetheless, 20% to 40% develop cardiomyopathy 20 to 30 years later. Progression to cardiomyopathy is devastatingly rapid, manifesting with heart failure and sudden death. Etiologic treatment is highly effective and recommended in those with acute infections, congenital infections, and parasite reactivation, and women of childbearing age, but in asymptomatic Trypanosoma cruzi carriers and patients with early cardiomyopathy remains controversial and under investigation. Progression of heart failure is rapid and accounts for most of the morbidity and related mortality.",
+      "document": {
+        "document_id": "PMID:30712757",
+        "title": "American Trypanosomiasis (Chagas Disease).",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2019",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "doi": "10.1016/j.idc.2018.10.015",
+        "pmid": "30712757",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "Chagas disease etiologic agent Trypanosoma cruzi",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+          "retrieved_at": "2026-09-28T10:37:25.060246+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/933482a068bc4a4fa047ec9704dca017.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión sobre tripanosomiasis americana que indica explícitamente que la cardiomiopatía de Chagas se asocia a infección por Trypanosoma cruzi y describe progresión a insuficiencia cardíaca. Muy aplicable al caso clínico; limitación: es una revisión narrativa y no una guía."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "ca9314fad3734e8d98bfa418edb5881220e331812042b3b959df3855b2f7709f",
+        "response_sha256": "81c18d39442bb7e8e0bd3fe4be2bdb5634c77fd869d2ed940a024cb0d0b6e9c4",
+        "started_at": "2026-09-28T10:38:01.083295+00:00",
+        "completed_at": "2026-09-28T10:38:01.585993+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_28619998bcf96bb5454a627a",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "span_id": "sp_b7cf60710f4de0a98002ab33",
+      "source_span": {
+        "start_char": 645,
+        "end_char": 744,
+        "text": "Progression of heart failure is rapid and accounts for most of the morbidity and related mortality."
+      },
+      "passage_text": "American trypanosomiasis is caused by a parasite endemic of the Americas. Current migration has globalized Chagas disease. Acute infection usually resolves spontaneously. Nonetheless, 20% to 40% develop cardiomyopathy 20 to 30 years later. Progression to cardiomyopathy is devastatingly rapid, manifesting with heart failure and sudden death. Etiologic treatment is highly effective and recommended in those with acute infections, congenital infections, and parasite reactivation, and women of childbearing age, but in asymptomatic Trypanosoma cruzi carriers and patients with early cardiomyopathy remains controversial and under investigation. Progression of heart failure is rapid and accounts for most of the morbidity and related mortality.",
+      "document": {
+        "document_id": "PMID:30712757",
+        "title": "American Trypanosomiasis (Chagas Disease).",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2019",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "doi": "10.1016/j.idc.2018.10.015",
+        "pmid": "30712757",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "Chagas disease etiologic agent Trypanosoma cruzi",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30712757/",
+          "retrieved_at": "2026-09-28T10:37:25.060246+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/933482a068bc4a4fa047ec9704dca017.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Revisión sobre tripanosomiasis americana que indica explícitamente que la cardiomiopatía de Chagas se asocia a infección por Trypanosoma cruzi y describe progresión a insuficiencia cardíaca. Muy aplicable al caso clínico; limitación: es una revisión narrativa y no una guía."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "ca9314fad3734e8d98bfa418edb5881220e331812042b3b959df3855b2f7709f",
+        "response_sha256": "81c18d39442bb7e8e0bd3fe4be2bdb5634c77fd869d2ed940a024cb0d0b6e9c4",
+        "started_at": "2026-09-28T10:38:01.083295+00:00",
+        "completed_at": "2026-09-28T10:38:01.585993+00:00",
+        "attempts": 1
+      }
+    }
+  ],
+  "relations": [],
+  "evidence_ids": [
+    "ev_b66561b30302e0a2a627e03d",
+    "ev_b68c54e8408c7e934b640be4",
+    "ev_c9b15338560dec3bfd80f3f8"
+  ]
+}

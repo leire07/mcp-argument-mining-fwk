@@ -1,0 +1,14 @@
+{
+  "case_id": "456_200",
+  "evidence_id": "ev_1907ab0cfa0962902c3e1b5a",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 67-year-old man, diabetic and asthmatic, with primary open-angle glaucoma in both eyes.\nHe has an ocular pressure of 34 mmHg in his right eye and 31 mmHg in his left eye.\n\nClinical question:\nWhich of the following pharmacological groups is the most indicated as first choice as hypotensive treatment?\n\nEvidence passage:\nAmong 166 trials (36 494 participants), PGFA-based combinations demonstrated the greatest IOP reduction (range, -7.41 to -5.81 mmHg; COE: low), with PGFAs plus CAIs ranking highest. Among monotherapies, NO-PGA was most effective (-5.15 [95% confidence interval: -6.18 to -4.11 mmHg]; COE: low), followed by PGFA (-4.75 [-5.19 to -4.31]; high) and EP2 agonist (-3.50 [-4.27 to -2.73]; high). ROCKIs (-3.24 [-3.85 to -2.63]; high) were comparable with AAA (-3.36 [-3.85 to -2.86]; high) and BAB (-3.29 [-3.71 to -2.87]; high). Non-PGFA-based dual combinations (range, -5.10 to -4.82 mmHg; low to high) were comparable to PGFA, whereas non-PGFA-based triple combinations (AAA plus BAB plus CAI, -7.22 [-9.04 to -5.40]; low) were similar to the top-ranking PGFA-based combinations. Component NMA revealed antagonism between PGFA plus BAB (1.26 mmHg) and PGFA plus ROCKI (0.84), whereas synergy was observed with PGFA plus CAI (-2.05).\n",
+  "prompt_sha256": "3067a8d6f0d5ee077e1d01d5938bdf331b413b9c492b612aa7801e3a270a1bd6",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRU3XZoEbEos1nUy05Ohqn8UDxmR",
+  "timestamp": "2026-10-07T19:20:51.543916+00:00",
+  "elapsed_seconds": 0.811,
+  "gold_opened": false
+}

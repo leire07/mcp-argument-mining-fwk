@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "326_173",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "2- Decompressive scarotomy.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-326_173",
+    "timestamp": "2026-10-03T17:33:54.684816+00:00",
+    "prompt_sha256": "3baef77cb02c90b3a912d8b1b0615c1f5c4db8fbe582bba353aa0e80c5a57f99",
+    "input_hashes": {
+      "case": "3120653d06e75b110b9711cf4debab7a289ba7692cbf4e97747a29930baee18e"
+    },
+    "provider_response_id": "chatcmpl-EUxuMa6EE6q7G8Ej9uV5pca9oPA9H"
+  },
+  {
+    "case_id": "326_173",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "2- Decompressive scarotomy.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-326_173",
+    "timestamp": "2026-10-03T17:33:55.504444+00:00",
+    "prompt_sha256": "39b618064270c0bdff5960184322360929a15ba1c043202a4de305c68f8d69f4",
+    "input_hashes": {
+      "case": "3120653d06e75b110b9711cf4debab7a289ba7692cbf4e97747a29930baee18e",
+      "evidence": "d6adea85dcfc14c27268a18fd1c924aee81b68850e696e4658b2969c1841d84b"
+    },
+    "provider_response_id": "chatcmpl-EUxuNHZlsvbBFqK8VUzI6m556KxCf"
+  },
+  {
+    "case_id": "326_173",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "2- Decompressive scarotomy.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-326_173",
+    "timestamp": "2026-10-03T17:33:55.943848+00:00",
+    "prompt_sha256": "69812b6c4aea51dce6440d30cda366750bf305b76e450f6956e3287a319b0c78",
+    "input_hashes": {
+      "case": "3120653d06e75b110b9711cf4debab7a289ba7692cbf4e97747a29930baee18e",
+      "propositions": "bb797ba42bff8a17dfcdd2351f695238e2dfa76a368f48070648b98c8d739dd5"
+    },
+    "provider_response_id": "chatcmpl-EUxuNSFgznuvJItmgRm0jjqMAIVhc"
+  },
+  {
+    "case_id": "326_173",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "2- Decompressive scarotomy.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-326_173",
+    "timestamp": "2026-10-03T17:33:56.817314+00:00",
+    "prompt_sha256": "ae1577ab54764ec0d286b329db2957acbaadd432ef6eed855488c0b3b7bd2209",
+    "input_hashes": {
+      "case": "3120653d06e75b110b9711cf4debab7a289ba7692cbf4e97747a29930baee18e",
+      "xaif": "058379f60c4bef917030e0d63ed3006572615de0f001093284b3d01b9e2c39ff",
+      "provenance": "4695570739e4521c4b1101717b66fcca33602fbd93299ae52f9ba7df49c84730"
+    },
+    "provider_response_id": "chatcmpl-EUxuOSmGTaIg8OG5A8wvwYU6VLsqT"
+  }
+]

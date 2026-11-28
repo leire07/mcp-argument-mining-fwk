@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "402_183",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- Answer that it is important to maintain certain professional boundaries between patients and physicians and that, unfortunately, if you make the request you will not be able to accept it, so it is better not to do so.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-5",
+    "run_id": "decision-smoke-20260928",
+    "timestamp": "2026-09-28T10:22:57.839340+00:00",
+    "prompt_sha256": "b6077c0988b0fd4285743f35dcf77f41e80b26dee03d6e1e5adf2cc1253f8712",
+    "input_hashes": {
+      "case": "45967b58223668d879934477075d8260aeafb5b5c883881f7bcd2ef3a2104cfa"
+    },
+    "provider_response_id": "chatcmpl-ET2nZmRVdxBELTqjW7QdEf0vwwsbQ"
+  },
+  {
+    "case_id": "402_183",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- Answer that it is important to maintain certain professional boundaries between patients and physicians and that, unfortunately, if you make the request you will not be able to accept it, so it is better not to do so.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-5",
+    "run_id": "decision-smoke-20260928",
+    "timestamp": "2026-09-28T10:22:59.170978+00:00",
+    "prompt_sha256": "494476dd5f3f892aa4e7247bcab2464eb101b52c7eb0569979ee8e7af09e588e",
+    "input_hashes": {
+      "case": "45967b58223668d879934477075d8260aeafb5b5c883881f7bcd2ef3a2104cfa",
+      "evidence": "480d79154cb8b335c9b069c07be58c88d7ccb3140ac3f9917e2f160049decb50"
+    },
+    "provider_response_id": "chatcmpl-ET2nbYgxSn1R0df2LPw1Qs8tv6IR0"
+  },
+  {
+    "case_id": "402_183",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "3- Answer that it is important to maintain certain professional boundaries between patients and physicians and that, unfortunately, if you make the request you will not be able to accept it, so it is better not to do so.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-5",
+    "run_id": "decision-smoke-20260928",
+    "timestamp": "2026-09-28T10:23:00.329653+00:00",
+    "prompt_sha256": "69972d9edd74a7310e283c4a41e6c513ebebbbff92f0290094ea3c32512a1682",
+    "input_hashes": {
+      "case": "45967b58223668d879934477075d8260aeafb5b5c883881f7bcd2ef3a2104cfa",
+      "xaif": "ab816f5abc1deaeccdac91cc13021a57c28211e92a114ee0389d8b05ba882a91",
+      "provenance": "d78639555229a45e113ca5c7ab2de6c763d16445116c5af553f036086a898091"
+    },
+    "provider_response_id": "chatcmpl-ET2ncpJHqC49G24ANJ7cK7B19f1kp"
+  }
+]

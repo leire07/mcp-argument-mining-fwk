@@ -1,0 +1,27 @@
+{
+  "purpose": "Attack detection on the 12 fixed CasiMedicos oracle pairs",
+  "scope": "relation classification only; gold endpoints; no candidate generation",
+  "model": "raruidol/ArgumentMining-EN-ARI-AIF-RoBERTa_L",
+  "model_revision": "7e7747dcc124d85e704edb11355fae452edada9c",
+  "official_repository": "https://github.com/raruidol/RobustArgumentMining-LREC-COLING-2024",
+  "official_repository_commit": "3c0711dcaa9635482db16d44ee301c6c9d4d7a8f",
+  "label_mapping": {
+    "0": "NONE",
+    "1": "SUPPORT",
+    "2": "ATTACK",
+    "3": "REPHRASE"
+  },
+  "input_contract": "tokenizer(source_text, target_text)",
+  "direction": "source_text -> target_text",
+  "max_length": 512,
+  "batch_size": 4,
+  "device": "cpu",
+  "oracle_input": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\outputs\\agentic_argument_construction\\oracle_relation_pilot_after_5\\predictions.json",
+  "oracle_distribution": {
+    "SUPPORT": 9,
+    "ATTACK": 3
+  },
+  "test_split_used": false,
+  "main_pipeline_modified": false,
+  "aamas_final_modified": false
+}

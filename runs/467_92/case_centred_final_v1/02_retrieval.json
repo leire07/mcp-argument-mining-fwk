@@ -1,0 +1,499 @@
+{
+  "schema_version": "1.0",
+  "case_id": "467_92",
+  "source_run": "C:/Users/leire/Escritorio/AAMAS/2027/FWK-MAS/runs/467_92/validation20_seed42_20260928/_retrieval/467_92",
+  "tool_events_raw": [
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "femoral neuropathy after gynecologic surgery anterior thigh sensory loss knee extension weakness",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.5149999999994179,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"femoral neuropathy after gynecologic surgery anterior thigh sensory loss knee extension weakness\",\n  \"raw_files\": [\n    \"raw/7fd66cedb67b461aa4307a73c72f6e62.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 14.141000000000531,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [\n    {\n      \"evidence_id\": \"ev_1a42ab75b769f624a52f6d2a\",\n      \"document_id\": \"PMID:42650912\",\n      \"title\": \"Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.\",\n      \"passage_text\": \"Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/42650912\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"review-article\",\n        \"Review\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.3390/diagnostics16162509\",\n      \"pmid\": \"42650912\",\n      \"pmcid\": \"PMC13510788\",\n      \"retrieval_query\": \"postoperative femoral nerve injury hip flexion weakness differential diagnosis\",\n      \"retrieved_at\": \"2026-09-28T10:41:29.733354+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/5af57804caf94636bc8b9f757761c8ea.json\"\n    },\n    {\n      \"evidence_id\": \"ev_50ac5e4ef89e1ecdb3f0a5fb\",\n      \"document_id\": \"PMID:42381715\",\n      \"title\": \"Well-leg compartment syndrome after orthopedic surgery in the hemi-lithotomy position: a three-case series and literature review.\",\n      \"passage_text\": \"Well-leg compartment syndrome (WLCS) is an acute compartment syndrome developing in an uninjured limb, classically associated with lithotomy or hemi-lithotomy positioning. We report three cases of WLCS following femoral fixation performed on a traction table with the contralateral limb positioned in hemi-lithotomy and review previously reported orthopedic and trauma-related cases. Diagnostic, treatment, and prevention recommendations are derived from the most recent available literature. Most reported orthopedic cases occur after femoral intramedullary nailing. Reported risk factors include prolonged continuous elevation (≥4 h), increased body mass-index, head-down tilt, hypovolemia, forced ankle dorsiflexion, calf-supported positioning, intraoperative hypotension, and increased external pressure. WLCS appears to be largely preventable. Diagnosis is primarily clinical, and fasciotomy should not be delayed. When indicated, two-incision, four-compartment decompression remains the recommended approach, whereas selective fasciotomy is discouraged.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/42381715\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Case Reports\",\n        \"case-report\"\n      ],\n      \"doi\": \"10.1093/jscr/rjag485\",\n      \"pmid\": \"42381715\",\n      \"pmcid\": \"PMC13317954\",\n      \"retrieval_query\": \"postoperative femoral nerve injury hip flexion weakness differential diagnosis\",\n      \"retrieved_at\": \"2026-09-28T10:41:29.733354+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/5af57804caf94636bc8b9f757761c8ea.json\"\n    },\n    {\n      \"evidence_id\": \"ev_b54b16650df39f19f9d67725\",\n      \"document_id\": \"PMID:42650919\",\n      \"title\": \"Differentiating Sciatica from Hip Osteoarthritis: Diagnostic Challenges and the Role of the Athena Sign.\",\n      \"passage_text\": \"Background/Objectives : Sciatica and hip osteoarthritis (OA) are common causes of lower extremity pain and functional impairment. Because both conditions may produce overlapping symptoms, distinguishing them can be challenging. Misdiagnosis may lead to inappropriate treatment, delayed intervention and unnecessary procedures. In addition, the frequent coexistence of hip and lumbar degenerative pathology, commonly referred to as hip-spine syndrome, further complicates diagnostic evaluation. This review aims to examine current diagnostic strategies used to differentiate lumbar radiculopathy from hip OA and to introduce the Athena Sign, which is presented as a preliminary, hypothesis-generating clinical observation requiring prospective validation.  Methods : A narrative review of the literature was performed focusing on the pathophysiology, clinical presentation, differential diagnosis, physical examination and imaging evaluation of sciatica and hip OA. Particular emphasis was placed on clinical examination techniques and diagnostic injections used to identify the primary pain generator.  Results : Both conditions share overlapping symptom patterns and inflammatory mechanisms, which may obscure the source of pain. Careful assessment of gait, hip range of motion, neurological findings and provocative maneuvers remains essential for accurate diagnosis. Imaging findings should be interpreted in conjunction with clinical examination due to the high prevalence of asymptomatic degenerative changes. The Athena Sign, observed with internal and external rotation of the hips in a prone position with the knee flexed, is associated with anterior intra-articular hip pathology and may provide an additional diagnostic indicator in patients with ambiguous hip-spine presentations.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/42650919\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"review-article\",\n        \"Review\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.3390/diagnostics16162515\",\n      \"pmid\": \"42650919\",\n      \"pmcid\": \"PMC13511691\",\n      \"retrieval_query\": \"postoperative femoral nerve injury hip flexion weakness differential diagnosis\",\n      \"retrieved_at\": \"2026-09-28T10:41:29.733354+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/5af57804caf94636bc8b9f757761c8ea.json\"\n    },\n    {\n      \"evidence_id\": \"ev_8156105afecf717aca664e9b\",\n      \"document_id\": \"PMID:42650919\",\n      \"title\": \"Differentiating Sciatica from Hip Osteoarthritis: Diagnostic Challenges and the Role of the Athena Sign.\",\n      \"passage_text\": \"Conclusions : A systematic diagnostic approach integrating clinical examination, imaging and targeted diagnostic injections is essential for distinguishing between lumbar radiculopathy and hip OA. Recognition of dynamic clinical findings such as the Athena Sign may further improve diagnostic accuracy and guide appropriate management in patients presenting with overlapping hip and lumbar symptoms.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/42650919\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"review-article\",\n        \"Review\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.3390/diagnostics16162515\",\n      \"pmid\": \"42650919\",\n      \"pmcid\": \"PMC13511691\",\n      \"retrieval_query\": \"postoperative femoral nerve injury hip flexion weakness differential diagnosis\",\n      \"retrieved_at\": \"2026-09-28T10:41:29.733354+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/5af57804caf94636bc8b9f757761c8ea.json\"\n    },\n    {\n      \"evidence_id\": \"ev_665cb42e10e5d15eee9737d7\",\n      \"document_id\": \"PMID:42332319\",\n      \"title\": \"Hip Arthroscopy After Total Hip Arthroplasty: A Current Review of Indications, Techniques, and Outcomes.\",\n      \"passage_text\": \"Purpose of review Persistent pain after total hip arthroplasty (THA) is a common complication requiring extensive diagnostic effort and is often associated with potentially invasive and morbid treatment options. With THA volume expected to steadily increase there is a similarly growing need for creative and effective diagnostic and therapeutic options for these clinically challenging patients. Hip arthroscopy has emerged as a promising tool in the setting of persistent pain after THA with expanding indications and promising outcomes. The purpose of this article was to provide a review of the current state of literature regarding arthroscopic and endoscopic solutions for common causes of persistent pain after THA with a focus on patient selection, indications, surgical considerations, outcomes, and complications. Recent findings The most common indication for hip arthroscopy after THA is iliopsoas tendinopathy, showing excellent outcomes with symptom resolution in greater than 90% of patients after arthroscopic iliopsoas release or lengthening. The second most common indication is diagnostic arthroscopy in the setting of otherwise negative extensive work-up, which has shown diagnostic value for occult implant loosening, capsular fibrosis, and metal hypersensitivity. Endoscopic decompression for the treatment of ischiofemoral impingement and sciatic nerve decompression has also shown consistent improvements in pain and function. In addition to these well described indications, future utilization of hip arthroscopy for loose body removal, capsular plication for instability, and management of prosthetic joint infection are potentially emerging indications. Hip arthroscopy after THA is a safe and effective tool for the management of common causes of persistent pain after\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/42332319\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"review-article\",\n        \"Review\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1007/s12178-026-10039-6\",\n      \"pmid\": \"42332319\",\n      \"pmcid\": \"PMC13287287\",\n      \"retrieval_query\": \"postoperative femoral nerve injury hip flexion weakness differential diagnosis\",\n      \"retrieved_at\": \"2026-09-28T10:41:29.733354+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/5af57804caf94636bc8b9f757761c8ea.json\"\n    },\n    {\n      \"evidence_id\": \"ev_90af4de92e26a9ad5e0eaacc\",\n      \"document_id\": \"PMID:42332319\",\n      \"title\": \"Hip Arthroscopy After Total Hip Arthroplasty: A Current Review of Indications, Techniques, and Outcomes.\",\n      \"passage_text\": \"THA with robust support for iliopsoas pathology and emerging evidence and outcomes for less common indications. Future research will both expand and narrow these indications as diagnostic criteria, patient selection, and surgical techniques are refined.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/42332319\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"review-article\",\n        \"Review\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1007/s12178-026-10039-6\",\n      \"pmid\": \"42332319\",\n      \"pmcid\": \"PMC13287287\",\n      \"retrieval_query\": \"postoperative femoral nerve injury hip flexion weakness differential diagnosis\",\n      \"retrieved_at\": \"2026-09-28T10:41:29.733354+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/5af57804caf94636bc8b9f757761c8ea.json\"\n    },\n    {\n      \"evidence_id\": \"ev_7fdd2e4a3fa86f2b69f2fd7a\",\n      \"document_id\": \"PMID:41869114\",\n      \"title\": \"A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.\",\n      \"passage_text\": \"Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/41869114\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"review-article\",\n        \"Review\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.7759/cureus.103887\",\n      \"pmid\": \"41869114\",\n      \"pmcid\": \"PMC13005168\",\n      \"retrieval_query\": \"postoperative femoral nerve injury hip flexion weakness differential diagnosis\",\n      \"retrieved_at\": \"2026-09-28T10:41:29.733354+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/5af57804caf94636bc8b9f757761c8ea.json\"\n    }\n  ],\n  \"hit_count\": 450,\n  \"query\": \"postoperative femoral nerve injury hip flexion weakness differential diagnosis\",\n  \"raw_files\": [\n    \"raw/5af57804caf94636bc8b9f757761c8ea.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "lower extremity mononeuropathies localization anterior thigh dysesthesia quadriceps weakness review",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 1.5470000000004802,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"lower extremity mononeuropathies localization anterior thigh dysesthesia quadriceps weakness review\",\n  \"raw_files\": [\n    \"raw/186ba4e4f14b4f9884dd9926c9c6473d.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "args": {
+        "evidence_ids": [
+          "ev_1a42ab75b769f624a52f6d2a",
+          "ev_7fdd2e4a3fa86f2b69f2fd7a",
+          "ev_50ac5e4ef89e1ecdb3f0a5fb"
+        ],
+        "relevance_scores": [
+          2,
+          2,
+          0
+        ],
+        "reasons": [
+          "Revisión narrativa sobre trastornos del plexo lumbar e injurias iatrogénicas. Útil para contextualizar localización femoral/lumbar con debilidad de flexión de cadera y extensión de rodilla y síntomas sensitivos anteriores de muslo. Limitación: no se centra específicamente en neuropatía femoral posginecológica ni compara de forma detallada con meralgia parestésica u otras mononeuropatías.",
+          "Revisión de lesiones nerviosas periféricas perioperatorias. Describe patrones clínicos de neuropatías de extremidad inferior relacionadas con posicionamiento quirúrgico y utilidad del examen neurológico/electrodiagnóstico para localización. Limitación: el resumen menciona más frecuentemente nervio femorocutáneo lateral, ciático y fibular; la información específica de nervio femoral es limitada en el fragmento recuperado.",
+          "Serie de casos sobre síndrome compartimental asociado a posición quirúrgica. Relación débil con la pregunta diagnóstica; no aporta características clínicas diferenciales de neuropatía femoral."
+        ]
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "seconds": 0.0,
+      "response": {
+        "recorded": 3
+      }
+    }
+  ],
+  "results_before_selection": [
+    {
+      "retrieval_result_id": "ev_1a42ab75b769f624a52f6d2a",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+      "source": "europe_pmc",
+      "title": "Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.",
+      "passage": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+      "document_id": "PMID:42650912",
+      "url": "https://europepmc.org/article/MED/42650912",
+      "pmid": "42650912",
+      "rank": 1,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+      "raw_metadata": {
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "document_id": "PMID:42650912",
+        "title": "Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.",
+        "passage_text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/42650912",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "doi": "10.3390/diagnostics16162509",
+        "pmid": "42650912",
+        "pmcid": "PMC13510788",
+        "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+        "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42650912",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión narrativa sobre trastornos del plexo lumbar e injurias iatrogénicas. Útil para contextualizar localización femoral/lumbar con debilidad de flexión de cadera y extensión de rodilla y síntomas sensitivos anteriores de muslo. Limitación: no se centra específicamente en neuropatía femoral posginecológica ni compara de forma detallada con meralgia parestésica u otras mononeuropatías."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_50ac5e4ef89e1ecdb3f0a5fb",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+      "source": "europe_pmc",
+      "title": "Well-leg compartment syndrome after orthopedic surgery in the hemi-lithotomy position: a three-case series and literature review.",
+      "passage": "Well-leg compartment syndrome (WLCS) is an acute compartment syndrome developing in an uninjured limb, classically associated with lithotomy or hemi-lithotomy positioning. We report three cases of WLCS following femoral fixation performed on a traction table with the contralateral limb positioned in hemi-lithotomy and review previously reported orthopedic and trauma-related cases. Diagnostic, treatment, and prevention recommendations are derived from the most recent available literature. Most reported orthopedic cases occur after femoral intramedullary nailing. Reported risk factors include prolonged continuous elevation (≥4 h), increased body mass-index, head-down tilt, hypovolemia, forced ankle dorsiflexion, calf-supported positioning, intraoperative hypotension, and increased external pressure. WLCS appears to be largely preventable. Diagnosis is primarily clinical, and fasciotomy should not be delayed. When indicated, two-incision, four-compartment decompression remains the recommended approach, whereas selective fasciotomy is discouraged.",
+      "document_id": "PMID:42381715",
+      "url": "https://europepmc.org/article/MED/42381715",
+      "pmid": "42381715",
+      "rank": 2,
+      "score": 0,
+      "raw_source_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+      "raw_metadata": {
+        "evidence_id": "ev_50ac5e4ef89e1ecdb3f0a5fb",
+        "document_id": "PMID:42381715",
+        "title": "Well-leg compartment syndrome after orthopedic surgery in the hemi-lithotomy position: a three-case series and literature review.",
+        "passage_text": "Well-leg compartment syndrome (WLCS) is an acute compartment syndrome developing in an uninjured limb, classically associated with lithotomy or hemi-lithotomy positioning. We report three cases of WLCS following femoral fixation performed on a traction table with the contralateral limb positioned in hemi-lithotomy and review previously reported orthopedic and trauma-related cases. Diagnostic, treatment, and prevention recommendations are derived from the most recent available literature. Most reported orthopedic cases occur after femoral intramedullary nailing. Reported risk factors include prolonged continuous elevation (≥4 h), increased body mass-index, head-down tilt, hypovolemia, forced ankle dorsiflexion, calf-supported positioning, intraoperative hypotension, and increased external pressure. WLCS appears to be largely preventable. Diagnosis is primarily clinical, and fasciotomy should not be delayed. When indicated, two-incision, four-compartment decompression remains the recommended approach, whereas selective fasciotomy is discouraged.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/42381715",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "Journal Article",
+          "Case Reports",
+          "case-report"
+        ],
+        "doi": "10.1093/jscr/rjag485",
+        "pmid": "42381715",
+        "pmcid": "PMC13317954",
+        "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+        "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42381715",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 0,
+            "reason": "Serie de casos sobre síndrome compartimental asociado a posición quirúrgica. Relación débil con la pregunta diagnóstica; no aporta características clínicas diferenciales de neuropatía femoral."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_b54b16650df39f19f9d67725",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+      "source": "europe_pmc",
+      "title": "Differentiating Sciatica from Hip Osteoarthritis: Diagnostic Challenges and the Role of the Athena Sign.",
+      "passage": "Background/Objectives : Sciatica and hip osteoarthritis (OA) are common causes of lower extremity pain and functional impairment. Because both conditions may produce overlapping symptoms, distinguishing them can be challenging. Misdiagnosis may lead to inappropriate treatment, delayed intervention and unnecessary procedures. In addition, the frequent coexistence of hip and lumbar degenerative pathology, commonly referred to as hip-spine syndrome, further complicates diagnostic evaluation. This review aims to examine current diagnostic strategies used to differentiate lumbar radiculopathy from hip OA and to introduce the Athena Sign, which is presented as a preliminary, hypothesis-generating clinical observation requiring prospective validation.  Methods : A narrative review of the literature was performed focusing on the pathophysiology, clinical presentation, differential diagnosis, physical examination and imaging evaluation of sciatica and hip OA. Particular emphasis was placed on clinical examination techniques and diagnostic injections used to identify the primary pain generator.  Results : Both conditions share overlapping symptom patterns and inflammatory mechanisms, which may obscure the source of pain. Careful assessment of gait, hip range of motion, neurological findings and provocative maneuvers remains essential for accurate diagnosis. Imaging findings should be interpreted in conjunction with clinical examination due to the high prevalence of asymptomatic degenerative changes. The Athena Sign, observed with internal and external rotation of the hips in a prone position with the knee flexed, is associated with anterior intra-articular hip pathology and may provide an additional diagnostic indicator in patients with ambiguous hip-spine presentations.",
+      "document_id": "PMID:42650919",
+      "url": "https://europepmc.org/article/MED/42650919",
+      "pmid": "42650919",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+      "raw_metadata": {
+        "evidence_id": "ev_b54b16650df39f19f9d67725",
+        "document_id": "PMID:42650919",
+        "title": "Differentiating Sciatica from Hip Osteoarthritis: Diagnostic Challenges and the Role of the Athena Sign.",
+        "passage_text": "Background/Objectives : Sciatica and hip osteoarthritis (OA) are common causes of lower extremity pain and functional impairment. Because both conditions may produce overlapping symptoms, distinguishing them can be challenging. Misdiagnosis may lead to inappropriate treatment, delayed intervention and unnecessary procedures. In addition, the frequent coexistence of hip and lumbar degenerative pathology, commonly referred to as hip-spine syndrome, further complicates diagnostic evaluation. This review aims to examine current diagnostic strategies used to differentiate lumbar radiculopathy from hip OA and to introduce the Athena Sign, which is presented as a preliminary, hypothesis-generating clinical observation requiring prospective validation.  Methods : A narrative review of the literature was performed focusing on the pathophysiology, clinical presentation, differential diagnosis, physical examination and imaging evaluation of sciatica and hip OA. Particular emphasis was placed on clinical examination techniques and diagnostic injections used to identify the primary pain generator.  Results : Both conditions share overlapping symptom patterns and inflammatory mechanisms, which may obscure the source of pain. Careful assessment of gait, hip range of motion, neurological findings and provocative maneuvers remains essential for accurate diagnosis. Imaging findings should be interpreted in conjunction with clinical examination due to the high prevalence of asymptomatic degenerative changes. The Athena Sign, observed with internal and external rotation of the hips in a prone position with the knee flexed, is associated with anterior intra-articular hip pathology and may provide an additional diagnostic indicator in patients with ambiguous hip-spine presentations.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/42650919",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "doi": "10.3390/diagnostics16162515",
+        "pmid": "42650919",
+        "pmcid": "PMC13511691",
+        "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+        "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42650919",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_8156105afecf717aca664e9b",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+      "source": "europe_pmc",
+      "title": "Differentiating Sciatica from Hip Osteoarthritis: Diagnostic Challenges and the Role of the Athena Sign.",
+      "passage": "Conclusions : A systematic diagnostic approach integrating clinical examination, imaging and targeted diagnostic injections is essential for distinguishing between lumbar radiculopathy and hip OA. Recognition of dynamic clinical findings such as the Athena Sign may further improve diagnostic accuracy and guide appropriate management in patients presenting with overlapping hip and lumbar symptoms.",
+      "document_id": "PMID:42650919",
+      "url": "https://europepmc.org/article/MED/42650919",
+      "pmid": "42650919",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+      "raw_metadata": {
+        "evidence_id": "ev_8156105afecf717aca664e9b",
+        "document_id": "PMID:42650919",
+        "title": "Differentiating Sciatica from Hip Osteoarthritis: Diagnostic Challenges and the Role of the Athena Sign.",
+        "passage_text": "Conclusions : A systematic diagnostic approach integrating clinical examination, imaging and targeted diagnostic injections is essential for distinguishing between lumbar radiculopathy and hip OA. Recognition of dynamic clinical findings such as the Athena Sign may further improve diagnostic accuracy and guide appropriate management in patients presenting with overlapping hip and lumbar symptoms.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/42650919",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "doi": "10.3390/diagnostics16162515",
+        "pmid": "42650919",
+        "pmcid": "PMC13511691",
+        "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+        "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42650919",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_665cb42e10e5d15eee9737d7",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+      "source": "europe_pmc",
+      "title": "Hip Arthroscopy After Total Hip Arthroplasty: A Current Review of Indications, Techniques, and Outcomes.",
+      "passage": "Purpose of review Persistent pain after total hip arthroplasty (THA) is a common complication requiring extensive diagnostic effort and is often associated with potentially invasive and morbid treatment options. With THA volume expected to steadily increase there is a similarly growing need for creative and effective diagnostic and therapeutic options for these clinically challenging patients. Hip arthroscopy has emerged as a promising tool in the setting of persistent pain after THA with expanding indications and promising outcomes. The purpose of this article was to provide a review of the current state of literature regarding arthroscopic and endoscopic solutions for common causes of persistent pain after THA with a focus on patient selection, indications, surgical considerations, outcomes, and complications. Recent findings The most common indication for hip arthroscopy after THA is iliopsoas tendinopathy, showing excellent outcomes with symptom resolution in greater than 90% of patients after arthroscopic iliopsoas release or lengthening. The second most common indication is diagnostic arthroscopy in the setting of otherwise negative extensive work-up, which has shown diagnostic value for occult implant loosening, capsular fibrosis, and metal hypersensitivity. Endoscopic decompression for the treatment of ischiofemoral impingement and sciatic nerve decompression has also shown consistent improvements in pain and function. In addition to these well described indications, future utilization of hip arthroscopy for loose body removal, capsular plication for instability, and management of prosthetic joint infection are potentially emerging indications. Hip arthroscopy after THA is a safe and effective tool for the management of common causes of persistent pain after",
+      "document_id": "PMID:42332319",
+      "url": "https://europepmc.org/article/MED/42332319",
+      "pmid": "42332319",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+      "raw_metadata": {
+        "evidence_id": "ev_665cb42e10e5d15eee9737d7",
+        "document_id": "PMID:42332319",
+        "title": "Hip Arthroscopy After Total Hip Arthroplasty: A Current Review of Indications, Techniques, and Outcomes.",
+        "passage_text": "Purpose of review Persistent pain after total hip arthroplasty (THA) is a common complication requiring extensive diagnostic effort and is often associated with potentially invasive and morbid treatment options. With THA volume expected to steadily increase there is a similarly growing need for creative and effective diagnostic and therapeutic options for these clinically challenging patients. Hip arthroscopy has emerged as a promising tool in the setting of persistent pain after THA with expanding indications and promising outcomes. The purpose of this article was to provide a review of the current state of literature regarding arthroscopic and endoscopic solutions for common causes of persistent pain after THA with a focus on patient selection, indications, surgical considerations, outcomes, and complications. Recent findings The most common indication for hip arthroscopy after THA is iliopsoas tendinopathy, showing excellent outcomes with symptom resolution in greater than 90% of patients after arthroscopic iliopsoas release or lengthening. The second most common indication is diagnostic arthroscopy in the setting of otherwise negative extensive work-up, which has shown diagnostic value for occult implant loosening, capsular fibrosis, and metal hypersensitivity. Endoscopic decompression for the treatment of ischiofemoral impingement and sciatic nerve decompression has also shown consistent improvements in pain and function. In addition to these well described indications, future utilization of hip arthroscopy for loose body removal, capsular plication for instability, and management of prosthetic joint infection are potentially emerging indications. Hip arthroscopy after THA is a safe and effective tool for the management of common causes of persistent pain after",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/42332319",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "doi": "10.1007/s12178-026-10039-6",
+        "pmid": "42332319",
+        "pmcid": "PMC13287287",
+        "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+        "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42332319",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_90af4de92e26a9ad5e0eaacc",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+      "source": "europe_pmc",
+      "title": "Hip Arthroscopy After Total Hip Arthroplasty: A Current Review of Indications, Techniques, and Outcomes.",
+      "passage": "THA with robust support for iliopsoas pathology and emerging evidence and outcomes for less common indications. Future research will both expand and narrow these indications as diagnostic criteria, patient selection, and surgical techniques are refined.",
+      "document_id": "PMID:42332319",
+      "url": "https://europepmc.org/article/MED/42332319",
+      "pmid": "42332319",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+      "raw_metadata": {
+        "evidence_id": "ev_90af4de92e26a9ad5e0eaacc",
+        "document_id": "PMID:42332319",
+        "title": "Hip Arthroscopy After Total Hip Arthroplasty: A Current Review of Indications, Techniques, and Outcomes.",
+        "passage_text": "THA with robust support for iliopsoas pathology and emerging evidence and outcomes for less common indications. Future research will both expand and narrow these indications as diagnostic criteria, patient selection, and surgical techniques are refined.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/42332319",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "doi": "10.1007/s12178-026-10039-6",
+        "pmid": "42332319",
+        "pmcid": "PMC13287287",
+        "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+        "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42332319",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+      "source": "europe_pmc",
+      "title": "A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.",
+      "passage": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.",
+      "document_id": "PMID:41869114",
+      "url": "https://europepmc.org/article/MED/41869114",
+      "pmid": "41869114",
+      "rank": 5,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+      "raw_metadata": {
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "document_id": "PMID:41869114",
+        "title": "A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.",
+        "passage_text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/41869114",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "doi": "10.7759/cureus.103887",
+        "pmid": "41869114",
+        "pmcid": "PMC13005168",
+        "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+        "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/41869114",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de lesiones nerviosas periféricas perioperatorias. Describe patrones clínicos de neuropatías de extremidad inferior relacionadas con posicionamiento quirúrgico y utilidad del examen neurológico/electrodiagnóstico para localización. Limitación: el resumen menciona más frecuentemente nervio femorocutáneo lateral, ciático y fibular; la información específica de nervio femoral es limitada en el fragmento recuperado."
+          }
+        ]
+      }
+    }
+  ],
+  "result_count": 7,
+  "selection_rule": "max_agent_relevance_then_source_rank; uncalibrated LLM scores"
+}

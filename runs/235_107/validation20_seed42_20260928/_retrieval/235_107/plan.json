@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Severe aplastic anemia in an older adult",
+    "Initial therapeutic approach for severe aplastic anemia",
+    "Role of allogeneic hematopoietic stem cell transplantation versus immunosuppressive therapy",
+    "Use of antithymocyte globulin and cyclosporine in aplastic anemia",
+    "Supportive transfusion/hemotherapy measures in aplastic anemia"
+  ],
+  "rationale": "The question asks for the fundamental therapeutic approach in severe aplastic anemia in a 71-year-old patient. Current guideline recommendations are central because management is strongly age- and donor-dependent, particularly regarding first-line immunosuppressive therapy versus allogeneic transplantation. Complementary literature searches can identify comparative outcomes in older adults and evidence supporting standard immunosuppressive regimens.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify current guideline recommendations for first-line treatment of severe aplastic anemia in older adults, including indications for immunosuppressive therapy versus allogeneic stem cell transplantation and supportive care.",
+      "queries": [
+        "severe aplastic anemia guideline first line treatment older adults",
+        "aplastic anemia NCCN guideline antithymocyte globulin cyclosporine",
+        "British Society Haematology aplastic anaemia treatment guideline",
+        "EBMT recommendations severe aplastic anemia transplantation elderly"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve key studies and reviews comparing outcomes of immunosuppressive therapy and allogeneic transplantation in severe aplastic anemia, especially in elderly patients.",
+      "queries": [
+        "severe aplastic anemia elderly immunosuppressive therapy antithymocyte globulin cyclosporine outcomes",
+        "allogeneic stem cell transplantation versus immunosuppressive therapy severe aplastic anemia older adults",
+        "review first line treatment severe aplastic anemia ATG cyclosporine",
+        "severe aplastic anemia supportive care transfusion review"
+      ]
+    }
+  ]
+}

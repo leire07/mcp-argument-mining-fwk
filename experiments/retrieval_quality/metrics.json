@@ -1,0 +1,24 @@
+{
+  "n_cases_evaluated": 20,
+  "n_evidence_records_annotated": 118,
+  "strict_relevance_precision": 0.7372881355932204,
+  "broad_relevance_rate": 1.0,
+  "useful_evidence_rate": 0.7627118644067796,
+  "case_relevance_coverage": 0.9,
+  "case_useful_coverage": 0.9,
+  "mean_relevant_records_per_case": 4.35,
+  "mean_useful_records_per_case": 4.5,
+  "counts": {
+    "relevant": 87,
+    "partial": 31,
+    "irrelevant": 0,
+    "useful": 90,
+    "cases_with_relevant_evidence": 18,
+    "cases_with_useful_evidence": 18
+  },
+  "notes": {
+    "coverage_denominator_includes_zero_evidence_cases": true,
+    "multi_agent_records": "A record is counted once under each retrieved_by value listed in the annotation CSV.",
+    "global_exhaustive_retrieval_metric": "Not computed because no exhaustive external evidence gold standard exists."
+  }
+}

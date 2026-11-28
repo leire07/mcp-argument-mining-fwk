@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "13_150",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "4- A cholangioresonance will be performed to delimit the cyst and a laparotomy will be indicated for resection of the cyst and anastomosis of the biliary tract.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-13_150",
+    "timestamp": "2026-10-03T17:33:50.959763+00:00",
+    "prompt_sha256": "14bc7b6293c5b6449e0c928b3b715efa5bd9d2ea59197613e1493111c79fdb76",
+    "input_hashes": {
+      "case": "e47a3ef98b6e62131f2e33b77fdfce8954b5244068cd837bbcfe5ada16c1e854"
+    },
+    "provider_response_id": "chatcmpl-EUxuIB8Mtr34X8hvh3Gw27Q7VXMHc"
+  },
+  {
+    "case_id": "13_150",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "4- A cholangioresonance will be performed to delimit the cyst and a laparotomy will be indicated for resection of the cyst and anastomosis of the biliary tract.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-13_150",
+    "timestamp": "2026-10-03T17:33:51.377541+00:00",
+    "prompt_sha256": "9904fd86d12c135355190ebf741d9a6fc393ee13d48b916c981b829932d4cf6e",
+    "input_hashes": {
+      "case": "e47a3ef98b6e62131f2e33b77fdfce8954b5244068cd837bbcfe5ada16c1e854",
+      "evidence": "4df8785aa2908cdc4077c56f88159b38cff190782ab6e9f7e871c45edbb9284d"
+    },
+    "provider_response_id": "chatcmpl-EUxuJCCqcquN8okMNK5KevkzwKBQx"
+  },
+  {
+    "case_id": "13_150",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "4- A cholangioresonance will be performed to delimit the cyst and a laparotomy will be indicated for resection of the cyst and anastomosis of the biliary tract.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-13_150",
+    "timestamp": "2026-10-03T17:33:51.853507+00:00",
+    "prompt_sha256": "91ac76e77d616959cb01240f75bc7d09b80dd8742a10dddbfe51ff39452073ce",
+    "input_hashes": {
+      "case": "e47a3ef98b6e62131f2e33b77fdfce8954b5244068cd837bbcfe5ada16c1e854",
+      "propositions": "4372cd60c24710064c30702c722545e24296f95a5c4004c4bbf347320fb438c2"
+    },
+    "provider_response_id": "chatcmpl-EUxuJ1hiY3NURWE1DWE8fUknuVfv6"
+  },
+  {
+    "case_id": "13_150",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "4- A cholangioresonance will be performed to delimit the cyst and a laparotomy will be indicated for resection of the cyst and anastomosis of the biliary tract.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-13_150",
+    "timestamp": "2026-10-03T17:33:53.011786+00:00",
+    "prompt_sha256": "7f6b84ee24686bc64128ffc459a687274e91d7cfc2ea5966c2e7d34a3117b352",
+    "input_hashes": {
+      "case": "e47a3ef98b6e62131f2e33b77fdfce8954b5244068cd837bbcfe5ada16c1e854",
+      "xaif": "598e1c947211432b709264a2b68eea5d189b03b7bbad7430a8d000f91cda5864",
+      "provenance": "ba5de37418a3c973563e919f31398ebe20ab2f47f0572832f324a81069459767"
+    },
+    "provider_response_id": "chatcmpl-EUxuKdIo6agVkUeUaHjBKuyTj3E4L"
+  }
+]

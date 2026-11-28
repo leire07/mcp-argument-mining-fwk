@@ -1,0 +1,14 @@
+{
+  "case_id": "504_87",
+  "evidence_id": "ev_4a2e3299a1479a322565a1dc",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nGiven sudden-onset obsessive-compulsive disorder (OCD) in a 9-year-old boy who also has tics and chorea as neurologic manifestations, an infection by should be ruled out:\n\nClinical question:\nGiven sudden-onset obsessive-compulsive disorder (OCD) in a 9-year-old boy who also has tics and chorea as neurologic manifestations, an infection by should be ruled out:\n\nEvidence passage:\nIntroduction Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infection (PANDAS) remains a controversial diagnosis and it is unclear how frequently it is encountered in clinical practice. Our study aimed to determine how many children with acute-onset tics and/or Obsessive-Compulsive Disorder (OCD) met criteria for PANDAS. Materials and methods A retrospective review was performed on 39 children who presented to a movement disorders clinic with acute-onset tics or OCD from 2005 to 2012. Results Out of 284 patients seen over the course of 7 years, only 39 had acute-onset tics and/or OCD symptoms. None of the 39 children who presented to us acutely met full criteria for PANDAS. Thirty-eight percent had no association between their symptoms and group A beta-hemolytic streptococcal infection, while 54% had prior inconclusive laboratory testing done and no exacerbations during the course of the study. Only 8% of patients had an acute exacerbation after their initial visit; however, testing for GAHBS in these patients was negative Discussion: Our results support the notion that PANDAS, if it exists, is an exceedingly rare diagnosis encountered in a pediatric movement disorder clinic. While none of our patients met criteria for PANDAS, two with acute-onset OCD would have met criteria for pediatric acute-onset neuropsychiatric syndrome (PANS) indicating that PANS may be a more appropriate diagnosis.\n",
+  "prompt_sha256": "e8754e51ee2e6149cea9eec6473c8c90f7c735ad833d2c035334a8cd0a08f110",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSRDhGsJDVSVeRb5qIv9hG5EH67",
+  "timestamp": "2026-10-07T19:19:12.301217+00:00",
+  "elapsed_seconds": 0.809,
+  "gold_opened": false
+}

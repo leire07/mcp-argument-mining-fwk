@@ -1,0 +1,14 @@
+{
+  "case_id": "52_144",
+  "evidence_id": "ev_04a7def1b90b85f4c694052b",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 36-year-old patient from another culture who has been living in Spain for the last 4 years presents at a National Health Service office.\nHe reports presenting with anxious symptoms and depressive mood for the last 10 months.\nThis condition moderately interferes with her daily activities.\nShe has no previous psychiatric history.\nThis situation is the result of the death, in a car accident, of an older brother with whom he was very close.\n\nClinical question:\nIndicate which of the following diagnoses is appropriate:\n\nEvidence passage:\nGrief is a near-universal yet profoundly traumatic human experience, symbolizing a testament to the depth of our emotional bonds while reminding us of life's fragility. Although most individuals adapt to loss over time, 3-10% develop Prolonged Grief Disorder (PGD), a chronic and debilitating condition recognized in both the DSM-5-TR and ICD-11. Older adults are particularly vulnerable: PGD in later life poses significant public health risks, including adverse physical health outcomes, cognitive decline, and increased premature mortality, underscoring the urgent need for early identification and effective interventions in this population. This narrative review examines psychological, social, and neurobiological perspectives on grief, highlighting distinctions between acute, integrated, and PGD trajectories. We trace the evolution of PGD as a diagnostic entity and review its risk factors, clinical presentation, comorbidities, assessment, and current treatment approaches. We then propose a neurobiological model of late-life PGD, grounded in cognitive neuroscience and emphasizing the roles of key intrinsic brain networks: the Salience Network, Default Mode Network, and Executive Control Network. Finally, we outline future directions for the field, calling for neuroimaging studies that integrate biological markers with psychosocial factors to refine diagnosis and inform targeted interventions. This review advocates for a biopsychosocial framework to advance understanding and treatment of PGD in older adults.\n",
+  "prompt_sha256": "de1f18f09d4ecbbba1d4246ddf3a635b6bf2f0ac60f50dfc7795ed984b6432c7",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRS8UQLpv8nb8qPYYrinvMQkjlCe",
+  "timestamp": "2026-10-07T19:18:53.773503+00:00",
+  "elapsed_seconds": 1.146,
+  "gold_opened": false
+}

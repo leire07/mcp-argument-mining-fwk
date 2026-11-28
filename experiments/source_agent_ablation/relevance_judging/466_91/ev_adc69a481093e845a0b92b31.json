@@ -1,0 +1,14 @@
+{
+  "case_id": "466_91",
+  "evidence_id": "ev_adc69a481093e845a0b92b31",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nAn 11-year-old, 6-month-old, premenarchal girl with known idiopathic scoliosis.\nThe spine x-ray performed 6 months ago showed a left thoracolumbar curve of 18º (Cobb angle).\nThe current x-ray shows a Cobb angle of 28º, with an iliac crest maturation (Risser's sign) of 2.\n\nClinical question:\nAt this stage of evolution, what is the most appropriate treatment to try to stop the progression of the curve?\n\nEvidence passage:\nBased on the knowledge of the natural history of idiopathic scoliosis, factors of progression and on the SOSORT experts' opinion, guidelines are proposed for clinicians treating children and adolescents with idiopathic scoliosis, including the timing and course of brace treatment and the types of exercises.\n",
+  "prompt_sha256": "02585ac2d0bcdf225d82528df9f9d71b594886b13adff157941cb7895394327a",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTPC3FUM6OojarJQQ0mpFjEaOPQ",
+  "timestamp": "2026-10-07T19:20:11.954447+00:00",
+  "elapsed_seconds": 0.95,
+  "gold_opened": false
+}

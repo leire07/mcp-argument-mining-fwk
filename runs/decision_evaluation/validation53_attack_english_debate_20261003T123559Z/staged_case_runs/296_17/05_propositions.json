@@ -1,0 +1,1160 @@
+{
+  "schema_version": "1.0",
+  "count": 14,
+  "backend_calls": [
+    {
+      "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "950277df2fa78012a77675183909b3fe9289571d10a3240617dfdc582fc81c2b",
+      "response_sha256": "c21c2fbccf32c8b36a7da1da60aa3db3fa1f450048e7839a58fa86715cfb1acf",
+      "started_at": "2026-09-28T12:46:44.349620+00:00",
+      "completed_at": "2026-09-28T12:46:44.832264+00:00",
+      "attempts": 1
+    },
+    {
+      "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "d9f252bc9590c4962fd4a18753443b056cd0b22dbb1667d934a1becc39f1176c",
+      "response_sha256": "728d5eec7df727aefb3d436724a11f89f1b4abc3146a9fa178342a97da2ac964",
+      "started_at": "2026-09-28T12:46:44.838272+00:00",
+      "completed_at": "2026-09-28T12:46:45.324460+00:00",
+      "attempts": 1
+    },
+    {
+      "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "024f572a2b30c80b22320ce5f2219573d5a919e9564f76e7316635d62fa02cb9",
+      "response_sha256": "247aa9396fe369f296401aa56d51379edfa45194110b3a3716378da7ae06b964",
+      "started_at": "2026-09-28T12:46:45.329460+00:00",
+      "completed_at": "2026-09-28T12:46:45.803513+00:00",
+      "attempts": 1
+    }
+  ],
+  "propositions": [
+    {
+      "proposition_id": "cl_6b24944cea73623aae75c1cc",
+      "text": "PJP occurs predominantly in patients with HIV infection with a CD4 count of less than 200.",
+      "type": null,
+      "source_span_id": "sp_57d8bc17f5e5ab692ecb24ff",
+      "evidence_id": "ev_253b4b26b60ab281370f32c6",
+      "l_node_id": "1",
+      "i_node_id": "4",
+      "provenance": {
+        "evidence_id": "ev_253b4b26b60ab281370f32c6",
+        "passage_text": "PJP occurs predominantly in patients with HIV infection with a CD4 count of less than 200. Although the incidence of PJP has been decreasing since the advent of HAART, PJP remains the most common opportunistic infection in HIV patients and accounts for the highest proportion of AIDS-related deaths [2]. Patients with PJP always present with subacute to chronic low-grade fever, cough, and progressive exertional shortness of breath [3]. Sudden onset of new or worsening respiratory symptoms in patients with PJP may indicate the development of PJP-related complications, including pneumothorax.",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 90,
+          "text": "PJP occurs predominantly in patients with HIV infection with a CD4 count of less than 200."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/articles/PMC7046012",
+          "content_type": "full_text",
+          "section": "Discussion",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "tension pneumothorax presentation dry cough fever HIV Pneumocystis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC7046012",
+            "retrieved_at": "2026-09-28T12:46:07.253478+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f5969c2e152942579593b04b4dd4d6a6.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Describe la presentación típica de PJP en VIH (fiebre baja, tos seca, disnea progresiva, CD4 <200) y que el empeoramiento súbito sugiere neumotórax; coincide estrechamente con el caso. Limitación: artículo narrativo/caso, no estudio comparativo."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "950277df2fa78012a77675183909b3fe9289571d10a3240617dfdc582fc81c2b",
+        "response_sha256": "c21c2fbccf32c8b36a7da1da60aa3db3fa1f450048e7839a58fa86715cfb1acf",
+        "started_at": "2026-09-28T12:46:44.349620+00:00",
+        "completed_at": "2026-09-28T12:46:44.832264+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_253b4b26b60ab281370f32c6.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_253b4b26b60ab281370f32c6.json"
+    },
+    {
+      "proposition_id": "cl_193e8f17eea7fa5f588a436a",
+      "text": "Although the incidence of PJP has been decreasing since the advent of HAART, PJP remains the most common opportunistic infection in HIV patients and accounts for the highest proportion of AIDS-related deaths [2].",
+      "type": null,
+      "source_span_id": "sp_6e96fb7e9fe1be127f528a05",
+      "evidence_id": "ev_253b4b26b60ab281370f32c6",
+      "l_node_id": "2",
+      "i_node_id": "6",
+      "provenance": {
+        "evidence_id": "ev_253b4b26b60ab281370f32c6",
+        "passage_text": "PJP occurs predominantly in patients with HIV infection with a CD4 count of less than 200. Although the incidence of PJP has been decreasing since the advent of HAART, PJP remains the most common opportunistic infection in HIV patients and accounts for the highest proportion of AIDS-related deaths [2]. Patients with PJP always present with subacute to chronic low-grade fever, cough, and progressive exertional shortness of breath [3]. Sudden onset of new or worsening respiratory symptoms in patients with PJP may indicate the development of PJP-related complications, including pneumothorax.",
+        "source_span": {
+          "start_char": 91,
+          "end_char": 303,
+          "text": "Although the incidence of PJP has been decreasing since the advent of HAART, PJP remains the most common opportunistic infection in HIV patients and accounts for the highest proportion of AIDS-related deaths [2]."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/articles/PMC7046012",
+          "content_type": "full_text",
+          "section": "Discussion",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "tension pneumothorax presentation dry cough fever HIV Pneumocystis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC7046012",
+            "retrieved_at": "2026-09-28T12:46:07.253478+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f5969c2e152942579593b04b4dd4d6a6.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Describe la presentación típica de PJP en VIH (fiebre baja, tos seca, disnea progresiva, CD4 <200) y que el empeoramiento súbito sugiere neumotórax; coincide estrechamente con el caso. Limitación: artículo narrativo/caso, no estudio comparativo."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "950277df2fa78012a77675183909b3fe9289571d10a3240617dfdc582fc81c2b",
+        "response_sha256": "c21c2fbccf32c8b36a7da1da60aa3db3fa1f450048e7839a58fa86715cfb1acf",
+        "started_at": "2026-09-28T12:46:44.349620+00:00",
+        "completed_at": "2026-09-28T12:46:44.832264+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_253b4b26b60ab281370f32c6.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_253b4b26b60ab281370f32c6.json"
+    },
+    {
+      "proposition_id": "cl_550c41c268705e0894789cc1",
+      "text": "Patients with PJP always present with subacute to chronic low-grade fever, cough, and progressive exertional shortness of breath [3].",
+      "type": null,
+      "source_span_id": "sp_95a97b44274a6e0f9850feac",
+      "evidence_id": "ev_253b4b26b60ab281370f32c6",
+      "l_node_id": "3",
+      "i_node_id": "8",
+      "provenance": {
+        "evidence_id": "ev_253b4b26b60ab281370f32c6",
+        "passage_text": "PJP occurs predominantly in patients with HIV infection with a CD4 count of less than 200. Although the incidence of PJP has been decreasing since the advent of HAART, PJP remains the most common opportunistic infection in HIV patients and accounts for the highest proportion of AIDS-related deaths [2]. Patients with PJP always present with subacute to chronic low-grade fever, cough, and progressive exertional shortness of breath [3]. Sudden onset of new or worsening respiratory symptoms in patients with PJP may indicate the development of PJP-related complications, including pneumothorax.",
+        "source_span": {
+          "start_char": 304,
+          "end_char": 437,
+          "text": "Patients with PJP always present with subacute to chronic low-grade fever, cough, and progressive exertional shortness of breath [3]."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/articles/PMC7046012",
+          "content_type": "full_text",
+          "section": "Discussion",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "tension pneumothorax presentation dry cough fever HIV Pneumocystis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC7046012",
+            "retrieved_at": "2026-09-28T12:46:07.253478+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f5969c2e152942579593b04b4dd4d6a6.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Describe la presentación típica de PJP en VIH (fiebre baja, tos seca, disnea progresiva, CD4 <200) y que el empeoramiento súbito sugiere neumotórax; coincide estrechamente con el caso. Limitación: artículo narrativo/caso, no estudio comparativo."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "950277df2fa78012a77675183909b3fe9289571d10a3240617dfdc582fc81c2b",
+        "response_sha256": "c21c2fbccf32c8b36a7da1da60aa3db3fa1f450048e7839a58fa86715cfb1acf",
+        "started_at": "2026-09-28T12:46:44.349620+00:00",
+        "completed_at": "2026-09-28T12:46:44.832264+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_253b4b26b60ab281370f32c6.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_253b4b26b60ab281370f32c6.json"
+    },
+    {
+      "proposition_id": "cl_7221c9966e2a508ac4dd2f25",
+      "text": "Sudden onset of new or worsening respiratory symptoms in patients with PJP may indicate the development of PJP-related complications, including pneumothorax.",
+      "type": null,
+      "source_span_id": "sp_01bff1625fe45f3baeaac820",
+      "evidence_id": "ev_253b4b26b60ab281370f32c6",
+      "l_node_id": "4",
+      "i_node_id": "10",
+      "provenance": {
+        "evidence_id": "ev_253b4b26b60ab281370f32c6",
+        "passage_text": "PJP occurs predominantly in patients with HIV infection with a CD4 count of less than 200. Although the incidence of PJP has been decreasing since the advent of HAART, PJP remains the most common opportunistic infection in HIV patients and accounts for the highest proportion of AIDS-related deaths [2]. Patients with PJP always present with subacute to chronic low-grade fever, cough, and progressive exertional shortness of breath [3]. Sudden onset of new or worsening respiratory symptoms in patients with PJP may indicate the development of PJP-related complications, including pneumothorax.",
+        "source_span": {
+          "start_char": 438,
+          "end_char": 595,
+          "text": "Sudden onset of new or worsening respiratory symptoms in patients with PJP may indicate the development of PJP-related complications, including pneumothorax."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/articles/PMC7046012",
+          "content_type": "full_text",
+          "section": "Discussion",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "tension pneumothorax presentation dry cough fever HIV Pneumocystis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC7046012",
+            "retrieved_at": "2026-09-28T12:46:07.253478+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f5969c2e152942579593b04b4dd4d6a6.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Describe la presentación típica de PJP en VIH (fiebre baja, tos seca, disnea progresiva, CD4 <200) y que el empeoramiento súbito sugiere neumotórax; coincide estrechamente con el caso. Limitación: artículo narrativo/caso, no estudio comparativo."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "950277df2fa78012a77675183909b3fe9289571d10a3240617dfdc582fc81c2b",
+        "response_sha256": "c21c2fbccf32c8b36a7da1da60aa3db3fa1f450048e7839a58fa86715cfb1acf",
+        "started_at": "2026-09-28T12:46:44.349620+00:00",
+        "completed_at": "2026-09-28T12:46:44.832264+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_253b4b26b60ab281370f32c6.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_253b4b26b60ab281370f32c6.json"
+    },
+    {
+      "proposition_id": "cl_ade41b4003bf333d6563cc0b",
+      "text": "Pneumocystis jirovecii pneumonia (PJP) is one of the most common causes of respiratory failure in patients with human immunodeficiency virus (HIV) infection, for which the mortality rate is approximately 10%.",
+      "type": null,
+      "source_span_id": "sp_aaf4484f9bb29fac5759d302",
+      "evidence_id": "ev_34be4b0c68d8dfb73418f66b",
+      "l_node_id": "1",
+      "i_node_id": "4",
+      "provenance": {
+        "evidence_id": "ev_34be4b0c68d8dfb73418f66b",
+        "passage_text": "Pneumocystis jirovecii pneumonia (PJP) is one of the most common causes of respiratory failure in patients with human immunodeficiency virus (HIV) infection, for which the mortality rate is approximately 10%. Spontaneous pneumothorax as a presentation of PJP has been reported with rising frequency, but tension pneumothorax as a presentation of PJP is rare. We reported a case of a middle-aged male with HIV infection who presented to our hospital with acute worsening shortness of breath and was later diagnosed with tension pneumothorax due to PJP. Physicians should suspect pneumothorax in patients with a clinical presentation of PJP who show rapid progressive respiratory deterioration.",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 208,
+          "text": "Pneumocystis jirovecii pneumonia (PJP) is one of the most common causes of respiratory failure in patients with human immunodeficiency virus (HIV) infection, for which the mortality rate is approximately 10%."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32140357/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "HIV spontaneous pneumothorax Pneumocystis jirovecii pneumonia",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32140357/",
+            "retrieved_at": "2026-09-28T12:45:54.677000+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/1892ada00be34bba85f5ee8f28d76c95.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Caso clínico directamente relevante: describe neumotórax a tensión asociado a Pneumocystis jirovecii en paciente con VIH, con deterioro respiratorio agudo sobre síntomas subagudos. Limitación: reporte de caso individual."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "d9f252bc9590c4962fd4a18753443b056cd0b22dbb1667d934a1becc39f1176c",
+        "response_sha256": "728d5eec7df727aefb3d436724a11f89f1b4abc3146a9fa178342a97da2ac964",
+        "started_at": "2026-09-28T12:46:44.838272+00:00",
+        "completed_at": "2026-09-28T12:46:45.324460+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_34be4b0c68d8dfb73418f66b.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_34be4b0c68d8dfb73418f66b.json"
+    },
+    {
+      "proposition_id": "cl_a7946f6323de153f7860f257",
+      "text": "Spontaneous pneumothorax as a presentation of PJP has been reported with rising frequency, but tension pneumothorax as a presentation of PJP is rare.",
+      "type": null,
+      "source_span_id": "sp_4851d765eb1132bb531bcfce",
+      "evidence_id": "ev_34be4b0c68d8dfb73418f66b",
+      "l_node_id": "2",
+      "i_node_id": "6",
+      "provenance": {
+        "evidence_id": "ev_34be4b0c68d8dfb73418f66b",
+        "passage_text": "Pneumocystis jirovecii pneumonia (PJP) is one of the most common causes of respiratory failure in patients with human immunodeficiency virus (HIV) infection, for which the mortality rate is approximately 10%. Spontaneous pneumothorax as a presentation of PJP has been reported with rising frequency, but tension pneumothorax as a presentation of PJP is rare. We reported a case of a middle-aged male with HIV infection who presented to our hospital with acute worsening shortness of breath and was later diagnosed with tension pneumothorax due to PJP. Physicians should suspect pneumothorax in patients with a clinical presentation of PJP who show rapid progressive respiratory deterioration.",
+        "source_span": {
+          "start_char": 209,
+          "end_char": 358,
+          "text": "Spontaneous pneumothorax as a presentation of PJP has been reported with rising frequency, but tension pneumothorax as a presentation of PJP is rare."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32140357/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "HIV spontaneous pneumothorax Pneumocystis jirovecii pneumonia",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32140357/",
+            "retrieved_at": "2026-09-28T12:45:54.677000+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/1892ada00be34bba85f5ee8f28d76c95.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Caso clínico directamente relevante: describe neumotórax a tensión asociado a Pneumocystis jirovecii en paciente con VIH, con deterioro respiratorio agudo sobre síntomas subagudos. Limitación: reporte de caso individual."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "d9f252bc9590c4962fd4a18753443b056cd0b22dbb1667d934a1becc39f1176c",
+        "response_sha256": "728d5eec7df727aefb3d436724a11f89f1b4abc3146a9fa178342a97da2ac964",
+        "started_at": "2026-09-28T12:46:44.838272+00:00",
+        "completed_at": "2026-09-28T12:46:45.324460+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_34be4b0c68d8dfb73418f66b.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_34be4b0c68d8dfb73418f66b.json"
+    },
+    {
+      "proposition_id": "cl_b92fb0f45f8c8c3f380c6c32",
+      "text": "We reported a case of a middle-aged male with HIV infection who presented to our hospital with acute worsening shortness of breath and was later diagnosed with tension pneumothorax due to PJP.",
+      "type": null,
+      "source_span_id": "sp_136f3ea1557e1ad08238bd16",
+      "evidence_id": "ev_34be4b0c68d8dfb73418f66b",
+      "l_node_id": "3",
+      "i_node_id": "8",
+      "provenance": {
+        "evidence_id": "ev_34be4b0c68d8dfb73418f66b",
+        "passage_text": "Pneumocystis jirovecii pneumonia (PJP) is one of the most common causes of respiratory failure in patients with human immunodeficiency virus (HIV) infection, for which the mortality rate is approximately 10%. Spontaneous pneumothorax as a presentation of PJP has been reported with rising frequency, but tension pneumothorax as a presentation of PJP is rare. We reported a case of a middle-aged male with HIV infection who presented to our hospital with acute worsening shortness of breath and was later diagnosed with tension pneumothorax due to PJP. Physicians should suspect pneumothorax in patients with a clinical presentation of PJP who show rapid progressive respiratory deterioration.",
+        "source_span": {
+          "start_char": 359,
+          "end_char": 551,
+          "text": "We reported a case of a middle-aged male with HIV infection who presented to our hospital with acute worsening shortness of breath and was later diagnosed with tension pneumothorax due to PJP."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32140357/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "HIV spontaneous pneumothorax Pneumocystis jirovecii pneumonia",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32140357/",
+            "retrieved_at": "2026-09-28T12:45:54.677000+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/1892ada00be34bba85f5ee8f28d76c95.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Caso clínico directamente relevante: describe neumotórax a tensión asociado a Pneumocystis jirovecii en paciente con VIH, con deterioro respiratorio agudo sobre síntomas subagudos. Limitación: reporte de caso individual."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "d9f252bc9590c4962fd4a18753443b056cd0b22dbb1667d934a1becc39f1176c",
+        "response_sha256": "728d5eec7df727aefb3d436724a11f89f1b4abc3146a9fa178342a97da2ac964",
+        "started_at": "2026-09-28T12:46:44.838272+00:00",
+        "completed_at": "2026-09-28T12:46:45.324460+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_34be4b0c68d8dfb73418f66b.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_34be4b0c68d8dfb73418f66b.json"
+    },
+    {
+      "proposition_id": "cl_961af35b7933df7b6f96dfea",
+      "text": "Physicians should suspect pneumothorax in patients with a clinical presentation of PJP who show rapid progressive respiratory deterioration.",
+      "type": null,
+      "source_span_id": "sp_5d7b6280891f48e17aacd1cd",
+      "evidence_id": "ev_34be4b0c68d8dfb73418f66b",
+      "l_node_id": "4",
+      "i_node_id": "10",
+      "provenance": {
+        "evidence_id": "ev_34be4b0c68d8dfb73418f66b",
+        "passage_text": "Pneumocystis jirovecii pneumonia (PJP) is one of the most common causes of respiratory failure in patients with human immunodeficiency virus (HIV) infection, for which the mortality rate is approximately 10%. Spontaneous pneumothorax as a presentation of PJP has been reported with rising frequency, but tension pneumothorax as a presentation of PJP is rare. We reported a case of a middle-aged male with HIV infection who presented to our hospital with acute worsening shortness of breath and was later diagnosed with tension pneumothorax due to PJP. Physicians should suspect pneumothorax in patients with a clinical presentation of PJP who show rapid progressive respiratory deterioration.",
+        "source_span": {
+          "start_char": 552,
+          "end_char": 692,
+          "text": "Physicians should suspect pneumothorax in patients with a clinical presentation of PJP who show rapid progressive respiratory deterioration."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32140357/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "HIV spontaneous pneumothorax Pneumocystis jirovecii pneumonia",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32140357/",
+            "retrieved_at": "2026-09-28T12:45:54.677000+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/1892ada00be34bba85f5ee8f28d76c95.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Caso clínico directamente relevante: describe neumotórax a tensión asociado a Pneumocystis jirovecii en paciente con VIH, con deterioro respiratorio agudo sobre síntomas subagudos. Limitación: reporte de caso individual."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "d9f252bc9590c4962fd4a18753443b056cd0b22dbb1667d934a1becc39f1176c",
+        "response_sha256": "728d5eec7df727aefb3d436724a11f89f1b4abc3146a9fa178342a97da2ac964",
+        "started_at": "2026-09-28T12:46:44.838272+00:00",
+        "completed_at": "2026-09-28T12:46:45.324460+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_34be4b0c68d8dfb73418f66b.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_34be4b0c68d8dfb73418f66b.json"
+    },
+    {
+      "proposition_id": "cl_82220f71009bfe11c9a99009",
+      "text": "HIV patients with active or previous Pneumocystis infection were found to have a higher risk of developing a pneumothorax [4].",
+      "type": null,
+      "source_span_id": "sp_0219032def64c0145f61977f",
+      "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+      "l_node_id": "1",
+      "i_node_id": "6",
+      "provenance": {
+        "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+        "passage_text": "HIV patients with active or previous Pneumocystis infection were found to have a higher risk of developing a pneumothorax [4]. Spontaneous pneumothorax following PJP can be explained by three possible mechanisms. First, PJP leads to severe inflammation of lung tissue, resulting in necrotizing alveolitis and a replacement of the normal lung parenchymal tissue with cysts and pneumatoceles, which later rupture and release air into the pleural space leading to pneumothorax [1]. Second, PJP may cause local subpleural necrosis of lung tissue leading to cavitation and formation of bronchopleural fistula and subsequently a pneumothorax [5]. Third, severe interstitial inflammation and later fibrosis from PJP can lead to a lung contracture with seepage of air from visceral pleura to the pleural space [6]. Besides, pneumothorax in patients with PJP may arise from diagnostic and therapeutic complications, including iatrogenic pneumothorax from bronchoscopy, barotrauma from mechanical ventilation, and apical disease changes in aerosolized pentamidine [7].",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 126,
+          "text": "HIV patients with active or previous Pneumocystis infection were found to have a higher risk of developing a pneumothorax [4]."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/articles/PMC7046012",
+          "content_type": "full_text",
+          "section": "Discussion",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "tension pneumothorax presentation dry cough fever HIV Pneumocystis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC7046012",
+            "retrieved_at": "2026-09-28T12:46:07.253478+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f5969c2e152942579593b04b4dd4d6a6.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Explica mecanismos fisiopatológicos del neumotórax secundario a PJP en pacientes VIH y la asociación reconocida entre infección por Pneumocystis y neumotórax espontáneo. Limitación: discusión basada en literatura previa y no comparación formal con tuberculosis o bullas enfisematosas."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "024f572a2b30c80b22320ce5f2219573d5a919e9564f76e7316635d62fa02cb9",
+        "response_sha256": "247aa9396fe369f296401aa56d51379edfa45194110b3a3716378da7ae06b964",
+        "started_at": "2026-09-28T12:46:45.329460+00:00",
+        "completed_at": "2026-09-28T12:46:45.803513+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_ed895cfb0a1753bc83a5bd29.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_ed895cfb0a1753bc83a5bd29.json"
+    },
+    {
+      "proposition_id": "cl_e753ed8e6df9b8f43fec23fc",
+      "text": "Spontaneous pneumothorax following PJP can be explained by three possible mechanisms.",
+      "type": null,
+      "source_span_id": "sp_13d6b1a81b6aef546664ebd4",
+      "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+      "l_node_id": "2",
+      "i_node_id": "8",
+      "provenance": {
+        "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+        "passage_text": "HIV patients with active or previous Pneumocystis infection were found to have a higher risk of developing a pneumothorax [4]. Spontaneous pneumothorax following PJP can be explained by three possible mechanisms. First, PJP leads to severe inflammation of lung tissue, resulting in necrotizing alveolitis and a replacement of the normal lung parenchymal tissue with cysts and pneumatoceles, which later rupture and release air into the pleural space leading to pneumothorax [1]. Second, PJP may cause local subpleural necrosis of lung tissue leading to cavitation and formation of bronchopleural fistula and subsequently a pneumothorax [5]. Third, severe interstitial inflammation and later fibrosis from PJP can lead to a lung contracture with seepage of air from visceral pleura to the pleural space [6]. Besides, pneumothorax in patients with PJP may arise from diagnostic and therapeutic complications, including iatrogenic pneumothorax from bronchoscopy, barotrauma from mechanical ventilation, and apical disease changes in aerosolized pentamidine [7].",
+        "source_span": {
+          "start_char": 127,
+          "end_char": 212,
+          "text": "Spontaneous pneumothorax following PJP can be explained by three possible mechanisms."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/articles/PMC7046012",
+          "content_type": "full_text",
+          "section": "Discussion",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "tension pneumothorax presentation dry cough fever HIV Pneumocystis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC7046012",
+            "retrieved_at": "2026-09-28T12:46:07.253478+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f5969c2e152942579593b04b4dd4d6a6.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Explica mecanismos fisiopatológicos del neumotórax secundario a PJP en pacientes VIH y la asociación reconocida entre infección por Pneumocystis y neumotórax espontáneo. Limitación: discusión basada en literatura previa y no comparación formal con tuberculosis o bullas enfisematosas."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "024f572a2b30c80b22320ce5f2219573d5a919e9564f76e7316635d62fa02cb9",
+        "response_sha256": "247aa9396fe369f296401aa56d51379edfa45194110b3a3716378da7ae06b964",
+        "started_at": "2026-09-28T12:46:45.329460+00:00",
+        "completed_at": "2026-09-28T12:46:45.803513+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_ed895cfb0a1753bc83a5bd29.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_ed895cfb0a1753bc83a5bd29.json"
+    },
+    {
+      "proposition_id": "cl_b2c3d2ca0de91271c49c34e3",
+      "text": "First, PJP leads to severe inflammation of lung tissue, resulting in necrotizing alveolitis and a replacement of the normal lung parenchymal tissue with cysts and pneumatoceles, which later rupture and release air into the pleural space leading to pneumothorax [1].",
+      "type": null,
+      "source_span_id": "sp_29f5b1a6024e109941d636aa",
+      "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+      "l_node_id": "3",
+      "i_node_id": "10",
+      "provenance": {
+        "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+        "passage_text": "HIV patients with active or previous Pneumocystis infection were found to have a higher risk of developing a pneumothorax [4]. Spontaneous pneumothorax following PJP can be explained by three possible mechanisms. First, PJP leads to severe inflammation of lung tissue, resulting in necrotizing alveolitis and a replacement of the normal lung parenchymal tissue with cysts and pneumatoceles, which later rupture and release air into the pleural space leading to pneumothorax [1]. Second, PJP may cause local subpleural necrosis of lung tissue leading to cavitation and formation of bronchopleural fistula and subsequently a pneumothorax [5]. Third, severe interstitial inflammation and later fibrosis from PJP can lead to a lung contracture with seepage of air from visceral pleura to the pleural space [6]. Besides, pneumothorax in patients with PJP may arise from diagnostic and therapeutic complications, including iatrogenic pneumothorax from bronchoscopy, barotrauma from mechanical ventilation, and apical disease changes in aerosolized pentamidine [7].",
+        "source_span": {
+          "start_char": 213,
+          "end_char": 478,
+          "text": "First, PJP leads to severe inflammation of lung tissue, resulting in necrotizing alveolitis and a replacement of the normal lung parenchymal tissue with cysts and pneumatoceles, which later rupture and release air into the pleural space leading to pneumothorax [1]."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/articles/PMC7046012",
+          "content_type": "full_text",
+          "section": "Discussion",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "tension pneumothorax presentation dry cough fever HIV Pneumocystis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC7046012",
+            "retrieved_at": "2026-09-28T12:46:07.253478+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f5969c2e152942579593b04b4dd4d6a6.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Explica mecanismos fisiopatológicos del neumotórax secundario a PJP en pacientes VIH y la asociación reconocida entre infección por Pneumocystis y neumotórax espontáneo. Limitación: discusión basada en literatura previa y no comparación formal con tuberculosis o bullas enfisematosas."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "024f572a2b30c80b22320ce5f2219573d5a919e9564f76e7316635d62fa02cb9",
+        "response_sha256": "247aa9396fe369f296401aa56d51379edfa45194110b3a3716378da7ae06b964",
+        "started_at": "2026-09-28T12:46:45.329460+00:00",
+        "completed_at": "2026-09-28T12:46:45.803513+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_ed895cfb0a1753bc83a5bd29.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_ed895cfb0a1753bc83a5bd29.json"
+    },
+    {
+      "proposition_id": "cl_1b7a17089b6c30adcc7ba755",
+      "text": "Second, PJP may cause local subpleural necrosis of lung tissue leading to cavitation and formation of bronchopleural fistula and subsequently a pneumothorax [5].",
+      "type": null,
+      "source_span_id": "sp_f7f855fdc6417be4baf2db20",
+      "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+      "l_node_id": "4",
+      "i_node_id": "12",
+      "provenance": {
+        "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+        "passage_text": "HIV patients with active or previous Pneumocystis infection were found to have a higher risk of developing a pneumothorax [4]. Spontaneous pneumothorax following PJP can be explained by three possible mechanisms. First, PJP leads to severe inflammation of lung tissue, resulting in necrotizing alveolitis and a replacement of the normal lung parenchymal tissue with cysts and pneumatoceles, which later rupture and release air into the pleural space leading to pneumothorax [1]. Second, PJP may cause local subpleural necrosis of lung tissue leading to cavitation and formation of bronchopleural fistula and subsequently a pneumothorax [5]. Third, severe interstitial inflammation and later fibrosis from PJP can lead to a lung contracture with seepage of air from visceral pleura to the pleural space [6]. Besides, pneumothorax in patients with PJP may arise from diagnostic and therapeutic complications, including iatrogenic pneumothorax from bronchoscopy, barotrauma from mechanical ventilation, and apical disease changes in aerosolized pentamidine [7].",
+        "source_span": {
+          "start_char": 479,
+          "end_char": 640,
+          "text": "Second, PJP may cause local subpleural necrosis of lung tissue leading to cavitation and formation of bronchopleural fistula and subsequently a pneumothorax [5]."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/articles/PMC7046012",
+          "content_type": "full_text",
+          "section": "Discussion",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "tension pneumothorax presentation dry cough fever HIV Pneumocystis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC7046012",
+            "retrieved_at": "2026-09-28T12:46:07.253478+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f5969c2e152942579593b04b4dd4d6a6.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Explica mecanismos fisiopatológicos del neumotórax secundario a PJP en pacientes VIH y la asociación reconocida entre infección por Pneumocystis y neumotórax espontáneo. Limitación: discusión basada en literatura previa y no comparación formal con tuberculosis o bullas enfisematosas."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "024f572a2b30c80b22320ce5f2219573d5a919e9564f76e7316635d62fa02cb9",
+        "response_sha256": "247aa9396fe369f296401aa56d51379edfa45194110b3a3716378da7ae06b964",
+        "started_at": "2026-09-28T12:46:45.329460+00:00",
+        "completed_at": "2026-09-28T12:46:45.803513+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_ed895cfb0a1753bc83a5bd29.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_ed895cfb0a1753bc83a5bd29.json"
+    },
+    {
+      "proposition_id": "cl_784c161f95f4d03a64c46089",
+      "text": "Third, severe interstitial inflammation and later fibrosis from PJP can lead to a lung contracture with seepage of air from visceral pleura to the pleural space [6].",
+      "type": null,
+      "source_span_id": "sp_3562b449f6164dd30a2538ed",
+      "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+      "l_node_id": "5",
+      "i_node_id": "14",
+      "provenance": {
+        "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+        "passage_text": "HIV patients with active or previous Pneumocystis infection were found to have a higher risk of developing a pneumothorax [4]. Spontaneous pneumothorax following PJP can be explained by three possible mechanisms. First, PJP leads to severe inflammation of lung tissue, resulting in necrotizing alveolitis and a replacement of the normal lung parenchymal tissue with cysts and pneumatoceles, which later rupture and release air into the pleural space leading to pneumothorax [1]. Second, PJP may cause local subpleural necrosis of lung tissue leading to cavitation and formation of bronchopleural fistula and subsequently a pneumothorax [5]. Third, severe interstitial inflammation and later fibrosis from PJP can lead to a lung contracture with seepage of air from visceral pleura to the pleural space [6]. Besides, pneumothorax in patients with PJP may arise from diagnostic and therapeutic complications, including iatrogenic pneumothorax from bronchoscopy, barotrauma from mechanical ventilation, and apical disease changes in aerosolized pentamidine [7].",
+        "source_span": {
+          "start_char": 641,
+          "end_char": 806,
+          "text": "Third, severe interstitial inflammation and later fibrosis from PJP can lead to a lung contracture with seepage of air from visceral pleura to the pleural space [6]."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/articles/PMC7046012",
+          "content_type": "full_text",
+          "section": "Discussion",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "tension pneumothorax presentation dry cough fever HIV Pneumocystis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC7046012",
+            "retrieved_at": "2026-09-28T12:46:07.253478+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f5969c2e152942579593b04b4dd4d6a6.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Explica mecanismos fisiopatológicos del neumotórax secundario a PJP en pacientes VIH y la asociación reconocida entre infección por Pneumocystis y neumotórax espontáneo. Limitación: discusión basada en literatura previa y no comparación formal con tuberculosis o bullas enfisematosas."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "024f572a2b30c80b22320ce5f2219573d5a919e9564f76e7316635d62fa02cb9",
+        "response_sha256": "247aa9396fe369f296401aa56d51379edfa45194110b3a3716378da7ae06b964",
+        "started_at": "2026-09-28T12:46:45.329460+00:00",
+        "completed_at": "2026-09-28T12:46:45.803513+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_ed895cfb0a1753bc83a5bd29.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_ed895cfb0a1753bc83a5bd29.json"
+    },
+    {
+      "proposition_id": "cl_ce432d77c70f58d70f6f533c",
+      "text": "Besides, pneumothorax in patients with PJP may arise from diagnostic and therapeutic complications, including iatrogenic pneumothorax from bronchoscopy, barotrauma from mechanical ventilation, and apical disease changes in aerosolized pentamidine [7].",
+      "type": null,
+      "source_span_id": "sp_94145aca54d10bc334496299",
+      "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+      "l_node_id": "6",
+      "i_node_id": "16",
+      "provenance": {
+        "evidence_id": "ev_ed895cfb0a1753bc83a5bd29",
+        "passage_text": "HIV patients with active or previous Pneumocystis infection were found to have a higher risk of developing a pneumothorax [4]. Spontaneous pneumothorax following PJP can be explained by three possible mechanisms. First, PJP leads to severe inflammation of lung tissue, resulting in necrotizing alveolitis and a replacement of the normal lung parenchymal tissue with cysts and pneumatoceles, which later rupture and release air into the pleural space leading to pneumothorax [1]. Second, PJP may cause local subpleural necrosis of lung tissue leading to cavitation and formation of bronchopleural fistula and subsequently a pneumothorax [5]. Third, severe interstitial inflammation and later fibrosis from PJP can lead to a lung contracture with seepage of air from visceral pleura to the pleural space [6]. Besides, pneumothorax in patients with PJP may arise from diagnostic and therapeutic complications, including iatrogenic pneumothorax from bronchoscopy, barotrauma from mechanical ventilation, and apical disease changes in aerosolized pentamidine [7].",
+        "source_span": {
+          "start_char": 807,
+          "end_char": 1058,
+          "text": "Besides, pneumothorax in patients with PJP may arise from diagnostic and therapeutic complications, including iatrogenic pneumothorax from bronchoscopy, barotrauma from mechanical ventilation, and apical disease changes in aerosolized pentamidine [7]."
+        },
+        "document": {
+          "document_id": "PMID:32140357",
+          "title": "Tension Pneumothorax Following Pneumocystis jirovecii Pneumonia.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/articles/PMC7046012",
+          "content_type": "full_text",
+          "section": "Discussion",
+          "publication_year": "2020",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.6799",
+          "pmid": "32140357",
+          "pmcid": "PMC7046012"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "tension pneumothorax presentation dry cough fever HIV Pneumocystis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC7046012",
+            "retrieved_at": "2026-09-28T12:46:07.253478+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f5969c2e152942579593b04b4dd4d6a6.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Explica mecanismos fisiopatológicos del neumotórax secundario a PJP en pacientes VIH y la asociación reconocida entre infección por Pneumocystis y neumotórax espontáneo. Limitación: discusión basada en literatura previa y no comparación formal con tuberculosis o bullas enfisematosas."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-296_17-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "024f572a2b30c80b22320ce5f2219573d5a919e9564f76e7316635d62fa02cb9",
+        "response_sha256": "247aa9396fe369f296401aa56d51379edfa45194110b3a3716378da7ae06b964",
+        "started_at": "2026-09-28T12:46:45.329460+00:00",
+        "completed_at": "2026-09-28T12:46:45.803513+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_ed895cfb0a1753bc83a5bd29.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_ed895cfb0a1753bc83a5bd29.json"
+    }
+  ]
+}

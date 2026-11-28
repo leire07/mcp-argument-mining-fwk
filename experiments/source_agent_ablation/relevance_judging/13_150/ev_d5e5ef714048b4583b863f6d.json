@@ -1,0 +1,14 @@
+{
+  "case_id": "13_150",
+  "evidence_id": "ev_d5e5ef714048b4583b863f6d",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA one-and-a-half-year-old boy presents to the emergency department with abdominal pain and jaundice.\nOn examination, an abdominal mass is palpated.\nAn ultrasound shows the presence of a common bile duct cyst.\n\nClinical question:\nWhat therapeutic approach should we adopt?\n\nEvidence passage:\nThirty-nine adult patients were treated for CCs (mean [SD] age at diagnosis, 31 [17] years, and mean [SD] age at surgery 37 [14] years). The primary report was abdominal pain (36 of 39 patients). Eight patients had cholangitis, 5 had jaundice, and 6 had pancreatitis. Radiographic imaging studies and operative findings showed that the abnormality predominantly involved the extrahepatic bile duct in 30 patients, the intrahepatic and extrahepatic bile ducts in 7 patients; and 2 were diverticula attached to the common bile duct. Surgical treatment in 29 (90%) of 31 patients with benign cysts (regardless of intrahepatic changes) consisted of resection of the enlarged extrahepatic bile duct and gallbladder and Roux-en-Y hepaticojejunostomy. Eight patients (21%) were initially seen with associated cancer (cholangiocarcinoma of the extrahepatic duct in 6; gallbladder cancer in 2). Seven of 8 patients had a prior diagnosis of CC but had undergone a drainage operation (3 patients), expectant treatment (3 patients), or incomplete excision (1patient). In none of the patients with cancer was surgery not curative. Nine patients had previously undergone a cystoduodenostomy and/or cystojejunostomy as children. Four of them had cancer on presentation as adults. There were no postoperative deaths. Cancer subsequently developed in no patient whose benign extrahepatic cyst was excised, regardless of the extent of enlargement of the intrahepatic bile duct.\n",
+  "prompt_sha256": "923e5ad915b16b33540877b9145eb8dcdb3052c5179d2fadca3810ee300b9a68",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSf7mxVPEiGCGkRlBuLAu3JXy7d",
+  "timestamp": "2026-10-07T19:19:25.655761+00:00",
+  "elapsed_seconds": 0.797,
+  "gold_opened": false
+}

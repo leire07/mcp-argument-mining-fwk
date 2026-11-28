@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "status": "frozen",
+  "experiment_id": "casimedicos_case_centred_final_validation55_gpt5_v1",
+  "dataset": {
+    "name": "HiTZ/casimedicos-arg",
+    "configuration": "en",
+    "split": "validation",
+    "total_rows": 63,
+    "eligibility_rule": "text is not null",
+    "eligible_cases": 55,
+    "test_used": false
+  },
+  "conditions": ["CASE_ONLY", "CASE_EVIDENCE", "CASE_PROPOSITIONS", "CASE_XAIF"],
+  "decision_agent": {
+    "model": "gpt-5",
+    "temperature": 0.0,
+    "structured_output": true,
+    "gold_answer_exposed_before_prediction": false
+  },
+  "pipeline": {
+    "external_evidence": "frozen EvidenceRecords reused; retrieval not repeated",
+    "external_spans_and_propositions": "frozen artifacts reused",
+    "clinical_segmentation": "DSG",
+    "clinical_propositionalisation": "SPG",
+    "relations": "historical external SARIM relations reused without reclassification",
+    "new_clinical_external_relations": false,
+    "graph": "integrated xAIF with clinical and external I-nodes",
+    "english_debate_used": false
+  },
+  "condition_inputs": {
+    "CASE_ONLY": "Clinical Case + Question + Options",
+    "CASE_EVIDENCE": "base input + frozen external EvidenceRecords",
+    "CASE_PROPOSITIONS": "base input + clinical propositions + external propositions",
+    "CASE_XAIF": "base input + textual projection of clinical/external arguments, existing relations, and sources"
+  },
+  "module_configuration": "../../configs/frozen_pipeline.yaml"
+}
+

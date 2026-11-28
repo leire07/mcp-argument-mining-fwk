@@ -1,0 +1,14 @@
+{
+  "case_id": "159_111",
+  "evidence_id": "ev_7c82e72b558a9d6d45893616",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 45-year-old male patient with a history of uric lithiasis with repeated expulsive nephritic colic for 25 years, comes to the ED referring palpitations and intense right lumbar pain since 2 hours before.\nUrinalysis showed a pH of 5.5 and leukocyturia without proteinuria.\nThe ECG confirms a previously unknown atrial fibrillation.\nBlood biochemistry shows a creatinine of 0.9mg/dl, a calcium of 11mg/dl and an LDH of 950 U/l.\n\nClinical question:\nWhat is the most useful diagnostic maneuver to perform?\n\nEvidence passage:\nAcute renal infarction occurs usually secondary to thromboembolism rather than in situ thrombosis, with atrial fibrillation being the main predisposing factor. Its non-specific presentation, being similar to renal colic and pyelonephritis, often leads to diagnostic and treatment delays. Prompt diagnosis and treatment are crucial for the outcome, as the precise therapeutic window remains unclear. Renal Doppler ultrasound is the optimal initial diagnostic study, which, if inconclusive, should be followed by contrast-enhanced CT. Despite the lack of specific guidelines, treatment is mainly based on anticoagulation and percutaneous endovascular revascularization therapy; the latter includes pharmacomechanical thrombectomy; intra-arterial thrombolysis alone or in combination with thrombus aspiration; and angioplasty, with or without stenting. We present a case of renal thromboembolism diagnosed early during the postoperative period in a patient with a single functioning kidney. Renal arterial flow restoration was achieved by means of transcatheter thrombus aspiration. This is the first report showing the effectiveness of this procedure alone as an alternative to those used so far.\n",
+  "prompt_sha256": "fe367d0ee74b42923a997580d9ee38ec84b5681856126e978c8b04465b369273",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRUUWj9tId0HTRa3cpliCWOKXBWn",
+  "timestamp": "2026-10-07T19:21:19.101282+00:00",
+  "elapsed_seconds": 0.749,
+  "gold_opened": false
+}

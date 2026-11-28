@@ -1,0 +1,40 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 17-year-old boy, athletic and with no history of interest, comes to the doctor for occasional conjunctival jaundice.\nHe denies drug intake and abdominal pain.\nLaboratory tests show normal ALT, AST, GGT and FA, with total bilirubin of 3.2 mg/dl and direct bilirubin of 0.4 mg/dl.\nShe has no anemia and the liver is ultrasonographically normal.\n\nQUESTION:\nWhat is her diagnosis?\n\nOPTIONS:\n1- Rotor syndrome.\n2- Choledocholithiasis.\n3- Dubin-Johnson syndrome.\n4- Acute hepatitis.\n5- Gilbert's syndrome.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

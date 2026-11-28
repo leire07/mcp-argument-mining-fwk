@@ -1,0 +1,14 @@
+{
+  "case_id": "555_51",
+  "evidence_id": "ev_55395460261c3bd4fa0e6c4c",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n55-year-old woman with type 1 diabetes diagnosed at age 15 years who refers nausea and abdominal distention, especially after meals.\nEvaluation is consistent with diabetic gastroparesis.\n\nClinical question:\nWhich of the following medications would be the most appropriate treatment to improve her symptoms:\n\nEvidence passage:\nThe Guideline Panel agreed on 12 recommendations. A conditional recommendation was issued against using 2-hour gastric emptying testing and in favor of 4-hour testing in patients with suspected gastroparesis. There are conditional recommendations for the use of metoclopramide and erythromycin in patients with gastroparesis. Conditional recommendations were issued against the use of domperidone, prucalopride, aprepitant, nortriptyline, buspirone, and cannabidiol as first-line therapies. In addition, conditional recommendations were issued against the routine initial use of gastric per-oral endoscopic pyloromyotomy or gastric electrical stimulation in patients with gastroparesis, reserving these treatments for select patients with symptoms refractory to medical therapies. No recommendation was given regarding the use of surgical pyloromyotomy and surgical pyloroplasty, which were identified as procedures with knowledge gaps in their use for treatment for gastroparesis.\n",
+  "prompt_sha256": "eeafeca4e88534a23a6d485407348f31320ee5a4ed69592016f6146bfb407664",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRR7pkMcuBUJLqd2QmzaOTGANeX3",
+  "timestamp": "2026-10-07T19:17:50.268488+00:00",
+  "elapsed_seconds": 1.15,
+  "gold_opened": false
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "61_92",
+  "evidence_id": "ev_552e9d09d50c906a650ca304",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 30-year-old man suffers fall from a standing height of 2 meters.\nOn arrival at the ER, he is cyo, catheterized with clear urine.\nHe shows swelling of the left heel, as well as mild tingling in the anterior aspect of the right thigh and scrotum, and dysesthesia in both feet.\nThe patient says goodbye to the stretcher-bearer with a handshake, with a simultaneous pat on the shoulder.\nRotation of the MMII on the stretcher grasped by the ankles is painless and compression of the pelvis is asymptomatic.\n\nClinical question:\nNext:\n\nEvidence passage:\n35 articles comprising 70000 patients for NEXUS and 33000 patients for CCR were included in this review. NEXUS and CCR were evaluated to have a sensitivity of 0.94 (95% confidence interval (CI): 0.88 to 0.98) and 1.00 (95% CI: 0.98 to 1.00) in the detection of any CSI and 0.95 (95% CI: 0.89 to 0.98) and 1.00 (95% CI: 0.95 to 1.00) in the detection of clinically important CSI. The area under the curve (AUC) of NEXUS and CCR was 0.85 and 0.97 for any CSI and 0.78 (95% CI: 0.74 to 0.81) and 0.94 (95% CI: 0.91 to 0.96) for clinically important CSI.\n",
+  "prompt_sha256": "3add0d35aea6db721d231bc8ecc2324ef03ae74f3725cd7a5180f42d2d2bf361",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRFNgc4e9OOtg4OHutLZJ2qIAYz",
+  "timestamp": "2026-10-07T19:17:58.394204+00:00",
+  "elapsed_seconds": 1.406,
+  "gold_opened": false
+}

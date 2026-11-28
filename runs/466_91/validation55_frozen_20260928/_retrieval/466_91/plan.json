@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Adolescent idiopathic scoliosis in a premenarchal girl",
+    "Progressive thoracolumbar curve from 18° to 28° over 6 months",
+    "Skeletal maturity assessment with Risser sign 2",
+    "Indications for bracing versus observation, exercises, or surgery",
+    "Effectiveness of orthopedic bracing in preventing curve progression"
+  ],
+  "rationale": "The key decision is optimal management of a progressive adolescent idiopathic scoliosis curve around 25–30° in a skeletally immature patient. Current guidelines and high-quality reviews are likely sufficient to determine indications for bracing versus exercise therapy or surgery, and to clarify thresholds based on Cobb angle and skeletal maturity. Complementary literature can provide evidence on brace effectiveness in preventing progression.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations for management of adolescent idiopathic scoliosis, especially indications for bracing according to Cobb angle, progression, and skeletal maturity.",
+      "queries": [
+        "adolescent idiopathic scoliosis guideline bracing indications Cobb angle Risser",
+        "Scoliosis Research Society brace treatment adolescent idiopathic scoliosis",
+        "SOSORT guidelines adolescent idiopathic scoliosis conservative treatment brace",
+        "NICE adolescent idiopathic scoliosis management brace surgery thresholds"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve systematic reviews and key clinical studies evaluating effectiveness of orthopedic bracing compared with observation or exercises in preventing progression of adolescent idiopathic scoliosis.",
+      "queries": [
+        "adolescent idiopathic scoliosis bracing versus observation systematic review",
+        "BRAIST trial adolescent idiopathic scoliosis brace progression",
+        "thoracolumbar adolescent idiopathic scoliosis brace effectiveness review",
+        "exercise therapy versus bracing adolescent idiopathic scoliosis progression"
+      ]
+    }
+  ]
+}

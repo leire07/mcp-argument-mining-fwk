@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "74_63",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "1- Hypoxemic respiratory failure with compensated respiratory alkalosis.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-74_63",
+    "timestamp": "2026-10-03T17:32:45.158073+00:00",
+    "prompt_sha256": "e99a14fe7e24d40fb319098cc23e96230fbc13c5a029bc0158fdb124b280b235",
+    "input_hashes": {
+      "case": "f1295c4600919f4b2d79e49af6b277210909507dbc05ad1e6453d2087a015e0d"
+    },
+    "provider_response_id": "chatcmpl-EUxtF0OnWx9GolZ50HPOsFSMyQGCJ"
+  },
+  {
+    "case_id": "74_63",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "1- Hypoxemic respiratory failure with compensated respiratory alkalosis.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-74_63",
+    "timestamp": "2026-10-03T17:32:45.708137+00:00",
+    "prompt_sha256": "ff29fca23b7c61751c96970a4c78587b22d3742cd84ff4a7857e696e949c5a45",
+    "input_hashes": {
+      "case": "f1295c4600919f4b2d79e49af6b277210909507dbc05ad1e6453d2087a015e0d",
+      "evidence": "c268537ca9e719ae07404e632862812b72fb549372682dcab507e35daef82284"
+    },
+    "provider_response_id": "chatcmpl-EUxtFhvTffJwigV04bsLH3OJ88yYa"
+  },
+  {
+    "case_id": "74_63",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "1- Hypoxemic respiratory failure with compensated respiratory alkalosis.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-74_63",
+    "timestamp": "2026-10-03T17:32:46.349888+00:00",
+    "prompt_sha256": "7335c2050f731de51aeab152616e7f9d5e904c192d403baff42a2f9a5c37742f",
+    "input_hashes": {
+      "case": "f1295c4600919f4b2d79e49af6b277210909507dbc05ad1e6453d2087a015e0d",
+      "propositions": "f73a89f96618573f7758481dbbe9d0714648a91d41113d1748bd16eafc8ed27c"
+    },
+    "provider_response_id": "chatcmpl-EUxtGKtsh0hZ4oNXezfJDLyk2jiID"
+  },
+  {
+    "case_id": "74_63",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "1- Hypoxemic respiratory failure with compensated respiratory alkalosis.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-74_63",
+    "timestamp": "2026-10-03T17:32:47.101629+00:00",
+    "prompt_sha256": "5f9074943ee28a385d11b145568c266d6b22bc76eca5576ea64602fb9d003ead",
+    "input_hashes": {
+      "case": "f1295c4600919f4b2d79e49af6b277210909507dbc05ad1e6453d2087a015e0d",
+      "xaif": "8a75f6d33bbbb444c20f94f2195121159976ae14b9a3272878f98202db7a2b36",
+      "provenance": "0f239ca68155fb2602c3b8ef0b4340e8d02b25e8d92df9a4f653af800c1bfbd8"
+    },
+    "provider_response_id": "chatcmpl-EUxtGfszACnIkblagA236AMrzoJaa"
+  }
+]

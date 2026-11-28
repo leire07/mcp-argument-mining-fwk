@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "333_90",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "4- Delay initiation of TSH replacement-suppressive treatment with levothyroxine and refer the patient to the Nuclear Medicine service for administration of an ablative dose of 100 mCi of I131.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-333_90",
+    "timestamp": "2026-10-03T19:34:28.913194+00:00",
+    "prompt_sha256": "97357952230cbe4ec8c60c4b2863d54830d376c9d1ede47234792a5c439c2313",
+    "input_hashes": {
+      "case": "352a2cb8530e44b125f12c5d99379718e24e3142ef019b1f342ebd5e6f8e2dbc"
+    },
+    "provider_response_id": "chatcmpl-EUzn2S7zH3E1MuYTZd9LqNfABsfwO"
+  },
+  {
+    "case_id": "333_90",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "4- Delay initiation of TSH replacement-suppressive treatment with levothyroxine and refer the patient to the Nuclear Medicine service for administration of an ablative dose of 100 mCi of I131.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-333_90",
+    "timestamp": "2026-10-03T19:34:30.570001+00:00",
+    "prompt_sha256": "33286305c309b446301c852d21be1ccda85b62d768968ec925f63a7105b9e818",
+    "input_hashes": {
+      "case": "352a2cb8530e44b125f12c5d99379718e24e3142ef019b1f342ebd5e6f8e2dbc",
+      "evidence": "84b5eecd025ad7899ffd2677f55c49f8dd8191a54d273035dd4ffdd716954d4e"
+    },
+    "provider_response_id": "chatcmpl-EUzn3KgpB4YSkbIrPhrFE1YBPw97m"
+  },
+  {
+    "case_id": "333_90",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "4- Delay initiation of TSH replacement-suppressive treatment with levothyroxine and refer the patient to the Nuclear Medicine service for administration of an ablative dose of 100 mCi of I131.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-333_90",
+    "timestamp": "2026-10-03T19:34:32.551001+00:00",
+    "prompt_sha256": "d7018a16bc069799a8bd3e7ea607d809fcc912c9691c9dbb2f2c7fe27797ce87",
+    "input_hashes": {
+      "case": "352a2cb8530e44b125f12c5d99379718e24e3142ef019b1f342ebd5e6f8e2dbc",
+      "propositions": "caf1bbc0a599dda7ec8c4256ac59ca8c65ec79d082244f09d8c7079fbdb2d369"
+    },
+    "provider_response_id": "chatcmpl-EUzn5IGwGaAYHQTqcqDJBWocTUfOH"
+  },
+  {
+    "case_id": "333_90",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "4- Delay initiation of TSH replacement-suppressive treatment with levothyroxine and refer the patient to the Nuclear Medicine service for administration of an ablative dose of 100 mCi of I131.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "case-centred-final-333_90",
+    "timestamp": "2026-10-03T19:34:34.918222+00:00",
+    "prompt_sha256": "982932033a55c5964e5f8f96e2b8a0cc71fcf7105ba3be61e82dd333dfa4ca6a",
+    "input_hashes": {
+      "case": "352a2cb8530e44b125f12c5d99379718e24e3142ef019b1f342ebd5e6f8e2dbc",
+      "xaif": "40ca800455c0d4195ad9c2d4d75237e5b71264fc5625e8506142289095bbaed3",
+      "provenance": "b801c5e54dd8dfd3889559ca4099dfee2f701dd3cc0cd210771d4849f362bedc"
+    },
+    "provider_response_id": "chatcmpl-EUzn7XnzzbezKuSJVSqi9zKDsBiPI"
+  }
+]

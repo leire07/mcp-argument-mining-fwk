@@ -1,0 +1,195 @@
+{
+  "case_id": "235_107",
+  "timestamp": "validation20_seed42_20260928",
+  "configuration": {
+    "retrieval": {
+      "model": "gpt-5",
+      "llm_timeout": 120,
+      "max_llm_calls": 24,
+      "max_search_calls": 4,
+      "max_fetch_calls": 2,
+      "results_per_search": 5,
+      "top_k": 10,
+      "http_timeout": 30
+    },
+    "argument_mining": {
+      "segmentation": {
+        "module_id": "DSG",
+        "stage": "segmentation",
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "endpoint_status": "operational",
+        "endpoint_checked_at": "2026-09-10",
+        "version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {}
+      },
+      "propositionalisation": {
+        "module_id": "SPG",
+        "stage": "propositionalisation",
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "endpoint_status": "operational",
+        "endpoint_checked_at": "2026-09-10",
+        "version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {}
+      },
+      "relation_identification": {
+        "module_id": "SARIM",
+        "stage": "relation_identification",
+        "endpoint": "http://amfws-rp.arg.tech/somaye",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "somaye",
+        "endpoint_status": "operational",
+        "endpoint_checked_at": "2026-09-10",
+        "version": "public-service-unreported",
+        "model": "app/svm_pipeline.joblib",
+        "model_revision": null,
+        "repository": "https://github.com/arg-tech/AMF-RP",
+        "repository_commit": "2582534f512c02a5497d924ea142d9b81e9460e4",
+        "config": {}
+      }
+    },
+    "candidate_generation": {
+      "strategy": "within_passage",
+      "thresholds": {},
+      "version": "1"
+    }
+  },
+  "backends": {
+    "retrieval_model": "gpt-5",
+    "segmentation": {
+      "experiment_id": "casimedicos-235_107-e2e-validation20_seed42_20260928",
+      "stage": "segmentation",
+      "module_id": "DSG",
+      "module_version": "public-service-unreported",
+      "model": "spacy/en_core_web_sm@3.7.1",
+      "model_revision": null,
+      "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "segmenter-01",
+      "repository": "https://github.com/arg-tech/default_segmenter",
+      "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+      "config": {},
+      "input_sha256": "5224a75b146b4bfb63a7551ca487dc614912b5745f44856d551abba935b66590",
+      "response_sha256": "8b2a887941b9ba0e7868c533b7ef74094571808c2d04fac845d5adeb924b1529",
+      "started_at": "2026-09-28T10:58:33.805149+00:00",
+      "completed_at": "2026-09-28T10:58:34.743423+00:00",
+      "attempts": 1
+    },
+    "propositionalisation": {
+      "experiment_id": "casimedicos-235_107-e2e-validation20_seed42_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "d25a1bab95a8c219513ddc1120b6e91a438a363aceaa3fb19851fea747df2828",
+      "response_sha256": "aa72df811edf0e73f45a80b4b9d3cd2d5e62ca6aed5e2fd3c8752b2fd40f3913",
+      "started_at": "2026-09-28T10:58:41.145948+00:00",
+      "completed_at": "2026-09-28T10:58:41.975529+00:00",
+      "attempts": 1
+    },
+    "relation_identification": {
+      "experiment_id": "casimedicos-235_107-e2e-validation20_seed42_20260928",
+      "stage": "relation_identification",
+      "module_id": "SARIM",
+      "module_version": "public-service-unreported",
+      "model": "app/svm_pipeline.joblib",
+      "model_revision": null,
+      "endpoint": "http://amfws-rp.arg.tech/somaye",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "somaye",
+      "repository": "https://github.com/arg-tech/AMF-RP",
+      "repository_commit": "2582534f512c02a5497d924ea142d9b81e9460e4",
+      "config": {},
+      "input_sha256": "aa72df811edf0e73f45a80b4b9d3cd2d5e62ca6aed5e2fd3c8752b2fd40f3913",
+      "response_sha256": "cc6b622a472fc8503b7429a36cd68aeca1ddf123436be125d4fc9c18dbebe652",
+      "started_at": "2026-09-28T10:58:47.189739+00:00",
+      "completed_at": "2026-09-28T10:58:48.013891+00:00",
+      "attempts": 1
+    }
+  },
+  "n_retrieved_passages": 20,
+  "n_evidence_records": 7,
+  "n_spans": 46,
+  "n_propositions": 46,
+  "n_candidate_pairs": 332,
+  "n_support": 165,
+  "n_attack": 1,
+  "n_none": 166,
+  "n_xaif_nodes": 304,
+  "n_xaif_edges": 424,
+  "runtime": {
+    "retrieval_seconds": 74.844,
+    "segmentation": {
+      "wall_seconds": 7.318486,
+      "sum_request_seconds": 7.280873,
+      "calls": 7
+    },
+    "propositionalisation": {
+      "wall_seconds": 5.98217,
+      "sum_request_seconds": 5.936005,
+      "calls": 7
+    },
+    "relation_identification": {
+      "wall_seconds": 5.259913,
+      "sum_request_seconds": 5.213493,
+      "calls": 6
+    }
+  },
+  "checks": {
+    "A_all_propositions_have_valid_span": true,
+    "B_all_spans_have_valid_evidence_record": true,
+    "C_evidence_source_provenance_preserved": true,
+    "all_propositions_have_span_provenance": true,
+    "all_external_propositions_have_evidence_provenance": true,
+    "D_all_relation_endpoints_exist": true,
+    "all_xaif_edges_have_valid_endpoints": true,
+    "E_xaif_ra_ca_exactly_match_predicted_relations": true,
+    "F_gold_answer_not_sent_to_pipeline": true,
+    "gold_answer_exposed_to_pipeline": false
+  },
+  "warnings": [
+    "retrieval status=partial",
+    "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22severe+aplastic+anemia%22+AND+TITLE_ABS%3A%28allogeneic+transplantation+OR+stem+cell+transplantation%29+AND+TITLE_ABS%3A%28immunosuppressive+therapy%29+AND+TITLE_ABS%3A%28older+adults+OR+elderly%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22severe+aplastic+anemia%22+AND+TITLE_ABS%3A%28elderly+OR+older+adults%29+AND+TITLE_ABS%3A%28antithymocyte+globulin+OR+ATG%29+AND+TITLE_ABS%3Acyclosporine+AND+TITLE_ABS%3Aoutcomes&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "SARIM is experimental for this domain; NONE denotes absence of an explicit returned edge for an ordered candidate, including reverse directions removed by the backend."
+  ],
+  "errors": [
+    {
+      "agent": "literature_agent",
+      "message": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22severe+aplastic+anemia%22+AND+TITLE_ABS%3A%28allogeneic+transplantation+OR+stem+cell+transplantation%29+AND+TITLE_ABS%3A%28immunosuppressive+therapy%29+AND+TITLE_ABS%3A%28older+adults+OR+elderly%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+    },
+    {
+      "agent": "literature_agent",
+      "message": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22severe+aplastic+anemia%22+AND+TITLE_ABS%3A%28elderly+OR+older+adults%29+AND+TITLE_ABS%3A%28antithymocyte+globulin+OR+ATG%29+AND+TITLE_ABS%3Acyclosporine+AND+TITLE_ABS%3Aoutcomes&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+    }
+  ],
+  "source_artifacts_sha256": {
+    "case": "7905c1802e9328a3d2ff65093b736a2323367014a380d4c2afb0073df689f0f1",
+    "retrieval_evidence": "a565b30a1d2c6ea9737bcb54f2aadc92280dd2d1a75cb722839f38aa62baf43f",
+    "argument_manifest": "bbde57c5113769049418c00e982320809125d3585ce707a06fb38ec62ef63c49"
+  }
+}

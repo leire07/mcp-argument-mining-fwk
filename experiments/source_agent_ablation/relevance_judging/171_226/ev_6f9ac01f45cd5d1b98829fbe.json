@@ -1,0 +1,14 @@
+{
+  "case_id": "171_226",
+  "evidence_id": "ev_6f9ac01f45cd5d1b98829fbe",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 26-year-old male patient, competitive athlete, is studied because his brother has had a sudden death.\nComplementary tests detect the existence of obstructive hypertrophic cardiomyopathy.\n\nClinical question:\nMark the FALSE option regarding this pathology:\n\nEvidence passage:\nThe \"2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy\" provides recommendations to guide clinicians in the management of patients with hypertrophic cardiomyopathy.\n",
+  "prompt_sha256": "8392f95df1c731c96ee7381f1d580154bade1ca4c6826dcf0b6eb01e6eabbf94",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRPnyNJXdRp7HfORfzhKkYmmhxl",
+  "timestamp": "2026-10-07T19:18:08.106881+00:00",
+  "elapsed_seconds": 1.245,
+  "gold_opened": false
+}

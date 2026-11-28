@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.1",
+  "count": 1,
+  "external_count": 0,
+  "clinical_count": 1,
+  "spans": [
+    {
+      "span_id": "csp_509a500de6b4f594668fbc29",
+      "text": "Faced with a patient presenting with an ulcerovegetating lesion on the mandibular gingiva at the level of the molar region of 5 months of evolution, the appearance of hypoesthesia in the mentonian region requires ruling out:",
+      "evidence_id": null,
+      "clinical_case_id": "531_58",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:32:31.496776+00:00",
+        "completed_at": "2026-10-03T19:32:31.823188+00:00",
+        "elapsed_seconds": 0.326,
+        "input_sha256": "03b95b90467c833e4e27dd8810d472b87d5a7e23cd58503e47c33af231ac6e77",
+        "response_sha256": "200409ffc300d5794f4af10c7abbb32dbb866c227c48d81c997b419341981e5e",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 224
+      },
+      "l_node_id": "0",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

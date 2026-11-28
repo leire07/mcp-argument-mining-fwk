@@ -1,0 +1,1100 @@
+{
+  "schema_version": "1.1",
+  "count": 30,
+  "external_count": 28,
+  "clinical_count": 2,
+  "spans": [
+    {
+      "span_id": "sp_58d2e025e0d2c82406eac7b8",
+      "text": "Granular cell astrocytoma (GCA) is a rare type of infiltrative brain tumor with most reported cases occurring in the suprasellar region.",
+      "evidence_id": "ev_9f808a2abe576bdca353b41b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9f808a2abe576bdca353b41b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "f47999343e599bea66e8274ced2ea44a7d39413e1562aba59734b5ece0ad3859",
+        "response_sha256": "0f334615951af1504f42c03471c6d89604bd19b525cd01ad56438e7329a90ac9",
+        "started_at": "2026-09-28T12:29:26.355409+00:00",
+        "completed_at": "2026-09-28T12:29:27.413880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 136
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9f808a2abe576bdca353b41b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9f808a2abe576bdca353b41b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ca0e3b0b0949452331bf5634",
+      "text": "A pineal localization is extremely rare, with only 4 previously reported cases in the literature.",
+      "evidence_id": "ev_9f808a2abe576bdca353b41b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9f808a2abe576bdca353b41b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "f47999343e599bea66e8274ced2ea44a7d39413e1562aba59734b5ece0ad3859",
+        "response_sha256": "0f334615951af1504f42c03471c6d89604bd19b525cd01ad56438e7329a90ac9",
+        "started_at": "2026-09-28T12:29:26.355409+00:00",
+        "completed_at": "2026-09-28T12:29:27.413880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 137,
+        "end_char": 234
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9f808a2abe576bdca353b41b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9f808a2abe576bdca353b41b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_27b8f1814e7e1ca335d3c7e4",
+      "text": "The authors describe the case of a 16-year-old boy who developed signs of increased intracranial pressure and Parinaud syndrome.",
+      "evidence_id": "ev_9f808a2abe576bdca353b41b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9f808a2abe576bdca353b41b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "f47999343e599bea66e8274ced2ea44a7d39413e1562aba59734b5ece0ad3859",
+        "response_sha256": "0f334615951af1504f42c03471c6d89604bd19b525cd01ad56438e7329a90ac9",
+        "started_at": "2026-09-28T12:29:26.355409+00:00",
+        "completed_at": "2026-09-28T12:29:27.413880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 235,
+        "end_char": 363
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9f808a2abe576bdca353b41b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9f808a2abe576bdca353b41b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2a001af3252940fa5dfb8a3c",
+      "text": "Cranial CT and MRI revealed a well-demarcated and enhanced mass in the pineal region accompanied by obstructive hydrocephalus.",
+      "evidence_id": "ev_9f808a2abe576bdca353b41b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9f808a2abe576bdca353b41b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "f47999343e599bea66e8274ced2ea44a7d39413e1562aba59734b5ece0ad3859",
+        "response_sha256": "0f334615951af1504f42c03471c6d89604bd19b525cd01ad56438e7329a90ac9",
+        "started_at": "2026-09-28T12:29:26.355409+00:00",
+        "completed_at": "2026-09-28T12:29:27.413880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 364,
+        "end_char": 490
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9f808a2abe576bdca353b41b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9f808a2abe576bdca353b41b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c149d244516e7666896b8347",
+      "text": "Subtotal resection was performed via a subtemporal approach.",
+      "evidence_id": "ev_9f808a2abe576bdca353b41b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9f808a2abe576bdca353b41b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "f47999343e599bea66e8274ced2ea44a7d39413e1562aba59734b5ece0ad3859",
+        "response_sha256": "0f334615951af1504f42c03471c6d89604bd19b525cd01ad56438e7329a90ac9",
+        "started_at": "2026-09-28T12:29:26.355409+00:00",
+        "completed_at": "2026-09-28T12:29:27.413880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 491,
+        "end_char": 551
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9f808a2abe576bdca353b41b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9f808a2abe576bdca353b41b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ae3d45d740c12946c88e7aa1",
+      "text": "A histological diagnosis of GCA was made.",
+      "evidence_id": "ev_9f808a2abe576bdca353b41b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9f808a2abe576bdca353b41b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "f47999343e599bea66e8274ced2ea44a7d39413e1562aba59734b5ece0ad3859",
+        "response_sha256": "0f334615951af1504f42c03471c6d89604bd19b525cd01ad56438e7329a90ac9",
+        "started_at": "2026-09-28T12:29:26.355409+00:00",
+        "completed_at": "2026-09-28T12:29:27.413880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 552,
+        "end_char": 593
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9f808a2abe576bdca353b41b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9f808a2abe576bdca353b41b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_dcfeb37c0f8a38bd6e43bb45",
+      "text": "Three years after surgery, the patient was alive and well without adjuvant therapy, and serial MRI showed no signs of progression of a small residual tumor.",
+      "evidence_id": "ev_9f808a2abe576bdca353b41b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9f808a2abe576bdca353b41b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "f47999343e599bea66e8274ced2ea44a7d39413e1562aba59734b5ece0ad3859",
+        "response_sha256": "0f334615951af1504f42c03471c6d89604bd19b525cd01ad56438e7329a90ac9",
+        "started_at": "2026-09-28T12:29:26.355409+00:00",
+        "completed_at": "2026-09-28T12:29:27.413880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 594,
+        "end_char": 750
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9f808a2abe576bdca353b41b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9f808a2abe576bdca353b41b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e5e948ad7d76b10261f4b741",
+      "text": "After a thorough review of the different epidemiological, clinical, and imaging features; treatments; and prognoses of GCAs in other intracranial localizations, the authors analyzed features of this tumor in the pineal region.",
+      "evidence_id": "ev_9f808a2abe576bdca353b41b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9f808a2abe576bdca353b41b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "f47999343e599bea66e8274ced2ea44a7d39413e1562aba59734b5ece0ad3859",
+        "response_sha256": "0f334615951af1504f42c03471c6d89604bd19b525cd01ad56438e7329a90ac9",
+        "started_at": "2026-09-28T12:29:26.355409+00:00",
+        "completed_at": "2026-09-28T12:29:27.413880+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 751,
+        "end_char": 977
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9f808a2abe576bdca353b41b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9f808a2abe576bdca353b41b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5342f8a4faecc711b37651d4",
+      "text": "Pineal cysts (PCs) are common findings on (Magnetic resonance Imaging) MRI, often incidental in females and asymptomatic throughout life.",
+      "evidence_id": "ev_d5c95dc359c887bbbdbd1ae3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d5c95dc359c887bbbdbd1ae3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "497c511a5674947dab582f9953e10b4a682e803838fb5c28d8be2f41a8e64cb6",
+        "response_sha256": "04347b67e6a921b6a0c79064efa4114835cc3e54a08afbcdb35016bf3006660a",
+        "started_at": "2026-09-28T12:29:27.424172+00:00",
+        "completed_at": "2026-09-28T12:29:28.105797+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 137
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9e8dfb5157809a119d96ff84",
+      "text": "Rare complications, like pineal apoplexy with acute hydrocephalus, require differential diagnosis and urgent intervention.",
+      "evidence_id": "ev_d5c95dc359c887bbbdbd1ae3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d5c95dc359c887bbbdbd1ae3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "497c511a5674947dab582f9953e10b4a682e803838fb5c28d8be2f41a8e64cb6",
+        "response_sha256": "04347b67e6a921b6a0c79064efa4114835cc3e54a08afbcdb35016bf3006660a",
+        "started_at": "2026-09-28T12:29:27.424172+00:00",
+        "completed_at": "2026-09-28T12:29:28.105797+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 138,
+        "end_char": 260
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d6b95b35874b4386fa625048",
+      "text": "We report a 19-year-old male with a progressive headache and visual decline.",
+      "evidence_id": "ev_d5c95dc359c887bbbdbd1ae3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d5c95dc359c887bbbdbd1ae3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "497c511a5674947dab582f9953e10b4a682e803838fb5c28d8be2f41a8e64cb6",
+        "response_sha256": "04347b67e6a921b6a0c79064efa4114835cc3e54a08afbcdb35016bf3006660a",
+        "started_at": "2026-09-28T12:29:27.424172+00:00",
+        "completed_at": "2026-09-28T12:29:28.105797+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 261,
+        "end_char": 337
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b185d3345f913c2cfe305083",
+      "text": "MRI showed a 2.3 cm pineal cyst with hemorrhagic features (apoplexy) causing hydrocephalus.",
+      "evidence_id": "ev_d5c95dc359c887bbbdbd1ae3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d5c95dc359c887bbbdbd1ae3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "497c511a5674947dab582f9953e10b4a682e803838fb5c28d8be2f41a8e64cb6",
+        "response_sha256": "04347b67e6a921b6a0c79064efa4114835cc3e54a08afbcdb35016bf3006660a",
+        "started_at": "2026-09-28T12:29:27.424172+00:00",
+        "completed_at": "2026-09-28T12:29:28.105797+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 338,
+        "end_char": 429
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_18c15f952f99c245e4bfa96b",
+      "text": "He underwent endoscopic third ventriculostomy and microsurgical resection, both successful.",
+      "evidence_id": "ev_d5c95dc359c887bbbdbd1ae3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d5c95dc359c887bbbdbd1ae3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "497c511a5674947dab582f9953e10b4a682e803838fb5c28d8be2f41a8e64cb6",
+        "response_sha256": "04347b67e6a921b6a0c79064efa4114835cc3e54a08afbcdb35016bf3006660a",
+        "started_at": "2026-09-28T12:29:27.424172+00:00",
+        "completed_at": "2026-09-28T12:29:28.105797+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 430,
+        "end_char": 521
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e1c763da6c794a0da01baa7b",
+      "text": "Postoperatively, symptoms resolved completely.",
+      "evidence_id": "ev_d5c95dc359c887bbbdbd1ae3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d5c95dc359c887bbbdbd1ae3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "497c511a5674947dab582f9953e10b4a682e803838fb5c28d8be2f41a8e64cb6",
+        "response_sha256": "04347b67e6a921b6a0c79064efa4114835cc3e54a08afbcdb35016bf3006660a",
+        "started_at": "2026-09-28T12:29:27.424172+00:00",
+        "completed_at": "2026-09-28T12:29:28.105797+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 522,
+        "end_char": 568
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a144f711ec2239214bd4d996",
+      "text": "Though often benign, complicated PCs can be life-threatening.",
+      "evidence_id": "ev_d5c95dc359c887bbbdbd1ae3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d5c95dc359c887bbbdbd1ae3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "497c511a5674947dab582f9953e10b4a682e803838fb5c28d8be2f41a8e64cb6",
+        "response_sha256": "04347b67e6a921b6a0c79064efa4114835cc3e54a08afbcdb35016bf3006660a",
+        "started_at": "2026-09-28T12:29:27.424172+00:00",
+        "completed_at": "2026-09-28T12:29:28.105797+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 569,
+        "end_char": 630
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_744a6c1db3e31eecbc0d9cac",
+      "text": "This case highlights their management, aiding understanding of etiologies, differential diagnoses, and treatments, enhancing medical knowledge.",
+      "evidence_id": "ev_d5c95dc359c887bbbdbd1ae3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d5c95dc359c887bbbdbd1ae3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "497c511a5674947dab582f9953e10b4a682e803838fb5c28d8be2f41a8e64cb6",
+        "response_sha256": "04347b67e6a921b6a0c79064efa4114835cc3e54a08afbcdb35016bf3006660a",
+        "started_at": "2026-09-28T12:29:27.424172+00:00",
+        "completed_at": "2026-09-28T12:29:28.105797+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 631,
+        "end_char": 774
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d5c95dc359c887bbbdbd1ae3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_728dca06402ee8e8e1c5206b",
+      "text": "Small asymptomatic cysts of the pineal gland represent a common incidental finding in adults undergoing computerized tomography or magnetic resonance (MR) imaging or at postmortem examination.",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 192
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6fbaec187e4707e62df12ca3",
+      "text": "In contrast, large symptomatic pineal cysts are rare, being limited to individual case reports or small series.",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 193,
+        "end_char": 304
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_db826c1636974c61b7e76204",
+      "text": "The authors have reviewed 24 cases of large pineal cysts.",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 305,
+        "end_char": 362
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d53de4662bf4700aac814fec",
+      "text": "The mean patient age at presentation was 28.7 years (range 15 to 46 years); 18 were female and six male.",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 363,
+        "end_char": 467
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ab7c42913b05a8ee0d724354",
+      "text": "Presenting features in 20 symptomatic cases included: headache in 19; nausea and/or vomiting in seven; papilledema in five; visual disturbances in five (diplopia in three, \"blurred vision\" in two, and unilateral partial oculomotor nerve palsy in one); Parinaud's syndrome in two; hemiparesis in one; hemisensory aberration in one; and seizures in one.",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 468,
+        "end_char": 819
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_bef77886270494636746b066",
+      "text": "Four lesions were discovered incidentally.",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 820,
+        "end_char": 862
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3bbbc8666ebde5530b1a4d6d",
+      "text": "Magnetic resonance imaging typically demonstrated a 0.8- to 3.0-cm diameter mass (mean 1.7 cm) with homogeneous decreased signal intensity on T1-weighted images, increased signal intensity on T2-weighted images, and a distinct margin.",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 863,
+        "end_char": 1097
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f8c3b16cd8b767d9b8cd8e2f",
+      "text": "Hydrocephalus was present in eight cases.",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1098,
+        "end_char": 1139
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cce5de5a271012012356cd5c",
+      "text": "The cysts were surgically excised via an infratentorial/supracerebellar approach (23 cases) or stereotactically biopsied (one case).",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1140,
+        "end_char": 1272
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9ea97f728f819079e88deac9",
+      "text": "Histological examination revealed a cyst wall 0.5 to 2.0 mm thick comprised of three layers: an outer fibrous layer, a middle layer of pineal parenchymal cells with variable calcification, and an inner layer of hypocellular glial tissue often exhibiting Rosenthal fibers and/or granular bodies.",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1273,
+        "end_char": 1567
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9069df460cf398154aeb8ca5",
+      "text": "Evidence of prior hemorrhage, mild astrocytic degenerative atypia, and disorganization of pineal parenchyma were often present.",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1568,
+        "end_char": 1695
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_64d08d9dda7029e14f9c67d9",
+      "text": "Postoperative follow-up review in all 24 cases (range 3 months to 10 years) revealed no complications",
+      "evidence_id": "ev_c81d961e65ac2b96991737bb",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c81d961e65ac2b96991737bb"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-449_151-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4cc1a83e69b24ddf5003233d71c91c0dbdeb222630d95be3b594f9490c99c54d",
+        "response_sha256": "ffba6ba3b078d530355b89539236a45a52da060797975d85adb2a3836e3ec165",
+        "started_at": "2026-09-28T12:29:28.110801+00:00",
+        "completed_at": "2026-09-28T12:29:28.928323+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1696,
+        "end_char": 1797
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c81d961e65ac2b96991737bb.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c81d961e65ac2b96991737bb.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_e71842ff6e3dda0f0de29eb2",
+      "text": "A 13-year-old boy presents with subacute headache and diplopia.",
+      "evidence_id": null,
+      "clinical_case_id": "449_151",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:17.547031+00:00",
+        "completed_at": "2026-10-03T19:33:17.793260+00:00",
+        "elapsed_seconds": 0.246,
+        "input_sha256": "647cd6dd72d6a519be3d64f242d9147889fe8d1c083a9f9dd417e9c16e0aefdd",
+        "response_sha256": "acdc6b0a98030f0fda939874ad6be15dd96596fabe33cdcb8f7200dc56030119",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 63
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_d166488273a0599963c1a153",
+      "text": "Neurologic examination shows vertical gaze palsy and MRI shows a contrast-enhancing lesion in the pineal region obstructing the aqueduct of Sylvius.",
+      "evidence_id": null,
+      "clinical_case_id": "449_151",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:17.547031+00:00",
+        "completed_at": "2026-10-03T19:33:17.793260+00:00",
+        "elapsed_seconds": 0.246,
+        "input_sha256": "647cd6dd72d6a519be3d64f242d9147889fe8d1c083a9f9dd417e9c16e0aefdd",
+        "response_sha256": "acdc6b0a98030f0fda939874ad6be15dd96596fabe33cdcb8f7200dc56030119",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 64,
+        "end_char": 212
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

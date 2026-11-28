@@ -1,0 +1,14 @@
+{
+  "case_id": "354_166",
+  "evidence_id": "ev_4a004db9c0b1a54e9da40b2a",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA pregnant woman, 10 weeks pregnant, comes to the emergency room with a blood pressure of 160/105 mmHg.\nShe was in good general condition, with only mild headache, which was the reason for taking her blood pressure.\nAfter 4 hours of rest she presented with a blood pressure of 150/95mmHg.\nA complete blood count is normal and proteinuria is negative.\n\nClinical question:\nWhat type of hypertension is present?\n\nEvidence passage:\nHypertensive disorders in pregnancy are associated with increased risk of maternal, fetal, and neonatal morbidity and mortality. It is important to distinguish between pre-existing (chronic) hypertension and gestational hypertension, developing after 20 weeks of gestation and usually resolving within 6 weeks postpartum. There is a consensus that systolic blood pressure ≥ 170 or diastolic blood pressure ≥ 110 mmHg is an emergency and hospitalization is indicated. The selection of the antihypertensive drug and its route of administration depend on the expected time of delivery. The current European guidelines recommend initiating drug treatment in pregnant women with persistent elevation of blood pressure ≥ 150/95 mmHg and at values > 140/90 mmHg in women with gestational hypertension (with or without proteinuria), with pre-existing hypertension with the superimposition of gestational hypertension, and with hypertension with subclinical organ damage or symptoms at any time during pregnancy. Methyldopa, labetalol, and calcium antagonists (the most data are available for nifedipine) are the drugs of choice. The results of the CHIPS and CHAP studies are likely to reduce the threshold for initiating treatment. Women with a history of hypertensive disorders in pregnancy, particularly those with pre-eclampsia, are at high risk of developing cardiovascular disease later in life. Obstetric history should become a part of the cardiovascular risk assessment in women.\n",
+  "prompt_sha256": "5fe04362e58b2ee789a2e3f815d77716cbbe96b346a37fbb9c101a77f398c896",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPggWhwvbAXN5HUpujT4tHdnlC7",
+  "timestamp": "2026-10-07T19:16:21.614750+00:00",
+  "elapsed_seconds": 0.981,
+  "gold_opened": false
+}

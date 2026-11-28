@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "467_92",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "1- Femoral nerve neuropathy.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-467_92",
+    "timestamp": "2026-10-03T17:30:59.167514+00:00",
+    "prompt_sha256": "270a2a62563e65a3f2c165b460b3ff4668ece2826f653619a685a81e35bda1c0",
+    "input_hashes": {
+      "case": "f3791a58058a301c722e3ea0429b743486519a491c0d35b286d1f6007e57a796"
+    },
+    "provider_response_id": "chatcmpl-EUxrXMFO2K1WcoDQEGNlI20FfMxp9"
+  },
+  {
+    "case_id": "467_92",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "1- Femoral nerve neuropathy.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-467_92",
+    "timestamp": "2026-10-03T17:30:59.737147+00:00",
+    "prompt_sha256": "9b65557402038d63ec5f08f5bcd19a02f53a65fa1d8f436ca5d9d9c885ceef12",
+    "input_hashes": {
+      "case": "f3791a58058a301c722e3ea0429b743486519a491c0d35b286d1f6007e57a796",
+      "evidence": "3924ed653d32e06724b349ef45dd2ca7c8d2b0550ea1127cbd5343ece04b0198"
+    },
+    "provider_response_id": "chatcmpl-EUxrXwR573isVrEMWMujRXfBT7CHH"
+  },
+  {
+    "case_id": "467_92",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "1- Femoral nerve neuropathy.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-467_92",
+    "timestamp": "2026-10-03T17:31:00.439544+00:00",
+    "prompt_sha256": "7baf3558583cd4d31a6cae439311bac93471cbd8c7f4a2dfe39e5998d874dbfc",
+    "input_hashes": {
+      "case": "f3791a58058a301c722e3ea0429b743486519a491c0d35b286d1f6007e57a796",
+      "propositions": "c4456aade9c3bb4cdb0b0f9e0c0658c44a622684e42f26ed7b1baca5a4d0e7f8"
+    },
+    "provider_response_id": "chatcmpl-EUxrYQzSBVs2nrmMHuN84ccRtSd5C"
+  },
+  {
+    "case_id": "467_92",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "1- Femoral nerve neuropathy.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-467_92",
+    "timestamp": "2026-10-03T17:31:01.458370+00:00",
+    "prompt_sha256": "be90a6e3a8efee375b47a4074ba494b2280de6dae09b1a169f8736affb3d4731",
+    "input_hashes": {
+      "case": "f3791a58058a301c722e3ea0429b743486519a491c0d35b286d1f6007e57a796",
+      "xaif": "85890366202388bf3a4d112f6c270492aa63312799aadf6127b58d2a8190e16a",
+      "provenance": "c75de4b6dabcfc78e63bf6f2af5e20dec946c421752576fe642385440e48ccd0"
+    },
+    "provider_response_id": "chatcmpl-EUxrYBuROk0d7dHQ5LHgwKBoPTC2I"
+  }
+]

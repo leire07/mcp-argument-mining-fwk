@@ -1,0 +1,1119 @@
+{
+  "schema_version": "1.1",
+  "count": 31,
+  "external_count": 27,
+  "clinical_count": 4,
+  "spans": [
+    {
+      "span_id": "sp_a1cd5be9f2093c42f13857df",
+      "text": "Chagas disease, which is caused by infection with the parasite Trypanosoma cruzi, is a leading neglected tropical disease in the United States.",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c9b15338560dec3bfd80f3f8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9b67a2fc7b0f13b6da32215a87209aba1a58dd0b10e47540a3c3e2cf3b41ba7b",
+        "response_sha256": "6caf58bf59b49ad8c9d4e774a8f1ae540eb8b5f7a23cd723bfb987bae4f32ccd",
+        "started_at": "2026-09-28T10:37:57.971056+00:00",
+        "completed_at": "2026-09-28T10:37:58.611131+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 143
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c9b15338560dec3bfd80f3f8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c9b15338560dec3bfd80f3f8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_43049d344b25815dd2e43165",
+      "text": "An estimated 240 000 to 350 000 persons in the United States are infected, primarily immigrants from Mexico, Central America, and South America, where the disease is endemic.",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c9b15338560dec3bfd80f3f8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9b67a2fc7b0f13b6da32215a87209aba1a58dd0b10e47540a3c3e2cf3b41ba7b",
+        "response_sha256": "6caf58bf59b49ad8c9d4e774a8f1ae540eb8b5f7a23cd723bfb987bae4f32ccd",
+        "started_at": "2026-09-28T10:37:57.971056+00:00",
+        "completed_at": "2026-09-28T10:37:58.611131+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 144,
+        "end_char": 318
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c9b15338560dec3bfd80f3f8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c9b15338560dec3bfd80f3f8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_dbad1f5ce66d9c2fdbb34e67",
+      "text": "The parasite is transmitted by the triatomine bug but can also be passed through blood transfusion, via organ transplant, or congenitally.",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c9b15338560dec3bfd80f3f8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9b67a2fc7b0f13b6da32215a87209aba1a58dd0b10e47540a3c3e2cf3b41ba7b",
+        "response_sha256": "6caf58bf59b49ad8c9d4e774a8f1ae540eb8b5f7a23cd723bfb987bae4f32ccd",
+        "started_at": "2026-09-28T10:37:57.971056+00:00",
+        "completed_at": "2026-09-28T10:37:58.611131+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 319,
+        "end_char": 457
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c9b15338560dec3bfd80f3f8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c9b15338560dec3bfd80f3f8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e0ea7ca8cadf9d04e7269e99",
+      "text": "Approximately 30% of infected persons later develop cardiac and/or gastrointestinal complications.",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c9b15338560dec3bfd80f3f8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9b67a2fc7b0f13b6da32215a87209aba1a58dd0b10e47540a3c3e2cf3b41ba7b",
+        "response_sha256": "6caf58bf59b49ad8c9d4e774a8f1ae540eb8b5f7a23cd723bfb987bae4f32ccd",
+        "started_at": "2026-09-28T10:37:57.971056+00:00",
+        "completed_at": "2026-09-28T10:37:58.611131+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 458,
+        "end_char": 556
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c9b15338560dec3bfd80f3f8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c9b15338560dec3bfd80f3f8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_19cab25b083d6c55589ad8ea",
+      "text": "Health care providers should consider screening at-risk patients with serologic testing.",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c9b15338560dec3bfd80f3f8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9b67a2fc7b0f13b6da32215a87209aba1a58dd0b10e47540a3c3e2cf3b41ba7b",
+        "response_sha256": "6caf58bf59b49ad8c9d4e774a8f1ae540eb8b5f7a23cd723bfb987bae4f32ccd",
+        "started_at": "2026-09-28T10:37:57.971056+00:00",
+        "completed_at": "2026-09-28T10:37:58.611131+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 557,
+        "end_char": 645
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c9b15338560dec3bfd80f3f8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c9b15338560dec3bfd80f3f8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_015522cb7b9c371e664c94a3",
+      "text": "Early diagnosis and treatment with benznidazole or nifurtimox can help prevent complications.",
+      "evidence_id": "ev_c9b15338560dec3bfd80f3f8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c9b15338560dec3bfd80f3f8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9b67a2fc7b0f13b6da32215a87209aba1a58dd0b10e47540a3c3e2cf3b41ba7b",
+        "response_sha256": "6caf58bf59b49ad8c9d4e774a8f1ae540eb8b5f7a23cd723bfb987bae4f32ccd",
+        "started_at": "2026-09-28T10:37:57.971056+00:00",
+        "completed_at": "2026-09-28T10:37:58.611131+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 646,
+        "end_char": 739
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c9b15338560dec3bfd80f3f8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c9b15338560dec3bfd80f3f8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0f2ac9ac577b508c617e6cad",
+      "text": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 116
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_788bbf19368e7fe6e37aef5f",
+      "text": "The important modes of transmission are by the bite of the reduviid bug and blood transfusion.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 117,
+        "end_char": 211
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_65f7e00382e98e273a82c165",
+      "text": "The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 212,
+        "end_char": 310
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9534902ba6863bdca1f26101",
+      "text": "The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 311,
+        "end_char": 474
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6351906495d0b4c73c7b0e0e",
+      "text": "Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 475,
+        "end_char": 621
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ca360866779d886bc57b0a0e",
+      "text": "Two clinical forms of the disease are recognized, acute and chronic.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 622,
+        "end_char": 690
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_032bc1960c2ad7985f566de7",
+      "text": "During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 691,
+        "end_char": 831
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7ed6b07ec0ce507fd51b9aae",
+      "text": "In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 832,
+        "end_char": 980
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c969256ad690c46ea0f2ec0b",
+      "text": "The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 981,
+        "end_char": 1075
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7ca9768eaad70514a72992f6",
+      "text": "Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1076,
+        "end_char": 1185
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7d1ddf982f58ab62216946fb",
+      "text": "The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1186,
+        "end_char": 1289
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e45eff35f1e0904f75597291",
+      "text": "The diagnosis and treatment of this infection are active areas of investigation.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1290,
+        "end_char": 1370
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1ccd7ab246ba704b1b660d20",
+      "text": "New serological and molecular biological techniques have improved the diagnosis of chronic infection.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1371,
+        "end_char": 1472
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2f9a5307ae663bea26ecb43c",
+      "text": "Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+      "evidence_id": "ev_b66561b30302e0a2a627e03d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b66561b30302e0a2a627e03d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ac25103befd98de46f05d1671f56ed6f9f1373843f6635024b03bfe07c058287",
+        "response_sha256": "e6d995536f728fea9cd9b5033013c22d56b8e4ffb87b194eadd1aba66d73d9e6",
+        "started_at": "2026-09-28T10:37:58.621563+00:00",
+        "completed_at": "2026-09-28T10:37:59.231463+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1473,
+        "end_char": 1602
+      },
+      "l_node_id": "14",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b66561b30302e0a2a627e03d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b66561b30302e0a2a627e03d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_873b7a08c3a280418c8cb3ce",
+      "text": "American trypanosomiasis is caused by a parasite endemic of the Americas.",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b68c54e8408c7e934b640be4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "80b77ae8dfc6fc83d8f7c405ff7c424fdd2fd5dabff2261ed20067abe4f64a08",
+        "response_sha256": "40861f19138c676717170fac4d465d91257528b75e30b1d58180d6a46a95a878",
+        "started_at": "2026-09-28T10:37:59.237429+00:00",
+        "completed_at": "2026-09-28T10:38:00.053165+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 73
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b68c54e8408c7e934b640be4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b68c54e8408c7e934b640be4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2fe65bf8f993df3dc8939fae",
+      "text": "Current migration has globalized Chagas disease.",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b68c54e8408c7e934b640be4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "80b77ae8dfc6fc83d8f7c405ff7c424fdd2fd5dabff2261ed20067abe4f64a08",
+        "response_sha256": "40861f19138c676717170fac4d465d91257528b75e30b1d58180d6a46a95a878",
+        "started_at": "2026-09-28T10:37:59.237429+00:00",
+        "completed_at": "2026-09-28T10:38:00.053165+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 74,
+        "end_char": 122
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b68c54e8408c7e934b640be4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b68c54e8408c7e934b640be4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_78c08281ab65ff890994af0b",
+      "text": "Acute infection usually resolves spontaneously.",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b68c54e8408c7e934b640be4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "80b77ae8dfc6fc83d8f7c405ff7c424fdd2fd5dabff2261ed20067abe4f64a08",
+        "response_sha256": "40861f19138c676717170fac4d465d91257528b75e30b1d58180d6a46a95a878",
+        "started_at": "2026-09-28T10:37:59.237429+00:00",
+        "completed_at": "2026-09-28T10:38:00.053165+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 123,
+        "end_char": 170
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b68c54e8408c7e934b640be4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b68c54e8408c7e934b640be4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a46a5827191608121ec2d2bb",
+      "text": "Nonetheless, 20% to 40% develop cardiomyopathy 20 to 30 years later.",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b68c54e8408c7e934b640be4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "80b77ae8dfc6fc83d8f7c405ff7c424fdd2fd5dabff2261ed20067abe4f64a08",
+        "response_sha256": "40861f19138c676717170fac4d465d91257528b75e30b1d58180d6a46a95a878",
+        "started_at": "2026-09-28T10:37:59.237429+00:00",
+        "completed_at": "2026-09-28T10:38:00.053165+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 171,
+        "end_char": 239
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b68c54e8408c7e934b640be4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b68c54e8408c7e934b640be4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_21ebf489542ded89425f334f",
+      "text": "Progression to cardiomyopathy is devastatingly rapid, manifesting with heart failure and sudden death.",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b68c54e8408c7e934b640be4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "80b77ae8dfc6fc83d8f7c405ff7c424fdd2fd5dabff2261ed20067abe4f64a08",
+        "response_sha256": "40861f19138c676717170fac4d465d91257528b75e30b1d58180d6a46a95a878",
+        "started_at": "2026-09-28T10:37:59.237429+00:00",
+        "completed_at": "2026-09-28T10:38:00.053165+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 240,
+        "end_char": 342
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b68c54e8408c7e934b640be4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b68c54e8408c7e934b640be4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1eaeb0cef569e4f62568767c",
+      "text": "Etiologic treatment is highly effective and recommended in those with acute infections, congenital infections, and parasite reactivation, and women of childbearing age, but in asymptomatic Trypanosoma cruzi carriers and patients with early cardiomyopathy remains controversial and under investigation.",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b68c54e8408c7e934b640be4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "80b77ae8dfc6fc83d8f7c405ff7c424fdd2fd5dabff2261ed20067abe4f64a08",
+        "response_sha256": "40861f19138c676717170fac4d465d91257528b75e30b1d58180d6a46a95a878",
+        "started_at": "2026-09-28T10:37:59.237429+00:00",
+        "completed_at": "2026-09-28T10:38:00.053165+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 343,
+        "end_char": 644
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b68c54e8408c7e934b640be4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b68c54e8408c7e934b640be4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b7cf60710f4de0a98002ab33",
+      "text": "Progression of heart failure is rapid and accounts for most of the morbidity and related mortality.",
+      "evidence_id": "ev_b68c54e8408c7e934b640be4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b68c54e8408c7e934b640be4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "80b77ae8dfc6fc83d8f7c405ff7c424fdd2fd5dabff2261ed20067abe4f64a08",
+        "response_sha256": "40861f19138c676717170fac4d465d91257528b75e30b1d58180d6a46a95a878",
+        "started_at": "2026-09-28T10:37:59.237429+00:00",
+        "completed_at": "2026-09-28T10:38:00.053165+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 645,
+        "end_char": 744
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b68c54e8408c7e934b640be4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b68c54e8408c7e934b640be4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_ada2a6b605bb9b2aae12882c",
+      "text": "47-year-old woman.",
+      "evidence_id": null,
+      "clinical_case_id": "121_114",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:24.377390+00:00",
+        "completed_at": "2026-10-03T19:30:24.757147+00:00",
+        "elapsed_seconds": 0.38,
+        "input_sha256": "364950c626dbe889f590fb3c756e561e9be073e3bea3fb16ea388814dac5999b",
+        "response_sha256": "f60d36cc6f2d82b68e0578612815fb00804798aff3d165a91d840b3d7fb5b975",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 18
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_cb9f1f8f6fc4c9a6ad9da3a5",
+      "text": "Native of Cochabamba (Bolivia), she has been living in Spain for 8 years.",
+      "evidence_id": null,
+      "clinical_case_id": "121_114",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:24.377390+00:00",
+        "completed_at": "2026-10-03T19:30:24.757147+00:00",
+        "elapsed_seconds": 0.38,
+        "input_sha256": "364950c626dbe889f590fb3c756e561e9be073e3bea3fb16ea388814dac5999b",
+        "response_sha256": "f60d36cc6f2d82b68e0578612815fb00804798aff3d165a91d840b3d7fb5b975",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 19,
+        "end_char": 92
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_7b4b5165be7272a95ea3d25c",
+      "text": "In mid 2009 she began to experience palpitations, dyspnea and progressive edema in the lower extremities.",
+      "evidence_id": null,
+      "clinical_case_id": "121_114",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:24.377390+00:00",
+        "completed_at": "2026-10-03T19:30:24.757147+00:00",
+        "elapsed_seconds": 0.38,
+        "input_sha256": "364950c626dbe889f590fb3c756e561e9be073e3bea3fb16ea388814dac5999b",
+        "response_sha256": "f60d36cc6f2d82b68e0578612815fb00804798aff3d165a91d840b3d7fb5b975",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 93,
+        "end_char": 198
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_d7fc035f8d42b2c1ae0b75a9",
+      "text": "She was diagnosed with heart failure secondary to cardiomyopathy due to Chagas disease.",
+      "evidence_id": null,
+      "clinical_case_id": "121_114",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:24.377390+00:00",
+        "completed_at": "2026-10-03T19:30:24.757147+00:00",
+        "elapsed_seconds": 0.38,
+        "input_sha256": "364950c626dbe889f590fb3c756e561e9be073e3bea3fb16ea388814dac5999b",
+        "response_sha256": "f60d36cc6f2d82b68e0578612815fb00804798aff3d165a91d840b3d7fb5b975",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 199,
+        "end_char": 286
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

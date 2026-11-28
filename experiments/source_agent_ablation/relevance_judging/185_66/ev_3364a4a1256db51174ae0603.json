@@ -1,0 +1,14 @@
+{
+  "case_id": "185_66",
+  "evidence_id": "ev_3364a4a1256db51174ae0603",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 74-year-old patient with bowel resection following mesenteric thrombosis comes to consult for fatigue and bone pain.\nHe had suffered a Colles' fracture three months earlier.\nLaboratory tests showed anemia of 9.5 g/dl, microcytic, albumin 3.5 g/di, calcium 7.5 mg/dl, phosphate 2.0 mg/dl and alkaline phosphatase 224 IU (normal up to 120 IU).\nRadiographs of the femur show radiolucent bands perpendicular to the cortex on the inner side of the upper femur.\n\nClinical question:\nWhat is the most likely diagnosis?\n\nEvidence passage:\nOsteomalacia (OM) is a condition that usually is overlooked and neglected when compared with other metabolic bone disease such as osteoporosis. Presenting with a wide spectrum of nonspecific clinical, radiographic, and biochemical manifestations, OM is a treatable metabolic disease that is precisely diagnosed by anterior iliac crest bone biopsy. Clinical clues to lead one to suspect OM in the context of a diffuse bone disease include the presence of generalized bone pain affecting mainly shoulders, hips and rib cage, proximal muscle weakness, low serum calcium x phosphorus product, increased serum alkaline phosphatase, low calcium in the 24-h urine test, and low serum 25 hydroxyvitamin D. Radiographic examination may show a characteristic \"erased\" or \"fuzzy\" type of demineralization, pseudofractures, or bone deformities. OM is confined usually to elderly individuals or to those patients with intestinal malabsorption and hypophosphatemia.\n",
+  "prompt_sha256": "faab5c4f6a74e768131eaab3156e13e030a4768579692c402f47456627e60d9a",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRT3ovor8kUzei2N0onASxB9D5l2",
+  "timestamp": "2026-10-07T19:19:50.570399+00:00",
+  "elapsed_seconds": 0.869,
+  "gold_opened": false
+}

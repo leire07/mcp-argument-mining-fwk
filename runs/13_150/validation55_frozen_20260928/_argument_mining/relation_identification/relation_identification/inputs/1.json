@@ -1,0 +1,92 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "Visualization rates of PBM, CBD, PD, and IHBD were 57%, 100%, 64%, and 100% for MRCP; 82%, 77%, 95%, and 32% for ERCP; 25%, 75%, 21%, and 85% for DIC-CT; and 87%, 100%, 87%, and 100% for IOCP, respectively.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "Combination of MRCP and IOCP achieved rates of 89%, 100%, 91%, and 100%, respectively.",
+        "type": "L"
+      },
+      {
+        "nodeID": 2,
+        "text": "Sensitivity, specificity, and accuracy for detecting stenosis were 86%, 68%, and 71% for MRCP, and 100%, 89%, and 91% for IOCP, respectively.",
+        "type": "L"
+      },
+      {
+        "nodeID": 3,
+        "text": "Visualization rates of PBM, CBD, PD, and IHBD were 57%, 100%, 64%, and 100% for MRCP; 82%, 77%, 95%, and 32% for ERCP; 25%, 75%, 21%, and 85% for DIC-CT; and 87%, 100%, 87%, and 100% for IOCP, respectively.",
+        "type": "I"
+      },
+      {
+        "nodeID": 4,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 5,
+        "text": "Combination of MRCP and IOCP achieved rates of 89%, 100%, 91%, and 100%, respectively.",
+        "type": "I"
+      },
+      {
+        "nodeID": 6,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 7,
+        "text": "Sensitivity, specificity, and accuracy for detecting stenosis were 86%, 68%, and 71% for MRCP, and 100%, 89%, and 91% for IOCP, respectively.",
+        "type": "I"
+      },
+      {
+        "nodeID": 8,
+        "text": "Default Illocuting",
+        "type": "YA"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 4
+      },
+      {
+        "edgeID": 1,
+        "fromID": 4,
+        "toID": 3
+      },
+      {
+        "edgeID": 2,
+        "fromID": 1,
+        "toID": 6
+      },
+      {
+        "edgeID": 3,
+        "fromID": 6,
+        "toID": 5
+      },
+      {
+        "edgeID": 4,
+        "fromID": 2,
+        "toID": 8
+      },
+      {
+        "edgeID": 5,
+        "fromID": 8,
+        "toID": 7
+      }
+    ],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "Visualization rates of PBM, CBD, PD, and IHBD were 57%, 100%, 64%, and 100% for MRCP; 82%, 77%, 95%, and 32% for ERCP; 25%, 75%, 21%, and 85% for DIC-CT; and 87%, 100%, 87%, and 100% for IOCP, respectively.\nCombination of MRCP and IOCP achieved rates of 89%, 100%, 91%, and 100%, respectively.\nSensitivity, specificity, and accuracy for detecting stenosis were 86%, 68%, and 71% for MRCP, and 100%, 89%, and 91% for IOCP, respectively."
+  }
+}

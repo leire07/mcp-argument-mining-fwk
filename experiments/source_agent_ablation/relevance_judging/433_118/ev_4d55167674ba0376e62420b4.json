@@ -1,0 +1,14 @@
+{
+  "case_id": "433_118",
+  "evidence_id": "ev_4d55167674ba0376e62420b4",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nLuis is a 25-year-old young man who underwent splenectomy after a bicycle accident 1 year ago.\nHe has a dog that bit him 24 hours ago and has caused a small wound on his right hand.\nShe comes to her health center (located 3 hours from the nearest hospital) with fever of 39°C, pain in the wound and general malaise.\nOn examination, BP 100/60 mm Hg, HR 110 beats per minute, slight swelling in the wound without pus.\n\nClinical question:\nWhich of the following actions is most indicated at this time?\n\nEvidence passage:\nCapnocytophaga is a fastidious, gram-negative bacillus. Diagnosis can be made by culture; however, since the organism grows slowly (2–7 days) and requires blood or chocolate agar incubated with 10% carbon dioxide, the diagnosis can be missed. Polymerase chain reaction (PCR) can be a valuable tool in establishing the diagnosis in cases of suspected infection, especially in the setting of negative cultures and/or prior antibiotic exposure. While treatment is generally with beta-lactam antibiotics, including penicillins, there is a lack of clinical data on the optimal treatment type and duration especially for severe infections such as meningitis.\n",
+  "prompt_sha256": "98160fc9b85eca238896a89ab3c1be614663cdbb37ee21bd5e47eb54684785f6",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTiEPKSzfnXtTTtSrJaiCoFcwQz",
+  "timestamp": "2026-10-07T19:20:31.290810+00:00",
+  "elapsed_seconds": 0.843,
+  "gold_opened": false
+}

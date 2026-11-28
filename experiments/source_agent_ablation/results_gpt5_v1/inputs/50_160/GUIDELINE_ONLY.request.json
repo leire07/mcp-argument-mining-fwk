@@ -1,0 +1,40 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 5-year-old girl, completely asymptomatic, who comes to the pediatrician for a regular check-up.\nShe consults because her mother was operated on for a thyroid tumor and a grandmother died 10 years ago from a pheochromocytoma.\n\nQUESTION:\nThe priority therapeutic attitude we will adopt will be:\n\nOPTIONS:\n1- Exhaustive physical examination with blood pressure control to assess whether the child may have a familial disease.\n2- Biochemical analysis with calcitonin. If it is normal, no further control is necessary at this age.\n3- Annual monitoring of calcitonin levels with pentagastrin stimulation and, if elevated, indication of prophylactic thyroidectomy.\n4- Genetic study of the RET c634 proto-oncogene mutation, and if positive, prophylactic radical thyroidectomy will be performed at this age.\n5- Genetic study of the RET c634 proto-oncogene mutation, calcitonin levels and FNA (fine needle aspiration) and if positive, radical thyroidectomy will be performed.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

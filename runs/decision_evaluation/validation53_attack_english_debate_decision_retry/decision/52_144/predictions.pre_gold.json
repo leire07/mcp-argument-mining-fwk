@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "52_144",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- Adjustment disorder.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-52_144",
+    "timestamp": "2026-10-03T17:33:20.446552+00:00",
+    "prompt_sha256": "b154012dc9ed01026706ad7eee60d899bbd4bded69895dc3870700577419dd08",
+    "input_hashes": {
+      "case": "83f99bbf5f1607205ab4a581d227b158a08f87968cb4cac0572e0fa42d7ef48d"
+    },
+    "provider_response_id": "chatcmpl-EUxtoCAXJYyhFAfZuNZBIj2TTCmQ3"
+  },
+  {
+    "case_id": "52_144",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- Adjustment disorder.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-52_144",
+    "timestamp": "2026-10-03T17:33:21.313257+00:00",
+    "prompt_sha256": "79977918c966659a8f82e5be227cbd78b870a1058b8e89010e8b6caf0da9279b",
+    "input_hashes": {
+      "case": "83f99bbf5f1607205ab4a581d227b158a08f87968cb4cac0572e0fa42d7ef48d",
+      "evidence": "a67ae8fff6f74bf9cd6ac1755d6596f58b5729cfe64cfbd04b62ef9cd92bd377"
+    },
+    "provider_response_id": "chatcmpl-EUxto1HuAs5yXaMYqOKQVOhvm3m4G"
+  },
+  {
+    "case_id": "52_144",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "3- Adjustment disorder.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-52_144",
+    "timestamp": "2026-10-03T17:33:22.251730+00:00",
+    "prompt_sha256": "1a452f6d860404c334dcc7449850e9bc64e12e8612de521d910a40e85c2b794f",
+    "input_hashes": {
+      "case": "83f99bbf5f1607205ab4a581d227b158a08f87968cb4cac0572e0fa42d7ef48d",
+      "propositions": "ddf9a8efa6788616016162e61f9350ec5af709254c7162ea48a26610fe105c44"
+    },
+    "provider_response_id": "chatcmpl-EUxtp8nxjD79LYmlSc5X1cnLnWZL9"
+  },
+  {
+    "case_id": "52_144",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "3- Adjustment disorder.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-52_144",
+    "timestamp": "2026-10-03T17:33:24.226849+00:00",
+    "prompt_sha256": "2e410c0098faa040c33562bab972e23f0ea82df97f04546307a977b35ff09591",
+    "input_hashes": {
+      "case": "83f99bbf5f1607205ab4a581d227b158a08f87968cb4cac0572e0fa42d7ef48d",
+      "xaif": "798cb6b874a0d02bc5c3862b60f55ba8e7a39dc683f4f4dc95ac8f6f58baaaf8",
+      "provenance": "ca7da52307e16f093c8f565ac99f35841f9cdfc28a0fc4661c34526382045693"
+    },
+    "provider_response_id": "chatcmpl-EUxtq3WNqjd2uIPJcJX3njFTJ8f2u"
+  }
+]

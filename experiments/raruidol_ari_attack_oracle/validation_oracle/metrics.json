@@ -1,0 +1,89 @@
+{
+  "model": "raruidol/ArgumentMining-EN-ARI-Debate",
+  "model_revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+  "examples": 742,
+  "cases": 55,
+  "per_class": {
+    "NONE": {
+      "precision": 0.5543478260869565,
+      "recall": 0.13746630727762804,
+      "f1": 0.22030237580993522,
+      "true_positive": 51,
+      "false_positive": 41,
+      "false_negative": 320,
+      "gold": 371,
+      "predicted": 92
+    },
+    "SUPPORT": {
+      "precision": 0.3925686591276252,
+      "recall": 0.8901098901098901,
+      "f1": 0.5448430493273543,
+      "true_positive": 243,
+      "false_positive": 376,
+      "false_negative": 30,
+      "gold": 273,
+      "predicted": 619
+    },
+    "ATTACK": {
+      "precision": 0.6129032258064516,
+      "recall": 0.19387755102040816,
+      "f1": 0.29457364341085274,
+      "true_positive": 19,
+      "false_positive": 12,
+      "false_negative": 79,
+      "gold": 98,
+      "predicted": 31
+    }
+  },
+  "macro_f1_three_classes": 0.3532396895160474,
+  "macro_f1_support_attack": 0.4197083463691035,
+  "accuracy": 0.42183288409703507,
+  "confusion_matrix": {
+    "rows_gold": [
+      "NONE",
+      "SUPPORT",
+      "ATTACK"
+    ],
+    "columns_predicted": [
+      "NONE",
+      "SUPPORT",
+      "ATTACK"
+    ],
+    "values": [
+      [
+        51,
+        310,
+        10
+      ],
+      [
+        28,
+        243,
+        2
+      ],
+      [
+        13,
+        66,
+        19
+      ]
+    ]
+  },
+  "prediction_distribution": {
+    "SUPPORT": 619,
+    "NONE": 92,
+    "ATTACK": 31
+  },
+  "attack_gold": 98,
+  "attack_correct": 19,
+  "attack_to_support": 66,
+  "attack_to_none": 13,
+  "load_seconds": 4.81761210001423,
+  "inference_seconds": 528.8244483000017,
+  "total_seconds": 533.6420688000217,
+  "process_rss_gb_at_end": 1.8093910217285156,
+  "python": "3.13.0",
+  "torch": "2.8.0+cpu",
+  "transformers": "5.17.0",
+  "test_used": false,
+  "main_pipeline_modified": false,
+  "aamas_final_modified": false
+}

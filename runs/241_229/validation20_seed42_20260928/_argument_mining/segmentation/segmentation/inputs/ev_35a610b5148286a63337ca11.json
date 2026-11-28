@@ -1,0 +1,21 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "Background Pediatric idiopathic intracranial hypertension can be challenging to diagnose; magnetic resonance imaging (MRI) signs are considered supportive, while lumbar puncture remains the diagnostic reference. Objective We evaluated whether a compact set of conventional magnetic resonance imaging markers, analyzed with supervised machine-learning, can assist in the diagnosis of idiopathic intracranial hypertension in children presenting with headache. Materials and methods In this retrospective single-center study, 62 pediatric patients with idiopathic intracranial hypertension and 62 headache controls without papilledema or structural pathology were analyzed. All lumbar puncture procedures in the idiopathic intracranial hypertension group were performed under benzodiazepine sedation. Twenty-four demographic and quantitative MRI features (optic nerve sheath and globe metrics, pituitary measurements, venous sinus findings, and posterior fossa measures) were extracted. Six classifiers (random forest, support vector machine, multilayer perceptron, XGBoost, k-nearest neighbors, and Bagging) were trained using repeated nested cross-validation with Bayesian hyperparameter optimization; performance was summarized on held-out folds. Results Across models, accuracies were approximately 0.70-0.74, sensitivities approximately 0.64-0.72, and specificities approximately 0.69-0.84; among non-support vector machine models, the area under the receiver operating characteristic curve was approximately 0.80-0.82. Feature selection consistently retained anatomically plausible markers, led by optic nerve sheath measurements, posterior globe flattening, pituitary/sella configuration, and venous sinus abnormalities. The resulting models generate uncalibrated predicted probabilities for",
+        "type": "L"
+      }
+    ],
+    "edges": [],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "Background Pediatric idiopathic intracranial hypertension can be challenging to diagnose; magnetic resonance imaging (MRI) signs are considered supportive, while lumbar puncture remains the diagnostic reference. Objective We evaluated whether a compact set of conventional magnetic resonance imaging markers, analyzed with supervised machine-learning, can assist in the diagnosis of idiopathic intracranial hypertension in children presenting with headache. Materials and methods In this retrospective single-center study, 62 pediatric patients with idiopathic intracranial hypertension and 62 headache controls without papilledema or structural pathology were analyzed. All lumbar puncture procedures in the idiopathic intracranial hypertension group were performed under benzodiazepine sedation. Twenty-four demographic and quantitative MRI features (optic nerve sheath and globe metrics, pituitary measurements, venous sinus findings, and posterior fossa measures) were extracted. Six classifiers (random forest, support vector machine, multilayer perceptron, XGBoost, k-nearest neighbors, and Bagging) were trained using repeated nested cross-validation with Bayesian hyperparameter optimization; performance was summarized on held-out folds. Results Across models, accuracies were approximately 0.70-0.74, sensitivities approximately 0.64-0.72, and specificities approximately 0.69-0.84; among non-support vector machine models, the area under the receiver operating characteristic curve was approximately 0.80-0.82. Feature selection consistently retained anatomically plausible markers, led by optic nerve sheath measurements, posterior globe flattening, pituitary/sella configuration, and venous sinus abnormalities. The resulting models generate uncalibrated predicted probabilities for"
+  }
+}

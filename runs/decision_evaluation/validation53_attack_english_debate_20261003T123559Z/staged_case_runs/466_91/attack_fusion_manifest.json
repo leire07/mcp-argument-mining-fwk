@@ -1,0 +1,167 @@
+{
+  "case_id": "466_91",
+  "created_at": "2026-10-03T14:53:52.314654+00:00",
+  "source_run": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\466_91\\validation55_frozen_20260928",
+  "source_xaif_sha256": "e9949c056d6125ecb6b9a483b9792477aa88acba8146fbf0b8f48afb41da43d8",
+  "augmented_xaif_sha256": "8709cc01a095608e9a2ae49ab734aba3a9f2542d76167ea537bd79849bd30992",
+  "candidate_generation": "frozen within_passage_all_ordered_pairs",
+  "candidate_count": 334,
+  "model": "raruidol/ArgumentMining-EN-ARI-Debate",
+  "model_revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+  "input_contract": "tokenizer(source_text, target_text)",
+  "direction": "source_text -> target_text",
+  "fusion_rule": "replace SARIM NONE with ATTACK only when detector predicts ATTACK",
+  "support_overridden": false,
+  "existing_relations_removed": false,
+  "injected_attack_count": 21,
+  "injected_relations": [
+    {
+      "source_proposition_id": "cl_6fc8ee1c5d1cb406953739c3",
+      "target_proposition_id": "cl_3f7e9937b9c676bc6b6a828b",
+      "xaif_relation_node_id": 311,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_6fc8ee1c5d1cb406953739c3",
+      "target_proposition_id": "cl_9d65bb3d7b849100ef1e96b8",
+      "xaif_relation_node_id": 312,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_6fc8ee1c5d1cb406953739c3",
+      "target_proposition_id": "cl_7140ef0f5da0db0f2a297aba",
+      "xaif_relation_node_id": 313,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_d9c14f88e3b01b4f4811db44",
+      "target_proposition_id": "cl_f81eebba8493897d32ae34f6",
+      "xaif_relation_node_id": 314,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_d9c14f88e3b01b4f4811db44",
+      "target_proposition_id": "cl_6fc8ee1c5d1cb406953739c3",
+      "xaif_relation_node_id": 315,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_85924992c40f7084d3436c2f",
+      "target_proposition_id": "cl_6fc8ee1c5d1cb406953739c3",
+      "xaif_relation_node_id": 316,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_85924992c40f7084d3436c2f",
+      "target_proposition_id": "cl_d9c14f88e3b01b4f4811db44",
+      "xaif_relation_node_id": 317,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_a81817b22c978ab7e04e8293",
+      "target_proposition_id": "cl_2a3200487ed3a9c21320c7bd",
+      "xaif_relation_node_id": 318,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_e70d53ab2ab47304798817ba",
+      "target_proposition_id": "cl_a81817b22c978ab7e04e8293",
+      "xaif_relation_node_id": 319,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_54f9bd2f133096ac90718ac2",
+      "target_proposition_id": "cl_0a8cd913636b6f7c725680f1",
+      "xaif_relation_node_id": 320,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_1fddacd3e3841552073aa3b3",
+      "target_proposition_id": "cl_6065e63ddecce43382b65169",
+      "xaif_relation_node_id": 321,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_1fddacd3e3841552073aa3b3",
+      "target_proposition_id": "cl_c543b950c6327aa43374f565",
+      "xaif_relation_node_id": 322,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_1fddacd3e3841552073aa3b3",
+      "target_proposition_id": "cl_081dde3a525bf98d3b87da91",
+      "xaif_relation_node_id": 323,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_d2ee98234a125dd5793186aa",
+      "target_proposition_id": "cl_1fddacd3e3841552073aa3b3",
+      "xaif_relation_node_id": 324,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_9578d94737e967251ee81879",
+      "target_proposition_id": "cl_6065e63ddecce43382b65169",
+      "xaif_relation_node_id": 325,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_9578d94737e967251ee81879",
+      "target_proposition_id": "cl_c543b950c6327aa43374f565",
+      "xaif_relation_node_id": 326,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_9578d94737e967251ee81879",
+      "target_proposition_id": "cl_081dde3a525bf98d3b87da91",
+      "xaif_relation_node_id": 327,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_9578d94737e967251ee81879",
+      "target_proposition_id": "cl_d2ee98234a125dd5793186aa",
+      "xaif_relation_node_id": 328,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_7767a7a9ea5416f334526aee",
+      "target_proposition_id": "cl_1fddacd3e3841552073aa3b3",
+      "xaif_relation_node_id": 329,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_45421fe48fc2d4842b08a1ef",
+      "target_proposition_id": "cl_1fddacd3e3841552073aa3b3",
+      "xaif_relation_node_id": 330,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_45421fe48fc2d4842b08a1ef",
+      "target_proposition_id": "cl_9578d94737e967251ee81879",
+      "xaif_relation_node_id": 331,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    }
+  ],
+  "gold_read": false
+}

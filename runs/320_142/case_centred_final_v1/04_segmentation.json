@@ -1,0 +1,1804 @@
+{
+  "schema_version": "1.1",
+  "count": 50,
+  "external_count": 44,
+  "clinical_count": 6,
+  "spans": [
+    {
+      "span_id": "sp_36dcf474c3ab5dbeecefded7",
+      "text": "Nine key recommendations were generated, including topics for general management, treatment of acute attacks, prophylaxis against recurrent acute attacks and management of chronic symptoms.",
+      "evidence_id": "ev_491990c8cdbd3626d33ff9a9",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_491990c8cdbd3626d33ff9a9"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6ed6776744988274fe9dd9173ce434d984c80dcb0f0b9f5b259d8f1dc6abde9b",
+        "response_sha256": "2e38839bd39356c70bb8cceb1e412b1df15f2778ab14c4df398d58d1e99e6678",
+        "started_at": "2026-09-28T10:46:38.967859+00:00",
+        "completed_at": "2026-09-28T10:46:39.792471+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 189
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_491990c8cdbd3626d33ff9a9.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_491990c8cdbd3626d33ff9a9.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d4c435abddf4250f31dea0d7",
+      "text": "It was recommended that optimal treatment requires both non-pharmacological and pharmacological treatments.",
+      "evidence_id": "ev_491990c8cdbd3626d33ff9a9",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_491990c8cdbd3626d33ff9a9"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6ed6776744988274fe9dd9173ce434d984c80dcb0f0b9f5b259d8f1dc6abde9b",
+        "response_sha256": "2e38839bd39356c70bb8cceb1e412b1df15f2778ab14c4df398d58d1e99e6678",
+        "started_at": "2026-09-28T10:46:38.967859+00:00",
+        "completed_at": "2026-09-28T10:46:39.792471+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 190,
+        "end_char": 297
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_491990c8cdbd3626d33ff9a9.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_491990c8cdbd3626d33ff9a9.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_490f1b817eb1ddf5eca37efa",
+      "text": "For acute CPP crystal arthritis, cool packs, temporary rest and joint aspiration combined with steroid injection are often sufficient.",
+      "evidence_id": "ev_491990c8cdbd3626d33ff9a9",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_491990c8cdbd3626d33ff9a9"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6ed6776744988274fe9dd9173ce434d984c80dcb0f0b9f5b259d8f1dc6abde9b",
+        "response_sha256": "2e38839bd39356c70bb8cceb1e412b1df15f2778ab14c4df398d58d1e99e6678",
+        "started_at": "2026-09-28T10:46:38.967859+00:00",
+        "completed_at": "2026-09-28T10:46:39.792471+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 298,
+        "end_char": 432
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_491990c8cdbd3626d33ff9a9.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_491990c8cdbd3626d33ff9a9.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ed94fcf5f6b6d5178c941783",
+      "text": "For prophylaxis or chronic inflammatory arthritis with CPPD, oral non-steroidal anti-inflammatory drugs with gastroprotective treatment and/or low-dose colchicine 0.5-1.0 mg daily may be used.",
+      "evidence_id": "ev_491990c8cdbd3626d33ff9a9",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_491990c8cdbd3626d33ff9a9"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6ed6776744988274fe9dd9173ce434d984c80dcb0f0b9f5b259d8f1dc6abde9b",
+        "response_sha256": "2e38839bd39356c70bb8cceb1e412b1df15f2778ab14c4df398d58d1e99e6678",
+        "started_at": "2026-09-28T10:46:38.967859+00:00",
+        "completed_at": "2026-09-28T10:46:39.792471+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 433,
+        "end_char": 625
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_491990c8cdbd3626d33ff9a9.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_491990c8cdbd3626d33ff9a9.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b6549641eeb6e634391ca6f6",
+      "text": "Other recommendations included parenteral or oral corticosteroid for acute CPP arthritis in those unresponsive or unsuited to other measures, and low-dose corticosteroid, methotrexate or hydroxychloroquine for chronic inflammatory arthritis with CPPD.",
+      "evidence_id": "ev_491990c8cdbd3626d33ff9a9",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_491990c8cdbd3626d33ff9a9"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6ed6776744988274fe9dd9173ce434d984c80dcb0f0b9f5b259d8f1dc6abde9b",
+        "response_sha256": "2e38839bd39356c70bb8cceb1e412b1df15f2778ab14c4df398d58d1e99e6678",
+        "started_at": "2026-09-28T10:46:38.967859+00:00",
+        "completed_at": "2026-09-28T10:46:39.792471+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 626,
+        "end_char": 877
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_491990c8cdbd3626d33ff9a9.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_491990c8cdbd3626d33ff9a9.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ce351f936e438f4cdc953f3f",
+      "text": "Asymptomatic CPPD requires no treatment.",
+      "evidence_id": "ev_491990c8cdbd3626d33ff9a9",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_491990c8cdbd3626d33ff9a9"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6ed6776744988274fe9dd9173ce434d984c80dcb0f0b9f5b259d8f1dc6abde9b",
+        "response_sha256": "2e38839bd39356c70bb8cceb1e412b1df15f2778ab14c4df398d58d1e99e6678",
+        "started_at": "2026-09-28T10:46:38.967859+00:00",
+        "completed_at": "2026-09-28T10:46:39.792471+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 878,
+        "end_char": 918
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_491990c8cdbd3626d33ff9a9.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_491990c8cdbd3626d33ff9a9.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_badc404f8b87eb70b4c5fb39",
+      "text": "Strength of recommendations varies from 79% to 95%.",
+      "evidence_id": "ev_491990c8cdbd3626d33ff9a9",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_491990c8cdbd3626d33ff9a9"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6ed6776744988274fe9dd9173ce434d984c80dcb0f0b9f5b259d8f1dc6abde9b",
+        "response_sha256": "2e38839bd39356c70bb8cceb1e412b1df15f2778ab14c4df398d58d1e99e6678",
+        "started_at": "2026-09-28T10:46:38.967859+00:00",
+        "completed_at": "2026-09-28T10:46:39.792471+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 919,
+        "end_char": 970
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_491990c8cdbd3626d33ff9a9.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_491990c8cdbd3626d33ff9a9.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_87b849e3e688e3a89afd180a",
+      "text": "Prompt diagnosis and treatment of infectious arthritis can help prevent significant morbidity and mortality.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 108
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_23365eb481aea22ff22b5904",
+      "text": "The acute onset of monoarticular joint pain, erythema, heat, and immobility should raise suspicion of sepsis.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 109,
+        "end_char": 218
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c05065f63634b445117e1314",
+      "text": "Constitutional symptoms such as fever, chills, and rigors are poorly sensitive for septic arthritis.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 219,
+        "end_char": 319
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_31abed8883942bd023dc65ab",
+      "text": "In the absence of peripheral leukopenia or prosthetic joint replacement, synovial fluid white blood cell count in patients with septic arthritis is usually greater than 50,000 per mm3.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 320,
+        "end_char": 504
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c7519fc83e8af25632f91368",
+      "text": "Isolation of the causative agent through synovial fluid culture is not only definitive but also essential before selecting antibiotic therapy.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 505,
+        "end_char": 647
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c22d8938a55388db664e5879",
+      "text": "Synovial fluid analysis is also useful to help distinguish crystal arthropathy from infectious arthritis, although the two occasionally coexist.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 648,
+        "end_char": 792
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_68a99b394521f45c216e0ee6",
+      "text": "Almost any microorganism can be pathogenic in septic arthritis; however, septic arthritis is caused by nongonococcal pathogens (most commonly Staphylococcus species) in more than 80 percent of patients.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 793,
+        "end_char": 995
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_01f7a4c08d262b3238729e1a",
+      "text": "Gram stain results should guide initial antibiotic choice.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 996,
+        "end_char": 1054
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8ab9bfc8529b2c3ab113eb69",
+      "text": "Vancomycin can be used for gram-positive cocci, ceftriaxone for gram-negative cocci, and ceftazidime for gram-negative rods.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1055,
+        "end_char": 1179
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_936c166b4d80ae5e04aecb82",
+      "text": "If the Gram stain is negative, but there is strong clinical suspicion for bacterial arthritis, treatment with vancomycin plus ceftazidime or an aminoglycoside is appropriate.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1180,
+        "end_char": 1354
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0a32aa43b5a041272d75fc35",
+      "text": "Evacuation of purulent material with arthrocentesis or surgical methods is necessary.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1355,
+        "end_char": 1440
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a102af9b16f5c27db75ca245",
+      "text": "Special consideration should be given to patients with prosthetic joint infection.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1441,
+        "end_char": 1523
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_bdac9f3ddeab164ff5a4da3f",
+      "text": "In this population, the intraarticular cutoff values for infection may be as low as 1,100 white blood cells per mm3 with a neutrophil differential of greater than 64 percent.",
+      "evidence_id": "ev_ed453b0cf735d0ef2a285dc1",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ed453b0cf735d0ef2a285dc1"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "322dda51aa952542e226d37c8964f4aa7b4d11e91032d68a1f0abc09c6ea19e3",
+        "response_sha256": "aafdafeccbfc98cd29586d3d3470f692887a484d8cebd24d9b54a59ee8c6b82d",
+        "started_at": "2026-09-28T10:46:39.797472+00:00",
+        "completed_at": "2026-09-28T10:46:40.559458+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1524,
+        "end_char": 1698
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ed453b0cf735d0ef2a285dc1.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ed453b0cf735d0ef2a285dc1.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0373638ae54ed1bef0bd5253",
+      "text": "The prevalence of concomitant septic and crystal-induced arthritis was 4% among patients with crystal-induced arthritis, especially among those with acute fever and high synovial WBC counts.",
+      "evidence_id": "ev_8bf1933fcd62035cebff559b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_8bf1933fcd62035cebff559b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4665aa9de2727aecd2f2948b54449aa6423d151b49f2f520e03d485decdfdbcd",
+        "response_sha256": "72ee357ea7321359aa8acc22a65a86fd28cbd6bb5522147c14fd4fda5f015d12",
+        "started_at": "2026-09-28T10:46:40.564734+00:00",
+        "completed_at": "2026-09-28T10:46:41.247786+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 190
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_8bf1933fcd62035cebff559b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_8bf1933fcd62035cebff559b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ba5da96cffd20d50073896bf",
+      "text": "The chance of concomitant septic and crystal-induced arthritis is very low in cases with synovial WBC < 12,000 cells/μL.",
+      "evidence_id": "ev_8bf1933fcd62035cebff559b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_8bf1933fcd62035cebff559b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4665aa9de2727aecd2f2948b54449aa6423d151b49f2f520e03d485decdfdbcd",
+        "response_sha256": "72ee357ea7321359aa8acc22a65a86fd28cbd6bb5522147c14fd4fda5f015d12",
+        "started_at": "2026-09-28T10:46:40.564734+00:00",
+        "completed_at": "2026-09-28T10:46:41.247786+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 191,
+        "end_char": 311
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_8bf1933fcd62035cebff559b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_8bf1933fcd62035cebff559b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_20555aa83bae53a451f24a6b",
+      "text": "It was agreed that 'CPPD' should be the umbrella term that includes acute calcium pyrophosphate (CPP) crystal arthritis, osteoarthritis (OA) with CPPD and chronic CPP crystal inflammatory arthritis.",
+      "evidence_id": "ev_b98fa12f2a03c5f10d5b9c18",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b98fa12f2a03c5f10d5b9c18"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2b5e23b68205f8187393ab08ca4ae0a01ce217fa39f7df07a0afd21a3a0fa872",
+        "response_sha256": "df385bd661895e69714010cccc0bb6b92605a2468c8e9b6cd28313382520b12c",
+        "started_at": "2026-09-28T10:46:41.253678+00:00",
+        "completed_at": "2026-09-28T10:46:42.156654+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 198
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5c3fee4bea5509e7f7b0e76f",
+      "text": "Chondrocalcinosis (CC) defines cartilage calcification, most commonly due to CPPD and detected by imaging or histological examination.",
+      "evidence_id": "ev_b98fa12f2a03c5f10d5b9c18",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b98fa12f2a03c5f10d5b9c18"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2b5e23b68205f8187393ab08ca4ae0a01ce217fa39f7df07a0afd21a3a0fa872",
+        "response_sha256": "df385bd661895e69714010cccc0bb6b92605a2468c8e9b6cd28313382520b12c",
+        "started_at": "2026-09-28T10:46:41.253678+00:00",
+        "completed_at": "2026-09-28T10:46:42.156654+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 199,
+        "end_char": 333
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f9bc8036a989211c351e100c",
+      "text": "A total of 11 key recommendations were generated on the topics of clinical features, synovial fluid (SF) examination, imaging, comorbidities and risk factors.",
+      "evidence_id": "ev_b98fa12f2a03c5f10d5b9c18",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b98fa12f2a03c5f10d5b9c18"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2b5e23b68205f8187393ab08ca4ae0a01ce217fa39f7df07a0afd21a3a0fa872",
+        "response_sha256": "df385bd661895e69714010cccc0bb6b92605a2468c8e9b6cd28313382520b12c",
+        "started_at": "2026-09-28T10:46:41.253678+00:00",
+        "completed_at": "2026-09-28T10:46:42.156654+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 334,
+        "end_char": 492
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7650700285d4f93c256c0f9a",
+      "text": "Definitive diagnosis of CPPD relies on identification of SF CPP crystals.",
+      "evidence_id": "ev_b98fa12f2a03c5f10d5b9c18",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b98fa12f2a03c5f10d5b9c18"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2b5e23b68205f8187393ab08ca4ae0a01ce217fa39f7df07a0afd21a3a0fa872",
+        "response_sha256": "df385bd661895e69714010cccc0bb6b92605a2468c8e9b6cd28313382520b12c",
+        "started_at": "2026-09-28T10:46:41.253678+00:00",
+        "completed_at": "2026-09-28T10:46:42.156654+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 493,
+        "end_char": 566
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0b70dc551df273d67c684991",
+      "text": "Rapid onset inflammatory symptoms and signs are suggestive but not definitive for acute CPP crystal arthritis.",
+      "evidence_id": "ev_b98fa12f2a03c5f10d5b9c18",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b98fa12f2a03c5f10d5b9c18"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2b5e23b68205f8187393ab08ca4ae0a01ce217fa39f7df07a0afd21a3a0fa872",
+        "response_sha256": "df385bd661895e69714010cccc0bb6b92605a2468c8e9b6cd28313382520b12c",
+        "started_at": "2026-09-28T10:46:41.253678+00:00",
+        "completed_at": "2026-09-28T10:46:42.156654+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 567,
+        "end_char": 677
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9eba0067c6074f001dc7532f",
+      "text": "Radiographic CC is not highly sensitive or specific, whereas ultrasonography appears more useful (LR=24.2, 95% CI 3.51 to 168.01) for peripheral joints.",
+      "evidence_id": "ev_b98fa12f2a03c5f10d5b9c18",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b98fa12f2a03c5f10d5b9c18"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2b5e23b68205f8187393ab08ca4ae0a01ce217fa39f7df07a0afd21a3a0fa872",
+        "response_sha256": "df385bd661895e69714010cccc0bb6b92605a2468c8e9b6cd28313382520b12c",
+        "started_at": "2026-09-28T10:46:41.253678+00:00",
+        "completed_at": "2026-09-28T10:46:42.156654+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 678,
+        "end_char": 830
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_57ec8dd9a51c5cbb5e8f234a",
+      "text": "Recognised risk factors for CPPD include ageing, OA and metabolic conditions such as primary hyperparathyroidism, haemochromatosis and hypomagnesaemia; familial forms are rare.",
+      "evidence_id": "ev_b98fa12f2a03c5f10d5b9c18",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b98fa12f2a03c5f10d5b9c18"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2b5e23b68205f8187393ab08ca4ae0a01ce217fa39f7df07a0afd21a3a0fa872",
+        "response_sha256": "df385bd661895e69714010cccc0bb6b92605a2468c8e9b6cd28313382520b12c",
+        "started_at": "2026-09-28T10:46:41.253678+00:00",
+        "completed_at": "2026-09-28T10:46:42.156654+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 831,
+        "end_char": 1007
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_bdce3e54122dc3beebf3a527",
+      "text": "SORs varied from 53 to 99 (maximum 100).",
+      "evidence_id": "ev_b98fa12f2a03c5f10d5b9c18",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_b98fa12f2a03c5f10d5b9c18"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2b5e23b68205f8187393ab08ca4ae0a01ce217fa39f7df07a0afd21a3a0fa872",
+        "response_sha256": "df385bd661895e69714010cccc0bb6b92605a2468c8e9b6cd28313382520b12c",
+        "started_at": "2026-09-28T10:46:41.253678+00:00",
+        "completed_at": "2026-09-28T10:46:42.156654+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1008,
+        "end_char": 1048
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_b98fa12f2a03c5f10d5b9c18.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_63dbbeb5ee0c515a04dc47d7",
+      "text": "To develop evidence-based recommendations for management of calcium pyrophosphate deposition (CPPD).",
+      "evidence_id": "ev_3f45c8e4b25fa147acce4480",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3f45c8e4b25fa147acce4480"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "99e9adcd69daa93c1268e9c81535509787a4239599cab3661d05b39b1ad9026d",
+        "response_sha256": "99e9adcd69daa93c1268e9c81535509787a4239599cab3661d05b39b1ad9026d",
+        "started_at": "2026-09-28T10:46:42.160814+00:00",
+        "completed_at": "2026-09-28T10:46:42.784924+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 100
+      },
+      "l_node_id": "0",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3f45c8e4b25fa147acce4480.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3f45c8e4b25fa147acce4480.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d8b754ca98cbc34b4d523103",
+      "text": "A retrospective study included patients diagnosed with concomitant septic and crystal-induced arthritis confirmed by positive bacterial culture and intracellular crystals in synovial fluid of the same joint, from January 1, 2015, to July 31 ,2024.",
+      "evidence_id": "ev_a52fed9064dda42a299ccb29",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a52fed9064dda42a299ccb29"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2c9a28bf9c2326b05ab29d35d6a87821c98da7bae1fe16d7fcc9e354a2c0edd9",
+        "response_sha256": "2c9a28bf9c2326b05ab29d35d6a87821c98da7bae1fe16d7fcc9e354a2c0edd9",
+        "started_at": "2026-09-28T10:46:42.788923+00:00",
+        "completed_at": "2026-09-28T10:46:43.484421+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 247
+      },
+      "l_node_id": "0",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a52fed9064dda42a299ccb29.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a52fed9064dda42a299ccb29.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f3d420d2d8e9dae267b019d8",
+      "text": "Concomitant septic and crystal-induced arthritis is a rare condition.",
+      "evidence_id": "ev_e269ff53924886190371f1be",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e269ff53924886190371f1be"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "7f1a4ef429dc1bc1084e5225863e065a8fdf1a5b633ea7ab8d2e78e3ec32d165",
+        "response_sha256": "dff3a7c5cc2c3136eeebb8b5cac7b50dc8a212ad210bb6d86db0076a75cea656",
+        "started_at": "2026-09-28T10:46:43.487426+00:00",
+        "completed_at": "2026-09-28T10:46:44.123553+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 69
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e269ff53924886190371f1be.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e269ff53924886190371f1be.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e970ede9533a25f936031988",
+      "text": "Failure to diagnose this condition can result in significant harm to the patient.",
+      "evidence_id": "ev_e269ff53924886190371f1be",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e269ff53924886190371f1be"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "7f1a4ef429dc1bc1084e5225863e065a8fdf1a5b633ea7ab8d2e78e3ec32d165",
+        "response_sha256": "dff3a7c5cc2c3136eeebb8b5cac7b50dc8a212ad210bb6d86db0076a75cea656",
+        "started_at": "2026-09-28T10:46:43.487426+00:00",
+        "completed_at": "2026-09-28T10:46:44.123553+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 70,
+        "end_char": 151
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e269ff53924886190371f1be.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e269ff53924886190371f1be.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_bcbd4da21faff2123e077bdd",
+      "text": "This study aims to investigate the prevalence and characteristics of concomitant septic and crystal-induced arthritis.",
+      "evidence_id": "ev_e269ff53924886190371f1be",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e269ff53924886190371f1be"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "7f1a4ef429dc1bc1084e5225863e065a8fdf1a5b633ea7ab8d2e78e3ec32d165",
+        "response_sha256": "dff3a7c5cc2c3136eeebb8b5cac7b50dc8a212ad210bb6d86db0076a75cea656",
+        "started_at": "2026-09-28T10:46:43.487426+00:00",
+        "completed_at": "2026-09-28T10:46:44.123553+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 152,
+        "end_char": 270
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e269ff53924886190371f1be.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e269ff53924886190371f1be.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a6f27167ae30fb36031aad70",
+      "text": "Gout is a common arthritic condition that continues to increase in prevalence.",
+      "evidence_id": "ev_d884e4c5ba445ac911c58925",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d884e4c5ba445ac911c58925"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9581b76dbf1ee0160e551cbb3ad548f6dccca9b8dd8a3820de145b3feee1edf6",
+        "response_sha256": "2dff525365f81c1e2e86e9127f439cbd08cbb4cdde488d7ea4f3888aa59f350a",
+        "started_at": "2026-09-28T10:46:44.128559+00:00",
+        "completed_at": "2026-09-28T10:46:44.797895+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 78
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d884e4c5ba445ac911c58925.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d884e4c5ba445ac911c58925.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6a1dac3d09db2a7d77f3c6b3",
+      "text": "Symptoms of gout include a rapid onset of pain, erythema, swelling, and warmth in the affected joint.",
+      "evidence_id": "ev_d884e4c5ba445ac911c58925",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d884e4c5ba445ac911c58925"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9581b76dbf1ee0160e551cbb3ad548f6dccca9b8dd8a3820de145b3feee1edf6",
+        "response_sha256": "2dff525365f81c1e2e86e9127f439cbd08cbb4cdde488d7ea4f3888aa59f350a",
+        "started_at": "2026-09-28T10:46:44.128559+00:00",
+        "completed_at": "2026-09-28T10:46:44.797895+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 79,
+        "end_char": 180
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d884e4c5ba445ac911c58925.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d884e4c5ba445ac911c58925.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_84c79d1423be5839564b5205",
+      "text": "These symptoms may mimic cellulitis, thrombophlebitis, and septic arthritis (); however, a definitive diagnosis can be obtained through joint aspiration and subsequent fluid analysis to assess for the presence of monosodium urate crystals.",
+      "evidence_id": "ev_d884e4c5ba445ac911c58925",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d884e4c5ba445ac911c58925"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9581b76dbf1ee0160e551cbb3ad548f6dccca9b8dd8a3820de145b3feee1edf6",
+        "response_sha256": "2dff525365f81c1e2e86e9127f439cbd08cbb4cdde488d7ea4f3888aa59f350a",
+        "started_at": "2026-09-28T10:46:44.128559+00:00",
+        "completed_at": "2026-09-28T10:46:44.797895+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 181,
+        "end_char": 420
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d884e4c5ba445ac911c58925.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d884e4c5ba445ac911c58925.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4c2d34c8c457a1b067ad0e48",
+      "text": "Gout can also be present after total joint replacement.",
+      "evidence_id": "ev_d884e4c5ba445ac911c58925",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d884e4c5ba445ac911c58925"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9581b76dbf1ee0160e551cbb3ad548f6dccca9b8dd8a3820de145b3feee1edf6",
+        "response_sha256": "2dff525365f81c1e2e86e9127f439cbd08cbb4cdde488d7ea4f3888aa59f350a",
+        "started_at": "2026-09-28T10:46:44.128559+00:00",
+        "completed_at": "2026-09-28T10:46:44.797895+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 421,
+        "end_char": 476
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d884e4c5ba445ac911c58925.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d884e4c5ba445ac911c58925.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e303c67bddb474133b759579",
+      "text": "Because of the similarity of symptoms to septic arthritis, the diagnosis may be missed.",
+      "evidence_id": "ev_d884e4c5ba445ac911c58925",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d884e4c5ba445ac911c58925"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9581b76dbf1ee0160e551cbb3ad548f6dccca9b8dd8a3820de145b3feee1edf6",
+        "response_sha256": "2dff525365f81c1e2e86e9127f439cbd08cbb4cdde488d7ea4f3888aa59f350a",
+        "started_at": "2026-09-28T10:46:44.128559+00:00",
+        "completed_at": "2026-09-28T10:46:44.797895+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 477,
+        "end_char": 564
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d884e4c5ba445ac911c58925.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d884e4c5ba445ac911c58925.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_23bc5da65fa222291ec7bef2",
+      "text": "Gout may be present in a prosthetic knee or may coexist with septic arthritis.",
+      "evidence_id": "ev_d884e4c5ba445ac911c58925",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d884e4c5ba445ac911c58925"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9581b76dbf1ee0160e551cbb3ad548f6dccca9b8dd8a3820de145b3feee1edf6",
+        "response_sha256": "2dff525365f81c1e2e86e9127f439cbd08cbb4cdde488d7ea4f3888aa59f350a",
+        "started_at": "2026-09-28T10:46:44.128559+00:00",
+        "completed_at": "2026-09-28T10:46:44.797895+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 565,
+        "end_char": 643
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d884e4c5ba445ac911c58925.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d884e4c5ba445ac911c58925.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_dad0bc1166653987e6f190d3",
+      "text": "Therefore, analysis of knee aspirations should include cell count, gram stain, cultures, and an examination of the synovial fluid for crystals.",
+      "evidence_id": "ev_d884e4c5ba445ac911c58925",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d884e4c5ba445ac911c58925"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9581b76dbf1ee0160e551cbb3ad548f6dccca9b8dd8a3820de145b3feee1edf6",
+        "response_sha256": "2dff525365f81c1e2e86e9127f439cbd08cbb4cdde488d7ea4f3888aa59f350a",
+        "started_at": "2026-09-28T10:46:44.128559+00:00",
+        "completed_at": "2026-09-28T10:46:44.797895+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 644,
+        "end_char": 787
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d884e4c5ba445ac911c58925.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d884e4c5ba445ac911c58925.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_df4f43189d7ab0776fd4fee5",
+      "text": "The following case study discusses the complex issues involved in treating coexistent gout and infection in a prosthetic knee.",
+      "evidence_id": "ev_d884e4c5ba445ac911c58925",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_d884e4c5ba445ac911c58925"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9581b76dbf1ee0160e551cbb3ad548f6dccca9b8dd8a3820de145b3feee1edf6",
+        "response_sha256": "2dff525365f81c1e2e86e9127f439cbd08cbb4cdde488d7ea4f3888aa59f350a",
+        "started_at": "2026-09-28T10:46:44.128559+00:00",
+        "completed_at": "2026-09-28T10:46:44.797895+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 788,
+        "end_char": 914
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_d884e4c5ba445ac911c58925.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_d884e4c5ba445ac911c58925.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_de82cac72909c66785b3c24f",
+      "text": "To agree terminology and to develop recommendations for the diagnosis of calcium pyrophosphate deposition (CPPD).",
+      "evidence_id": "ev_0f94be1198f7538af598bc40",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0f94be1198f7538af598bc40"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-320_142-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "61b0b50871baa44c4b202be9096a288ef0b25f28700a790b3922ca53e6abf00b",
+        "response_sha256": "61b0b50871baa44c4b202be9096a288ef0b25f28700a790b3922ca53e6abf00b",
+        "started_at": "2026-09-28T10:46:44.801861+00:00",
+        "completed_at": "2026-09-28T10:46:45.322801+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 113
+      },
+      "l_node_id": "0",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0f94be1198f7538af598bc40.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0f94be1198f7538af598bc40.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_294d6e427be5f93be87bce2e",
+      "text": "A 40-year-old man, with no history of interest, presents with acute arthritis of the right knee of 5 days of evolution as well as fever up to 37.7°C.",
+      "evidence_id": null,
+      "clinical_case_id": "320_142",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:58.851032+00:00",
+        "completed_at": "2026-10-03T19:30:59.149516+00:00",
+        "elapsed_seconds": 0.298,
+        "input_sha256": "6d896b1a730d2710ceac5d2141b686f9e326a4ceb92aee6967f45e080e4584f1",
+        "response_sha256": "193ebd1a678ed02bf7bafa1826cfd631c22b84ada84733d3784f0904c6c7dca2",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 149
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_d12e2092c1c49c60d05f070f",
+      "text": "He has no history of trauma.",
+      "evidence_id": null,
+      "clinical_case_id": "320_142",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:58.851032+00:00",
+        "completed_at": "2026-10-03T19:30:59.149516+00:00",
+        "elapsed_seconds": 0.298,
+        "input_sha256": "6d896b1a730d2710ceac5d2141b686f9e326a4ceb92aee6967f45e080e4584f1",
+        "response_sha256": "193ebd1a678ed02bf7bafa1826cfd631c22b84ada84733d3784f0904c6c7dca2",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 150,
+        "end_char": 178
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_b7fb70c66b52cb1e1300d079",
+      "text": "He presented with joint effusion, warmth on palpation and functional limitation due to pain.",
+      "evidence_id": null,
+      "clinical_case_id": "320_142",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:58.851032+00:00",
+        "completed_at": "2026-10-03T19:30:59.149516+00:00",
+        "elapsed_seconds": 0.298,
+        "input_sha256": "6d896b1a730d2710ceac5d2141b686f9e326a4ceb92aee6967f45e080e4584f1",
+        "response_sha256": "193ebd1a678ed02bf7bafa1826cfd631c22b84ada84733d3784f0904c6c7dca2",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 179,
+        "end_char": 271
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_9149360cb1cd544002e4e7d7",
+      "text": "Diagnostic arthrocentesis was performed and showed 30000 cels/microliter with predominance of neutrophils.",
+      "evidence_id": null,
+      "clinical_case_id": "320_142",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:58.851032+00:00",
+        "completed_at": "2026-10-03T19:30:59.149516+00:00",
+        "elapsed_seconds": 0.298,
+        "input_sha256": "6d896b1a730d2710ceac5d2141b686f9e326a4ceb92aee6967f45e080e4584f1",
+        "response_sha256": "193ebd1a678ed02bf7bafa1826cfd631c22b84ada84733d3784f0904c6c7dca2",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 272,
+        "end_char": 378
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_0e04063135128b46391fc600",
+      "text": "Polarized light examination revealed rhomboidal and cylindrical crystals with weakly positive birefringence.",
+      "evidence_id": null,
+      "clinical_case_id": "320_142",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:58.851032+00:00",
+        "completed_at": "2026-10-03T19:30:59.149516+00:00",
+        "elapsed_seconds": 0.298,
+        "input_sha256": "6d896b1a730d2710ceac5d2141b686f9e326a4ceb92aee6967f45e080e4584f1",
+        "response_sha256": "193ebd1a678ed02bf7bafa1826cfd631c22b84ada84733d3784f0904c6c7dca2",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 379,
+        "end_char": 487
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_910a13906bc14738523cacb8",
+      "text": "On plain radiograph of the knee, radiodense deposits are found in the external meniscus of the knee.",
+      "evidence_id": null,
+      "clinical_case_id": "320_142",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:58.851032+00:00",
+        "completed_at": "2026-10-03T19:30:59.149516+00:00",
+        "elapsed_seconds": 0.298,
+        "input_sha256": "6d896b1a730d2710ceac5d2141b686f9e326a4ceb92aee6967f45e080e4584f1",
+        "response_sha256": "193ebd1a678ed02bf7bafa1826cfd631c22b84ada84733d3784f0904c6c7dca2",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 488,
+        "end_char": 588
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

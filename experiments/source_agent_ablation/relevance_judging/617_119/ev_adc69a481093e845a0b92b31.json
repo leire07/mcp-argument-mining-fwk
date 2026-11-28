@@ -1,0 +1,14 @@
+{
+  "case_id": "617_119",
+  "evidence_id": "ev_adc69a481093e845a0b92b31",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n13-year-old female, with no relevant history, with menarche 3 months ago, followed since the age of 10 years for idiopathic scoliosis that has worsened.\n\nClinical question:\nIn the physical examination she presents a hump of 7 degrees in the Adams test and in the scoliogram a T4-L1 thoracolumbar curve of 35 degrees of Cobb and a Risser 0:\n\nEvidence passage:\nBased on the knowledge of the natural history of idiopathic scoliosis, factors of progression and on the SOSORT experts' opinion, guidelines are proposed for clinicians treating children and adolescents with idiopathic scoliosis, including the timing and course of brace treatment and the types of exercises.\n",
+  "prompt_sha256": "fff07e6221f281776bafa91291564ce6e623cae5ae7c63596a51aaa649ffc2fe",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPtWwpX4hEUyyQORa0LA0iejXkc",
+  "timestamp": "2026-10-07T19:16:34.136804+00:00",
+  "elapsed_seconds": 0.645,
+  "gold_opened": false
+}

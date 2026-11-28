@@ -1,0 +1,14 @@
+{
+  "case_id": "555_51",
+  "evidence_id": "ev_a34b950142b99dc8a7921eed",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n55-year-old woman with type 1 diabetes diagnosed at age 15 years who refers nausea and abdominal distention, especially after meals.\nEvaluation is consistent with diabetic gastroparesis.\n\nClinical question:\nWhich of the following medications would be the most appropriate treatment to improve her symptoms:\n\nEvidence passage:\nGastroparesis is a chronic and debilitating neuromuscular disorder of the upper gastrointestinal tract. Symptoms of gastroparesis include nausea, vomiting, epigastric pain, early satiety, and weight loss. Treating gastroparesis can be difficult. Dietary changes may improve symptoms in patients with mild disease. A variety of medications can be used to treat symptoms of nausea and vomiting, although most have not been subjected to randomized controlled trials and only one is approved by the Food and Drug Administration (metoclopramide). Pain management is essential, as nearly 90% of patients report symptoms of epigastric pain. This article reviews treatment options for symptoms of gastroparesis.\n",
+  "prompt_sha256": "b8cda59d452120b603564540ef273f682625fb4caea42b7871375538c7601fac",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRCKmHIMfkWD6BgD4o2nkWNDXbz",
+  "timestamp": "2026-10-07T19:17:55.173580+00:00",
+  "elapsed_seconds": 0.808,
+  "gold_opened": false
+}

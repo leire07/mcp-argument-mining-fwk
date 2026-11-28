@@ -1,0 +1,590 @@
+{
+  "schema_version": "1.0",
+  "indices": {
+    "spans": {
+      "sp_baffbfc5f7e4afc478901039": "ev_539283692185227f2b7e8651",
+      "sp_58f3f5c7a70dabce4186c316": "ev_539283692185227f2b7e8651",
+      "sp_69db982d2f218b8756d12821": "ev_539283692185227f2b7e8651",
+      "sp_203f2fca4f007fbbd5e02615": "ev_539283692185227f2b7e8651",
+      "sp_3c1e1dcc6292503f60d52d95": "ev_539283692185227f2b7e8651",
+      "sp_d526c4feb979f3c8d7f1f549": "ev_b271a6268d075b4acb594f08",
+      "sp_5b0f844183a58c156102dfba": "ev_b271a6268d075b4acb594f08",
+      "sp_989f7fa221d7e96b48b4d71a": "ev_b271a6268d075b4acb594f08",
+      "sp_e12d52cdeb4b7abbd8f7c0b4": "ev_edab4e61e962236731be0bd4",
+      "sp_cb117a66bad139e856e3b4f5": "ev_edab4e61e962236731be0bd4",
+      "csp_3f5cb430b3c9c0745d86497c": "00_input.json#/clinical_case",
+      "csp_4b7a02ad61d2a33f5c85ccf5": "00_input.json#/clinical_case"
+    },
+    "evidence": {
+      "ev_539283692185227f2b7e8651": "ev_539283692185227f2b7e8651",
+      "ev_b271a6268d075b4acb594f08": "ev_b271a6268d075b4acb594f08",
+      "ev_edab4e61e962236731be0bd4": "ev_edab4e61e962236731be0bd4"
+    },
+    "retrieval_results": {
+      "ev_edab4e61e962236731be0bd4": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+      "ev_539283692185227f2b7e8651": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+      "ev_b271a6268d075b4acb594f08": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+      "ev_53ca3386301ac300838a4485": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+      "ev_3fbe198111c04c2a588b762c": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+      "ev_fb71036e8290e49492e9cfee": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+      "ev_a0bfad871939fbdc72108836": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+      "ev_ee6c5864d2ea42d6004ddf4d": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+    }
+  },
+  "propositions": [
+    {
+      "proposition_id": "cl_1889382b301712ef8ac983b3",
+      "span_id": "sp_baffbfc5f7e4afc478901039",
+      "evidence_id": "ev_539283692185227f2b7e8651",
+      "retrieval_result_id": "ev_539283692185227f2b7e8651",
+      "original_source": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "pmid": "39732732",
+        "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+            "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 2
+    },
+    {
+      "proposition_id": "cl_74692c6aafb70ec88be4c35c",
+      "span_id": "sp_58f3f5c7a70dabce4186c316",
+      "evidence_id": "ev_539283692185227f2b7e8651",
+      "retrieval_result_id": "ev_539283692185227f2b7e8651",
+      "original_source": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "pmid": "39732732",
+        "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+            "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 5
+    },
+    {
+      "proposition_id": "cl_cbfd5a7edd021669894efa13",
+      "span_id": "sp_69db982d2f218b8756d12821",
+      "evidence_id": "ev_539283692185227f2b7e8651",
+      "retrieval_result_id": "ev_539283692185227f2b7e8651",
+      "original_source": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "pmid": "39732732",
+        "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+            "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 8
+    },
+    {
+      "proposition_id": "cl_cdfd0f63d313de155a1edfee",
+      "span_id": "sp_203f2fca4f007fbbd5e02615",
+      "evidence_id": "ev_539283692185227f2b7e8651",
+      "retrieval_result_id": "ev_539283692185227f2b7e8651",
+      "original_source": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "pmid": "39732732",
+        "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+            "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 11
+    },
+    {
+      "proposition_id": "cl_f0c70c53c620d91b8e08c6fc",
+      "span_id": "sp_3c1e1dcc6292503f60d52d95",
+      "evidence_id": "ev_539283692185227f2b7e8651",
+      "retrieval_result_id": "ev_539283692185227f2b7e8651",
+      "original_source": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "pmid": "39732732",
+        "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+            "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 14
+    },
+    {
+      "proposition_id": "cl_9d87ebbe12eb10c1d8be42d2",
+      "span_id": "sp_d526c4feb979f3c8d7f1f549",
+      "evidence_id": "ev_b271a6268d075b4acb594f08",
+      "retrieval_result_id": "ev_b271a6268d075b4acb594f08",
+      "original_source": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "pmid": "39732732",
+        "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+            "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 17
+    },
+    {
+      "proposition_id": "cl_1da9f155494b92290f134703",
+      "span_id": "sp_5b0f844183a58c156102dfba",
+      "evidence_id": "ev_b271a6268d075b4acb594f08",
+      "retrieval_result_id": "ev_b271a6268d075b4acb594f08",
+      "original_source": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "pmid": "39732732",
+        "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+            "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 20
+    },
+    {
+      "proposition_id": "cl_cb0ab9d993e74668b020acc2",
+      "span_id": "sp_989f7fa221d7e96b48b4d71a",
+      "evidence_id": "ev_b271a6268d075b4acb594f08",
+      "retrieval_result_id": "ev_b271a6268d075b4acb594f08",
+      "original_source": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "pmid": "39732732",
+        "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+            "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 23
+    },
+    {
+      "proposition_id": "cl_0e57cf1b049eeb56b81850ab",
+      "span_id": "sp_e12d52cdeb4b7abbd8f7c0b4",
+      "evidence_id": "ev_edab4e61e962236731be0bd4",
+      "retrieval_result_id": "ev_edab4e61e962236731be0bd4",
+      "original_source": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "pmid": "39732732",
+        "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+            "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 26
+    },
+    {
+      "proposition_id": "cl_7482c300ec88273f3fa6123a",
+      "span_id": "sp_cb117a66bad139e856e3b4f5",
+      "evidence_id": "ev_edab4e61e962236731be0bd4",
+      "retrieval_result_id": "ev_edab4e61e962236731be0bd4",
+      "original_source": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "pmid": "39732732",
+        "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+            "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+          }
+        ]
+      },
+      "origin_type": "external_evidence",
+      "xaif_node_id": 29
+    },
+    {
+      "proposition_id": "cp_507dded2c558eaf40397c66d",
+      "span_id": "csp_3f5cb430b3c9c0745d86497c",
+      "evidence_id": null,
+      "clinical_case_id": "597_180",
+      "origin_type": "clinical_case",
+      "xaif_node_id": 46,
+      "source_span": {
+        "start_char": 0,
+        "end_char": 204
+      },
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 0,
+        "end_char": 204
+      },
+      "original_source": null,
+      "retrieval": null
+    },
+    {
+      "proposition_id": "cp_c16e8eacfcca3777529d0b07",
+      "span_id": "csp_4b7a02ad61d2a33f5c85ccf5",
+      "evidence_id": null,
+      "clinical_case_id": "597_180",
+      "origin_type": "clinical_case",
+      "xaif_node_id": 49,
+      "source_span": {
+        "start_char": 205,
+        "end_char": 303
+      },
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 205,
+        "end_char": 303
+      },
+      "original_source": null,
+      "retrieval": null
+    }
+  ],
+  "relations": [
+    {
+      "source_id": "cl_1889382b301712ef8ac983b3",
+      "target_id": "cl_74692c6aafb70ec88be4c35c",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_122f7fca5d46f83346d61876",
+      "source_provenance_ref": "cl_1889382b301712ef8ac983b3",
+      "target_provenance_ref": "cl_74692c6aafb70ec88be4c35c"
+    },
+    {
+      "source_id": "cl_1889382b301712ef8ac983b3",
+      "target_id": "cl_cbfd5a7edd021669894efa13",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_3d4ef73a1d75b94ac4bb3d34",
+      "source_provenance_ref": "cl_1889382b301712ef8ac983b3",
+      "target_provenance_ref": "cl_cbfd5a7edd021669894efa13"
+    },
+    {
+      "source_id": "cl_1889382b301712ef8ac983b3",
+      "target_id": "cl_cdfd0f63d313de155a1edfee",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_38e5745bfd83fb711edfb5d5",
+      "source_provenance_ref": "cl_1889382b301712ef8ac983b3",
+      "target_provenance_ref": "cl_cdfd0f63d313de155a1edfee"
+    },
+    {
+      "source_id": "cl_1889382b301712ef8ac983b3",
+      "target_id": "cl_f0c70c53c620d91b8e08c6fc",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_3d174475be7954e62de50bfc",
+      "source_provenance_ref": "cl_1889382b301712ef8ac983b3",
+      "target_provenance_ref": "cl_f0c70c53c620d91b8e08c6fc"
+    },
+    {
+      "source_id": "cl_74692c6aafb70ec88be4c35c",
+      "target_id": "cl_1889382b301712ef8ac983b3",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_74692c6aafb70ec88be4c35c",
+      "target_provenance_ref": "cl_1889382b301712ef8ac983b3"
+    },
+    {
+      "source_id": "cl_74692c6aafb70ec88be4c35c",
+      "target_id": "cl_cbfd5a7edd021669894efa13",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_7e989bd0681a667ae0e91dd3",
+      "source_provenance_ref": "cl_74692c6aafb70ec88be4c35c",
+      "target_provenance_ref": "cl_cbfd5a7edd021669894efa13"
+    },
+    {
+      "source_id": "cl_74692c6aafb70ec88be4c35c",
+      "target_id": "cl_cdfd0f63d313de155a1edfee",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_5b72f8d86048324eba6d9866",
+      "source_provenance_ref": "cl_74692c6aafb70ec88be4c35c",
+      "target_provenance_ref": "cl_cdfd0f63d313de155a1edfee"
+    },
+    {
+      "source_id": "cl_74692c6aafb70ec88be4c35c",
+      "target_id": "cl_f0c70c53c620d91b8e08c6fc",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_6cb4039128ca999ba64a3653",
+      "source_provenance_ref": "cl_74692c6aafb70ec88be4c35c",
+      "target_provenance_ref": "cl_f0c70c53c620d91b8e08c6fc"
+    },
+    {
+      "source_id": "cl_cbfd5a7edd021669894efa13",
+      "target_id": "cl_1889382b301712ef8ac983b3",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_cbfd5a7edd021669894efa13",
+      "target_provenance_ref": "cl_1889382b301712ef8ac983b3"
+    },
+    {
+      "source_id": "cl_cbfd5a7edd021669894efa13",
+      "target_id": "cl_74692c6aafb70ec88be4c35c",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_cbfd5a7edd021669894efa13",
+      "target_provenance_ref": "cl_74692c6aafb70ec88be4c35c"
+    },
+    {
+      "source_id": "cl_cbfd5a7edd021669894efa13",
+      "target_id": "cl_cdfd0f63d313de155a1edfee",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_267d8993379ee71541a944af",
+      "source_provenance_ref": "cl_cbfd5a7edd021669894efa13",
+      "target_provenance_ref": "cl_cdfd0f63d313de155a1edfee"
+    },
+    {
+      "source_id": "cl_cbfd5a7edd021669894efa13",
+      "target_id": "cl_f0c70c53c620d91b8e08c6fc",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_090db72f7f62056336d4b2dc",
+      "source_provenance_ref": "cl_cbfd5a7edd021669894efa13",
+      "target_provenance_ref": "cl_f0c70c53c620d91b8e08c6fc"
+    },
+    {
+      "source_id": "cl_cdfd0f63d313de155a1edfee",
+      "target_id": "cl_1889382b301712ef8ac983b3",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_cdfd0f63d313de155a1edfee",
+      "target_provenance_ref": "cl_1889382b301712ef8ac983b3"
+    },
+    {
+      "source_id": "cl_cdfd0f63d313de155a1edfee",
+      "target_id": "cl_74692c6aafb70ec88be4c35c",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_cdfd0f63d313de155a1edfee",
+      "target_provenance_ref": "cl_74692c6aafb70ec88be4c35c"
+    },
+    {
+      "source_id": "cl_cdfd0f63d313de155a1edfee",
+      "target_id": "cl_cbfd5a7edd021669894efa13",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_cdfd0f63d313de155a1edfee",
+      "target_provenance_ref": "cl_cbfd5a7edd021669894efa13"
+    },
+    {
+      "source_id": "cl_cdfd0f63d313de155a1edfee",
+      "target_id": "cl_f0c70c53c620d91b8e08c6fc",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_f05badda0e096029587327a2",
+      "source_provenance_ref": "cl_cdfd0f63d313de155a1edfee",
+      "target_provenance_ref": "cl_f0c70c53c620d91b8e08c6fc"
+    },
+    {
+      "source_id": "cl_f0c70c53c620d91b8e08c6fc",
+      "target_id": "cl_1889382b301712ef8ac983b3",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_f0c70c53c620d91b8e08c6fc",
+      "target_provenance_ref": "cl_1889382b301712ef8ac983b3"
+    },
+    {
+      "source_id": "cl_f0c70c53c620d91b8e08c6fc",
+      "target_id": "cl_74692c6aafb70ec88be4c35c",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_f0c70c53c620d91b8e08c6fc",
+      "target_provenance_ref": "cl_74692c6aafb70ec88be4c35c"
+    },
+    {
+      "source_id": "cl_f0c70c53c620d91b8e08c6fc",
+      "target_id": "cl_cbfd5a7edd021669894efa13",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_f0c70c53c620d91b8e08c6fc",
+      "target_provenance_ref": "cl_cbfd5a7edd021669894efa13"
+    },
+    {
+      "source_id": "cl_f0c70c53c620d91b8e08c6fc",
+      "target_id": "cl_cdfd0f63d313de155a1edfee",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_f0c70c53c620d91b8e08c6fc",
+      "target_provenance_ref": "cl_cdfd0f63d313de155a1edfee"
+    },
+    {
+      "source_id": "cl_9d87ebbe12eb10c1d8be42d2",
+      "target_id": "cl_1da9f155494b92290f134703",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_602df628e468fdd0e78327aa",
+      "source_provenance_ref": "cl_9d87ebbe12eb10c1d8be42d2",
+      "target_provenance_ref": "cl_1da9f155494b92290f134703"
+    },
+    {
+      "source_id": "cl_9d87ebbe12eb10c1d8be42d2",
+      "target_id": "cl_cb0ab9d993e74668b020acc2",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_a6f1baa389bb39932baca140",
+      "source_provenance_ref": "cl_9d87ebbe12eb10c1d8be42d2",
+      "target_provenance_ref": "cl_cb0ab9d993e74668b020acc2"
+    },
+    {
+      "source_id": "cl_1da9f155494b92290f134703",
+      "target_id": "cl_9d87ebbe12eb10c1d8be42d2",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_1da9f155494b92290f134703",
+      "target_provenance_ref": "cl_9d87ebbe12eb10c1d8be42d2"
+    },
+    {
+      "source_id": "cl_1da9f155494b92290f134703",
+      "target_id": "cl_cb0ab9d993e74668b020acc2",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_c515b180d93127ef52079333",
+      "source_provenance_ref": "cl_1da9f155494b92290f134703",
+      "target_provenance_ref": "cl_cb0ab9d993e74668b020acc2"
+    },
+    {
+      "source_id": "cl_cb0ab9d993e74668b020acc2",
+      "target_id": "cl_9d87ebbe12eb10c1d8be42d2",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_cb0ab9d993e74668b020acc2",
+      "target_provenance_ref": "cl_9d87ebbe12eb10c1d8be42d2"
+    },
+    {
+      "source_id": "cl_cb0ab9d993e74668b020acc2",
+      "target_id": "cl_1da9f155494b92290f134703",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_cb0ab9d993e74668b020acc2",
+      "target_provenance_ref": "cl_1da9f155494b92290f134703"
+    },
+    {
+      "source_id": "cl_0e57cf1b049eeb56b81850ab",
+      "target_id": "cl_7482c300ec88273f3fa6123a",
+      "prediction": "SUPPORT",
+      "relation_id": "rel_551e9c8e75fc33b5c2efc497",
+      "source_provenance_ref": "cl_0e57cf1b049eeb56b81850ab",
+      "target_provenance_ref": "cl_7482c300ec88273f3fa6123a"
+    },
+    {
+      "source_id": "cl_7482c300ec88273f3fa6123a",
+      "target_id": "cl_0e57cf1b049eeb56b81850ab",
+      "prediction": "NONE",
+      "relation_id": null,
+      "source_provenance_ref": "cl_7482c300ec88273f3fa6123a",
+      "target_provenance_ref": "cl_0e57cf1b049eeb56b81850ab"
+    }
+  ]
+}

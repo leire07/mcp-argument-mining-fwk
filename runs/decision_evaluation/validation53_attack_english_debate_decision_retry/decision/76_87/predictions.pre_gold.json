@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "76_87",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "1- Hyperglycemic hyperosmolar non-ketotic hyperglycemic coma.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-76_87",
+    "timestamp": "2026-10-03T17:33:26.212493+00:00",
+    "prompt_sha256": "9fe32175d6ba07aba74487ce84167387acc753e8f2b148b9f279712bd8a954dd",
+    "input_hashes": {
+      "case": "7824507ae0c1939c7dfa179a5ac756685c2a7c31375f6edbea5a0f7b05208820"
+    },
+    "provider_response_id": "chatcmpl-EUxttNIvgcSaxBEcqLdyCoVRIlxl3"
+  },
+  {
+    "case_id": "76_87",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "1- Hyperglycemic hyperosmolar non-ketotic hyperglycemic coma.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-76_87",
+    "timestamp": "2026-10-03T17:33:27.079331+00:00",
+    "prompt_sha256": "5ed6b95a300c98b1f135a0b2a6911de0fa785cb201ba9fc11d07c555546a2439",
+    "input_hashes": {
+      "case": "7824507ae0c1939c7dfa179a5ac756685c2a7c31375f6edbea5a0f7b05208820",
+      "evidence": "d511ccef4ba672869fe960d4a5a0feaf5211c66668fd04de41cc61de793b6fa8"
+    },
+    "provider_response_id": "chatcmpl-EUxtuHYKvegKMH7qONkmqxGhWp5MG"
+  },
+  {
+    "case_id": "76_87",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "1- Hyperglycemic hyperosmolar non-ketotic hyperglycemic coma.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-76_87",
+    "timestamp": "2026-10-03T17:33:27.921556+00:00",
+    "prompt_sha256": "e23006fb4683ed88f9f1184f4871ff1943c617cb4486f116968eb353b0c99691",
+    "input_hashes": {
+      "case": "7824507ae0c1939c7dfa179a5ac756685c2a7c31375f6edbea5a0f7b05208820",
+      "propositions": "28f91f0a55463f540ba326fadaff1d5c335f57cc982524bc636c3cb98ace60a0"
+    },
+    "provider_response_id": "chatcmpl-EUxtvnXa60M3JyHL4q6mfYJAqA09T"
+  },
+  {
+    "case_id": "76_87",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "1- Hyperglycemic hyperosmolar non-ketotic hyperglycemic coma.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-76_87",
+    "timestamp": "2026-10-03T17:33:29.077166+00:00",
+    "prompt_sha256": "a5a2c06a81a6f3173f3367ba1853f7c3bdfe405a3a8e9f3570e73866d7c78d9d",
+    "input_hashes": {
+      "case": "7824507ae0c1939c7dfa179a5ac756685c2a7c31375f6edbea5a0f7b05208820",
+      "xaif": "ac2c6bf062c22fa4d129e1bc67ba6da18e174b7b191e3213ead4407a59cbacd5",
+      "provenance": "67e0752f2a41017a625bd7251437a5b1a7aa10dd0674b5b2542e71ae778632ac"
+    },
+    "provider_response_id": "chatcmpl-EUxtwxY0ZViGRxl9jMtSvkIJN0jfa"
+  }
+]

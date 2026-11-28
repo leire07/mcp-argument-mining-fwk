@@ -1,0 +1,164 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "A 17-year-old boy, athletic and with no history of interest, comes to the doctor for occasional conjunctival jaundice.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 2,
+        "text": "A 17-year-old boy, athletic and with no history of interest, comes to the doctor for occasional conjunctival jaundice.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "He denies drug intake and abdominal pain.",
+        "type": "L"
+      },
+      {
+        "nodeID": 4,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 5,
+        "text": "He denies drug intake and abdominal pain.",
+        "type": "I"
+      },
+      {
+        "nodeID": 6,
+        "text": "Laboratory tests show normal ALT, AST, GGT and FA, with total bilirubin of 3.2 mg/dl and direct bilirubin of 0.4 mg/dl.",
+        "type": "L"
+      },
+      {
+        "nodeID": 7,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 8,
+        "text": "Laboratory tests show normal ALT, AST, GGT and FA, with total bilirubin of 3.2 mg/dl and direct bilirubin of 0.4 mg/dl.",
+        "type": "I"
+      },
+      {
+        "nodeID": 9,
+        "text": "She has no anemia and the liver is ultrasonographically normal.",
+        "type": "L"
+      },
+      {
+        "nodeID": 10,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 11,
+        "text": "She has no anemia and the liver is ultrasonographically normal.",
+        "type": "I"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 1
+      },
+      {
+        "edgeID": 1,
+        "fromID": 1,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 3,
+        "toID": 4
+      },
+      {
+        "edgeID": 3,
+        "fromID": 4,
+        "toID": 5
+      },
+      {
+        "edgeID": 4,
+        "fromID": 6,
+        "toID": 7
+      },
+      {
+        "edgeID": 5,
+        "fromID": 7,
+        "toID": 8
+      },
+      {
+        "edgeID": 6,
+        "fromID": 9,
+        "toID": 10
+      },
+      {
+        "edgeID": 7,
+        "fromID": 10,
+        "toID": 11
+      }
+    ],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "A 17-year-old boy, athletic and with no history of interest, comes to the doctor for occasional conjunctival jaundice.\nHe denies drug intake and abdominal pain.\nLaboratory tests show normal ALT, AST, GGT and FA, with total bilirubin of 3.2 mg/dl and direct bilirubin of 0.4 mg/dl.\nShe has no anemia and the liver is ultrasonographically normal."
+  },
+  "oamfTrace": {
+    "schemaVersion": "1.0",
+    "experiment_id": "historical-empty",
+    "claim_mappings": []
+  },
+  "frameworkTrace": {
+    "schemaVersion": "1.1",
+    "case_id": "254_89",
+    "construction": "append_clinical_propositions_preserve_historical_external_graph_v1",
+    "proposition_mappings": [
+      {
+        "proposition_id": "cp_571a3cde8a23c763ed041b9a",
+        "i_node_id": 2,
+        "span_id": "csp_75470b9afa5f3f50d35ab3af",
+        "origin_type": "clinical_case",
+        "evidence_id": null,
+        "clinical_case_id": "254_89"
+      },
+      {
+        "proposition_id": "cp_958351a7c6a056bea8283101",
+        "i_node_id": 5,
+        "span_id": "csp_3a3374c803f0741aeeee36d4",
+        "origin_type": "clinical_case",
+        "evidence_id": null,
+        "clinical_case_id": "254_89"
+      },
+      {
+        "proposition_id": "cp_c08b098078f583dfdf98c574",
+        "i_node_id": 8,
+        "span_id": "csp_cd00a1357d9bbe1bf10ff8e1",
+        "origin_type": "clinical_case",
+        "evidence_id": null,
+        "clinical_case_id": "254_89"
+      },
+      {
+        "proposition_id": "cp_fb1cf9d472459b50b97bdcb6",
+        "i_node_id": 11,
+        "span_id": "csp_369ef2ebbe5bf359fa06b265",
+        "origin_type": "clinical_case",
+        "evidence_id": null,
+        "clinical_case_id": "254_89"
+      }
+    ],
+    "relation_mappings": [],
+    "new_relations_generated": 0,
+    "sarim_called": false
+  }
+}

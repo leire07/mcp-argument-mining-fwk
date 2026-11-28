@@ -1,0 +1,66 @@
+{
+  "run_id": "decision-smoke-20260928",
+  "timestamp": "2026-09-28T10:23:00.336937+00:00",
+  "model": "gpt-5",
+  "parameters": {
+    "temperature": 0.0,
+    "structured_output": true
+  },
+  "conditions": [
+    "CASE_ONLY",
+    "CASE_EVIDENCE",
+    "CASE_XAIF"
+  ],
+  "cases": [
+    {
+      "case_id": "402_183",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\402_183\\20260923T213920Z"
+    }
+  ],
+  "gold_loaded_after_predictions": true,
+  "all_prompt_audits_passed": true,
+  "prompt_audits": [
+    {
+      "case_id": "402_183",
+      "condition": "CASE_ONLY",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "402_183",
+      "condition": "CASE_EVIDENCE",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "402_183",
+      "condition": "CASE_XAIF",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "argument_graph_present": true,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_argument_graph": true
+      }
+    }
+  ]
+}

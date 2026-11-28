@@ -1,0 +1,14 @@
+{
+  "case_id": "241_229",
+  "evidence_id": "ev_67ad7cebed14b5db0434ee19",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 29-year-old obese woman, with no past history of interest, consults for a month of intense, bilateral, pulsating headache, accompanied by horizontal diplopia and episodes of monocular amaurosis lasting seconds.\nExamination is normal, except for the presence of bilateral papilledema.\n\nClinical question:\nWhich of these tests do you think will allow you to fully confirm the diagnosis?\n\nEvidence passage:\nThe pseudotumor cerebri syndrome embraces disorders characterised by raised intracranial pressure, where the commonest symptom is headache (90%). Idiopathic intracranial hypertension without papilloedema (IIHWOP) is increasingly recognised as a source of refractory headache symptoms and resultant neurological disability. Although the majority of patients with IIHWOP are phenotypically similar to those with idiopathic intracranial hypertension (IIH), it remains uncertain as to whether IIHWOP is nosologically distinct from IIH. The incidence, prevalence, and the degree of association with the world-wide obesity epidemic is unknown. Establishing a diagnosis of IIHWOP can be challenging, as often lumbar puncture is not routinely part of the work-up for refractory headaches. There are published diagnostic criteria for IIHWOP; however, some report uncertainty regarding a pathologically acceptable cut off for a raised lumbar puncture opening pressure, which is a key criterion. The literature provides little information to help guide clinicians in managing patients with IIHWOP. Further research is therefore needed to better understand the mechanisms that drive the development of chronic daily headaches and a relationship to intracranial pressure; and indeed, whether such patients would benefit from therapies to lower intracranial pressure. The aim of this narrative review was to perform a detailed search of the scientific literature and provide a summary of historic and current opinion regarding IIHWOP.\n",
+  "prompt_sha256": "77deca36dea2c88bfefb8e4041b5382d337cd71a8933d77c10620c53e0f14d25",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQAzP0OSKf7Gk3yVzSNYmnVpDo5",
+  "timestamp": "2026-10-07T19:16:50.857423+00:00",
+  "elapsed_seconds": 0.859,
+  "gold_opened": false
+}

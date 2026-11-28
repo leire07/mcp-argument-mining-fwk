@@ -1,0 +1,14 @@
+{
+  "case_id": "571_170",
+  "evidence_id": "ev_a69f02c36dcc0bdc8bf5f006",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 75-year-old woman on sertraline treatment who comes to the emergency department with confusional symptoms.\nThere is no evidence of edema and blood pressure is 130/70.\nThe blood test shows Na 126 mEq/l and K 4 mEq/l, natriuria is 45 mEq/l and diuretic intake has been ruled out.\n\nClinical question:\nWhich of the following is the most correct approach?\n\nEvidence passage:\nHyponatremia developed in 9 (12%) of the 75 patients after initiation of paroxetine treatment. Mean +/- SD time to development of hyponatremia was 9.3 +/- 4.7 days (median, 9 days; range, 1-14 days; n = 8). In the multivariate regression, lower body mass index and lower baseline plasma sodium level (<138 mEq/L) were significant risk factors for the development of hyponatremia in these patients.\n",
+  "prompt_sha256": "72705ecb9d99c537eb955554bb9019b7fd32662e361d7c6018dca29722b31594",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPVH8UOj3WLYC05MI5BdXnSGVKj",
+  "timestamp": "2026-10-07T19:16:09.990071+00:00",
+  "elapsed_seconds": 1.27,
+  "gold_opened": false
+}

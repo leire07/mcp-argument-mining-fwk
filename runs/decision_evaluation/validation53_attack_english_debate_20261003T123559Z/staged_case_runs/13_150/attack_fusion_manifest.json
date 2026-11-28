@@ -1,0 +1,97 @@
+{
+  "case_id": "13_150",
+  "created_at": "2026-10-03T14:24:18.619665+00:00",
+  "source_run": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\13_150\\validation55_frozen_20260928",
+  "source_xaif_sha256": "a4c30df387d37f818f91bf0fbf8391d99da5214654cd301be33a1b74aa53efc5",
+  "augmented_xaif_sha256": "598e1c947211432b709264a2b68eea5d189b03b7bbad7430a8d000f91cda5864",
+  "candidate_generation": "frozen within_passage_all_ordered_pairs",
+  "candidate_count": 686,
+  "model": "raruidol/ArgumentMining-EN-ARI-Debate",
+  "model_revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+  "input_contract": "tokenizer(source_text, target_text)",
+  "direction": "source_text -> target_text",
+  "fusion_rule": "replace SARIM NONE with ATTACK only when detector predicts ATTACK",
+  "support_overridden": false,
+  "existing_relations_removed": false,
+  "injected_attack_count": 11,
+  "injected_relations": [
+    {
+      "source_proposition_id": "cl_ba722d6f1f6244ca073bad5f",
+      "target_proposition_id": "cl_0e9a7aa7e344f2c22ebb79e4",
+      "xaif_relation_node_id": 529,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_5b4d49240914a2ffff991480",
+      "target_proposition_id": "cl_0e9a7aa7e344f2c22ebb79e4",
+      "xaif_relation_node_id": 530,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_5b4d49240914a2ffff991480",
+      "target_proposition_id": "cl_a78eccb2255ff5be812691bf",
+      "xaif_relation_node_id": 531,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_5b4d49240914a2ffff991480",
+      "target_proposition_id": "cl_bf377b585a1ba3aaf88ef06f",
+      "xaif_relation_node_id": 532,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_5b4d49240914a2ffff991480",
+      "target_proposition_id": "cl_4f99c6ce38c7f5363024b62c",
+      "xaif_relation_node_id": 533,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_efa9ff4293c4d055d3d1464a",
+      "target_proposition_id": "cl_be9abfcd237087106628552d",
+      "xaif_relation_node_id": 534,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_efa9ff4293c4d055d3d1464a",
+      "target_proposition_id": "cl_cf5ebb15deac6ef4c5ced1e6",
+      "xaif_relation_node_id": 535,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_efa9ff4293c4d055d3d1464a",
+      "target_proposition_id": "cl_74afab1d0e0ff32d8a2846cf",
+      "xaif_relation_node_id": 536,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_efa9ff4293c4d055d3d1464a",
+      "target_proposition_id": "cl_576cc105c5e498bc694552b4",
+      "xaif_relation_node_id": 537,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_7b02a29fb2c0d857519fa4ee",
+      "target_proposition_id": "cl_efa9ff4293c4d055d3d1464a",
+      "xaif_relation_node_id": 538,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_eea6e95533eb4f1cb8fdced1",
+      "target_proposition_id": "cl_7b02a29fb2c0d857519fa4ee",
+      "xaif_relation_node_id": 539,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    }
+  ],
+  "gold_read": false
+}

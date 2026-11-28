@@ -1,0 +1,31 @@
+{
+  "clinical_aspects": [
+    "Interpretation of arterial blood gas analysis",
+    "Classification of respiratory failure based on PaO2 and PaCO2",
+    "Recognition of respiratory alkalosis and compensatory mechanisms",
+    "Differentiation between acute and chronic acid-base disorders"
+  ],
+  "rationale": "The question requires accurate interpretation of arterial blood gas values and classification of respiratory failure/acid-base status. Current educational guidelines and review literature on ABG interpretation and respiratory failure definitions are complementary: guidelines provide standardized diagnostic thresholds, while reviews and teaching articles clarify compensation patterns and mixed disorders.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline-based definitions and diagnostic criteria for hypoxemic respiratory failure and acid-base disorders using arterial blood gas parameters.",
+      "queries": [
+        "arterial blood gas interpretation guideline hypoxemic respiratory failure PaO2 PaCO2",
+        "ATS ERS guideline respiratory failure definition hypoxemia hypocapnia",
+        "acid-base disorders guideline respiratory alkalosis compensation arterial blood gas",
+        "clinical practice guideline arterial blood gas analysis interpretation"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve educational reviews and clinical literature on interpretation of ABG patterns involving hypoxemia, hypocapnia, respiratory alkalosis, and compensation.",
+      "queries": [
+        "review arterial blood gas interpretation respiratory alkalosis compensation",
+        "hypoxemic respiratory failure with hypocapnia ABG interpretation review",
+        "mixed alkalosis versus compensated respiratory alkalosis arterial blood gas",
+        "approach to acid-base disorders and respiratory failure review article"
+      ]
+    }
+  ]
+}

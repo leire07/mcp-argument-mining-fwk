@@ -1,0 +1,1656 @@
+{
+  "schema_version": "1.1",
+  "count": 46,
+  "external_count": 40,
+  "clinical_count": 6,
+  "spans": [
+    {
+      "span_id": "sp_8c58d5595e023b4047cb5dba",
+      "text": "Nodular lymphangitis, also known as sporotrichoid lymphocutaneous infections, is characterized by suppurative inflammatory nodules along the lymphatic vessels.",
+      "evidence_id": "ev_29c6fdfbb09808c9c579bf92",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_29c6fdfbb09808c9c579bf92"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8daec6e1be630727839904dcdcdbc78a87cd624b9b55a7ea8d2ecb81901e1db9",
+        "response_sha256": "2a98228eaf2f11e47f6e71d3ccd63c08ea5ed97b599b713197fd22ad16511b41",
+        "started_at": "2026-09-28T12:32:18.685854+00:00",
+        "completed_at": "2026-09-28T12:32:19.317530+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 159
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_29c6fdfbb09808c9c579bf92.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_29c6fdfbb09808c9c579bf92.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f6c32c2ef64b77fe187775f3",
+      "text": "This manifestation is classic of sporotrichosis, however, other infections such as nocardiosis, atypical mycobacteriosis, leishmaniasis, among others, can also express this clinical pattern.",
+      "evidence_id": "ev_29c6fdfbb09808c9c579bf92",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_29c6fdfbb09808c9c579bf92"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8daec6e1be630727839904dcdcdbc78a87cd624b9b55a7ea8d2ecb81901e1db9",
+        "response_sha256": "2a98228eaf2f11e47f6e71d3ccd63c08ea5ed97b599b713197fd22ad16511b41",
+        "started_at": "2026-09-28T12:32:18.685854+00:00",
+        "completed_at": "2026-09-28T12:32:19.317530+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 160,
+        "end_char": 350
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_29c6fdfbb09808c9c579bf92.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_29c6fdfbb09808c9c579bf92.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d174d661b2ba28b3e80f56a1",
+      "text": "Sporotrichosis, which often occurs in gardeners, remains the most recognized cause of nodular lymphangitis.",
+      "evidence_id": "ev_29c6fdfbb09808c9c579bf92",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_29c6fdfbb09808c9c579bf92"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8daec6e1be630727839904dcdcdbc78a87cd624b9b55a7ea8d2ecb81901e1db9",
+        "response_sha256": "2a98228eaf2f11e47f6e71d3ccd63c08ea5ed97b599b713197fd22ad16511b41",
+        "started_at": "2026-09-28T12:32:18.685854+00:00",
+        "completed_at": "2026-09-28T12:32:19.317530+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 351,
+        "end_char": 458
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_29c6fdfbb09808c9c579bf92.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_29c6fdfbb09808c9c579bf92.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_15c4d1829622ec23978192dd",
+      "text": "The histopathological studies, as well as the culture are diagnostic standards of lesions that do not respond to empirical treatment.",
+      "evidence_id": "ev_29c6fdfbb09808c9c579bf92",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_29c6fdfbb09808c9c579bf92"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8daec6e1be630727839904dcdcdbc78a87cd624b9b55a7ea8d2ecb81901e1db9",
+        "response_sha256": "2a98228eaf2f11e47f6e71d3ccd63c08ea5ed97b599b713197fd22ad16511b41",
+        "started_at": "2026-09-28T12:32:18.685854+00:00",
+        "completed_at": "2026-09-28T12:32:19.317530+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 459,
+        "end_char": 592
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_29c6fdfbb09808c9c579bf92.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_29c6fdfbb09808c9c579bf92.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3155066f01e2aa4614f767a4",
+      "text": "In this article, we will review the main causes of nodular lymphangitis or lymphocutaneous sporotrichoid infections.",
+      "evidence_id": "ev_29c6fdfbb09808c9c579bf92",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_29c6fdfbb09808c9c579bf92"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "8daec6e1be630727839904dcdcdbc78a87cd624b9b55a7ea8d2ecb81901e1db9",
+        "response_sha256": "2a98228eaf2f11e47f6e71d3ccd63c08ea5ed97b599b713197fd22ad16511b41",
+        "started_at": "2026-09-28T12:32:18.685854+00:00",
+        "completed_at": "2026-09-28T12:32:19.317530+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 593,
+        "end_char": 709
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_29c6fdfbb09808c9c579bf92.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_29c6fdfbb09808c9c579bf92.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6c9b9c617afca64a1ad19123",
+      "text": "After recognizing the clinical syndrome in the appropriate epidemiological context, the diagnosis can be established by demonstrating the yeast in a biopsy sample using silver stains or by isolating the organism by culture (Figure 1).",
+      "evidence_id": "ev_48983f864d68df0f5dfca27f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_48983f864d68df0f5dfca27f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ed32f9a3bd19430495e980d6521ac2ea3475ba230cb137c17461909ddf21a8a7",
+        "response_sha256": "2e75f9e02d2b52dcef65b7cc0b37de38f770a68c90b2357f1f213dd2af4bbeb3",
+        "started_at": "2026-09-28T12:32:19.356319+00:00",
+        "completed_at": "2026-09-28T12:32:20.077372+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 234
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_48983f864d68df0f5dfca27f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_48983f864d68df0f5dfca27f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_86d046b9355ab5f57ab4d2ff",
+      "text": "It is foreseeable that fungal forms are scarce or absent in tissue samples, and typically dispersed in the middle of a granulomatous inflammatory reaction [14].",
+      "evidence_id": "ev_48983f864d68df0f5dfca27f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_48983f864d68df0f5dfca27f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ed32f9a3bd19430495e980d6521ac2ea3475ba230cb137c17461909ddf21a8a7",
+        "response_sha256": "2e75f9e02d2b52dcef65b7cc0b37de38f770a68c90b2357f1f213dd2af4bbeb3",
+        "started_at": "2026-09-28T12:32:19.356319+00:00",
+        "completed_at": "2026-09-28T12:32:20.077372+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 235,
+        "end_char": 395
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_48983f864d68df0f5dfca27f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_48983f864d68df0f5dfca27f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_df9757831c6caceafccfc543",
+      "text": "Asteroid bodies are non-pathognomonic diagnostic clue before the conclusive demonstration of the etiological agent; this structure is frequently observed in histological sections of tissue infected with the fungus, which consists of a central extracellular yeast surrounded by bright eosinophilic spicules in a burst pattern within the microabscesses (similar to the Splendore-Hoeppli phenomenon in cases of botriomycosis)",
+      "evidence_id": "ev_48983f864d68df0f5dfca27f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_48983f864d68df0f5dfca27f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ed32f9a3bd19430495e980d6521ac2ea3475ba230cb137c17461909ddf21a8a7",
+        "response_sha256": "2e75f9e02d2b52dcef65b7cc0b37de38f770a68c90b2357f1f213dd2af4bbeb3",
+        "started_at": "2026-09-28T12:32:19.356319+00:00",
+        "completed_at": "2026-09-28T12:32:20.077372+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 396,
+        "end_char": 818
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_48983f864d68df0f5dfca27f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_48983f864d68df0f5dfca27f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_53e406a62f86252577927582",
+      "text": "[20], or the observation of elongated yeast in the shape of a ship, more evident with PAS and Grocott stains.",
+      "evidence_id": "ev_48983f864d68df0f5dfca27f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_48983f864d68df0f5dfca27f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ed32f9a3bd19430495e980d6521ac2ea3475ba230cb137c17461909ddf21a8a7",
+        "response_sha256": "2e75f9e02d2b52dcef65b7cc0b37de38f770a68c90b2357f1f213dd2af4bbeb3",
+        "started_at": "2026-09-28T12:32:19.356319+00:00",
+        "completed_at": "2026-09-28T12:32:20.077372+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 819,
+        "end_char": 928
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_48983f864d68df0f5dfca27f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_48983f864d68df0f5dfca27f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3c51905d98dceb6f508183f3",
+      "text": "The prototype of nodular lymphangitis is sporotrichosis [2].",
+      "evidence_id": "ev_518719e663231b078f363636",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_518719e663231b078f363636"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01ee2d63deb5619cd4265a71f02e1b6e931a492aed31b69f1c6afd62e0b30de8",
+        "response_sha256": "1dd1052a340d10c398cfb4e448bdfe98925fde12705bbabb533a17703bb734c8",
+        "started_at": "2026-09-28T12:32:20.085075+00:00",
+        "completed_at": "2026-09-28T12:32:20.772440+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 60
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_518719e663231b078f363636.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_518719e663231b078f363636.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b88d6edc79b0051190f3006b",
+      "text": "Sporothrix schenckii is the most commonly recognized cause of nodular lymphangitis [12].",
+      "evidence_id": "ev_518719e663231b078f363636",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_518719e663231b078f363636"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01ee2d63deb5619cd4265a71f02e1b6e931a492aed31b69f1c6afd62e0b30de8",
+        "response_sha256": "1dd1052a340d10c398cfb4e448bdfe98925fde12705bbabb533a17703bb734c8",
+        "started_at": "2026-09-28T12:32:20.085075+00:00",
+        "completed_at": "2026-09-28T12:32:20.772440+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 61,
+        "end_char": 149
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_518719e663231b078f363636.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_518719e663231b078f363636.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9ea5e8ea63bd1e9ef528cf8e",
+      "text": "This thermodimorphic fungus grows in the soil and in the remains of plants and has been associated mainly with the thorns of the roses, corn cultivation and different types of plants.",
+      "evidence_id": "ev_518719e663231b078f363636",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_518719e663231b078f363636"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01ee2d63deb5619cd4265a71f02e1b6e931a492aed31b69f1c6afd62e0b30de8",
+        "response_sha256": "1dd1052a340d10c398cfb4e448bdfe98925fde12705bbabb533a17703bb734c8",
+        "started_at": "2026-09-28T12:32:20.085075+00:00",
+        "completed_at": "2026-09-28T12:32:20.772440+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 150,
+        "end_char": 333
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_518719e663231b078f363636.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_518719e663231b078f363636.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fe82efd14cbd294a56662839",
+      "text": "Cats are also considered a vector of the disease, which can emerge as a small epidemic in countries like Brazil where it is a public health problem [13].",
+      "evidence_id": "ev_518719e663231b078f363636",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_518719e663231b078f363636"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01ee2d63deb5619cd4265a71f02e1b6e931a492aed31b69f1c6afd62e0b30de8",
+        "response_sha256": "1dd1052a340d10c398cfb4e448bdfe98925fde12705bbabb533a17703bb734c8",
+        "started_at": "2026-09-28T12:32:20.085075+00:00",
+        "completed_at": "2026-09-28T12:32:20.772440+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 334,
+        "end_char": 487
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_518719e663231b078f363636.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_518719e663231b078f363636.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0918b1bc7ea16474114200be",
+      "text": "Most cases have been reported in tropical and subtropical areas in the Western Hemisphere",
+      "evidence_id": "ev_518719e663231b078f363636",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_518719e663231b078f363636"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01ee2d63deb5619cd4265a71f02e1b6e931a492aed31b69f1c6afd62e0b30de8",
+        "response_sha256": "1dd1052a340d10c398cfb4e448bdfe98925fde12705bbabb533a17703bb734c8",
+        "started_at": "2026-09-28T12:32:20.085075+00:00",
+        "completed_at": "2026-09-28T12:32:20.772440+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 488,
+        "end_char": 577
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_518719e663231b078f363636.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_518719e663231b078f363636.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ec5afb5f4ba90c844587de43",
+      "text": "[14].",
+      "evidence_id": "ev_518719e663231b078f363636",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_518719e663231b078f363636"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01ee2d63deb5619cd4265a71f02e1b6e931a492aed31b69f1c6afd62e0b30de8",
+        "response_sha256": "1dd1052a340d10c398cfb4e448bdfe98925fde12705bbabb533a17703bb734c8",
+        "started_at": "2026-09-28T12:32:20.085075+00:00",
+        "completed_at": "2026-09-28T12:32:20.772440+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 578,
+        "end_char": 583
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_518719e663231b078f363636.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_518719e663231b078f363636.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_614860ce14ae975bb4974b7c",
+      "text": "In the United States, sporotrichosis is most frequently seen in Oklahoma and in the Mississippi and Missouri river valleys [15].",
+      "evidence_id": "ev_518719e663231b078f363636",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_518719e663231b078f363636"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01ee2d63deb5619cd4265a71f02e1b6e931a492aed31b69f1c6afd62e0b30de8",
+        "response_sha256": "1dd1052a340d10c398cfb4e448bdfe98925fde12705bbabb533a17703bb734c8",
+        "started_at": "2026-09-28T12:32:20.085075+00:00",
+        "completed_at": "2026-09-28T12:32:20.772440+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 584,
+        "end_char": 712
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_518719e663231b078f363636.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_518719e663231b078f363636.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a15fce4750178f67e4cb4f1d",
+      "text": "The disease is also common in Mexico.",
+      "evidence_id": "ev_518719e663231b078f363636",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_518719e663231b078f363636"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01ee2d63deb5619cd4265a71f02e1b6e931a492aed31b69f1c6afd62e0b30de8",
+        "response_sha256": "1dd1052a340d10c398cfb4e448bdfe98925fde12705bbabb533a17703bb734c8",
+        "started_at": "2026-09-28T12:32:20.085075+00:00",
+        "completed_at": "2026-09-28T12:32:20.772440+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 713,
+        "end_char": 750
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_518719e663231b078f363636.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_518719e663231b078f363636.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5e372bc5bf3aefd29258b19e",
+      "text": "Bonifaz et al.",
+      "evidence_id": "ev_518719e663231b078f363636",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_518719e663231b078f363636"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01ee2d63deb5619cd4265a71f02e1b6e931a492aed31b69f1c6afd62e0b30de8",
+        "response_sha256": "1dd1052a340d10c398cfb4e448bdfe98925fde12705bbabb533a17703bb734c8",
+        "started_at": "2026-09-28T12:32:20.085075+00:00",
+        "completed_at": "2026-09-28T12:32:20.772440+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 751,
+        "end_char": 765
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_518719e663231b078f363636.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_518719e663231b078f363636.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0205ac1585e94941adafc263",
+      "text": "[16], have reported that most of the cases came from the states of Jalisco and Puebla with an incidence of 25 cases per 1000 inhabitants.",
+      "evidence_id": "ev_518719e663231b078f363636",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_518719e663231b078f363636"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01ee2d63deb5619cd4265a71f02e1b6e931a492aed31b69f1c6afd62e0b30de8",
+        "response_sha256": "1dd1052a340d10c398cfb4e448bdfe98925fde12705bbabb533a17703bb734c8",
+        "started_at": "2026-09-28T12:32:20.085075+00:00",
+        "completed_at": "2026-09-28T12:32:20.772440+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 766,
+        "end_char": 903
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_518719e663231b078f363636.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_518719e663231b078f363636.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_98960dceaa74e6accebc0537",
+      "text": "One of the current problems in the management of sporotrichosis is the different susceptibility to antifungal agents, which is related to regional variations in the predominant subtypes [14,15].",
+      "evidence_id": "ev_518719e663231b078f363636",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_518719e663231b078f363636"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01ee2d63deb5619cd4265a71f02e1b6e931a492aed31b69f1c6afd62e0b30de8",
+        "response_sha256": "1dd1052a340d10c398cfb4e448bdfe98925fde12705bbabb533a17703bb734c8",
+        "started_at": "2026-09-28T12:32:20.085075+00:00",
+        "completed_at": "2026-09-28T12:32:20.772440+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 904,
+        "end_char": 1098
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_518719e663231b078f363636.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_518719e663231b078f363636.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_60f96994c59c6af1e08cef85",
+      "text": "A 54-year-old man with asthma, mitral valve prolapse, and a back injury developed erythematous nodules that progressed along the lymphatic drainage of his right arm.",
+      "evidence_id": "ev_09bda1f47817252e1c34dfe7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_09bda1f47817252e1c34dfe7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ad130a95446c1fa9d1b94d443bc4a42ba5fa89c9e594bb60e51d7f481e7c6c5f",
+        "response_sha256": "8f431230cc4e3d225e022edbdaf3ebd7365d70c032b482e986901fe33ab5ec06",
+        "started_at": "2026-09-28T12:32:20.779906+00:00",
+        "completed_at": "2026-09-28T12:32:21.730800+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 165
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_09bda1f47817252e1c34dfe7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_09bda1f47817252e1c34dfe7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3c3fdccd4d5f44992b7d6192",
+      "text": "Skin biopsy revealed granulomatous inflammation with microabscess formation.",
+      "evidence_id": "ev_09bda1f47817252e1c34dfe7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_09bda1f47817252e1c34dfe7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ad130a95446c1fa9d1b94d443bc4a42ba5fa89c9e594bb60e51d7f481e7c6c5f",
+        "response_sha256": "8f431230cc4e3d225e022edbdaf3ebd7365d70c032b482e986901fe33ab5ec06",
+        "started_at": "2026-09-28T12:32:20.779906+00:00",
+        "completed_at": "2026-09-28T12:32:21.730800+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 166,
+        "end_char": 242
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_09bda1f47817252e1c34dfe7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_09bda1f47817252e1c34dfe7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a16bb640f3a6adcdddc637fe",
+      "text": "Culture confirmed Mycobacterium marinum infection.",
+      "evidence_id": "ev_09bda1f47817252e1c34dfe7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_09bda1f47817252e1c34dfe7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ad130a95446c1fa9d1b94d443bc4a42ba5fa89c9e594bb60e51d7f481e7c6c5f",
+        "response_sha256": "8f431230cc4e3d225e022edbdaf3ebd7365d70c032b482e986901fe33ab5ec06",
+        "started_at": "2026-09-28T12:32:20.779906+00:00",
+        "completed_at": "2026-09-28T12:32:21.730800+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 243,
+        "end_char": 293
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_09bda1f47817252e1c34dfe7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_09bda1f47817252e1c34dfe7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6ef74cd0ff1d77ef4d1e5926",
+      "text": "The patient was treated with clarithromycin, ethambutol, rifampin, and topical silver sulfadiazine.",
+      "evidence_id": "ev_09bda1f47817252e1c34dfe7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_09bda1f47817252e1c34dfe7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ad130a95446c1fa9d1b94d443bc4a42ba5fa89c9e594bb60e51d7f481e7c6c5f",
+        "response_sha256": "8f431230cc4e3d225e022edbdaf3ebd7365d70c032b482e986901fe33ab5ec06",
+        "started_at": "2026-09-28T12:32:20.779906+00:00",
+        "completed_at": "2026-09-28T12:32:21.730800+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 294,
+        "end_char": 393
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_09bda1f47817252e1c34dfe7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_09bda1f47817252e1c34dfe7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ac511bc45e8fbfa09a7ac58e",
+      "text": "Oral doxycycline hyclate was later added because of slow healing.",
+      "evidence_id": "ev_09bda1f47817252e1c34dfe7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_09bda1f47817252e1c34dfe7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ad130a95446c1fa9d1b94d443bc4a42ba5fa89c9e594bb60e51d7f481e7c6c5f",
+        "response_sha256": "8f431230cc4e3d225e022edbdaf3ebd7365d70c032b482e986901fe33ab5ec06",
+        "started_at": "2026-09-28T12:32:20.779906+00:00",
+        "completed_at": "2026-09-28T12:32:21.730800+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 394,
+        "end_char": 459
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_09bda1f47817252e1c34dfe7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_09bda1f47817252e1c34dfe7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d5c97ab7cb5b52a521c00e52",
+      "text": "Mycobacterium marinum is one of a group of infectious agents that can cause nodular lymphangitis.",
+      "evidence_id": "ev_09bda1f47817252e1c34dfe7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_09bda1f47817252e1c34dfe7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ad130a95446c1fa9d1b94d443bc4a42ba5fa89c9e594bb60e51d7f481e7c6c5f",
+        "response_sha256": "8f431230cc4e3d225e022edbdaf3ebd7365d70c032b482e986901fe33ab5ec06",
+        "started_at": "2026-09-28T12:32:20.779906+00:00",
+        "completed_at": "2026-09-28T12:32:21.730800+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 460,
+        "end_char": 557
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_09bda1f47817252e1c34dfe7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_09bda1f47817252e1c34dfe7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_96ff3c50c208720bc07508d8",
+      "text": "Sporotrichoid lesions most commonly develop after cutaneous inoculation with Sporothrix schenckii, Leishmania species, Nocardia species, and Mycobacterium marinum.",
+      "evidence_id": "ev_09bda1f47817252e1c34dfe7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_09bda1f47817252e1c34dfe7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ad130a95446c1fa9d1b94d443bc4a42ba5fa89c9e594bb60e51d7f481e7c6c5f",
+        "response_sha256": "8f431230cc4e3d225e022edbdaf3ebd7365d70c032b482e986901fe33ab5ec06",
+        "started_at": "2026-09-28T12:32:20.779906+00:00",
+        "completed_at": "2026-09-28T12:32:21.730800+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 558,
+        "end_char": 721
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_09bda1f47817252e1c34dfe7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_09bda1f47817252e1c34dfe7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_43c30597de44c7c928116f77",
+      "text": "A thorough clinical history and physical examination can narrow the differential diagnosis by eliciting information about the etiologic setting, incubation time, clinical appearance of the lesions, and presence or absence of systemic involvement for each of the causative organisms.",
+      "evidence_id": "ev_09bda1f47817252e1c34dfe7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_09bda1f47817252e1c34dfe7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ad130a95446c1fa9d1b94d443bc4a42ba5fa89c9e594bb60e51d7f481e7c6c5f",
+        "response_sha256": "8f431230cc4e3d225e022edbdaf3ebd7365d70c032b482e986901fe33ab5ec06",
+        "started_at": "2026-09-28T12:32:20.779906+00:00",
+        "completed_at": "2026-09-28T12:32:21.730800+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 722,
+        "end_char": 1004
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_09bda1f47817252e1c34dfe7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_09bda1f47817252e1c34dfe7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_68d10189739deae94644f365",
+      "text": "Skin biopsy and microbiological tissue cultures are essential for diagnostic confirmation.",
+      "evidence_id": "ev_09bda1f47817252e1c34dfe7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_09bda1f47817252e1c34dfe7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ad130a95446c1fa9d1b94d443bc4a42ba5fa89c9e594bb60e51d7f481e7c6c5f",
+        "response_sha256": "8f431230cc4e3d225e022edbdaf3ebd7365d70c032b482e986901fe33ab5ec06",
+        "started_at": "2026-09-28T12:32:20.779906+00:00",
+        "completed_at": "2026-09-28T12:32:21.730800+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1005,
+        "end_char": 1095
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_09bda1f47817252e1c34dfe7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_09bda1f47817252e1c34dfe7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_95b67c4060e7d77d6f8333f0",
+      "text": "The differential diagnosis and a suggested diagnostic paradigm will be reviewed.",
+      "evidence_id": "ev_09bda1f47817252e1c34dfe7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_09bda1f47817252e1c34dfe7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ad130a95446c1fa9d1b94d443bc4a42ba5fa89c9e594bb60e51d7f481e7c6c5f",
+        "response_sha256": "8f431230cc4e3d225e022edbdaf3ebd7365d70c032b482e986901fe33ab5ec06",
+        "started_at": "2026-09-28T12:32:20.779906+00:00",
+        "completed_at": "2026-09-28T12:32:21.730800+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1096,
+        "end_char": 1176
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_09bda1f47817252e1c34dfe7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_09bda1f47817252e1c34dfe7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d92c3f2a09b6696e5d04da4e",
+      "text": "The skin lesions observed in sporotrichosis, leishmaniasis, nocardiosis, and tularemia caninitially develop as papules or nodules that typically ulcerate.",
+      "evidence_id": "ev_632a62764586898caf13a0e3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_632a62764586898caf13a0e3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5c924e1ffe886529e0bdac33ac75e1be649d5816e1fee6258e56a92b018b1222",
+        "response_sha256": "5aac14b77ef89b6457611d8881cc3b22d581db7d4495ef2c5ac43d04791a983d",
+        "started_at": "2026-09-28T12:32:21.737811+00:00",
+        "completed_at": "2026-09-28T12:32:23.264939+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 154
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_632a62764586898caf13a0e3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_632a62764586898caf13a0e3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_307eb2395c430f62b3acd8f9",
+      "text": "In cutaneous mycobacteriosis, the primary focus tends to be nodular.",
+      "evidence_id": "ev_632a62764586898caf13a0e3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_632a62764586898caf13a0e3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5c924e1ffe886529e0bdac33ac75e1be649d5816e1fee6258e56a92b018b1222",
+        "response_sha256": "5aac14b77ef89b6457611d8881cc3b22d581db7d4495ef2c5ac43d04791a983d",
+        "started_at": "2026-09-28T12:32:21.737811+00:00",
+        "completed_at": "2026-09-28T12:32:23.264939+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 155,
+        "end_char": 223
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_632a62764586898caf13a0e3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_632a62764586898caf13a0e3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_87ec9b14d7380b43c2bf2677",
+      "text": "Only F. tularensis commonly causes excruciatingly painful ulcers, which explains its description as “chancriform”.",
+      "evidence_id": "ev_632a62764586898caf13a0e3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_632a62764586898caf13a0e3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5c924e1ffe886529e0bdac33ac75e1be649d5816e1fee6258e56a92b018b1222",
+        "response_sha256": "5aac14b77ef89b6457611d8881cc3b22d581db7d4495ef2c5ac43d04791a983d",
+        "started_at": "2026-09-28T12:32:21.737811+00:00",
+        "completed_at": "2026-09-28T12:32:23.264939+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 224,
+        "end_char": 338
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_632a62764586898caf13a0e3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_632a62764586898caf13a0e3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2292da118e5a706683d3d3e6",
+      "text": "In addition to tularemia and nocardiosis, none of the common causes of sporotrichoid lesions are associated with pain at the inoculum site.",
+      "evidence_id": "ev_632a62764586898caf13a0e3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_632a62764586898caf13a0e3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5c924e1ffe886529e0bdac33ac75e1be649d5816e1fee6258e56a92b018b1222",
+        "response_sha256": "5aac14b77ef89b6457611d8881cc3b22d581db7d4495ef2c5ac43d04791a983d",
+        "started_at": "2026-09-28T12:32:21.737811+00:00",
+        "completed_at": "2026-09-28T12:32:23.264939+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 339,
+        "end_char": 478
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_632a62764586898caf13a0e3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_632a62764586898caf13a0e3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cb3a9c04d6d52f2916b5a730",
+      "text": "Nocardia lesions may exude frank purulent material, while mycobacterial lesions usually have a more sparse seropurulent drainage.",
+      "evidence_id": "ev_632a62764586898caf13a0e3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_632a62764586898caf13a0e3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5c924e1ffe886529e0bdac33ac75e1be649d5816e1fee6258e56a92b018b1222",
+        "response_sha256": "5aac14b77ef89b6457611d8881cc3b22d581db7d4495ef2c5ac43d04791a983d",
+        "started_at": "2026-09-28T12:32:21.737811+00:00",
+        "completed_at": "2026-09-28T12:32:23.264939+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 479,
+        "end_char": 608
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_632a62764586898caf13a0e3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_632a62764586898caf13a0e3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_42eb354982f7dad0333f9634",
+      "text": "Multiple satellite lesions can be seen with these organisms.",
+      "evidence_id": "ev_632a62764586898caf13a0e3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_632a62764586898caf13a0e3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5c924e1ffe886529e0bdac33ac75e1be649d5816e1fee6258e56a92b018b1222",
+        "response_sha256": "5aac14b77ef89b6457611d8881cc3b22d581db7d4495ef2c5ac43d04791a983d",
+        "started_at": "2026-09-28T12:32:21.737811+00:00",
+        "completed_at": "2026-09-28T12:32:23.264939+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 609,
+        "end_char": 669
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_632a62764586898caf13a0e3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_632a62764586898caf13a0e3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_da78528a287ea458259d0540",
+      "text": "Lymphangitic nodules can sometimes progress to suppurative ulcers, particularly in Nocardia infections.",
+      "evidence_id": "ev_632a62764586898caf13a0e3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_632a62764586898caf13a0e3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5c924e1ffe886529e0bdac33ac75e1be649d5816e1fee6258e56a92b018b1222",
+        "response_sha256": "5aac14b77ef89b6457611d8881cc3b22d581db7d4495ef2c5ac43d04791a983d",
+        "started_at": "2026-09-28T12:32:21.737811+00:00",
+        "completed_at": "2026-09-28T12:32:23.264939+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 670,
+        "end_char": 773
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_632a62764586898caf13a0e3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_632a62764586898caf13a0e3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0f16ec51976f7ffd2d76e536",
+      "text": "F. tularensis prominently involves regional lymph nodes, as implied by the designation “ulcero-glandular tularemia”; the associated lymphadenitis is usually painful and may overshadow the primary skin lesion.",
+      "evidence_id": "ev_632a62764586898caf13a0e3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_632a62764586898caf13a0e3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5c924e1ffe886529e0bdac33ac75e1be649d5816e1fee6258e56a92b018b1222",
+        "response_sha256": "5aac14b77ef89b6457611d8881cc3b22d581db7d4495ef2c5ac43d04791a983d",
+        "started_at": "2026-09-28T12:32:21.737811+00:00",
+        "completed_at": "2026-09-28T12:32:23.264939+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 774,
+        "end_char": 982
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_632a62764586898caf13a0e3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_632a62764586898caf13a0e3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_57a9c9ff126d17fa268e0fbc",
+      "text": "Regional lymphadenopathy develops less frequently in patients infected with N. brasiliensis and is unusual in Sporothrix or M. marinum infections.",
+      "evidence_id": "ev_632a62764586898caf13a0e3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_632a62764586898caf13a0e3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5c924e1ffe886529e0bdac33ac75e1be649d5816e1fee6258e56a92b018b1222",
+        "response_sha256": "5aac14b77ef89b6457611d8881cc3b22d581db7d4495ef2c5ac43d04791a983d",
+        "started_at": "2026-09-28T12:32:21.737811+00:00",
+        "completed_at": "2026-09-28T12:32:23.264939+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 983,
+        "end_char": 1129
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_632a62764586898caf13a0e3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_632a62764586898caf13a0e3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_97f16211fad822bab8d99d33",
+      "text": "Leishmaniasis can occasionally be associated with a moderate and non-painful enlargement of a solitary regional lymph node [2,11,14].",
+      "evidence_id": "ev_632a62764586898caf13a0e3",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_632a62764586898caf13a0e3"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-297_50-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5c924e1ffe886529e0bdac33ac75e1be649d5816e1fee6258e56a92b018b1222",
+        "response_sha256": "5aac14b77ef89b6457611d8881cc3b22d581db7d4495ef2c5ac43d04791a983d",
+        "started_at": "2026-09-28T12:32:21.737811+00:00",
+        "completed_at": "2026-09-28T12:32:23.264939+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1130,
+        "end_char": 1263
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_632a62764586898caf13a0e3.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_632a62764586898caf13a0e3.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_fa04a43b9457a74537662640",
+      "text": "A 58-year-old man reported a weeks-long history of progressive, mildly painful skin lesions on his left arm.",
+      "evidence_id": null,
+      "clinical_case_id": "297_50",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:30.252919+00:00",
+        "completed_at": "2026-10-03T19:33:30.565848+00:00",
+        "elapsed_seconds": 0.313,
+        "input_sha256": "cd7d702561d476084646e1738d0409ebe3301d5de7d05c4a179b20dd5c33130b",
+        "response_sha256": "a11da4867167a1b1758aa6111b75958a4d7dafb0614f5e472779cfa7ef487cd7",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 108
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_ca794bb29f7c05a0377275b7",
+      "text": "It had started as an erythematous lesion on his left thumb.",
+      "evidence_id": null,
+      "clinical_case_id": "297_50",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:30.252919+00:00",
+        "completed_at": "2026-10-03T19:33:30.565848+00:00",
+        "elapsed_seconds": 0.313,
+        "input_sha256": "cd7d702561d476084646e1738d0409ebe3301d5de7d05c4a179b20dd5c33130b",
+        "response_sha256": "a11da4867167a1b1758aa6111b75958a4d7dafb0614f5e472779cfa7ef487cd7",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 109,
+        "end_char": 168
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_f9e9e12fd7a8f80cc5e33dcd",
+      "text": "He had visible reddish striae as connecting lines between the lesions.",
+      "evidence_id": null,
+      "clinical_case_id": "297_50",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:30.252919+00:00",
+        "completed_at": "2026-10-03T19:33:30.565848+00:00",
+        "elapsed_seconds": 0.313,
+        "input_sha256": "cd7d702561d476084646e1738d0409ebe3301d5de7d05c4a179b20dd5c33130b",
+        "response_sha256": "a11da4867167a1b1758aa6111b75958a4d7dafb0614f5e472779cfa7ef487cd7",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 169,
+        "end_char": 239
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_6f82b18ad1121c57791db8c8",
+      "text": "The patient had no fever or other general symptoms.",
+      "evidence_id": null,
+      "clinical_case_id": "297_50",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:30.252919+00:00",
+        "completed_at": "2026-10-03T19:33:30.565848+00:00",
+        "elapsed_seconds": 0.313,
+        "input_sha256": "cd7d702561d476084646e1738d0409ebe3301d5de7d05c4a179b20dd5c33130b",
+        "response_sha256": "a11da4867167a1b1758aa6111b75958a4d7dafb0614f5e472779cfa7ef487cd7",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 240,
+        "end_char": 291
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_167f5dfcc7a90632e6443051",
+      "text": "He had been working in his garden but did not remember any injuries.",
+      "evidence_id": null,
+      "clinical_case_id": "297_50",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:30.252919+00:00",
+        "completed_at": "2026-10-03T19:33:30.565848+00:00",
+        "elapsed_seconds": 0.313,
+        "input_sha256": "cd7d702561d476084646e1738d0409ebe3301d5de7d05c4a179b20dd5c33130b",
+        "response_sha256": "a11da4867167a1b1758aa6111b75958a4d7dafb0614f5e472779cfa7ef487cd7",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 292,
+        "end_char": 360
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_8dc60227c861dbbfc133ce3e",
+      "text": "The etiologic diagnosis was made by culture of a skin biopsy.",
+      "evidence_id": null,
+      "clinical_case_id": "297_50",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:30.252919+00:00",
+        "completed_at": "2026-10-03T19:33:30.565848+00:00",
+        "elapsed_seconds": 0.313,
+        "input_sha256": "cd7d702561d476084646e1738d0409ebe3301d5de7d05c4a179b20dd5c33130b",
+        "response_sha256": "a11da4867167a1b1758aa6111b75958a4d7dafb0614f5e472779cfa7ef487cd7",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 361,
+        "end_char": 422
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

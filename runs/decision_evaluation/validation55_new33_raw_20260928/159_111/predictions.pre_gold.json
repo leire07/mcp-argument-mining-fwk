@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "159_111",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- CT with contrast.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-159_111",
+    "timestamp": "2026-09-28T13:31:10.584888+00:00",
+    "prompt_sha256": "ff28fb495dc11f5eebdcffad67c91f0c7336581b4a9703f5cea2d0902a775047",
+    "input_hashes": {
+      "case": "37eec9e2e296e3dfe705a69eab7fd7ed116d4b609858209cdade85d03d745fe4"
+    },
+    "provider_response_id": "chatcmpl-ET5jiCusnwMmdd7EXks9nFD113haw"
+  },
+  {
+    "case_id": "159_111",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- CT with contrast.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-159_111",
+    "timestamp": "2026-09-28T13:31:12.116459+00:00",
+    "prompt_sha256": "b1f6c3c79fb4bb2a9a439df850f12b28b508c37ccdbbc267d58da0de3b9899c8",
+    "input_hashes": {
+      "case": "37eec9e2e296e3dfe705a69eab7fd7ed116d4b609858209cdade85d03d745fe4",
+      "evidence": "df3818bdd411dad1b8e243e673992f9007f7bba26732d6f2962781c340ed9502"
+    },
+    "provider_response_id": "chatcmpl-ET5jkuGhDklxx3VdKYGpW5tHuco8O"
+  },
+  {
+    "case_id": "159_111",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "4- Abdominal echography.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-159_111",
+    "timestamp": "2026-09-28T13:31:13.701751+00:00",
+    "prompt_sha256": "9c941a4b077c764d5c88f9afcca8c57a47ddeb8681dbc57f57eb028a715999b1",
+    "input_hashes": {
+      "case": "37eec9e2e296e3dfe705a69eab7fd7ed116d4b609858209cdade85d03d745fe4",
+      "propositions": "072c6fa1bd72c14f2ba4413e87c2d2503778d718874d53f8513a05f44f23d4b5"
+    },
+    "provider_response_id": "chatcmpl-ET5jl96eClMRPU2AoW2YeMcqjUz2j"
+  },
+  {
+    "case_id": "159_111",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "4- Abdominal echography.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-159_111",
+    "timestamp": "2026-09-28T13:31:16.499373+00:00",
+    "prompt_sha256": "85ee35e944170226c0fff5f3c2e7c348ae4bf2bde1a14c490e98d47d9379a282",
+    "input_hashes": {
+      "case": "37eec9e2e296e3dfe705a69eab7fd7ed116d4b609858209cdade85d03d745fe4",
+      "xaif": "98c7904248baed84ed3332f3bcf761476851b12ea7312603407d9766101bf559",
+      "provenance": "3cf49da328eee87215727d766ce5dd681026d35629918e002e6987c74cfbea2a"
+    },
+    "provider_response_id": "chatcmpl-ET5jnGc0TRW2ZrfSfBKqHpcJvUWJN"
+  }
+]

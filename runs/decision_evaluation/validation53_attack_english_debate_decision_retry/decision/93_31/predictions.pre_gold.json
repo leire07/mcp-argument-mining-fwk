@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "93_31",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "5- Adjustment of bowel disease treatment.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-93_31",
+    "timestamp": "2026-10-03T17:35:09.179479+00:00",
+    "prompt_sha256": "16cca6a75de6c5b0f66c8470c2a6f6dd0e766854ad309340ff023c3b5c86f295",
+    "input_hashes": {
+      "case": "934aea9fbd6a5eb7fdf528f36340d57eceb6b6f845127937e427d3b5cb8a877f"
+    },
+    "provider_response_id": "chatcmpl-EUxvYiuKOtdZO0STMgLhBWsilkQle"
+  },
+  {
+    "case_id": "93_31",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "5- Adjustment of bowel disease treatment.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-93_31",
+    "timestamp": "2026-10-03T17:35:10.683436+00:00",
+    "prompt_sha256": "bd2812c4597e4c02708c2a700c9e954b026f5f855f027fc28b12ad82f68813a5",
+    "input_hashes": {
+      "case": "934aea9fbd6a5eb7fdf528f36340d57eceb6b6f845127937e427d3b5cb8a877f",
+      "evidence": "b49f1bcfab40c60dedcbf08a6c1d84f0f3bef7fb25aa92d61bb3b9d01e23017b"
+    },
+    "provider_response_id": "chatcmpl-EUxvZaZnk5jhSTV5BKnJN1TtdD4m1"
+  },
+  {
+    "case_id": "93_31",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "5- Adjustment of bowel disease treatment.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-93_31",
+    "timestamp": "2026-10-03T17:35:12.211220+00:00",
+    "prompt_sha256": "61fdcc0ccc50c2f0fbb97435528f6f72e88236999f894b1fca57d2792a71671f",
+    "input_hashes": {
+      "case": "934aea9fbd6a5eb7fdf528f36340d57eceb6b6f845127937e427d3b5cb8a877f",
+      "propositions": "6bfc0537375894004caef987720d57bb79040e6ff290d4e68d419ec424d523b1"
+    },
+    "provider_response_id": "chatcmpl-EUxvbZOSVSlqMgn9j92WScdjVwMRc"
+  },
+  {
+    "case_id": "93_31",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "5- Adjustment of bowel disease treatment.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-93_31",
+    "timestamp": "2026-10-03T17:35:14.306578+00:00",
+    "prompt_sha256": "d7ca251b14e1ce4edb6216e046f291c37c21e7d7047603a85b4e274ac866a16b",
+    "input_hashes": {
+      "case": "934aea9fbd6a5eb7fdf528f36340d57eceb6b6f845127937e427d3b5cb8a877f",
+      "xaif": "8bf5d57c562e887ecedebe83fedae5a12cc738571d95f075c30de75adf40b8f0",
+      "provenance": "3f68649e63359a163badec750823ff5a490a217730ea9bbc1f5651e04e452cb2"
+    },
+    "provider_response_id": "chatcmpl-EUxvcXkQtu8tEy6FKLdUaTbNfRT0a"
+  }
+]

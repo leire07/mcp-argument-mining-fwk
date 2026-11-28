@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Acute leukemia with pancytopenia and severe thrombocytopenia",
+    "Disseminated intravascular coagulation with hypofibrinogenemia and elevated D-dimer",
+    "Bone marrow blasts with Auer rods",
+    "Morphologic clue of promyelocytes with cleaved/bilobed nuclei",
+    "Differential diagnosis among acute promyelocytic leukemia and other acute leukemias"
+  ],
+  "rationale": "The key issue is identifying the leukemia subtype associated with coagulopathy/DIC and characteristic marrow morphology. Guideline sources can establish diagnostic criteria and hallmark clinical features of acute promyelocytic leukemia, while primary literature/reviews can provide detailed morphologic and clinicopathologic differentiation from other acute leukemias.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Retrieve guideline-based diagnostic criteria and hallmark presentation features of acute promyelocytic leukemia, including coagulopathy and morphology.",
+      "queries": [
+        "acute promyelocytic leukemia diagnosis guideline DIC Auer rods",
+        "NCCN acute myeloid leukemia acute promyelocytic leukemia diagnostic features",
+        "European LeukemiaNet acute promyelocytic leukemia clinical presentation coagulopathy",
+        "WHO classification acute promyelocytic leukemia morphology t(15;17)"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and clinicopathologic studies describing the characteristic morphology and presentation of acute promyelocytic leukemia and differentiation from other leukemias.",
+      "queries": [
+        "acute promyelocytic leukemia review morphology Auer rods coagulopathy",
+        "acute promyelocytic leukemia bilobed nuclei fibrinogen D-dimer",
+        "differential diagnosis acute promyelocytic leukemia versus acute monoblastic leukemia",
+        "clinicopathologic features acute promyelocytic leukemia disseminated intravascular coagulation"
+      ]
+    }
+  ]
+}

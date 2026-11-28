@@ -1,0 +1,14 @@
+{
+  "case_id": "615_118",
+  "evidence_id": "ev_aaa120bcf125c24988b31798",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 41-year-old male consults for gonalgia of several days' evolution.\nDuring the examination, the Thessaly test is performed (pain with internal and external rotation movements with the knee flexed), which is positive.\n\nClinical question:\nWhich of the following lesions is more probable?\n\nEvidence passage:\nMeniscal injuries are frequently associated with anterior cruciate ligament (ACL) tears. Clinical tests that are useful for detecting meniscal tears may not be valid in this setting. The Thessaly test, a newly described dynamic clinical examination, has been shown to have a very high diagnostic accuracy for detecting meniscal tears. This study evaluates the accuracy of the Thessaly test in patients with combined ACL and meniscus injuries. We examined eighty patients with ACL deficiency for meniscal injuries using the Thessaly test (at 20 degrees of knee flexion), the lateral and medial joint line tenderness tests, and the McMurray test. Examiners were blinded to the MRI report on the conditions of the menisci. All patients underwent arthroscopic ACL reconstruction during which the menisci were evaluated by direct vision and probing. During the Thessaly test, six patients developed severe pain and could not complete the test. Sensitivity, specificity, likelihood ratios and predictive values were calculated for all tests. The Thessaly test had a sensitivity of 79%, specificity of 40%, positive predictive value of 56%, negative predictive value of 66%, positive likelihood ratio of 1.33, negative likelihood ratio of 0.51%, and overall accuracy of 60%. We concluded that the Thesally test has a low specificity in patients with combined ACL and meniscal injuries and can not be recommended as a diagnostic test in this setting.\n",
+  "prompt_sha256": "480ec0a69e73d62254f7d59f061199bf07857a324db725c9298620a71c034311",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQpYgz3kaqieVYke4BN8RsSJqQW",
+  "timestamp": "2026-10-07T19:17:31.935741+00:00",
+  "elapsed_seconds": 0.991,
+  "gold_opened": false
+}

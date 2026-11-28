@@ -1,0 +1,2814 @@
+[
+  {
+    "claim_id": "cl_10f9aa2635909b9631fb2b35",
+    "evidence_id": "ev_2a9da5848df756410d8dbb77",
+    "span_id": "sp_4d8d165914b4d38361f79bab",
+    "l_node_id": "1",
+    "i_node_id": "3",
+    "proposition_text": "Hospital admissions for diabetic ketoacidosis (DKA) and hyperglycemic hyperosmolar state (HHS), the most severe hyperglycemic emergencies in patients with diabetes, have increased considerably over the past decade.",
+    "source": {
+      "evidence_id": "ev_2a9da5848df756410d8dbb77",
+      "passage_text": "Hospital admissions for diabetic ketoacidosis (DKA) and hyperglycemic hyperosmolar state (HHS), the most severe hyperglycemic emergencies in patients with diabetes, have increased considerably over the past decade. The previous version of the American Diabetes Association's consensus report on the diagnosis and treatment of DKA and HHS was published 15 years ago. The updated consensus report (June 2024) introduces revised criteria for the diagnosis and resolution of DKA and HHS, as well as new recommendations for assessment, management, and prevention.",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 214,
+        "text": "Hospital admissions for diabetic ketoacidosis (DKA) and hyperglycemic hyperosmolar state (HHS), the most severe hyperglycemic emergencies in patients with diabetes, have increased considerably over the past decade."
+      },
+      "document": {
+        "document_id": "PMID:40032308",
+        "title": "Hyperglycemic crises in adults: A look at the 2024 consensus report.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40032308/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2025",
+        "publication_types": [
+          "Consensus Statement",
+          "Journal Article",
+          "Practice Guideline",
+          "Review"
+        ],
+        "doi": "10.3949/ccjm.92a.24089",
+        "pmid": "40032308",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "guideline_agent",
+          "tool": "search_guidelines",
+          "retrieval_query": "(hyperosmolar hyperglycemic state diagnostic criteria guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40032308/",
+          "retrieved_at": "2026-09-28T12:37:58.495889+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/guideline_agent/raw/4de80963c20842609b58ee23929d9e58.xml"
+        },
+        {
+          "retrieved_by": "guideline_agent",
+          "tool": "search_guidelines",
+          "retrieval_query": "(adult hyperglycemic crises diagnosis HHS DKA guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40032308/",
+          "retrieved_at": "2026-09-28T12:37:58.498892+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/guideline_agent/raw/0c083a1d558f43bf9bfb82a8a61efa38.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "guideline_agent",
+          "relevance_score": 3,
+          "reason": "Consenso/guía ADA 2024 sobre crisis hiperglucémicas en adultos. Cubre criterios diagnósticos revisados y diferenciación entre estado hiperosmolar hiperglucémico (HHS) y cetoacidosis diabética (DKA). Aplicable al caso por hiperglucemia severa y alteración del estado mental, aunque el fragmento recuperado es un resumen general sin umbrales específicos de laboratorio."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "845ef025016255a4540f86a53256a799e736668dc2a1001091cedafbb929e0fd",
+      "response_sha256": "63e76cba4088e4484d1a2c2a924cd5a8e550a23face96394963624b332646561",
+      "started_at": "2026-09-28T12:38:36.769577+00:00",
+      "completed_at": "2026-09-28T12:38:37.272763+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_6c4ffc8f640d4294c1c46bed",
+    "evidence_id": "ev_2a9da5848df756410d8dbb77",
+    "span_id": "sp_42d6925556a6e832f3134dee",
+    "l_node_id": "2",
+    "i_node_id": "5",
+    "proposition_text": "The previous version of the American Diabetes Association's consensus report on the diagnosis and treatment of DKA and HHS was published 15 years ago.",
+    "source": {
+      "evidence_id": "ev_2a9da5848df756410d8dbb77",
+      "passage_text": "Hospital admissions for diabetic ketoacidosis (DKA) and hyperglycemic hyperosmolar state (HHS), the most severe hyperglycemic emergencies in patients with diabetes, have increased considerably over the past decade. The previous version of the American Diabetes Association's consensus report on the diagnosis and treatment of DKA and HHS was published 15 years ago. The updated consensus report (June 2024) introduces revised criteria for the diagnosis and resolution of DKA and HHS, as well as new recommendations for assessment, management, and prevention.",
+      "source_span": {
+        "start_char": 215,
+        "end_char": 365,
+        "text": "The previous version of the American Diabetes Association's consensus report on the diagnosis and treatment of DKA and HHS was published 15 years ago."
+      },
+      "document": {
+        "document_id": "PMID:40032308",
+        "title": "Hyperglycemic crises in adults: A look at the 2024 consensus report.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40032308/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2025",
+        "publication_types": [
+          "Consensus Statement",
+          "Journal Article",
+          "Practice Guideline",
+          "Review"
+        ],
+        "doi": "10.3949/ccjm.92a.24089",
+        "pmid": "40032308",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "guideline_agent",
+          "tool": "search_guidelines",
+          "retrieval_query": "(hyperosmolar hyperglycemic state diagnostic criteria guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40032308/",
+          "retrieved_at": "2026-09-28T12:37:58.495889+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/guideline_agent/raw/4de80963c20842609b58ee23929d9e58.xml"
+        },
+        {
+          "retrieved_by": "guideline_agent",
+          "tool": "search_guidelines",
+          "retrieval_query": "(adult hyperglycemic crises diagnosis HHS DKA guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40032308/",
+          "retrieved_at": "2026-09-28T12:37:58.498892+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/guideline_agent/raw/0c083a1d558f43bf9bfb82a8a61efa38.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "guideline_agent",
+          "relevance_score": 3,
+          "reason": "Consenso/guía ADA 2024 sobre crisis hiperglucémicas en adultos. Cubre criterios diagnósticos revisados y diferenciación entre estado hiperosmolar hiperglucémico (HHS) y cetoacidosis diabética (DKA). Aplicable al caso por hiperglucemia severa y alteración del estado mental, aunque el fragmento recuperado es un resumen general sin umbrales específicos de laboratorio."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "845ef025016255a4540f86a53256a799e736668dc2a1001091cedafbb929e0fd",
+      "response_sha256": "63e76cba4088e4484d1a2c2a924cd5a8e550a23face96394963624b332646561",
+      "started_at": "2026-09-28T12:38:36.769577+00:00",
+      "completed_at": "2026-09-28T12:38:37.272763+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_64bdece9d2a49251461c2cf8",
+    "evidence_id": "ev_2a9da5848df756410d8dbb77",
+    "span_id": "sp_eb0bf3a4946290363e28f944",
+    "l_node_id": "3",
+    "i_node_id": "7",
+    "proposition_text": "The updated consensus report (June 2024) introduces revised criteria for the diagnosis and resolution of DKA and HHS, as well as new recommendations for assessment, management, and prevention.",
+    "source": {
+      "evidence_id": "ev_2a9da5848df756410d8dbb77",
+      "passage_text": "Hospital admissions for diabetic ketoacidosis (DKA) and hyperglycemic hyperosmolar state (HHS), the most severe hyperglycemic emergencies in patients with diabetes, have increased considerably over the past decade. The previous version of the American Diabetes Association's consensus report on the diagnosis and treatment of DKA and HHS was published 15 years ago. The updated consensus report (June 2024) introduces revised criteria for the diagnosis and resolution of DKA and HHS, as well as new recommendations for assessment, management, and prevention.",
+      "source_span": {
+        "start_char": 366,
+        "end_char": 558,
+        "text": "The updated consensus report (June 2024) introduces revised criteria for the diagnosis and resolution of DKA and HHS, as well as new recommendations for assessment, management, and prevention."
+      },
+      "document": {
+        "document_id": "PMID:40032308",
+        "title": "Hyperglycemic crises in adults: A look at the 2024 consensus report.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40032308/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2025",
+        "publication_types": [
+          "Consensus Statement",
+          "Journal Article",
+          "Practice Guideline",
+          "Review"
+        ],
+        "doi": "10.3949/ccjm.92a.24089",
+        "pmid": "40032308",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "guideline_agent",
+          "tool": "search_guidelines",
+          "retrieval_query": "(hyperosmolar hyperglycemic state diagnostic criteria guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40032308/",
+          "retrieved_at": "2026-09-28T12:37:58.495889+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/guideline_agent/raw/4de80963c20842609b58ee23929d9e58.xml"
+        },
+        {
+          "retrieved_by": "guideline_agent",
+          "tool": "search_guidelines",
+          "retrieval_query": "(adult hyperglycemic crises diagnosis HHS DKA guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40032308/",
+          "retrieved_at": "2026-09-28T12:37:58.498892+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/guideline_agent/raw/0c083a1d558f43bf9bfb82a8a61efa38.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "guideline_agent",
+          "relevance_score": 3,
+          "reason": "Consenso/guía ADA 2024 sobre crisis hiperglucémicas en adultos. Cubre criterios diagnósticos revisados y diferenciación entre estado hiperosmolar hiperglucémico (HHS) y cetoacidosis diabética (DKA). Aplicable al caso por hiperglucemia severa y alteración del estado mental, aunque el fragmento recuperado es un resumen general sin umbrales específicos de laboratorio."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "845ef025016255a4540f86a53256a799e736668dc2a1001091cedafbb929e0fd",
+      "response_sha256": "63e76cba4088e4484d1a2c2a924cd5a8e550a23face96394963624b332646561",
+      "started_at": "2026-09-28T12:38:36.769577+00:00",
+      "completed_at": "2026-09-28T12:38:37.272763+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_83e2de6b717ec1d4046f8ffe",
+    "evidence_id": "ev_344176862b7280b177e31102",
+    "span_id": "sp_b8d213ad6e4e17561e404e64",
+    "l_node_id": "1",
+    "i_node_id": "9",
+    "proposition_text": "Hyperosmolar Hyperglycaemic State (HHS) is a medical emergency associated with high mortality.",
+    "source": {
+      "evidence_id": "ev_344176862b7280b177e31102",
+      "passage_text": "Hyperosmolar Hyperglycaemic State (HHS) is a medical emergency associated with high mortality. It occurs less frequently than diabetic ketoacidosis (DKA), affects those with pre-existing/new type 2 diabetes mellitus and increasingly affecting children/younger adults. Mixed DKA/HHS may occur. The JBDS HHS care pathway consists of 3 themes (clinical assessment and monitoring, interventions, assessments and prevention of harm) and 5 phases of therapy (0-60 min, 1-6, 6-12, 12-24 and 24-72 h). Clinical features of HHS include marked hypovolaemia, osmolality ≥320 mOsm/kg using [(2×Na+ ) + glucose+urea], marked hyperglycaemia ≥30 mmol/L, without significant ketonaemia (≤3.0 mmol/L), without significant acidosis (pH >7.3) and bicarbonate ≥15 mmol/L. Aims of the therapy are to improve clinical status/replace fluid losses by 24 h, gradual decline in osmolality (3.0-8.0 mOsm/kg/h to minimise the risk of neurological complications), blood glucose 10-15 mmol/L in the first 24 h, prevent hypoglycaemia/hypokalaemia and prevent harm (VTE, osmotic demyelination, fluid overload, foot ulceration). Underlying precipitants must be identified and treated. Interventions include: (1) intravenous (IV) 0.9% sodium chloride to restore circulating volume (fluid losses 100-220 ml/kg, caution in elderly), (2) fixed rate intravenous insulin infusion (FRIII) should be commenced once osmolality stops falling with fluid replacement unless there is ketonaemia (FRIII should be commenced at the same time as IV fluids). (3) glucose infusion (5% or 10%) should be started once glucose <14 mmol/L and (4) potassium replacement according to potassium levels. HHS resolution criteria are: osmolality <300 mOsm/kg, hypovolaemia corrected (urine output ≥0.5 ml/kg/h), cognitive status returned to pre-morbid state and",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 94,
+        "text": "Hyperosmolar Hyperglycaemic State (HHS) is a medical emergency associated with high mortality."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS con criterios clínicos y bioquímicos de HHS: hipovolemia marcada, hiperglucemia intensa, hiperosmolalidad y ausencia de acidosis/cetonemia significativa. Útil para diferenciar HHS de DKA en adultos mayores; limitación: enfoque de manejo más que diagnóstico diferencial formal."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "1d494bea1fbdc9688a0399dc3c0a3aaef4387c767b78673e3e00a4d3e3415244",
+      "response_sha256": "5392bc185afdb715d009dbde2ab1a7efc0f87f9328eac643cad8db8c754d17e4",
+      "started_at": "2026-09-28T12:38:37.279761+00:00",
+      "completed_at": "2026-09-28T12:38:37.818648+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_90fe8839ec3ede6ce83252e7",
+    "evidence_id": "ev_344176862b7280b177e31102",
+    "span_id": "sp_73717e1c252d9f920a7c7f31",
+    "l_node_id": "2",
+    "i_node_id": "11",
+    "proposition_text": "It occurs less frequently than diabetic ketoacidosis (DKA), affects those with pre-existing/new type 2 diabetes mellitus and increasingly affecting children/younger adults.",
+    "source": {
+      "evidence_id": "ev_344176862b7280b177e31102",
+      "passage_text": "Hyperosmolar Hyperglycaemic State (HHS) is a medical emergency associated with high mortality. It occurs less frequently than diabetic ketoacidosis (DKA), affects those with pre-existing/new type 2 diabetes mellitus and increasingly affecting children/younger adults. Mixed DKA/HHS may occur. The JBDS HHS care pathway consists of 3 themes (clinical assessment and monitoring, interventions, assessments and prevention of harm) and 5 phases of therapy (0-60 min, 1-6, 6-12, 12-24 and 24-72 h). Clinical features of HHS include marked hypovolaemia, osmolality ≥320 mOsm/kg using [(2×Na+ ) + glucose+urea], marked hyperglycaemia ≥30 mmol/L, without significant ketonaemia (≤3.0 mmol/L), without significant acidosis (pH >7.3) and bicarbonate ≥15 mmol/L. Aims of the therapy are to improve clinical status/replace fluid losses by 24 h, gradual decline in osmolality (3.0-8.0 mOsm/kg/h to minimise the risk of neurological complications), blood glucose 10-15 mmol/L in the first 24 h, prevent hypoglycaemia/hypokalaemia and prevent harm (VTE, osmotic demyelination, fluid overload, foot ulceration). Underlying precipitants must be identified and treated. Interventions include: (1) intravenous (IV) 0.9% sodium chloride to restore circulating volume (fluid losses 100-220 ml/kg, caution in elderly), (2) fixed rate intravenous insulin infusion (FRIII) should be commenced once osmolality stops falling with fluid replacement unless there is ketonaemia (FRIII should be commenced at the same time as IV fluids). (3) glucose infusion (5% or 10%) should be started once glucose <14 mmol/L and (4) potassium replacement according to potassium levels. HHS resolution criteria are: osmolality <300 mOsm/kg, hypovolaemia corrected (urine output ≥0.5 ml/kg/h), cognitive status returned to pre-morbid state and",
+      "source_span": {
+        "start_char": 95,
+        "end_char": 267,
+        "text": "It occurs less frequently than diabetic ketoacidosis (DKA), affects those with pre-existing/new type 2 diabetes mellitus and increasingly affecting children/younger adults."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS con criterios clínicos y bioquímicos de HHS: hipovolemia marcada, hiperglucemia intensa, hiperosmolalidad y ausencia de acidosis/cetonemia significativa. Útil para diferenciar HHS de DKA en adultos mayores; limitación: enfoque de manejo más que diagnóstico diferencial formal."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "1d494bea1fbdc9688a0399dc3c0a3aaef4387c767b78673e3e00a4d3e3415244",
+      "response_sha256": "5392bc185afdb715d009dbde2ab1a7efc0f87f9328eac643cad8db8c754d17e4",
+      "started_at": "2026-09-28T12:38:37.279761+00:00",
+      "completed_at": "2026-09-28T12:38:37.818648+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_5bf4cc7c82a4e89d3a10a3c6",
+    "evidence_id": "ev_344176862b7280b177e31102",
+    "span_id": "sp_2694c1f917c5338ee13f1251",
+    "l_node_id": "3",
+    "i_node_id": "13",
+    "proposition_text": "Mixed DKA/HHS may occur.",
+    "source": {
+      "evidence_id": "ev_344176862b7280b177e31102",
+      "passage_text": "Hyperosmolar Hyperglycaemic State (HHS) is a medical emergency associated with high mortality. It occurs less frequently than diabetic ketoacidosis (DKA), affects those with pre-existing/new type 2 diabetes mellitus and increasingly affecting children/younger adults. Mixed DKA/HHS may occur. The JBDS HHS care pathway consists of 3 themes (clinical assessment and monitoring, interventions, assessments and prevention of harm) and 5 phases of therapy (0-60 min, 1-6, 6-12, 12-24 and 24-72 h). Clinical features of HHS include marked hypovolaemia, osmolality ≥320 mOsm/kg using [(2×Na+ ) + glucose+urea], marked hyperglycaemia ≥30 mmol/L, without significant ketonaemia (≤3.0 mmol/L), without significant acidosis (pH >7.3) and bicarbonate ≥15 mmol/L. Aims of the therapy are to improve clinical status/replace fluid losses by 24 h, gradual decline in osmolality (3.0-8.0 mOsm/kg/h to minimise the risk of neurological complications), blood glucose 10-15 mmol/L in the first 24 h, prevent hypoglycaemia/hypokalaemia and prevent harm (VTE, osmotic demyelination, fluid overload, foot ulceration). Underlying precipitants must be identified and treated. Interventions include: (1) intravenous (IV) 0.9% sodium chloride to restore circulating volume (fluid losses 100-220 ml/kg, caution in elderly), (2) fixed rate intravenous insulin infusion (FRIII) should be commenced once osmolality stops falling with fluid replacement unless there is ketonaemia (FRIII should be commenced at the same time as IV fluids). (3) glucose infusion (5% or 10%) should be started once glucose <14 mmol/L and (4) potassium replacement according to potassium levels. HHS resolution criteria are: osmolality <300 mOsm/kg, hypovolaemia corrected (urine output ≥0.5 ml/kg/h), cognitive status returned to pre-morbid state and",
+      "source_span": {
+        "start_char": 268,
+        "end_char": 292,
+        "text": "Mixed DKA/HHS may occur."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS con criterios clínicos y bioquímicos de HHS: hipovolemia marcada, hiperglucemia intensa, hiperosmolalidad y ausencia de acidosis/cetonemia significativa. Útil para diferenciar HHS de DKA en adultos mayores; limitación: enfoque de manejo más que diagnóstico diferencial formal."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "1d494bea1fbdc9688a0399dc3c0a3aaef4387c767b78673e3e00a4d3e3415244",
+      "response_sha256": "5392bc185afdb715d009dbde2ab1a7efc0f87f9328eac643cad8db8c754d17e4",
+      "started_at": "2026-09-28T12:38:37.279761+00:00",
+      "completed_at": "2026-09-28T12:38:37.818648+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_ac3ae42f0efc1e536d699d71",
+    "evidence_id": "ev_344176862b7280b177e31102",
+    "span_id": "sp_f79153a51ceb7e64ec37cc24",
+    "l_node_id": "4",
+    "i_node_id": "15",
+    "proposition_text": "The JBDS HHS care pathway consists of 3 themes (clinical assessment and monitoring, interventions, assessments and prevention of harm) and 5 phases of therapy (0-60 min, 1-6, 6-12, 12-24 and 24-72 h).",
+    "source": {
+      "evidence_id": "ev_344176862b7280b177e31102",
+      "passage_text": "Hyperosmolar Hyperglycaemic State (HHS) is a medical emergency associated with high mortality. It occurs less frequently than diabetic ketoacidosis (DKA), affects those with pre-existing/new type 2 diabetes mellitus and increasingly affecting children/younger adults. Mixed DKA/HHS may occur. The JBDS HHS care pathway consists of 3 themes (clinical assessment and monitoring, interventions, assessments and prevention of harm) and 5 phases of therapy (0-60 min, 1-6, 6-12, 12-24 and 24-72 h). Clinical features of HHS include marked hypovolaemia, osmolality ≥320 mOsm/kg using [(2×Na+ ) + glucose+urea], marked hyperglycaemia ≥30 mmol/L, without significant ketonaemia (≤3.0 mmol/L), without significant acidosis (pH >7.3) and bicarbonate ≥15 mmol/L. Aims of the therapy are to improve clinical status/replace fluid losses by 24 h, gradual decline in osmolality (3.0-8.0 mOsm/kg/h to minimise the risk of neurological complications), blood glucose 10-15 mmol/L in the first 24 h, prevent hypoglycaemia/hypokalaemia and prevent harm (VTE, osmotic demyelination, fluid overload, foot ulceration). Underlying precipitants must be identified and treated. Interventions include: (1) intravenous (IV) 0.9% sodium chloride to restore circulating volume (fluid losses 100-220 ml/kg, caution in elderly), (2) fixed rate intravenous insulin infusion (FRIII) should be commenced once osmolality stops falling with fluid replacement unless there is ketonaemia (FRIII should be commenced at the same time as IV fluids). (3) glucose infusion (5% or 10%) should be started once glucose <14 mmol/L and (4) potassium replacement according to potassium levels. HHS resolution criteria are: osmolality <300 mOsm/kg, hypovolaemia corrected (urine output ≥0.5 ml/kg/h), cognitive status returned to pre-morbid state and",
+      "source_span": {
+        "start_char": 293,
+        "end_char": 493,
+        "text": "The JBDS HHS care pathway consists of 3 themes (clinical assessment and monitoring, interventions, assessments and prevention of harm) and 5 phases of therapy (0-60 min, 1-6, 6-12, 12-24 and 24-72 h)."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS con criterios clínicos y bioquímicos de HHS: hipovolemia marcada, hiperglucemia intensa, hiperosmolalidad y ausencia de acidosis/cetonemia significativa. Útil para diferenciar HHS de DKA en adultos mayores; limitación: enfoque de manejo más que diagnóstico diferencial formal."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "1d494bea1fbdc9688a0399dc3c0a3aaef4387c767b78673e3e00a4d3e3415244",
+      "response_sha256": "5392bc185afdb715d009dbde2ab1a7efc0f87f9328eac643cad8db8c754d17e4",
+      "started_at": "2026-09-28T12:38:37.279761+00:00",
+      "completed_at": "2026-09-28T12:38:37.818648+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_d21cf399be641b4306f948da",
+    "evidence_id": "ev_344176862b7280b177e31102",
+    "span_id": "sp_114f4dd826f97274cdb71796",
+    "l_node_id": "5",
+    "i_node_id": "17",
+    "proposition_text": "Clinical features of HHS include marked hypovolaemia, osmolality ≥320 mOsm/kg using [(2×Na+ ) + glucose+urea], marked hyperglycaemia ≥30 mmol/L, without significant ketonaemia (≤3.0 mmol/L), without significant acidosis (pH >7.3) and bicarbonate ≥15 mmol/L. Aims of the therapy are to improve clinical status/replace fluid losses by 24 h, gradual decline in osmolality (3.0-8.0 mOsm/kg/h to minimise the risk of neurological complications), blood glucose 10-15 mmol/L in the first 24 h, prevent hypoglycaemia/hypokalaemia and prevent harm (VTE, osmotic demyelination, fluid overload, foot ulceration).",
+    "source": {
+      "evidence_id": "ev_344176862b7280b177e31102",
+      "passage_text": "Hyperosmolar Hyperglycaemic State (HHS) is a medical emergency associated with high mortality. It occurs less frequently than diabetic ketoacidosis (DKA), affects those with pre-existing/new type 2 diabetes mellitus and increasingly affecting children/younger adults. Mixed DKA/HHS may occur. The JBDS HHS care pathway consists of 3 themes (clinical assessment and monitoring, interventions, assessments and prevention of harm) and 5 phases of therapy (0-60 min, 1-6, 6-12, 12-24 and 24-72 h). Clinical features of HHS include marked hypovolaemia, osmolality ≥320 mOsm/kg using [(2×Na+ ) + glucose+urea], marked hyperglycaemia ≥30 mmol/L, without significant ketonaemia (≤3.0 mmol/L), without significant acidosis (pH >7.3) and bicarbonate ≥15 mmol/L. Aims of the therapy are to improve clinical status/replace fluid losses by 24 h, gradual decline in osmolality (3.0-8.0 mOsm/kg/h to minimise the risk of neurological complications), blood glucose 10-15 mmol/L in the first 24 h, prevent hypoglycaemia/hypokalaemia and prevent harm (VTE, osmotic demyelination, fluid overload, foot ulceration). Underlying precipitants must be identified and treated. Interventions include: (1) intravenous (IV) 0.9% sodium chloride to restore circulating volume (fluid losses 100-220 ml/kg, caution in elderly), (2) fixed rate intravenous insulin infusion (FRIII) should be commenced once osmolality stops falling with fluid replacement unless there is ketonaemia (FRIII should be commenced at the same time as IV fluids). (3) glucose infusion (5% or 10%) should be started once glucose <14 mmol/L and (4) potassium replacement according to potassium levels. HHS resolution criteria are: osmolality <300 mOsm/kg, hypovolaemia corrected (urine output ≥0.5 ml/kg/h), cognitive status returned to pre-morbid state and",
+      "source_span": {
+        "start_char": 494,
+        "end_char": 1095,
+        "text": "Clinical features of HHS include marked hypovolaemia, osmolality ≥320 mOsm/kg using [(2×Na+ ) + glucose+urea], marked hyperglycaemia ≥30 mmol/L, without significant ketonaemia (≤3.0 mmol/L), without significant acidosis (pH >7.3) and bicarbonate ≥15 mmol/L. Aims of the therapy are to improve clinical status/replace fluid losses by 24 h, gradual decline in osmolality (3.0-8.0 mOsm/kg/h to minimise the risk of neurological complications), blood glucose 10-15 mmol/L in the first 24 h, prevent hypoglycaemia/hypokalaemia and prevent harm (VTE, osmotic demyelination, fluid overload, foot ulceration)."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS con criterios clínicos y bioquímicos de HHS: hipovolemia marcada, hiperglucemia intensa, hiperosmolalidad y ausencia de acidosis/cetonemia significativa. Útil para diferenciar HHS de DKA en adultos mayores; limitación: enfoque de manejo más que diagnóstico diferencial formal."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "1d494bea1fbdc9688a0399dc3c0a3aaef4387c767b78673e3e00a4d3e3415244",
+      "response_sha256": "5392bc185afdb715d009dbde2ab1a7efc0f87f9328eac643cad8db8c754d17e4",
+      "started_at": "2026-09-28T12:38:37.279761+00:00",
+      "completed_at": "2026-09-28T12:38:37.818648+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_6f51c7672fd715bd88607b6f",
+    "evidence_id": "ev_344176862b7280b177e31102",
+    "span_id": "sp_ec2cbeb5f3634b1cebba396f",
+    "l_node_id": "6",
+    "i_node_id": "19",
+    "proposition_text": "Underlying precipitants must be identified and treated.",
+    "source": {
+      "evidence_id": "ev_344176862b7280b177e31102",
+      "passage_text": "Hyperosmolar Hyperglycaemic State (HHS) is a medical emergency associated with high mortality. It occurs less frequently than diabetic ketoacidosis (DKA), affects those with pre-existing/new type 2 diabetes mellitus and increasingly affecting children/younger adults. Mixed DKA/HHS may occur. The JBDS HHS care pathway consists of 3 themes (clinical assessment and monitoring, interventions, assessments and prevention of harm) and 5 phases of therapy (0-60 min, 1-6, 6-12, 12-24 and 24-72 h). Clinical features of HHS include marked hypovolaemia, osmolality ≥320 mOsm/kg using [(2×Na+ ) + glucose+urea], marked hyperglycaemia ≥30 mmol/L, without significant ketonaemia (≤3.0 mmol/L), without significant acidosis (pH >7.3) and bicarbonate ≥15 mmol/L. Aims of the therapy are to improve clinical status/replace fluid losses by 24 h, gradual decline in osmolality (3.0-8.0 mOsm/kg/h to minimise the risk of neurological complications), blood glucose 10-15 mmol/L in the first 24 h, prevent hypoglycaemia/hypokalaemia and prevent harm (VTE, osmotic demyelination, fluid overload, foot ulceration). Underlying precipitants must be identified and treated. Interventions include: (1) intravenous (IV) 0.9% sodium chloride to restore circulating volume (fluid losses 100-220 ml/kg, caution in elderly), (2) fixed rate intravenous insulin infusion (FRIII) should be commenced once osmolality stops falling with fluid replacement unless there is ketonaemia (FRIII should be commenced at the same time as IV fluids). (3) glucose infusion (5% or 10%) should be started once glucose <14 mmol/L and (4) potassium replacement according to potassium levels. HHS resolution criteria are: osmolality <300 mOsm/kg, hypovolaemia corrected (urine output ≥0.5 ml/kg/h), cognitive status returned to pre-morbid state and",
+      "source_span": {
+        "start_char": 1096,
+        "end_char": 1151,
+        "text": "Underlying precipitants must be identified and treated."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS con criterios clínicos y bioquímicos de HHS: hipovolemia marcada, hiperglucemia intensa, hiperosmolalidad y ausencia de acidosis/cetonemia significativa. Útil para diferenciar HHS de DKA en adultos mayores; limitación: enfoque de manejo más que diagnóstico diferencial formal."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "1d494bea1fbdc9688a0399dc3c0a3aaef4387c767b78673e3e00a4d3e3415244",
+      "response_sha256": "5392bc185afdb715d009dbde2ab1a7efc0f87f9328eac643cad8db8c754d17e4",
+      "started_at": "2026-09-28T12:38:37.279761+00:00",
+      "completed_at": "2026-09-28T12:38:37.818648+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_8e8e2bb88379fe78d9adc296",
+    "evidence_id": "ev_344176862b7280b177e31102",
+    "span_id": "sp_fd27a5cc858fe88cd1b6aea1",
+    "l_node_id": "7",
+    "i_node_id": "21",
+    "proposition_text": "Interventions include: (1) intravenous (IV) 0.9% sodium chloride to restore circulating volume (fluid losses 100-220 ml/kg, caution in elderly), (2) fixed rate intravenous insulin infusion (FRIII) should be commenced once osmolality stops falling with fluid replacement unless there is ketonaemia (FRIII should be commenced at the same time as IV fluids).",
+    "source": {
+      "evidence_id": "ev_344176862b7280b177e31102",
+      "passage_text": "Hyperosmolar Hyperglycaemic State (HHS) is a medical emergency associated with high mortality. It occurs less frequently than diabetic ketoacidosis (DKA), affects those with pre-existing/new type 2 diabetes mellitus and increasingly affecting children/younger adults. Mixed DKA/HHS may occur. The JBDS HHS care pathway consists of 3 themes (clinical assessment and monitoring, interventions, assessments and prevention of harm) and 5 phases of therapy (0-60 min, 1-6, 6-12, 12-24 and 24-72 h). Clinical features of HHS include marked hypovolaemia, osmolality ≥320 mOsm/kg using [(2×Na+ ) + glucose+urea], marked hyperglycaemia ≥30 mmol/L, without significant ketonaemia (≤3.0 mmol/L), without significant acidosis (pH >7.3) and bicarbonate ≥15 mmol/L. Aims of the therapy are to improve clinical status/replace fluid losses by 24 h, gradual decline in osmolality (3.0-8.0 mOsm/kg/h to minimise the risk of neurological complications), blood glucose 10-15 mmol/L in the first 24 h, prevent hypoglycaemia/hypokalaemia and prevent harm (VTE, osmotic demyelination, fluid overload, foot ulceration). Underlying precipitants must be identified and treated. Interventions include: (1) intravenous (IV) 0.9% sodium chloride to restore circulating volume (fluid losses 100-220 ml/kg, caution in elderly), (2) fixed rate intravenous insulin infusion (FRIII) should be commenced once osmolality stops falling with fluid replacement unless there is ketonaemia (FRIII should be commenced at the same time as IV fluids). (3) glucose infusion (5% or 10%) should be started once glucose <14 mmol/L and (4) potassium replacement according to potassium levels. HHS resolution criteria are: osmolality <300 mOsm/kg, hypovolaemia corrected (urine output ≥0.5 ml/kg/h), cognitive status returned to pre-morbid state and",
+      "source_span": {
+        "start_char": 1152,
+        "end_char": 1507,
+        "text": "Interventions include: (1) intravenous (IV) 0.9% sodium chloride to restore circulating volume (fluid losses 100-220 ml/kg, caution in elderly), (2) fixed rate intravenous insulin infusion (FRIII) should be commenced once osmolality stops falling with fluid replacement unless there is ketonaemia (FRIII should be commenced at the same time as IV fluids)."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS con criterios clínicos y bioquímicos de HHS: hipovolemia marcada, hiperglucemia intensa, hiperosmolalidad y ausencia de acidosis/cetonemia significativa. Útil para diferenciar HHS de DKA en adultos mayores; limitación: enfoque de manejo más que diagnóstico diferencial formal."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "1d494bea1fbdc9688a0399dc3c0a3aaef4387c767b78673e3e00a4d3e3415244",
+      "response_sha256": "5392bc185afdb715d009dbde2ab1a7efc0f87f9328eac643cad8db8c754d17e4",
+      "started_at": "2026-09-28T12:38:37.279761+00:00",
+      "completed_at": "2026-09-28T12:38:37.818648+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_959ecd9550062101f6254f7a",
+    "evidence_id": "ev_344176862b7280b177e31102",
+    "span_id": "sp_6abcf68de9b731b57049bcf2",
+    "l_node_id": "8",
+    "i_node_id": "23",
+    "proposition_text": "(3) glucose infusion (5% or 10%) should be started once glucose <14 mmol/L and (4) potassium replacement according to potassium levels.",
+    "source": {
+      "evidence_id": "ev_344176862b7280b177e31102",
+      "passage_text": "Hyperosmolar Hyperglycaemic State (HHS) is a medical emergency associated with high mortality. It occurs less frequently than diabetic ketoacidosis (DKA), affects those with pre-existing/new type 2 diabetes mellitus and increasingly affecting children/younger adults. Mixed DKA/HHS may occur. The JBDS HHS care pathway consists of 3 themes (clinical assessment and monitoring, interventions, assessments and prevention of harm) and 5 phases of therapy (0-60 min, 1-6, 6-12, 12-24 and 24-72 h). Clinical features of HHS include marked hypovolaemia, osmolality ≥320 mOsm/kg using [(2×Na+ ) + glucose+urea], marked hyperglycaemia ≥30 mmol/L, without significant ketonaemia (≤3.0 mmol/L), without significant acidosis (pH >7.3) and bicarbonate ≥15 mmol/L. Aims of the therapy are to improve clinical status/replace fluid losses by 24 h, gradual decline in osmolality (3.0-8.0 mOsm/kg/h to minimise the risk of neurological complications), blood glucose 10-15 mmol/L in the first 24 h, prevent hypoglycaemia/hypokalaemia and prevent harm (VTE, osmotic demyelination, fluid overload, foot ulceration). Underlying precipitants must be identified and treated. Interventions include: (1) intravenous (IV) 0.9% sodium chloride to restore circulating volume (fluid losses 100-220 ml/kg, caution in elderly), (2) fixed rate intravenous insulin infusion (FRIII) should be commenced once osmolality stops falling with fluid replacement unless there is ketonaemia (FRIII should be commenced at the same time as IV fluids). (3) glucose infusion (5% or 10%) should be started once glucose <14 mmol/L and (4) potassium replacement according to potassium levels. HHS resolution criteria are: osmolality <300 mOsm/kg, hypovolaemia corrected (urine output ≥0.5 ml/kg/h), cognitive status returned to pre-morbid state and",
+      "source_span": {
+        "start_char": 1508,
+        "end_char": 1643,
+        "text": "(3) glucose infusion (5% or 10%) should be started once glucose <14 mmol/L and (4) potassium replacement according to potassium levels."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS con criterios clínicos y bioquímicos de HHS: hipovolemia marcada, hiperglucemia intensa, hiperosmolalidad y ausencia de acidosis/cetonemia significativa. Útil para diferenciar HHS de DKA en adultos mayores; limitación: enfoque de manejo más que diagnóstico diferencial formal."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "1d494bea1fbdc9688a0399dc3c0a3aaef4387c767b78673e3e00a4d3e3415244",
+      "response_sha256": "5392bc185afdb715d009dbde2ab1a7efc0f87f9328eac643cad8db8c754d17e4",
+      "started_at": "2026-09-28T12:38:37.279761+00:00",
+      "completed_at": "2026-09-28T12:38:37.818648+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_ce33c4532842ca49c569316b",
+    "evidence_id": "ev_344176862b7280b177e31102",
+    "span_id": "sp_984524af4b411fc84e80b6ce",
+    "l_node_id": "9",
+    "i_node_id": "25",
+    "proposition_text": "HHS resolution criteria are: osmolality <300 mOsm/kg, hypovolaemia corrected (urine output ≥0.5 ml/kg/h), cognitive status returned to pre-morbid state and",
+    "source": {
+      "evidence_id": "ev_344176862b7280b177e31102",
+      "passage_text": "Hyperosmolar Hyperglycaemic State (HHS) is a medical emergency associated with high mortality. It occurs less frequently than diabetic ketoacidosis (DKA), affects those with pre-existing/new type 2 diabetes mellitus and increasingly affecting children/younger adults. Mixed DKA/HHS may occur. The JBDS HHS care pathway consists of 3 themes (clinical assessment and monitoring, interventions, assessments and prevention of harm) and 5 phases of therapy (0-60 min, 1-6, 6-12, 12-24 and 24-72 h). Clinical features of HHS include marked hypovolaemia, osmolality ≥320 mOsm/kg using [(2×Na+ ) + glucose+urea], marked hyperglycaemia ≥30 mmol/L, without significant ketonaemia (≤3.0 mmol/L), without significant acidosis (pH >7.3) and bicarbonate ≥15 mmol/L. Aims of the therapy are to improve clinical status/replace fluid losses by 24 h, gradual decline in osmolality (3.0-8.0 mOsm/kg/h to minimise the risk of neurological complications), blood glucose 10-15 mmol/L in the first 24 h, prevent hypoglycaemia/hypokalaemia and prevent harm (VTE, osmotic demyelination, fluid overload, foot ulceration). Underlying precipitants must be identified and treated. Interventions include: (1) intravenous (IV) 0.9% sodium chloride to restore circulating volume (fluid losses 100-220 ml/kg, caution in elderly), (2) fixed rate intravenous insulin infusion (FRIII) should be commenced once osmolality stops falling with fluid replacement unless there is ketonaemia (FRIII should be commenced at the same time as IV fluids). (3) glucose infusion (5% or 10%) should be started once glucose <14 mmol/L and (4) potassium replacement according to potassium levels. HHS resolution criteria are: osmolality <300 mOsm/kg, hypovolaemia corrected (urine output ≥0.5 ml/kg/h), cognitive status returned to pre-morbid state and",
+      "source_span": {
+        "start_char": 1644,
+        "end_char": 1799,
+        "text": "HHS resolution criteria are: osmolality <300 mOsm/kg, hypovolaemia corrected (urine output ≥0.5 ml/kg/h), cognitive status returned to pre-morbid state and"
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36370077/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS con criterios clínicos y bioquímicos de HHS: hipovolemia marcada, hiperglucemia intensa, hiperosmolalidad y ausencia de acidosis/cetonemia significativa. Útil para diferenciar HHS de DKA en adultos mayores; limitación: enfoque de manejo más que diagnóstico diferencial formal."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "1d494bea1fbdc9688a0399dc3c0a3aaef4387c767b78673e3e00a4d3e3415244",
+      "response_sha256": "5392bc185afdb715d009dbde2ab1a7efc0f87f9328eac643cad8db8c754d17e4",
+      "started_at": "2026-09-28T12:38:37.279761+00:00",
+      "completed_at": "2026-09-28T12:38:37.818648+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_884867585c43bc14d44a9201",
+    "evidence_id": "ev_64261ef9ce30752ac66e0d37",
+    "span_id": "sp_aca88c1bc395ebb4b7351e26",
+    "l_node_id": "1",
+    "i_node_id": "4",
+    "proposition_text": "Until the publication of the first edition of this document, national guidelines on the management of hyperosmolar hyperglycaemic state (HHS) in adults had been uncommon.",
+    "source": {
+      "evidence_id": "ev_64261ef9ce30752ac66e0d37",
+      "passage_text": "Until the publication of the first edition of this document, national guidelines on the management of hyperosmolar hyperglycaemic state (HHS) in adults had been uncommon. As is now well recognised, HHS is different to diabetic ketoacidosis (DKA), and treatment requires a different approach. Although typically occurring in those aged over 45,\n1\n, \n2\n HHS can present in children and younger adults,\n1\n, \n3\n, \n4\n often as the initial presentation of type 2 diabetes mellitus (T2DM).\n1\n, \n5",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 170,
+        "text": "Until the publication of the first edition of this document, national guidelines on the management of hyperosmolar hyperglycaemic state (HHS) in adults had been uncommon."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/articles/PMC10107355",
+        "content_type": "full_text",
+        "section": "INTRODUCTION",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "fetch_full_text",
+          "retrieval_query": "clinical features HHS versus DKA elderly dehydration altered mental status infection precipitant",
+          "source": "europe_pmc",
+          "url": "https://europepmc.org/articles/PMC10107355",
+          "retrieved_at": "2026-09-28T12:38:16.126901+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/998016484b96424da5c2ab43ae6bc49a.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Texto completo de guía que enfatiza que HHS es diferente de DKA y ocurre típicamente en mayores de 45 años con DM2. Relevante para el perfil clínico de paciente anciana con diabetes tipo 2; limitación: información general introductoria."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "5afd0de9e0eee77aa863e034579229c7a1a5c717b12a1988c43dae599a6a3707",
+      "response_sha256": "406f0ad73be6a797cc81a9b68cc595a08efb847e6760d2d10ed3f5b19addd239",
+      "started_at": "2026-09-28T12:38:37.826638+00:00",
+      "completed_at": "2026-09-28T12:38:38.352115+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_226dc62325043880aad6f66f",
+    "evidence_id": "ev_64261ef9ce30752ac66e0d37",
+    "span_id": "sp_762aae871702777603ba3e69",
+    "l_node_id": "2",
+    "i_node_id": "6",
+    "proposition_text": "As is now well recognised, HHS is different to diabetic ketoacidosis (DKA), and treatment requires a different approach.",
+    "source": {
+      "evidence_id": "ev_64261ef9ce30752ac66e0d37",
+      "passage_text": "Until the publication of the first edition of this document, national guidelines on the management of hyperosmolar hyperglycaemic state (HHS) in adults had been uncommon. As is now well recognised, HHS is different to diabetic ketoacidosis (DKA), and treatment requires a different approach. Although typically occurring in those aged over 45,\n1\n, \n2\n HHS can present in children and younger adults,\n1\n, \n3\n, \n4\n often as the initial presentation of type 2 diabetes mellitus (T2DM).\n1\n, \n5",
+      "source_span": {
+        "start_char": 171,
+        "end_char": 291,
+        "text": "As is now well recognised, HHS is different to diabetic ketoacidosis (DKA), and treatment requires a different approach."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/articles/PMC10107355",
+        "content_type": "full_text",
+        "section": "INTRODUCTION",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "fetch_full_text",
+          "retrieval_query": "clinical features HHS versus DKA elderly dehydration altered mental status infection precipitant",
+          "source": "europe_pmc",
+          "url": "https://europepmc.org/articles/PMC10107355",
+          "retrieved_at": "2026-09-28T12:38:16.126901+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/998016484b96424da5c2ab43ae6bc49a.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Texto completo de guía que enfatiza que HHS es diferente de DKA y ocurre típicamente en mayores de 45 años con DM2. Relevante para el perfil clínico de paciente anciana con diabetes tipo 2; limitación: información general introductoria."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "5afd0de9e0eee77aa863e034579229c7a1a5c717b12a1988c43dae599a6a3707",
+      "response_sha256": "406f0ad73be6a797cc81a9b68cc595a08efb847e6760d2d10ed3f5b19addd239",
+      "started_at": "2026-09-28T12:38:37.826638+00:00",
+      "completed_at": "2026-09-28T12:38:38.352115+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_fb6791daf0a2fed70cf9ee8e",
+    "evidence_id": "ev_64261ef9ce30752ac66e0d37",
+    "span_id": "sp_9f591cf06b9c006d091187a0",
+    "l_node_id": "3",
+    "i_node_id": "8",
+    "proposition_text": "Although typically occurring in those aged over 45,\n1\n, \n2\n HHS can present in children and younger adults,\n1\n, \n3\n, \n4\n often as the initial presentation of type 2 diabetes mellitus (T2DM).",
+    "source": {
+      "evidence_id": "ev_64261ef9ce30752ac66e0d37",
+      "passage_text": "Until the publication of the first edition of this document, national guidelines on the management of hyperosmolar hyperglycaemic state (HHS) in adults had been uncommon. As is now well recognised, HHS is different to diabetic ketoacidosis (DKA), and treatment requires a different approach. Although typically occurring in those aged over 45,\n1\n, \n2\n HHS can present in children and younger adults,\n1\n, \n3\n, \n4\n often as the initial presentation of type 2 diabetes mellitus (T2DM).\n1\n, \n5",
+      "source_span": {
+        "start_char": 292,
+        "end_char": 482,
+        "text": "Although typically occurring in those aged over 45,\n1\n, \n2\n HHS can present in children and younger adults,\n1\n, \n3\n, \n4\n often as the initial presentation of type 2 diabetes mellitus (T2DM)."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/articles/PMC10107355",
+        "content_type": "full_text",
+        "section": "INTRODUCTION",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "fetch_full_text",
+          "retrieval_query": "clinical features HHS versus DKA elderly dehydration altered mental status infection precipitant",
+          "source": "europe_pmc",
+          "url": "https://europepmc.org/articles/PMC10107355",
+          "retrieved_at": "2026-09-28T12:38:16.126901+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/998016484b96424da5c2ab43ae6bc49a.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Texto completo de guía que enfatiza que HHS es diferente de DKA y ocurre típicamente en mayores de 45 años con DM2. Relevante para el perfil clínico de paciente anciana con diabetes tipo 2; limitación: información general introductoria."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "5afd0de9e0eee77aa863e034579229c7a1a5c717b12a1988c43dae599a6a3707",
+      "response_sha256": "406f0ad73be6a797cc81a9b68cc595a08efb847e6760d2d10ed3f5b19addd239",
+      "started_at": "2026-09-28T12:38:37.826638+00:00",
+      "completed_at": "2026-09-28T12:38:38.352115+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_34a8a8911468cd76f35e9675",
+    "evidence_id": "ev_64261ef9ce30752ac66e0d37",
+    "span_id": "sp_7fb5bfc77bb1580af9d62f4a",
+    "l_node_id": "4",
+    "i_node_id": "10",
+    "proposition_text": "1\n, \n5",
+    "source": {
+      "evidence_id": "ev_64261ef9ce30752ac66e0d37",
+      "passage_text": "Until the publication of the first edition of this document, national guidelines on the management of hyperosmolar hyperglycaemic state (HHS) in adults had been uncommon. As is now well recognised, HHS is different to diabetic ketoacidosis (DKA), and treatment requires a different approach. Although typically occurring in those aged over 45,\n1\n, \n2\n HHS can present in children and younger adults,\n1\n, \n3\n, \n4\n often as the initial presentation of type 2 diabetes mellitus (T2DM).\n1\n, \n5",
+      "source_span": {
+        "start_char": 483,
+        "end_char": 489,
+        "text": "1\n, \n5"
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/articles/PMC10107355",
+        "content_type": "full_text",
+        "section": "INTRODUCTION",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "fetch_full_text",
+          "retrieval_query": "clinical features HHS versus DKA elderly dehydration altered mental status infection precipitant",
+          "source": "europe_pmc",
+          "url": "https://europepmc.org/articles/PMC10107355",
+          "retrieved_at": "2026-09-28T12:38:16.126901+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/998016484b96424da5c2ab43ae6bc49a.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Texto completo de guía que enfatiza que HHS es diferente de DKA y ocurre típicamente en mayores de 45 años con DM2. Relevante para el perfil clínico de paciente anciana con diabetes tipo 2; limitación: información general introductoria."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "5afd0de9e0eee77aa863e034579229c7a1a5c717b12a1988c43dae599a6a3707",
+      "response_sha256": "406f0ad73be6a797cc81a9b68cc595a08efb847e6760d2d10ed3f5b19addd239",
+      "started_at": "2026-09-28T12:38:37.826638+00:00",
+      "completed_at": "2026-09-28T12:38:38.352115+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_b4789517e2fa6af24ded47be",
+    "evidence_id": "ev_7258cad56adbdb7ad621e2a3",
+    "span_id": "sp_becee142f661b10700c49b7c",
+    "l_node_id": "1",
+    "i_node_id": "5",
+    "proposition_text": "Hyperglycaemic hyperosmolar state (HHS) is a medical emergency, which differs from diabetic ketoacidosis (DKA) and requires a different approach.",
+    "source": {
+      "evidence_id": "ev_7258cad56adbdb7ad621e2a3",
+      "passage_text": "Hyperglycaemic hyperosmolar state (HHS) is a medical emergency, which differs from diabetic ketoacidosis (DKA) and requires a different approach. The present article summarizes the recent guidance on HHS that has been produced by the Joint British Diabetes Societies for Inpatient Care, available in full at http://www.diabetologists-abcd.org.uk/JBDS/JBDS_IP_HHS_Adults.pdf. HHS has a higher mortality rate than DKA and may be complicated by myocardial infarction, stroke, seizures, cerebral oedema and central pontine myelinolysis and there is some evidence that rapid changes in osmolality during treatment may be the precipitant of central pontine myelinolysis. Whilst DKA presents within hours of onset, HHS comes on over many days, and the dehydration and metabolic disturbances are more extreme. The key points in these HHS guidelines include: (1) monitoring of the response to treatment: (i) measure or calculate the serum osmolality regularly to monitor the response to treatment and (ii) aim to reduce osmolality by 3-8 mOsm/kg/h; (2) fluid and insulin administration: (i) use i.v. 0.9% sodium chloride solution as the principal fluid to restore circulating volume and reverse dehydration, (ii) fluid replacement alone will cause a fall in blood glucose (BG) level, (iii) withhold insulin until the BG level is no longer falling with i.v. fluids alone (unless ketonaemic), (iv) an initial rise in sodium level is expected and is not itself an indication for hypotonic fluids and (v) early use of insulin (before fluids) may be detrimental; and (3) delivery of care: (i) The diabetes specialist team should be involved as soon as possible and (ii) patients should be nursed in areas where staff are experienced in the management of HHS.",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 145,
+        "text": "Hyperglycaemic hyperosmolar state (HHS) is a medical emergency, which differs from diabetic ketoacidosis (DKA) and requires a different approach."
+      },
+      "document": {
+        "document_id": "PMID:25980647",
+        "title": "Management of hyperosmolar hyperglycaemic state in adults with diabetes.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25980647/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.12757",
+        "pmid": "25980647",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "guideline_agent",
+          "tool": "search_guidelines",
+          "retrieval_query": "(hyperosmolar hyperglycemic state diagnostic criteria guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25980647/",
+          "retrieved_at": "2026-09-28T12:37:58.495889+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/guideline_agent/raw/4de80963c20842609b58ee23929d9e58.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "guideline_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS para manejo de HHS en adultos. El fragmento describe diferencias clínicas clave frente a DKA: inicio más lento, deshidratación y alteraciones metabólicas más extremas en HHS. Relevante para un adulto mayor con diabetes tipo 2, deshidratación y posible infección precipitante. Limitación: el extracto enfatiza manejo más que criterios diagnósticos completos."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "7401d4df558832c1411cb684da9eec200f94d1e4cc0513120e28f2f9f8335909",
+      "response_sha256": "86c57a79e8a8494e5fd0b02d5f12ce071593f4bdffde3570e913b54d4b6916fd",
+      "started_at": "2026-09-28T12:38:38.358109+00:00",
+      "completed_at": "2026-09-28T12:38:38.849285+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_af36265ba6e8d53509cef4e1",
+    "evidence_id": "ev_7258cad56adbdb7ad621e2a3",
+    "span_id": "sp_d9ccf6ba9e8b8bae88533e4e",
+    "l_node_id": "2",
+    "i_node_id": "7",
+    "proposition_text": "The present article summarizes the recent guidance on HHS that has been produced by the Joint British Diabetes Societies for Inpatient Care, available in full at http://www.diabetologists-abcd.org.uk/JBDS/JBDS_IP_HHS_Adults.pdf.",
+    "source": {
+      "evidence_id": "ev_7258cad56adbdb7ad621e2a3",
+      "passage_text": "Hyperglycaemic hyperosmolar state (HHS) is a medical emergency, which differs from diabetic ketoacidosis (DKA) and requires a different approach. The present article summarizes the recent guidance on HHS that has been produced by the Joint British Diabetes Societies for Inpatient Care, available in full at http://www.diabetologists-abcd.org.uk/JBDS/JBDS_IP_HHS_Adults.pdf. HHS has a higher mortality rate than DKA and may be complicated by myocardial infarction, stroke, seizures, cerebral oedema and central pontine myelinolysis and there is some evidence that rapid changes in osmolality during treatment may be the precipitant of central pontine myelinolysis. Whilst DKA presents within hours of onset, HHS comes on over many days, and the dehydration and metabolic disturbances are more extreme. The key points in these HHS guidelines include: (1) monitoring of the response to treatment: (i) measure or calculate the serum osmolality regularly to monitor the response to treatment and (ii) aim to reduce osmolality by 3-8 mOsm/kg/h; (2) fluid and insulin administration: (i) use i.v. 0.9% sodium chloride solution as the principal fluid to restore circulating volume and reverse dehydration, (ii) fluid replacement alone will cause a fall in blood glucose (BG) level, (iii) withhold insulin until the BG level is no longer falling with i.v. fluids alone (unless ketonaemic), (iv) an initial rise in sodium level is expected and is not itself an indication for hypotonic fluids and (v) early use of insulin (before fluids) may be detrimental; and (3) delivery of care: (i) The diabetes specialist team should be involved as soon as possible and (ii) patients should be nursed in areas where staff are experienced in the management of HHS.",
+      "source_span": {
+        "start_char": 146,
+        "end_char": 374,
+        "text": "The present article summarizes the recent guidance on HHS that has been produced by the Joint British Diabetes Societies for Inpatient Care, available in full at http://www.diabetologists-abcd.org.uk/JBDS/JBDS_IP_HHS_Adults.pdf."
+      },
+      "document": {
+        "document_id": "PMID:25980647",
+        "title": "Management of hyperosmolar hyperglycaemic state in adults with diabetes.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25980647/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.12757",
+        "pmid": "25980647",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "guideline_agent",
+          "tool": "search_guidelines",
+          "retrieval_query": "(hyperosmolar hyperglycemic state diagnostic criteria guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25980647/",
+          "retrieved_at": "2026-09-28T12:37:58.495889+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/guideline_agent/raw/4de80963c20842609b58ee23929d9e58.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "guideline_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS para manejo de HHS en adultos. El fragmento describe diferencias clínicas clave frente a DKA: inicio más lento, deshidratación y alteraciones metabólicas más extremas en HHS. Relevante para un adulto mayor con diabetes tipo 2, deshidratación y posible infección precipitante. Limitación: el extracto enfatiza manejo más que criterios diagnósticos completos."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "7401d4df558832c1411cb684da9eec200f94d1e4cc0513120e28f2f9f8335909",
+      "response_sha256": "86c57a79e8a8494e5fd0b02d5f12ce071593f4bdffde3570e913b54d4b6916fd",
+      "started_at": "2026-09-28T12:38:38.358109+00:00",
+      "completed_at": "2026-09-28T12:38:38.849285+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_db0e6033903e4431bbf79afa",
+    "evidence_id": "ev_7258cad56adbdb7ad621e2a3",
+    "span_id": "sp_3020686d10f06a654d3d8add",
+    "l_node_id": "3",
+    "i_node_id": "9",
+    "proposition_text": "HHS has a higher mortality rate than DKA and may be complicated by myocardial infarction, stroke, seizures, cerebral oedema and central pontine myelinolysis and there is some evidence that rapid changes in osmolality during treatment may be the precipitant of central pontine myelinolysis.",
+    "source": {
+      "evidence_id": "ev_7258cad56adbdb7ad621e2a3",
+      "passage_text": "Hyperglycaemic hyperosmolar state (HHS) is a medical emergency, which differs from diabetic ketoacidosis (DKA) and requires a different approach. The present article summarizes the recent guidance on HHS that has been produced by the Joint British Diabetes Societies for Inpatient Care, available in full at http://www.diabetologists-abcd.org.uk/JBDS/JBDS_IP_HHS_Adults.pdf. HHS has a higher mortality rate than DKA and may be complicated by myocardial infarction, stroke, seizures, cerebral oedema and central pontine myelinolysis and there is some evidence that rapid changes in osmolality during treatment may be the precipitant of central pontine myelinolysis. Whilst DKA presents within hours of onset, HHS comes on over many days, and the dehydration and metabolic disturbances are more extreme. The key points in these HHS guidelines include: (1) monitoring of the response to treatment: (i) measure or calculate the serum osmolality regularly to monitor the response to treatment and (ii) aim to reduce osmolality by 3-8 mOsm/kg/h; (2) fluid and insulin administration: (i) use i.v. 0.9% sodium chloride solution as the principal fluid to restore circulating volume and reverse dehydration, (ii) fluid replacement alone will cause a fall in blood glucose (BG) level, (iii) withhold insulin until the BG level is no longer falling with i.v. fluids alone (unless ketonaemic), (iv) an initial rise in sodium level is expected and is not itself an indication for hypotonic fluids and (v) early use of insulin (before fluids) may be detrimental; and (3) delivery of care: (i) The diabetes specialist team should be involved as soon as possible and (ii) patients should be nursed in areas where staff are experienced in the management of HHS.",
+      "source_span": {
+        "start_char": 375,
+        "end_char": 664,
+        "text": "HHS has a higher mortality rate than DKA and may be complicated by myocardial infarction, stroke, seizures, cerebral oedema and central pontine myelinolysis and there is some evidence that rapid changes in osmolality during treatment may be the precipitant of central pontine myelinolysis."
+      },
+      "document": {
+        "document_id": "PMID:25980647",
+        "title": "Management of hyperosmolar hyperglycaemic state in adults with diabetes.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25980647/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.12757",
+        "pmid": "25980647",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "guideline_agent",
+          "tool": "search_guidelines",
+          "retrieval_query": "(hyperosmolar hyperglycemic state diagnostic criteria guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25980647/",
+          "retrieved_at": "2026-09-28T12:37:58.495889+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/guideline_agent/raw/4de80963c20842609b58ee23929d9e58.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "guideline_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS para manejo de HHS en adultos. El fragmento describe diferencias clínicas clave frente a DKA: inicio más lento, deshidratación y alteraciones metabólicas más extremas en HHS. Relevante para un adulto mayor con diabetes tipo 2, deshidratación y posible infección precipitante. Limitación: el extracto enfatiza manejo más que criterios diagnósticos completos."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "7401d4df558832c1411cb684da9eec200f94d1e4cc0513120e28f2f9f8335909",
+      "response_sha256": "86c57a79e8a8494e5fd0b02d5f12ce071593f4bdffde3570e913b54d4b6916fd",
+      "started_at": "2026-09-28T12:38:38.358109+00:00",
+      "completed_at": "2026-09-28T12:38:38.849285+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_d3b2b2ba76f8796e59e93ee1",
+    "evidence_id": "ev_7258cad56adbdb7ad621e2a3",
+    "span_id": "sp_0ca8b414de0d1ce9fb7def3f",
+    "l_node_id": "4",
+    "i_node_id": "11",
+    "proposition_text": "Whilst DKA presents within hours of onset, HHS comes on over many days, and the dehydration and metabolic disturbances are more extreme.",
+    "source": {
+      "evidence_id": "ev_7258cad56adbdb7ad621e2a3",
+      "passage_text": "Hyperglycaemic hyperosmolar state (HHS) is a medical emergency, which differs from diabetic ketoacidosis (DKA) and requires a different approach. The present article summarizes the recent guidance on HHS that has been produced by the Joint British Diabetes Societies for Inpatient Care, available in full at http://www.diabetologists-abcd.org.uk/JBDS/JBDS_IP_HHS_Adults.pdf. HHS has a higher mortality rate than DKA and may be complicated by myocardial infarction, stroke, seizures, cerebral oedema and central pontine myelinolysis and there is some evidence that rapid changes in osmolality during treatment may be the precipitant of central pontine myelinolysis. Whilst DKA presents within hours of onset, HHS comes on over many days, and the dehydration and metabolic disturbances are more extreme. The key points in these HHS guidelines include: (1) monitoring of the response to treatment: (i) measure or calculate the serum osmolality regularly to monitor the response to treatment and (ii) aim to reduce osmolality by 3-8 mOsm/kg/h; (2) fluid and insulin administration: (i) use i.v. 0.9% sodium chloride solution as the principal fluid to restore circulating volume and reverse dehydration, (ii) fluid replacement alone will cause a fall in blood glucose (BG) level, (iii) withhold insulin until the BG level is no longer falling with i.v. fluids alone (unless ketonaemic), (iv) an initial rise in sodium level is expected and is not itself an indication for hypotonic fluids and (v) early use of insulin (before fluids) may be detrimental; and (3) delivery of care: (i) The diabetes specialist team should be involved as soon as possible and (ii) patients should be nursed in areas where staff are experienced in the management of HHS.",
+      "source_span": {
+        "start_char": 665,
+        "end_char": 801,
+        "text": "Whilst DKA presents within hours of onset, HHS comes on over many days, and the dehydration and metabolic disturbances are more extreme."
+      },
+      "document": {
+        "document_id": "PMID:25980647",
+        "title": "Management of hyperosmolar hyperglycaemic state in adults with diabetes.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25980647/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.12757",
+        "pmid": "25980647",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "guideline_agent",
+          "tool": "search_guidelines",
+          "retrieval_query": "(hyperosmolar hyperglycemic state diagnostic criteria guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25980647/",
+          "retrieved_at": "2026-09-28T12:37:58.495889+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/guideline_agent/raw/4de80963c20842609b58ee23929d9e58.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "guideline_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS para manejo de HHS en adultos. El fragmento describe diferencias clínicas clave frente a DKA: inicio más lento, deshidratación y alteraciones metabólicas más extremas en HHS. Relevante para un adulto mayor con diabetes tipo 2, deshidratación y posible infección precipitante. Limitación: el extracto enfatiza manejo más que criterios diagnósticos completos."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "7401d4df558832c1411cb684da9eec200f94d1e4cc0513120e28f2f9f8335909",
+      "response_sha256": "86c57a79e8a8494e5fd0b02d5f12ce071593f4bdffde3570e913b54d4b6916fd",
+      "started_at": "2026-09-28T12:38:38.358109+00:00",
+      "completed_at": "2026-09-28T12:38:38.849285+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_4b02eda2ccdbbe9f7170025b",
+    "evidence_id": "ev_7258cad56adbdb7ad621e2a3",
+    "span_id": "sp_a1ec2634a21ac1a4737aa08c",
+    "l_node_id": "5",
+    "i_node_id": "13",
+    "proposition_text": "The key points in these HHS guidelines include: (1) monitoring of the response to treatment: (i) measure or calculate the serum osmolality regularly to monitor the response to treatment and (ii) aim to reduce osmolality by 3-8 mOsm/kg/h; (2) fluid and insulin administration: (i) use i.v. 0.9% sodium chloride solution as the principal fluid to restore circulating volume and reverse dehydration, (ii) fluid replacement alone will cause a fall in blood glucose (BG) level, (iii) withhold insulin until the BG level is no longer falling with i.v. fluids alone (unless ketonaemic), (iv) an initial rise in sodium level is expected and is not itself an indication for hypotonic fluids and (v) early use of insulin (before fluids) may be detrimental; and (3) delivery of care: (i) The diabetes specialist team should be involved as soon as possible and (ii) patients should be nursed in areas where staff are experienced in the management of HHS.",
+    "source": {
+      "evidence_id": "ev_7258cad56adbdb7ad621e2a3",
+      "passage_text": "Hyperglycaemic hyperosmolar state (HHS) is a medical emergency, which differs from diabetic ketoacidosis (DKA) and requires a different approach. The present article summarizes the recent guidance on HHS that has been produced by the Joint British Diabetes Societies for Inpatient Care, available in full at http://www.diabetologists-abcd.org.uk/JBDS/JBDS_IP_HHS_Adults.pdf. HHS has a higher mortality rate than DKA and may be complicated by myocardial infarction, stroke, seizures, cerebral oedema and central pontine myelinolysis and there is some evidence that rapid changes in osmolality during treatment may be the precipitant of central pontine myelinolysis. Whilst DKA presents within hours of onset, HHS comes on over many days, and the dehydration and metabolic disturbances are more extreme. The key points in these HHS guidelines include: (1) monitoring of the response to treatment: (i) measure or calculate the serum osmolality regularly to monitor the response to treatment and (ii) aim to reduce osmolality by 3-8 mOsm/kg/h; (2) fluid and insulin administration: (i) use i.v. 0.9% sodium chloride solution as the principal fluid to restore circulating volume and reverse dehydration, (ii) fluid replacement alone will cause a fall in blood glucose (BG) level, (iii) withhold insulin until the BG level is no longer falling with i.v. fluids alone (unless ketonaemic), (iv) an initial rise in sodium level is expected and is not itself an indication for hypotonic fluids and (v) early use of insulin (before fluids) may be detrimental; and (3) delivery of care: (i) The diabetes specialist team should be involved as soon as possible and (ii) patients should be nursed in areas where staff are experienced in the management of HHS.",
+      "source_span": {
+        "start_char": 802,
+        "end_char": 1744,
+        "text": "The key points in these HHS guidelines include: (1) monitoring of the response to treatment: (i) measure or calculate the serum osmolality regularly to monitor the response to treatment and (ii) aim to reduce osmolality by 3-8 mOsm/kg/h; (2) fluid and insulin administration: (i) use i.v. 0.9% sodium chloride solution as the principal fluid to restore circulating volume and reverse dehydration, (ii) fluid replacement alone will cause a fall in blood glucose (BG) level, (iii) withhold insulin until the BG level is no longer falling with i.v. fluids alone (unless ketonaemic), (iv) an initial rise in sodium level is expected and is not itself an indication for hypotonic fluids and (v) early use of insulin (before fluids) may be detrimental; and (3) delivery of care: (i) The diabetes specialist team should be involved as soon as possible and (ii) patients should be nursed in areas where staff are experienced in the management of HHS."
+      },
+      "document": {
+        "document_id": "PMID:25980647",
+        "title": "Management of hyperosmolar hyperglycaemic state in adults with diabetes.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25980647/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.12757",
+        "pmid": "25980647",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "guideline_agent",
+          "tool": "search_guidelines",
+          "retrieval_query": "(hyperosmolar hyperglycemic state diagnostic criteria guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25980647/",
+          "retrieved_at": "2026-09-28T12:37:58.495889+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/guideline_agent/raw/4de80963c20842609b58ee23929d9e58.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "guideline_agent",
+          "relevance_score": 3,
+          "reason": "Guía JBDS para manejo de HHS en adultos. El fragmento describe diferencias clínicas clave frente a DKA: inicio más lento, deshidratación y alteraciones metabólicas más extremas en HHS. Relevante para un adulto mayor con diabetes tipo 2, deshidratación y posible infección precipitante. Limitación: el extracto enfatiza manejo más que criterios diagnósticos completos."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "7401d4df558832c1411cb684da9eec200f94d1e4cc0513120e28f2f9f8335909",
+      "response_sha256": "86c57a79e8a8494e5fd0b02d5f12ce071593f4bdffde3570e913b54d4b6916fd",
+      "started_at": "2026-09-28T12:38:38.358109+00:00",
+      "completed_at": "2026-09-28T12:38:38.849285+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_91b8b5be446ba4156a95274b",
+    "evidence_id": "ev_94334010f7f11f171252a32f",
+    "span_id": "sp_e07aabcd44a0c7a4bf92d204",
+    "l_node_id": "1",
+    "i_node_id": "2",
+    "proposition_text": "HHS often develops over many days, and consequently, the dehydration and metabolic disturbances are usually more extreme than with DKA.",
+    "source": {
+      "evidence_id": "ev_94334010f7f11f171252a32f",
+      "passage_text": "HHS often develops over many days, and consequently, the dehydration and metabolic disturbances are usually more extreme than with DKA. Many people with diabetes have severe but transient elevations of blood glucose—the difference between this and HHS, being the duration of hyperglycaemia and the accompanying dehydration.",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 135,
+        "text": "HHS often develops over many days, and consequently, the dehydration and metabolic disturbances are usually more extreme than with DKA."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/articles/PMC10107355",
+        "content_type": "full_text",
+        "section": "INTRODUCTION",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "fetch_full_text",
+          "retrieval_query": "clinical features HHS versus DKA elderly dehydration altered mental status infection precipitant",
+          "source": "europe_pmc",
+          "url": "https://europepmc.org/articles/PMC10107355",
+          "retrieved_at": "2026-09-28T12:38:16.126901+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/998016484b96424da5c2ab43ae6bc49a.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Fragmento de texto completo que explica que HHS evoluciona durante varios días con deshidratación y alteraciones metabólicas más extremas que DKA. Muy aplicable al caso con poliuria, sed y deterioro del sensorio; limitación: no aporta datos cuantitativos diagnósticos."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "ba8d184b26f4aae66353bdca0c41e731d24a788f06a8bf260da2eaa4b73ad146",
+      "response_sha256": "c1d64142dc973420c2ce132c7c2df94002f98e34cd31d7869552843784323b3c",
+      "started_at": "2026-09-28T12:38:38.855551+00:00",
+      "completed_at": "2026-09-28T12:38:39.414365+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_3dea0458e525cc2bb57d4376",
+    "evidence_id": "ev_94334010f7f11f171252a32f",
+    "span_id": "sp_adc378776e820c1d1e2eed4f",
+    "l_node_id": "2",
+    "i_node_id": "4",
+    "proposition_text": "Many people with diabetes have severe but transient elevations of blood glucose—the difference between this and HHS, being the duration of hyperglycaemia and the accompanying dehydration.",
+    "source": {
+      "evidence_id": "ev_94334010f7f11f171252a32f",
+      "passage_text": "HHS often develops over many days, and consequently, the dehydration and metabolic disturbances are usually more extreme than with DKA. Many people with diabetes have severe but transient elevations of blood glucose—the difference between this and HHS, being the duration of hyperglycaemia and the accompanying dehydration.",
+      "source_span": {
+        "start_char": 136,
+        "end_char": 323,
+        "text": "Many people with diabetes have severe but transient elevations of blood glucose—the difference between this and HHS, being the duration of hyperglycaemia and the accompanying dehydration."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/articles/PMC10107355",
+        "content_type": "full_text",
+        "section": "INTRODUCTION",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "fetch_full_text",
+          "retrieval_query": "clinical features HHS versus DKA elderly dehydration altered mental status infection precipitant",
+          "source": "europe_pmc",
+          "url": "https://europepmc.org/articles/PMC10107355",
+          "retrieved_at": "2026-09-28T12:38:16.126901+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/998016484b96424da5c2ab43ae6bc49a.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Fragmento de texto completo que explica que HHS evoluciona durante varios días con deshidratación y alteraciones metabólicas más extremas que DKA. Muy aplicable al caso con poliuria, sed y deterioro del sensorio; limitación: no aporta datos cuantitativos diagnósticos."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "ba8d184b26f4aae66353bdca0c41e731d24a788f06a8bf260da2eaa4b73ad146",
+      "response_sha256": "c1d64142dc973420c2ce132c7c2df94002f98e34cd31d7869552843784323b3c",
+      "started_at": "2026-09-28T12:38:38.855551+00:00",
+      "completed_at": "2026-09-28T12:38:39.414365+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_7f37ba7964a8c1deaee93023",
+    "evidence_id": "ev_97d2387808b402c05c1af003",
+    "span_id": "sp_73175ecf580c0d155b72c167",
+    "l_node_id": "1",
+    "i_node_id": "5",
+    "proposition_text": "Acute cognitive impairment may not be necessarily present, may be associated with dehydration but is not specific to the condition.",
+    "source": {
+      "evidence_id": "ev_97d2387808b402c05c1af003",
+      "passage_text": "Acute cognitive impairment may not be necessarily present, may be associated with dehydration but is not specific to the condition. Alterations in cognitive status are more common when the osmolality rises >330 mOsm/kg. HHS can have marked effects on cerebral function and be associated with transient changes in cognitive performance and also with longer‐term effects. This may be due to a number of things including, but not limited to: cerebral oedema in severe cases, the presence of significant electrolyte disturbances, acute changes in osmolality, dehydration, infection/sepsis, hypoglycaemia during treatment or kidney injury. A daily assessment of cognition during admission with a comparison to the pre‐morbid state should accompany the full history, physical examination and review of drug therapy on admission.",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 131,
+        "text": "Acute cognitive impairment may not be necessarily present, may be associated with dehydration but is not specific to the condition."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/articles/PMC10107355",
+        "content_type": "full_text",
+        "section": "Clinical presentation",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "fetch_full_text",
+          "retrieval_query": "clinical features HHS versus DKA elderly dehydration altered mental status infection precipitant",
+          "source": "europe_pmc",
+          "url": "https://europepmc.org/articles/PMC10107355",
+          "retrieved_at": "2026-09-28T12:38:16.126901+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/998016484b96424da5c2ab43ae6bc49a.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Describe alteración cognitiva y compromiso cerebral en HHS, asociados a hiperosmolalidad, deshidratación, infección/sepsis y lesión renal. Relevante para el caso con disminución del nivel de conciencia y probable infección urinaria precipitante; limitación: no compara directamente con DKA."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "4210ac632d043077f847189f296e47e306fa2bd661d9086a2af6bd7308d52fe4",
+      "response_sha256": "6e351ea42834a21a292904f2e3e0069c70924a892ce91c4a0d1fee839608247a",
+      "started_at": "2026-09-28T12:38:39.419676+00:00",
+      "completed_at": "2026-09-28T12:38:39.950066+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_6698fe89591226f715bcf6f6",
+    "evidence_id": "ev_97d2387808b402c05c1af003",
+    "span_id": "sp_44f51f4dfecd8af40cfdc374",
+    "l_node_id": "2",
+    "i_node_id": "7",
+    "proposition_text": "Alterations in cognitive status are more common when the osmolality rises >330 mOsm/kg.",
+    "source": {
+      "evidence_id": "ev_97d2387808b402c05c1af003",
+      "passage_text": "Acute cognitive impairment may not be necessarily present, may be associated with dehydration but is not specific to the condition. Alterations in cognitive status are more common when the osmolality rises >330 mOsm/kg. HHS can have marked effects on cerebral function and be associated with transient changes in cognitive performance and also with longer‐term effects. This may be due to a number of things including, but not limited to: cerebral oedema in severe cases, the presence of significant electrolyte disturbances, acute changes in osmolality, dehydration, infection/sepsis, hypoglycaemia during treatment or kidney injury. A daily assessment of cognition during admission with a comparison to the pre‐morbid state should accompany the full history, physical examination and review of drug therapy on admission.",
+      "source_span": {
+        "start_char": 132,
+        "end_char": 219,
+        "text": "Alterations in cognitive status are more common when the osmolality rises >330 mOsm/kg."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/articles/PMC10107355",
+        "content_type": "full_text",
+        "section": "Clinical presentation",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "fetch_full_text",
+          "retrieval_query": "clinical features HHS versus DKA elderly dehydration altered mental status infection precipitant",
+          "source": "europe_pmc",
+          "url": "https://europepmc.org/articles/PMC10107355",
+          "retrieved_at": "2026-09-28T12:38:16.126901+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/998016484b96424da5c2ab43ae6bc49a.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Describe alteración cognitiva y compromiso cerebral en HHS, asociados a hiperosmolalidad, deshidratación, infección/sepsis y lesión renal. Relevante para el caso con disminución del nivel de conciencia y probable infección urinaria precipitante; limitación: no compara directamente con DKA."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "4210ac632d043077f847189f296e47e306fa2bd661d9086a2af6bd7308d52fe4",
+      "response_sha256": "6e351ea42834a21a292904f2e3e0069c70924a892ce91c4a0d1fee839608247a",
+      "started_at": "2026-09-28T12:38:39.419676+00:00",
+      "completed_at": "2026-09-28T12:38:39.950066+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_fad94856562b0953778044af",
+    "evidence_id": "ev_97d2387808b402c05c1af003",
+    "span_id": "sp_28349026066ce0228439e86c",
+    "l_node_id": "3",
+    "i_node_id": "9",
+    "proposition_text": "HHS can have marked effects on cerebral function and be associated with transient changes in cognitive performance and also with longer‐term effects.",
+    "source": {
+      "evidence_id": "ev_97d2387808b402c05c1af003",
+      "passage_text": "Acute cognitive impairment may not be necessarily present, may be associated with dehydration but is not specific to the condition. Alterations in cognitive status are more common when the osmolality rises >330 mOsm/kg. HHS can have marked effects on cerebral function and be associated with transient changes in cognitive performance and also with longer‐term effects. This may be due to a number of things including, but not limited to: cerebral oedema in severe cases, the presence of significant electrolyte disturbances, acute changes in osmolality, dehydration, infection/sepsis, hypoglycaemia during treatment or kidney injury. A daily assessment of cognition during admission with a comparison to the pre‐morbid state should accompany the full history, physical examination and review of drug therapy on admission.",
+      "source_span": {
+        "start_char": 220,
+        "end_char": 369,
+        "text": "HHS can have marked effects on cerebral function and be associated with transient changes in cognitive performance and also with longer‐term effects."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/articles/PMC10107355",
+        "content_type": "full_text",
+        "section": "Clinical presentation",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "fetch_full_text",
+          "retrieval_query": "clinical features HHS versus DKA elderly dehydration altered mental status infection precipitant",
+          "source": "europe_pmc",
+          "url": "https://europepmc.org/articles/PMC10107355",
+          "retrieved_at": "2026-09-28T12:38:16.126901+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/998016484b96424da5c2ab43ae6bc49a.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Describe alteración cognitiva y compromiso cerebral en HHS, asociados a hiperosmolalidad, deshidratación, infección/sepsis y lesión renal. Relevante para el caso con disminución del nivel de conciencia y probable infección urinaria precipitante; limitación: no compara directamente con DKA."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "4210ac632d043077f847189f296e47e306fa2bd661d9086a2af6bd7308d52fe4",
+      "response_sha256": "6e351ea42834a21a292904f2e3e0069c70924a892ce91c4a0d1fee839608247a",
+      "started_at": "2026-09-28T12:38:39.419676+00:00",
+      "completed_at": "2026-09-28T12:38:39.950066+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_e5c80abdee26d11fc25c54e6",
+    "evidence_id": "ev_97d2387808b402c05c1af003",
+    "span_id": "sp_85cec54ef45e79b8272be40a",
+    "l_node_id": "4",
+    "i_node_id": "11",
+    "proposition_text": "This may be due to a number of things including, but not limited to: cerebral oedema in severe cases, the presence of significant electrolyte disturbances, acute changes in osmolality, dehydration, infection/sepsis, hypoglycaemia during treatment or kidney injury.",
+    "source": {
+      "evidence_id": "ev_97d2387808b402c05c1af003",
+      "passage_text": "Acute cognitive impairment may not be necessarily present, may be associated with dehydration but is not specific to the condition. Alterations in cognitive status are more common when the osmolality rises >330 mOsm/kg. HHS can have marked effects on cerebral function and be associated with transient changes in cognitive performance and also with longer‐term effects. This may be due to a number of things including, but not limited to: cerebral oedema in severe cases, the presence of significant electrolyte disturbances, acute changes in osmolality, dehydration, infection/sepsis, hypoglycaemia during treatment or kidney injury. A daily assessment of cognition during admission with a comparison to the pre‐morbid state should accompany the full history, physical examination and review of drug therapy on admission.",
+      "source_span": {
+        "start_char": 370,
+        "end_char": 634,
+        "text": "This may be due to a number of things including, but not limited to: cerebral oedema in severe cases, the presence of significant electrolyte disturbances, acute changes in osmolality, dehydration, infection/sepsis, hypoglycaemia during treatment or kidney injury."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/articles/PMC10107355",
+        "content_type": "full_text",
+        "section": "Clinical presentation",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "fetch_full_text",
+          "retrieval_query": "clinical features HHS versus DKA elderly dehydration altered mental status infection precipitant",
+          "source": "europe_pmc",
+          "url": "https://europepmc.org/articles/PMC10107355",
+          "retrieved_at": "2026-09-28T12:38:16.126901+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/998016484b96424da5c2ab43ae6bc49a.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Describe alteración cognitiva y compromiso cerebral en HHS, asociados a hiperosmolalidad, deshidratación, infección/sepsis y lesión renal. Relevante para el caso con disminución del nivel de conciencia y probable infección urinaria precipitante; limitación: no compara directamente con DKA."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "4210ac632d043077f847189f296e47e306fa2bd661d9086a2af6bd7308d52fe4",
+      "response_sha256": "6e351ea42834a21a292904f2e3e0069c70924a892ce91c4a0d1fee839608247a",
+      "started_at": "2026-09-28T12:38:39.419676+00:00",
+      "completed_at": "2026-09-28T12:38:39.950066+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_0751896fe51caca8b608a6a6",
+    "evidence_id": "ev_97d2387808b402c05c1af003",
+    "span_id": "sp_e684c62925e38a8f8410f9c7",
+    "l_node_id": "5",
+    "i_node_id": "13",
+    "proposition_text": "A daily assessment of cognition during admission with a comparison to the pre‐morbid state should accompany the full history, physical examination and review of drug therapy on admission.",
+    "source": {
+      "evidence_id": "ev_97d2387808b402c05c1af003",
+      "passage_text": "Acute cognitive impairment may not be necessarily present, may be associated with dehydration but is not specific to the condition. Alterations in cognitive status are more common when the osmolality rises >330 mOsm/kg. HHS can have marked effects on cerebral function and be associated with transient changes in cognitive performance and also with longer‐term effects. This may be due to a number of things including, but not limited to: cerebral oedema in severe cases, the presence of significant electrolyte disturbances, acute changes in osmolality, dehydration, infection/sepsis, hypoglycaemia during treatment or kidney injury. A daily assessment of cognition during admission with a comparison to the pre‐morbid state should accompany the full history, physical examination and review of drug therapy on admission.",
+      "source_span": {
+        "start_char": 635,
+        "end_char": 822,
+        "text": "A daily assessment of cognition during admission with a comparison to the pre‐morbid state should accompany the full history, physical examination and review of drug therapy on admission."
+      },
+      "document": {
+        "document_id": "PMID:36370077",
+        "title": "Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/articles/PMC10107355",
+        "content_type": "full_text",
+        "section": "Clinical presentation",
+        "publication_year": "2023",
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline"
+        ],
+        "doi": "10.1111/dme.15005",
+        "pmid": "36370077",
+        "pmcid": "PMC10107355"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "fetch_full_text",
+          "retrieval_query": "clinical features HHS versus DKA elderly dehydration altered mental status infection precipitant",
+          "source": "europe_pmc",
+          "url": "https://europepmc.org/articles/PMC10107355",
+          "retrieved_at": "2026-09-28T12:38:16.126901+00:00",
+          "source_rank": 3,
+          "raw_file": "agents/literature_agent/raw/998016484b96424da5c2ab43ae6bc49a.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Describe alteración cognitiva y compromiso cerebral en HHS, asociados a hiperosmolalidad, deshidratación, infección/sepsis y lesión renal. Relevante para el caso con disminución del nivel de conciencia y probable infección urinaria precipitante; limitación: no compara directamente con DKA."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "4210ac632d043077f847189f296e47e306fa2bd661d9086a2af6bd7308d52fe4",
+      "response_sha256": "6e351ea42834a21a292904f2e3e0069c70924a892ce91c4a0d1fee839608247a",
+      "started_at": "2026-09-28T12:38:39.419676+00:00",
+      "completed_at": "2026-09-28T12:38:39.950066+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_7c430463708b087880cd7ffc",
+    "evidence_id": "ev_857dd0d65e2bbe067e445a6f",
+    "span_id": "sp_03a26e8be0ac6ae5a418dabe",
+    "l_node_id": "1",
+    "i_node_id": "4",
+    "proposition_text": "While DKA is defined by ketosis and metabolic acidosis, and HHS by profound hyperglycemia and hyperosmolality, overlap presentations combine both abnormalities.",
+    "source": {
+      "evidence_id": "ev_857dd0d65e2bbe067e445a6f",
+      "passage_text": "While DKA is defined by ketosis and metabolic acidosis, and HHS by profound hyperglycemia and hyperosmolality, overlap presentations combine both abnormalities. These patients face increased risks of cerebral edema, thromboembolism, and acute kidney injury. Standardized management protocols remain lacking, and treatment must balance fluid resuscitation, insulin therapy, and electrolyte correction, with distinct approaches for adults and children. Emerging issues such as SGLT2 inhibitor-induced euglycemic DKA and disparities in outcomes between high- and low-resource settings further complicate care.",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 160,
+        "text": "While DKA is defined by ketosis and metabolic acidosis, and HHS by profound hyperglycemia and hyperosmolality, overlap presentations combine both abnormalities."
+      },
+      "document": {
+        "document_id": "PMID:41272457",
+        "title": "A narrative review of the diabetic ketoacidosis and hyperosmolar hyperglycemic state overlap syndrome.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41272457/",
+        "content_type": "abstract",
+        "section": "FINDINGS",
+        "publication_year": "2025",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.1186/s12245-025-01078-w",
+        "pmid": "41272457",
+        "pmcid": "PMC12639725"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41272457/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Revisión narrativa sobre síndrome de superposición DKA-HHS. Resume que DKA se define por cetosis/acidosis y HHS por hiperglucemia e hiperosmolalidad. Útil para diferenciación conceptual; limitación: centrado en cuadros mixtos más que HHS aislado."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "053b2ba26b7c5db8dc76097e9dcc78b149cca0133a9656a65eb25e9a15c181b3",
+      "response_sha256": "337791202bd11b57350af4cc62bd6111a38e276d9054592ed30d395a1e0c2c86",
+      "started_at": "2026-09-28T12:38:39.958429+00:00",
+      "completed_at": "2026-09-28T12:38:40.514136+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_ca385664636c55b44f472b02",
+    "evidence_id": "ev_857dd0d65e2bbe067e445a6f",
+    "span_id": "sp_0642bd02ec61d3b6dbdea808",
+    "l_node_id": "2",
+    "i_node_id": "6",
+    "proposition_text": "These patients face increased risks of cerebral edema, thromboembolism, and acute kidney injury.",
+    "source": {
+      "evidence_id": "ev_857dd0d65e2bbe067e445a6f",
+      "passage_text": "While DKA is defined by ketosis and metabolic acidosis, and HHS by profound hyperglycemia and hyperosmolality, overlap presentations combine both abnormalities. These patients face increased risks of cerebral edema, thromboembolism, and acute kidney injury. Standardized management protocols remain lacking, and treatment must balance fluid resuscitation, insulin therapy, and electrolyte correction, with distinct approaches for adults and children. Emerging issues such as SGLT2 inhibitor-induced euglycemic DKA and disparities in outcomes between high- and low-resource settings further complicate care.",
+      "source_span": {
+        "start_char": 161,
+        "end_char": 257,
+        "text": "These patients face increased risks of cerebral edema, thromboembolism, and acute kidney injury."
+      },
+      "document": {
+        "document_id": "PMID:41272457",
+        "title": "A narrative review of the diabetic ketoacidosis and hyperosmolar hyperglycemic state overlap syndrome.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41272457/",
+        "content_type": "abstract",
+        "section": "FINDINGS",
+        "publication_year": "2025",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.1186/s12245-025-01078-w",
+        "pmid": "41272457",
+        "pmcid": "PMC12639725"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41272457/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Revisión narrativa sobre síndrome de superposición DKA-HHS. Resume que DKA se define por cetosis/acidosis y HHS por hiperglucemia e hiperosmolalidad. Útil para diferenciación conceptual; limitación: centrado en cuadros mixtos más que HHS aislado."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "053b2ba26b7c5db8dc76097e9dcc78b149cca0133a9656a65eb25e9a15c181b3",
+      "response_sha256": "337791202bd11b57350af4cc62bd6111a38e276d9054592ed30d395a1e0c2c86",
+      "started_at": "2026-09-28T12:38:39.958429+00:00",
+      "completed_at": "2026-09-28T12:38:40.514136+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_965bbb4365ad610885ca9fad",
+    "evidence_id": "ev_857dd0d65e2bbe067e445a6f",
+    "span_id": "sp_c4cdf61fac2121c50307e813",
+    "l_node_id": "3",
+    "i_node_id": "8",
+    "proposition_text": "Standardized management protocols remain lacking, and treatment must balance fluid resuscitation, insulin therapy, and electrolyte correction, with distinct approaches for adults and children.",
+    "source": {
+      "evidence_id": "ev_857dd0d65e2bbe067e445a6f",
+      "passage_text": "While DKA is defined by ketosis and metabolic acidosis, and HHS by profound hyperglycemia and hyperosmolality, overlap presentations combine both abnormalities. These patients face increased risks of cerebral edema, thromboembolism, and acute kidney injury. Standardized management protocols remain lacking, and treatment must balance fluid resuscitation, insulin therapy, and electrolyte correction, with distinct approaches for adults and children. Emerging issues such as SGLT2 inhibitor-induced euglycemic DKA and disparities in outcomes between high- and low-resource settings further complicate care.",
+      "source_span": {
+        "start_char": 258,
+        "end_char": 450,
+        "text": "Standardized management protocols remain lacking, and treatment must balance fluid resuscitation, insulin therapy, and electrolyte correction, with distinct approaches for adults and children."
+      },
+      "document": {
+        "document_id": "PMID:41272457",
+        "title": "A narrative review of the diabetic ketoacidosis and hyperosmolar hyperglycemic state overlap syndrome.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41272457/",
+        "content_type": "abstract",
+        "section": "FINDINGS",
+        "publication_year": "2025",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.1186/s12245-025-01078-w",
+        "pmid": "41272457",
+        "pmcid": "PMC12639725"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41272457/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Revisión narrativa sobre síndrome de superposición DKA-HHS. Resume que DKA se define por cetosis/acidosis y HHS por hiperglucemia e hiperosmolalidad. Útil para diferenciación conceptual; limitación: centrado en cuadros mixtos más que HHS aislado."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "053b2ba26b7c5db8dc76097e9dcc78b149cca0133a9656a65eb25e9a15c181b3",
+      "response_sha256": "337791202bd11b57350af4cc62bd6111a38e276d9054592ed30d395a1e0c2c86",
+      "started_at": "2026-09-28T12:38:39.958429+00:00",
+      "completed_at": "2026-09-28T12:38:40.514136+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_d48ca199618ff160ed76e5fc",
+    "evidence_id": "ev_857dd0d65e2bbe067e445a6f",
+    "span_id": "sp_72146de8cdc2188e4dc2f806",
+    "l_node_id": "4",
+    "i_node_id": "10",
+    "proposition_text": "Emerging issues such as SGLT2 inhibitor-induced euglycemic DKA and disparities in outcomes between high- and low-resource settings further complicate care.",
+    "source": {
+      "evidence_id": "ev_857dd0d65e2bbe067e445a6f",
+      "passage_text": "While DKA is defined by ketosis and metabolic acidosis, and HHS by profound hyperglycemia and hyperosmolality, overlap presentations combine both abnormalities. These patients face increased risks of cerebral edema, thromboembolism, and acute kidney injury. Standardized management protocols remain lacking, and treatment must balance fluid resuscitation, insulin therapy, and electrolyte correction, with distinct approaches for adults and children. Emerging issues such as SGLT2 inhibitor-induced euglycemic DKA and disparities in outcomes between high- and low-resource settings further complicate care.",
+      "source_span": {
+        "start_char": 451,
+        "end_char": 606,
+        "text": "Emerging issues such as SGLT2 inhibitor-induced euglycemic DKA and disparities in outcomes between high- and low-resource settings further complicate care."
+      },
+      "document": {
+        "document_id": "PMID:41272457",
+        "title": "A narrative review of the diabetic ketoacidosis and hyperosmolar hyperglycemic state overlap syndrome.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41272457/",
+        "content_type": "abstract",
+        "section": "FINDINGS",
+        "publication_year": "2025",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.1186/s12245-025-01078-w",
+        "pmid": "41272457",
+        "pmcid": "PMC12639725"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41272457/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 1,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Revisión narrativa sobre síndrome de superposición DKA-HHS. Resume que DKA se define por cetosis/acidosis y HHS por hiperglucemia e hiperosmolalidad. Útil para diferenciación conceptual; limitación: centrado en cuadros mixtos más que HHS aislado."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "053b2ba26b7c5db8dc76097e9dcc78b149cca0133a9656a65eb25e9a15c181b3",
+      "response_sha256": "337791202bd11b57350af4cc62bd6111a38e276d9054592ed30d395a1e0c2c86",
+      "started_at": "2026-09-28T12:38:39.958429+00:00",
+      "completed_at": "2026-09-28T12:38:40.514136+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_8111cbc403837a2433655abe",
+    "evidence_id": "ev_eed2705c353b1f2ee1d4422c",
+    "span_id": "sp_0086248245e4dd00df8b30a5",
+    "l_node_id": "1",
+    "i_node_id": "4",
+    "proposition_text": "The features of HHS include hypovolaemia, hyperglycaemia and hyperosmolality, but criteria for diagnosis vary from glucose ≥33.3 mmol/L and osmolality ≥320 mOsm/kg (American Diabetes Association",
+    "source": {
+      "evidence_id": "ev_eed2705c353b1f2ee1d4422c",
+      "passage_text": "The features of HHS include hypovolaemia, hyperglycaemia and hyperosmolality, but criteria for diagnosis vary from glucose ≥33.3 mmol/L and osmolality ≥320 mOsm/kg (American Diabetes Association [ADA] and Diabetes Canada [DC]) to glucose ≥30.0 mmol/L with osmolality ≥320 mOsm/kg (Joint British Diabetes Society [JBDS]). The ADA and DC guidelines recommend correction of serum osmolality <3 mOsm/kg/h, whereas the JBDS accepts an osmolality change of 3-8 mOsm/kg/h. ADA guidelines suggest 0.9% normal saline at 15-20 mL/kg/h or 1-1.5 L/h, whereas JBDS guidelines suggest replacing ~50% of the estimated fluid loss within the first 12 h. The ADA and DC guidelines recommend a fixed rate insulin infusion of 0.1 units/kg/h. The JBDS guidelines recommend 0.05 units/kg/h, increasing by 1.0 units/h as required.",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 194,
+        "text": "The features of HHS include hypovolaemia, hyperglycaemia and hyperosmolality, but criteria for diagnosis vary from glucose ≥33.3 mmol/L and osmolality ≥320 mOsm/kg (American Diabetes Association"
+      },
+      "document": {
+        "document_id": "PMID:41587208",
+        "title": "Hyperosmolar hyperglycaemic state: A systematic review of management guidelines and their evidence.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41587208/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2026",
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "doi": "10.1111/dme.70226",
+        "pmid": "41587208",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41587208/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Revisión sistemática de guías que resume criterios diagnósticos de HHS (glucosa y osmolalidad elevadas). Útil para contextualizar diagnóstico; limitación: orientado a manejo y variabilidad entre guías."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "dc838256115e9dbb0647495a0867a63490133d6cf9fa80fa3e7fef985dba0724",
+      "response_sha256": "e6dee95dba1ed1e7be65ce34121ad2808f2d777898766193254447c163e06bb6",
+      "started_at": "2026-09-28T12:38:40.520730+00:00",
+      "completed_at": "2026-09-28T12:38:41.097188+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_320f79709f37b0fc087c9cf8",
+    "evidence_id": "ev_eed2705c353b1f2ee1d4422c",
+    "span_id": "sp_c631fa1deaa15cfaac5e25c4",
+    "l_node_id": "2",
+    "i_node_id": "6",
+    "proposition_text": "[ADA] and Diabetes Canada",
+    "source": {
+      "evidence_id": "ev_eed2705c353b1f2ee1d4422c",
+      "passage_text": "The features of HHS include hypovolaemia, hyperglycaemia and hyperosmolality, but criteria for diagnosis vary from glucose ≥33.3 mmol/L and osmolality ≥320 mOsm/kg (American Diabetes Association [ADA] and Diabetes Canada [DC]) to glucose ≥30.0 mmol/L with osmolality ≥320 mOsm/kg (Joint British Diabetes Society [JBDS]). The ADA and DC guidelines recommend correction of serum osmolality <3 mOsm/kg/h, whereas the JBDS accepts an osmolality change of 3-8 mOsm/kg/h. ADA guidelines suggest 0.9% normal saline at 15-20 mL/kg/h or 1-1.5 L/h, whereas JBDS guidelines suggest replacing ~50% of the estimated fluid loss within the first 12 h. The ADA and DC guidelines recommend a fixed rate insulin infusion of 0.1 units/kg/h. The JBDS guidelines recommend 0.05 units/kg/h, increasing by 1.0 units/h as required.",
+      "source_span": {
+        "start_char": 195,
+        "end_char": 220,
+        "text": "[ADA] and Diabetes Canada"
+      },
+      "document": {
+        "document_id": "PMID:41587208",
+        "title": "Hyperosmolar hyperglycaemic state: A systematic review of management guidelines and their evidence.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41587208/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2026",
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "doi": "10.1111/dme.70226",
+        "pmid": "41587208",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41587208/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Revisión sistemática de guías que resume criterios diagnósticos de HHS (glucosa y osmolalidad elevadas). Útil para contextualizar diagnóstico; limitación: orientado a manejo y variabilidad entre guías."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "dc838256115e9dbb0647495a0867a63490133d6cf9fa80fa3e7fef985dba0724",
+      "response_sha256": "e6dee95dba1ed1e7be65ce34121ad2808f2d777898766193254447c163e06bb6",
+      "started_at": "2026-09-28T12:38:40.520730+00:00",
+      "completed_at": "2026-09-28T12:38:41.097188+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_6408740f27cbd56451b73a8a",
+    "evidence_id": "ev_eed2705c353b1f2ee1d4422c",
+    "span_id": "sp_d35461b3523c473f8c40955f",
+    "l_node_id": "3",
+    "i_node_id": "8",
+    "proposition_text": "[DC]) to glucose ≥30.0 mmol/L with osmolality ≥320 mOsm/kg (Joint British Diabetes Society [JBDS]).",
+    "source": {
+      "evidence_id": "ev_eed2705c353b1f2ee1d4422c",
+      "passage_text": "The features of HHS include hypovolaemia, hyperglycaemia and hyperosmolality, but criteria for diagnosis vary from glucose ≥33.3 mmol/L and osmolality ≥320 mOsm/kg (American Diabetes Association [ADA] and Diabetes Canada [DC]) to glucose ≥30.0 mmol/L with osmolality ≥320 mOsm/kg (Joint British Diabetes Society [JBDS]). The ADA and DC guidelines recommend correction of serum osmolality <3 mOsm/kg/h, whereas the JBDS accepts an osmolality change of 3-8 mOsm/kg/h. ADA guidelines suggest 0.9% normal saline at 15-20 mL/kg/h or 1-1.5 L/h, whereas JBDS guidelines suggest replacing ~50% of the estimated fluid loss within the first 12 h. The ADA and DC guidelines recommend a fixed rate insulin infusion of 0.1 units/kg/h. The JBDS guidelines recommend 0.05 units/kg/h, increasing by 1.0 units/h as required.",
+      "source_span": {
+        "start_char": 221,
+        "end_char": 320,
+        "text": "[DC]) to glucose ≥30.0 mmol/L with osmolality ≥320 mOsm/kg (Joint British Diabetes Society [JBDS])."
+      },
+      "document": {
+        "document_id": "PMID:41587208",
+        "title": "Hyperosmolar hyperglycaemic state: A systematic review of management guidelines and their evidence.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41587208/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2026",
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "doi": "10.1111/dme.70226",
+        "pmid": "41587208",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41587208/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Revisión sistemática de guías que resume criterios diagnósticos de HHS (glucosa y osmolalidad elevadas). Útil para contextualizar diagnóstico; limitación: orientado a manejo y variabilidad entre guías."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "dc838256115e9dbb0647495a0867a63490133d6cf9fa80fa3e7fef985dba0724",
+      "response_sha256": "e6dee95dba1ed1e7be65ce34121ad2808f2d777898766193254447c163e06bb6",
+      "started_at": "2026-09-28T12:38:40.520730+00:00",
+      "completed_at": "2026-09-28T12:38:41.097188+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  },
+  {
+    "claim_id": "cl_1c9200525b9f50b8df82478c",
+    "evidence_id": "ev_eed2705c353b1f2ee1d4422c",
+    "span_id": "sp_99a0040954d01ac1f0fc64ea",
+    "l_node_id": "4",
+    "i_node_id": "10",
+    "proposition_text": "The ADA and DC guidelines recommend correction of serum osmolality <3 mOsm/kg/h, whereas the JBDS accepts an osmolality change of 3-8 mOsm/kg/h. ADA guidelines suggest 0.9% normal saline at 15-20 mL/kg/h or 1-1.5 L/h, whereas JBDS guidelines suggest replacing ~50% of the estimated fluid loss within the first 12 h. The ADA and DC guidelines recommend a fixed rate insulin infusion of 0.1 units/kg/h. The JBDS guidelines recommend 0.05 units/kg/h, increasing by 1.0 units/h as required.",
+    "source": {
+      "evidence_id": "ev_eed2705c353b1f2ee1d4422c",
+      "passage_text": "The features of HHS include hypovolaemia, hyperglycaemia and hyperosmolality, but criteria for diagnosis vary from glucose ≥33.3 mmol/L and osmolality ≥320 mOsm/kg (American Diabetes Association [ADA] and Diabetes Canada [DC]) to glucose ≥30.0 mmol/L with osmolality ≥320 mOsm/kg (Joint British Diabetes Society [JBDS]). The ADA and DC guidelines recommend correction of serum osmolality <3 mOsm/kg/h, whereas the JBDS accepts an osmolality change of 3-8 mOsm/kg/h. ADA guidelines suggest 0.9% normal saline at 15-20 mL/kg/h or 1-1.5 L/h, whereas JBDS guidelines suggest replacing ~50% of the estimated fluid loss within the first 12 h. The ADA and DC guidelines recommend a fixed rate insulin infusion of 0.1 units/kg/h. The JBDS guidelines recommend 0.05 units/kg/h, increasing by 1.0 units/h as required.",
+      "source_span": {
+        "start_char": 321,
+        "end_char": 807,
+        "text": "The ADA and DC guidelines recommend correction of serum osmolality <3 mOsm/kg/h, whereas the JBDS accepts an osmolality change of 3-8 mOsm/kg/h. ADA guidelines suggest 0.9% normal saline at 15-20 mL/kg/h or 1-1.5 L/h, whereas JBDS guidelines suggest replacing ~50% of the estimated fluid loss within the first 12 h. The ADA and DC guidelines recommend a fixed rate insulin infusion of 0.1 units/kg/h. The JBDS guidelines recommend 0.05 units/kg/h, increasing by 1.0 units/h as required."
+      },
+      "document": {
+        "document_id": "PMID:41587208",
+        "title": "Hyperosmolar hyperglycaemic state: A systematic review of management guidelines and their evidence.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41587208/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2026",
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "doi": "10.1111/dme.70226",
+        "pmid": "41587208",
+        "pmcid": ""
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "hyperosmolar hyperglycemic state clinical features review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41587208/",
+          "retrieved_at": "2026-09-28T12:38:11.068175+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/c7f03f95822a409a92716ec43001387d.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Revisión sistemática de guías que resume criterios diagnósticos de HHS (glucosa y osmolalidad elevadas). Útil para contextualizar diagnóstico; limitación: orientado a manejo y variabilidad entre guías."
+        }
+      ]
+    },
+    "input_kind": "predicted",
+    "generated_by": {
+      "experiment_id": "casimedicos-76_87-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "dc838256115e9dbb0647495a0867a63490133d6cf9fa80fa3e7fef985dba0724",
+      "response_sha256": "e6dee95dba1ed1e7be65ce34121ad2808f2d777898766193254447c163e06bb6",
+      "started_at": "2026-09-28T12:38:40.520730+00:00",
+      "completed_at": "2026-09-28T12:38:41.097188+00:00",
+      "attempts": 1
+    },
+    "confidence": null,
+    "quality_flags": []
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "case_id": "367_119",
+  "evidence_id": "ev_b5fcd0fea72f022270d5433e",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 38-year-old nonsmoking woman previously diagnosed with atopic rhinitis presents with a two-month history of intermittent cough and wheezing, predominantly at night.\nChest X-ray was normal.\nSpirometry within the normal range with negative bronchodilator test.\n\nClinical question:\nWhich of the following tests would you request next?\n\nEvidence passage:\nBackground/Objectives: Cough variant asthma (CVA) is characterized by nonspecific symptoms and normal spirometric values, which makes diagnosis challenging. To diagnose CVA it is necessary to document airway hyperreactivity (AHR). The aim of our study was to evaluate the diagnostic value of body plethysmography in the assessment of AHR using the methacholine challenge test (MCT). Methods: In CVA-suspected patients, a bronchodilation test (BDT), an MCT with spirometry, and body plethysmography were performed. The MCT was considered positive if there was a 20% decrease in forced expiratory volume in 1 s from the baseline value (PC20FEV1) or a 40% reduction in specific conductance (PC40sGaw) after inhaling methacholine of concentration < 8 mg/mL. Sensitivity and specificity were generated for different cut off points of sGaw (PC40sGaw, PC45sGaw, PC50sGaw). Anti-asthma treatment was started for those with proven AHR. The diagnosis of asthma was made after one year of follow-up based on the response to treatment. Results: AHR was diagnosed in 83.5% (91/109) of patients by either a BDT, PC20FEV1, or PC40sGaw. After one year of follow-up, asthma was confirmed in 76 patients. The sensitivities of the BDT, PC20FEV1, and PC40sGaw were 25%, 64%, and 97%, respectively. The specificities of the BDT, PC20FEV1 and PC40sGaw were 94%, 88%, and 67%, respectively. The sensitivities for a PC45sGaw and PC50sGaw were 88% and 63%, and the specificities were 82% and 91%, respectively. Conclusions: Body plethysmography is a valuable tool in the assessment of AHR in CVA, with the best sensitivity-to-specificity ratio found at a PC45sGaw.\n",
+  "prompt_sha256": "d264548e78da92da14c2545964279a159b46b773387d07efed438ae28cf2f668",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRUIUvocrAJnGpO9YXA1a5Rd8Kdx",
+  "timestamp": "2026-10-07T19:21:06.890957+00:00",
+  "elapsed_seconds": 0.871,
+  "gold_opened": false
+}

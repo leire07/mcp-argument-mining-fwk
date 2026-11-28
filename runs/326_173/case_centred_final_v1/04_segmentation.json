@@ -1,0 +1,1331 @@
+{
+  "schema_version": "1.1",
+  "count": 36,
+  "external_count": 35,
+  "clinical_count": 1,
+  "spans": [
+    {
+      "span_id": "sp_c69efd2192edd8ddc10ce2bf",
+      "text": "Electrical injuries are still cause of elevated morbidity and mortality, with high amputation rate.",
+      "evidence_id": "ev_1451da7c8886b2e625f8f0c8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1451da7c8886b2e625f8f0c8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6118c6d0969e45b7d160fdb6e2cc98adca8144a4637b5e367003610a66ffbdcb",
+        "response_sha256": "7e07584042c3a96888f83a4ebaae80e9de5983b76f52c1bc3a90ee4fa2b7cfed",
+        "started_at": "2026-09-28T12:45:29.464776+00:00",
+        "completed_at": "2026-09-28T12:45:30.138672+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 99
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1451da7c8886b2e625f8f0c8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1451da7c8886b2e625f8f0c8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cb44b6f68e80970b5d931004",
+      "text": "Predictors for amputation can support physicians in the surgical care and decision-making.",
+      "evidence_id": "ev_1451da7c8886b2e625f8f0c8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1451da7c8886b2e625f8f0c8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6118c6d0969e45b7d160fdb6e2cc98adca8144a4637b5e367003610a66ffbdcb",
+        "response_sha256": "7e07584042c3a96888f83a4ebaae80e9de5983b76f52c1bc3a90ee4fa2b7cfed",
+        "started_at": "2026-09-28T12:45:29.464776+00:00",
+        "completed_at": "2026-09-28T12:45:30.138672+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 100,
+        "end_char": 190
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1451da7c8886b2e625f8f0c8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1451da7c8886b2e625f8f0c8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_030acd43f356c8a1e634f5e8",
+      "text": "Reconstruction remains challenging in this type of injury: the surgical management with early decompression, serial necrectomies and delayed early reconstruction remains the procedure of choice at our unit.",
+      "evidence_id": "ev_1451da7c8886b2e625f8f0c8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1451da7c8886b2e625f8f0c8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "6118c6d0969e45b7d160fdb6e2cc98adca8144a4637b5e367003610a66ffbdcb",
+        "response_sha256": "7e07584042c3a96888f83a4ebaae80e9de5983b76f52c1bc3a90ee4fa2b7cfed",
+        "started_at": "2026-09-28T12:45:29.464776+00:00",
+        "completed_at": "2026-09-28T12:45:30.138672+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 191,
+        "end_char": 397
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1451da7c8886b2e625f8f0c8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1451da7c8886b2e625f8f0c8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_732ce19dd77e6f5b6cb2959a",
+      "text": "Eighty-nine patients were identified and a total of 522 operations were performed.",
+      "evidence_id": "ev_4c1ccd743f41d38becdc97c5",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4c1ccd743f41d38becdc97c5"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9332661db7db075155611900c11fc5beea1ac19e746a568e028fb2101d8ec0d8",
+        "response_sha256": "247bf335912d85786c6c282ee258cceb03ad7825b2817a90698d58e015b4540e",
+        "started_at": "2026-09-28T12:45:30.151191+00:00",
+        "completed_at": "2026-09-28T12:45:30.719386+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 82
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4c1ccd743f41d38becdc97c5.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4c1ccd743f41d38becdc97c5.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_add118955b0a39d4605de824",
+      "text": "Escharotomy and fasciotomies were performed in 40.5% and 24.7% of cases, respectively, mainly at admission.",
+      "evidence_id": "ev_4c1ccd743f41d38becdc97c5",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4c1ccd743f41d38becdc97c5"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9332661db7db075155611900c11fc5beea1ac19e746a568e028fb2101d8ec0d8",
+        "response_sha256": "247bf335912d85786c6c282ee258cceb03ad7825b2817a90698d58e015b4540e",
+        "started_at": "2026-09-28T12:45:30.151191+00:00",
+        "completed_at": "2026-09-28T12:45:30.719386+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 83,
+        "end_char": 190
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4c1ccd743f41d38becdc97c5.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4c1ccd743f41d38becdc97c5.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3bdb60c35ccd357691daa392",
+      "text": "The total amputation rate was 13.5% (23 amputations, 12 patients).",
+      "evidence_id": "ev_4c1ccd743f41d38becdc97c5",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4c1ccd743f41d38becdc97c5"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9332661db7db075155611900c11fc5beea1ac19e746a568e028fb2101d8ec0d8",
+        "response_sha256": "247bf335912d85786c6c282ee258cceb03ad7825b2817a90698d58e015b4540e",
+        "started_at": "2026-09-28T12:45:30.151191+00:00",
+        "completed_at": "2026-09-28T12:45:30.719386+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 191,
+        "end_char": 257
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4c1ccd743f41d38becdc97c5.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4c1ccd743f41d38becdc97c5.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ab8d8e40d59e4f350ef7ab40",
+      "text": "Development of compartment syndrome, rhabdomyolysis, high myoglobin and CK blood levels, kidney failure, sepsis and respiratory complications during the course were related to higher risk of amputation (p < 0.001).",
+      "evidence_id": "ev_4c1ccd743f41d38becdc97c5",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4c1ccd743f41d38becdc97c5"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9332661db7db075155611900c11fc5beea1ac19e746a568e028fb2101d8ec0d8",
+        "response_sha256": "247bf335912d85786c6c282ee258cceb03ad7825b2817a90698d58e015b4540e",
+        "started_at": "2026-09-28T12:45:30.151191+00:00",
+        "completed_at": "2026-09-28T12:45:30.719386+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 258,
+        "end_char": 472
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4c1ccd743f41d38becdc97c5.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4c1ccd743f41d38becdc97c5.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b52e77bb8e7ce8a299193ca3",
+      "text": "Sixty-six flap-based reconstructions were performed (25% cases): 49 loco-regional flaps, 3 distant pedicled flaps, 14 free flaps.",
+      "evidence_id": "ev_4c1ccd743f41d38becdc97c5",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4c1ccd743f41d38becdc97c5"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9332661db7db075155611900c11fc5beea1ac19e746a568e028fb2101d8ec0d8",
+        "response_sha256": "247bf335912d85786c6c282ee258cceb03ad7825b2817a90698d58e015b4540e",
+        "started_at": "2026-09-28T12:45:30.151191+00:00",
+        "completed_at": "2026-09-28T12:45:30.719386+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 473,
+        "end_char": 602
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4c1ccd743f41d38becdc97c5.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4c1ccd743f41d38becdc97c5.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0c5fa68c417f64b00d34357b",
+      "text": "Two flaps were lost (flap failure rate 14%).",
+      "evidence_id": "ev_4c1ccd743f41d38becdc97c5",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4c1ccd743f41d38becdc97c5"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9332661db7db075155611900c11fc5beea1ac19e746a568e028fb2101d8ec0d8",
+        "response_sha256": "247bf335912d85786c6c282ee258cceb03ad7825b2817a90698d58e015b4540e",
+        "started_at": "2026-09-28T12:45:30.151191+00:00",
+        "completed_at": "2026-09-28T12:45:30.719386+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 603,
+        "end_char": 647
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4c1ccd743f41d38becdc97c5.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4c1ccd743f41d38becdc97c5.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b51703293c6fc89fe4c28376",
+      "text": "Both flap losses occurred in cases of early reconstruction (within 5-21 days).",
+      "evidence_id": "ev_4c1ccd743f41d38becdc97c5",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4c1ccd743f41d38becdc97c5"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "9332661db7db075155611900c11fc5beea1ac19e746a568e028fb2101d8ec0d8",
+        "response_sha256": "247bf335912d85786c6c282ee258cceb03ad7825b2817a90698d58e015b4540e",
+        "started_at": "2026-09-28T12:45:30.151191+00:00",
+        "completed_at": "2026-09-28T12:45:30.719386+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 648,
+        "end_char": 726
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4c1ccd743f41d38becdc97c5.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4c1ccd743f41d38becdc97c5.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d0709146731b01ca71714db3",
+      "text": "Escharotomies are usually performed in patients with circumferential third degree burns of the extremities or anterior trunk.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 125
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f0ccf20a501f9b489699a2bc",
+      "text": "Fasciotomies are recommended for patients who sustained high voltage (or associated crush) injuries, with entrance or exit wounds in one or more extremities.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 126,
+        "end_char": 283
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_06696d6bac828845fcf23959",
+      "text": "Carpal tunnel release is practiced routinely in some services for cases of electrical injury.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 284,
+        "end_char": 377
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3453967a697f2664bf23bb2e",
+      "text": "We have reviewed the literature which provides relatively little information as to when should these procedures actually be performed and what would happen if they were not done.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 378,
+        "end_char": 556
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_599473bf8900cfaf32e173b9",
+      "text": "We present a series of patients treated at our institution when an algorithm was used for surgical decision making as to when (or not) to operate (perform an escharotomy, a fasciotomy or a carpal tunnel release), based on clinical signs and monitoring alternatives, using the oximeter and the Doppler flowmeter.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 557,
+        "end_char": 868
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5aa552150c30d784ad1a9c68",
+      "text": "13 938 burn patients were treated at our institution during the year of 2005.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 869,
+        "end_char": 946
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c27a41bae17a29fd967d1cf1",
+      "text": "Of these, 571, with an average of 22.3 % TBSA, were treated as inpatients.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 947,
+        "end_char": 1021
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b69890db01bb24865f5e91c1",
+      "text": "Of these, 58 (10.3 %) had circumferential or electrical burns of one or more extremities.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1022,
+        "end_char": 1111
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5114395650ccf0d2de0fd0d6",
+      "text": "Patients were monitored hourly from admission and decision to operate was based on clinical signs and in absent or below 90 % oximetry, regardless of Doppler flow signs.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1112,
+        "end_char": 1281
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_29732fa918f3a29c176b17a5",
+      "text": "68 % were males, 6 (11.3 %)",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1282,
+        "end_char": 1309
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5b22e35e3e82c2562ce16e8e",
+      "text": "patients had immediate escharotomies, while 4 (7.5 %) had immediate fasciotomies.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1310,
+        "end_char": 1391
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4baea6aedf33928411c71857",
+      "text": "2 of these patients were operated regardless of positive Doppler sign but no oximetry.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1392,
+        "end_char": 1478
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ebce398c59dd5af8bb6ee6b4",
+      "text": "All patients recovered oximetry over 90 % immediately after the operations.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1479,
+        "end_char": 1554
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8d88ddcde8f4f7b3947a98e3",
+      "text": "3 patients had negative Doppler sign but oximetry >",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1555,
+        "end_char": 1606
+      },
+      "l_node_id": "14",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cfa0cac3b91313aca49acc31",
+      "text": "90 %",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1607,
+        "end_char": 1611
+      },
+      "l_node_id": "15",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e9f781007a0691eb2c16898b",
+      "text": "and were not operated.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1612,
+        "end_char": 1634
+      },
+      "l_node_id": "16",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2e380ac7e8ad2304413182b4",
+      "text": "3 patients had carpal tunnel releases based on oximetry < 90 % and symptoms of compression of the median nerve.",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1635,
+        "end_char": 1746
+      },
+      "l_node_id": "17",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a3c50275171348c3a22ddd19",
+      "text": "Patients who were not operated fared well with no",
+      "evidence_id": "ev_4788f93b2b6a46a5ca5822e4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4788f93b2b6a46a5ca5822e4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0c874403b5e758c77b974761883e89118b91935b20949303cf491a094a17746b",
+        "response_sha256": "d2f94be26c5d593dd14c828da14e23b7923cd11dd33be695b14480c52cd1ea1f",
+        "started_at": "2026-09-28T12:45:30.729378+00:00",
+        "completed_at": "2026-09-28T12:45:31.353143+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1747,
+        "end_char": 1796
+      },
+      "l_node_id": "18",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4788f93b2b6a46a5ca5822e4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4788f93b2b6a46a5ca5822e4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ee7ec07dde10233a0f7ac876",
+      "text": "Electrical burns can cause a variety of clinical sequelae, including cardiac, renal, muscular, neurological, and ocular complications that require immediate monitoring and/or intervention by emergency medicine physicians to prevent further organ damage.",
+      "evidence_id": "ev_cbd9fc355ed565176d049847",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_cbd9fc355ed565176d049847"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a37ffcc8a447a80d8ad40091f7335a95052170d82f440360f423db0baa3f57aa",
+        "response_sha256": "87d0e4c69a31714f775fbe9ed2ebd6d3ba2ef9e5465263ce14fa931cd643ac64",
+        "started_at": "2026-09-28T12:45:31.367095+00:00",
+        "completed_at": "2026-09-28T12:45:31.926030+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 253
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_cbd9fc355ed565176d049847.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_cbd9fc355ed565176d049847.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6e4849f00ed87e1f9c716f8f",
+      "text": "These injuries can occur through a variety of mechanisms, including household electrical outlets, occupational exposures, and lightning strikes.",
+      "evidence_id": "ev_cbd9fc355ed565176d049847",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_cbd9fc355ed565176d049847"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a37ffcc8a447a80d8ad40091f7335a95052170d82f440360f423db0baa3f57aa",
+        "response_sha256": "87d0e4c69a31714f775fbe9ed2ebd6d3ba2ef9e5465263ce14fa931cd643ac64",
+        "started_at": "2026-09-28T12:45:31.367095+00:00",
+        "completed_at": "2026-09-28T12:45:31.926030+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 254,
+        "end_char": 398
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_cbd9fc355ed565176d049847.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_cbd9fc355ed565176d049847.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_bfc65d36d91a29f73ec5a3f8",
+      "text": "The intensity of the electrical insult plays a major role in determining the severity of the resulting medical complications.",
+      "evidence_id": "ev_cbd9fc355ed565176d049847",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_cbd9fc355ed565176d049847"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a37ffcc8a447a80d8ad40091f7335a95052170d82f440360f423db0baa3f57aa",
+        "response_sha256": "87d0e4c69a31714f775fbe9ed2ebd6d3ba2ef9e5465263ce14fa931cd643ac64",
+        "started_at": "2026-09-28T12:45:31.367095+00:00",
+        "completed_at": "2026-09-28T12:45:31.926030+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 399,
+        "end_char": 524
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_cbd9fc355ed565176d049847.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_cbd9fc355ed565176d049847.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_55203e07e575910b4d911583",
+      "text": "Electrical injuries can lead to a wide range of subsequent complications involving almost every organ system in the body.",
+      "evidence_id": "ev_cbd9fc355ed565176d049847",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_cbd9fc355ed565176d049847"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a37ffcc8a447a80d8ad40091f7335a95052170d82f440360f423db0baa3f57aa",
+        "response_sha256": "87d0e4c69a31714f775fbe9ed2ebd6d3ba2ef9e5465263ce14fa931cd643ac64",
+        "started_at": "2026-09-28T12:45:31.367095+00:00",
+        "completed_at": "2026-09-28T12:45:31.926030+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 525,
+        "end_char": 646
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_cbd9fc355ed565176d049847.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_cbd9fc355ed565176d049847.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d04678a7254e8e7b5d000491",
+      "text": "Cardiac and respiratory complications are of utmost concern because they pose an immediate threat to a patient's life, while other complications may include thermal burns, compartment syndrome, kidney dysfunction, seizures, and neuropathy, among other conditions.",
+      "evidence_id": "ev_cbd9fc355ed565176d049847",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_cbd9fc355ed565176d049847"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a37ffcc8a447a80d8ad40091f7335a95052170d82f440360f423db0baa3f57aa",
+        "response_sha256": "87d0e4c69a31714f775fbe9ed2ebd6d3ba2ef9e5465263ce14fa931cd643ac64",
+        "started_at": "2026-09-28T12:45:31.367095+00:00",
+        "completed_at": "2026-09-28T12:45:31.926030+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 647,
+        "end_char": 910
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_cbd9fc355ed565176d049847.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_cbd9fc355ed565176d049847.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b2d90659522d735445f703f2",
+      "text": "Early intervention in the ED is critical for reducing mortality and improving overall outcomes in these patients.",
+      "evidence_id": "ev_cbd9fc355ed565176d049847",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_cbd9fc355ed565176d049847"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a37ffcc8a447a80d8ad40091f7335a95052170d82f440360f423db0baa3f57aa",
+        "response_sha256": "87d0e4c69a31714f775fbe9ed2ebd6d3ba2ef9e5465263ce14fa931cd643ac64",
+        "started_at": "2026-09-28T12:45:31.367095+00:00",
+        "completed_at": "2026-09-28T12:45:31.926030+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 911,
+        "end_char": 1024
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_cbd9fc355ed565176d049847.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_cbd9fc355ed565176d049847.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6fcda86aca823a307e940b27",
+      "text": "This paper serves as a comprehensive review of the most up-to-date practices in the management of electrical burn injuries in the ED by addressing each major organ system and recommending current best practices.",
+      "evidence_id": "ev_cbd9fc355ed565176d049847",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_cbd9fc355ed565176d049847"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-326_173-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a37ffcc8a447a80d8ad40091f7335a95052170d82f440360f423db0baa3f57aa",
+        "response_sha256": "87d0e4c69a31714f775fbe9ed2ebd6d3ba2ef9e5465263ce14fa931cd643ac64",
+        "started_at": "2026-09-28T12:45:31.367095+00:00",
+        "completed_at": "2026-09-28T12:45:31.926030+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1025,
+        "end_char": 1236
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_cbd9fc355ed565176d049847.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_cbd9fc355ed565176d049847.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_94c4a49b303677b3d8b0ae79",
+      "text": "A 35-year-old man suffers a high-voltage electrical burn (3000 volts) from direct contact with wire with his left hand.",
+      "evidence_id": null,
+      "clinical_case_id": "326_173",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:34:40.604172+00:00",
+        "completed_at": "2026-10-03T19:34:40.956772+00:00",
+        "elapsed_seconds": 0.353,
+        "input_sha256": "30a365562dc3e4aad5a2c4e60902e5126f29f5d212fcb0f2bd47e489b7b33422",
+        "response_sha256": "c42aad8b6fa8c3cf9369a9ea8573fdfa4b3b24439035bd159069494a669e6151",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 119
+      },
+      "l_node_id": "0",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

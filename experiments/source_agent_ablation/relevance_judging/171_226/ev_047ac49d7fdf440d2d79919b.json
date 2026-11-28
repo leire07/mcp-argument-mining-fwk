@@ -1,0 +1,14 @@
+{
+  "case_id": "171_226",
+  "evidence_id": "ev_047ac49d7fdf440d2d79919b",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 26-year-old male patient, competitive athlete, is studied because his brother has had a sudden death.\nComplementary tests detect the existence of obstructive hypertrophic cardiomyopathy.\n\nClinical question:\nMark the FALSE option regarding this pathology:\n\nEvidence passage:\nIn athletes under the age of 35 years the incidence of sudden death is low, most causes to be due to ventricular arrhythmias, usually provoked by exertion, and nearly always occur in the presence of structural heart disease or abnormalities in the conduction system. The most common structural disease is hypertrophic cardiomyopathy followed by coronary artery anomalies, idiopathic dilated cardiomyopathy, arrhythmogenic right ventricular dysplasia, aortic stenosis, myocarditis, the Wolff-Parkinson-White syndrome, and long QT syndrome. The evaluation of athletes with symptoms of cardiac arrhythmias, syncope, family history of sudden death require a complete cardiac workup. If they have documented hypertrophic cardiomyopathy, arrhythmogenic right ventricular dysplasia, idiopathic dilated cardiomyopathy, long QT syndrome, family history presentation with sudden death, and septal thickness greater than 20 mm competitive athletics are generally prohibited. In athletes with asymptomatic bradyarrhythmia, supraventricular tachycardias and atrial premature contractions without structural heart disease all competitive sports are allowed if heart rate in bradyarrhythmia appropriately increases with exercise. Athletes with premature ventricular contraction, nonsustained ventricular tachycardia and non structural heart disease are without athletic restriction as long as the arrhythmia does not worsen on exertion and cause dyspnea, presyncope or syncope.\n",
+  "prompt_sha256": "19d74cc1d466b311992cf314c2972da773484e6ade6b17b5f553e43be9511e62",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRNs7X4lMI3QXIfsLyXA7TKOzlK",
+  "timestamp": "2026-10-07T19:18:05.890394+00:00",
+  "elapsed_seconds": 1.085,
+  "gold_opened": false
+}

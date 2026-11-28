@@ -1,0 +1,14 @@
+{
+  "case_id": "456_200",
+  "evidence_id": "ev_13fa886c8bbe6bf2d050735a",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 67-year-old man, diabetic and asthmatic, with primary open-angle glaucoma in both eyes.\nHe has an ocular pressure of 34 mmHg in his right eye and 31 mmHg in his left eye.\n\nClinical question:\nWhich of the following pharmacological groups is the most indicated as first choice as hypotensive treatment?\n\nEvidence passage:\nThe POAG optic neuropathies result in optic disk damage and visual field loss. Ophthalmic medication therapy retards glaucoma progression, but many older patients require multiple medications to preserve vision and quality of life. An agent from the ophthalmic prostaglandin analog class is used as initial therapy in current practice because of the convenience of once-a-day administration and lower incidence of systemic side effects and slightly increased efficacy compared with other available ophthalmic medication classes. The other ophthalmic medication classes used in clinical practice include the beta-adrenergic blocking agents, the alpha-2 adrenergic agonists, and the carbonic anhydrase inhibitors. Proper ophthalmic eye-drop administration and medication adherence are imperative for preserving vision in POAG. Selective laser trabeculoplasty is a viable alternative to ophthalmic medications either initially or if a patient experiences ocular or systemic side effects from medication therapy. A modified prostaglandin analog was approved by the Food and Drug Administration in November 2017; its role in clinical practice is still evolving.\n",
+  "prompt_sha256": "bfb05fb7a0b83f1cfce95602290b8793c72cb13e63941fa8ea987b50f3407517",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRU3yumupfJYp6un3inIUsxOmIRI",
+  "timestamp": "2026-10-07T19:20:52.439512+00:00",
+  "elapsed_seconds": 0.891,
+  "gold_opened": false
+}

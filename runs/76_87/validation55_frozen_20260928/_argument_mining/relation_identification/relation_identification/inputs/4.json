@@ -1,0 +1,67 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "HHS often develops over many days, and consequently, the dehydration and metabolic disturbances are usually more extreme than with DKA.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "Many people with diabetes have severe but transient elevations of blood glucose—the difference between this and HHS, being the duration of hyperglycaemia and the accompanying dehydration.",
+        "type": "L"
+      },
+      {
+        "nodeID": 2,
+        "text": "HHS often develops over many days, and consequently, the dehydration and metabolic disturbances are usually more extreme than with DKA.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 4,
+        "text": "Many people with diabetes have severe but transient elevations of blood glucose—the difference between this and HHS, being the duration of hyperglycaemia and the accompanying dehydration.",
+        "type": "I"
+      },
+      {
+        "nodeID": 5,
+        "text": "Default Illocuting",
+        "type": "YA"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 3
+      },
+      {
+        "edgeID": 1,
+        "fromID": 3,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 1,
+        "toID": 5
+      },
+      {
+        "edgeID": 3,
+        "fromID": 5,
+        "toID": 4
+      }
+    ],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "HHS often develops over many days, and consequently, the dehydration and metabolic disturbances are usually more extreme than with DKA.\nMany people with diabetes have severe but transient elevations of blood glucose—the difference between this and HHS, being the duration of hyperglycaemia and the accompanying dehydration."
+  }
+}

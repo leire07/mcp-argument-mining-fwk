@@ -1,0 +1,14 @@
+{
+  "case_id": "320_142",
+  "evidence_id": "ev_0f94be1198f7538af598bc40",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 40-year-old man, with no history of interest, presents with acute arthritis of the right knee of 5 days of evolution as well as fever up to 37.7°C.\nHe has no history of trauma.\nHe presented with joint effusion, warmth on palpation and functional limitation due to pain.\nDiagnostic arthrocentesis was performed and showed 30000 cels/microliter with predominance of neutrophils.\nPolarized light examination revealed rhomboidal and cylindrical crystals with weakly positive birefringence.\nOn plain radiograph of the knee, radiodense deposits are found in the external meniscus of the knee.\n\nClinical question:\nMark the FALSE answer:\n\nEvidence passage:\nTo agree terminology and to develop recommendations for the diagnosis of calcium pyrophosphate deposition (CPPD).\n",
+  "prompt_sha256": "8aee4478b11ef8eb8dbad6fe1f20729fe748f7670511f72074dac19a1c74b375",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQ7TdgsiR2DKvReeBvspfRhdRGD",
+  "timestamp": "2026-10-07T19:16:48.191899+00:00",
+  "elapsed_seconds": 0.779,
+  "gold_opened": false
+}

@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Tense blisters on sun-exposed dorsal hands after beach/sun exposure",
+    "Malar hypertrichosis",
+    "Chronic hepatitis C infection",
+    "Alcohol abuse as risk factor",
+    "Differential diagnosis of photosensitive blistering disorders including porphyria cutanea tarda, epidermolysis bullosa acquisita, phototoxic reactions, and contact dermatitis"
+  ],
+  "rationale": "The presentation strongly suggests a photosensitive blistering disorder, particularly porphyria cutanea tarda associated with hepatitis C and alcohol use. Evidence retrieval should focus on diagnostic features, differential diagnosis, and risk factors. Guidelines can provide diagnostic criteria and characteristic clinical findings, while literature can address distinguishing features versus other blistering and phototoxic conditions.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline and expert recommendation evidence on diagnosis and distinguishing clinical features of porphyria cutanea tarda and related photosensitive blistering disorders.",
+      "queries": [
+        "porphyria cutanea tarda clinical features diagnosis guideline",
+        "cutaneous porphyria photosensitive blistering disorders guideline",
+        "porphyria cutanea tarda hepatitis C alcohol risk factors guideline",
+        "differential diagnosis dorsal hand blisters sun exposure porphyria guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and clinical studies comparing porphyria cutanea tarda with epidermolysis bullosa acquisita, phototoxic reactions, and contact dermatitis in adults with sun-exposed blistering lesions.",
+      "queries": [
+        "porphyria cutanea tarda hypertrichosis dorsal hand blisters review",
+        "porphyria cutanea tarda versus epidermolysis bullosa acquisita clinical features",
+        "photosensitive blistering disorders differential diagnosis review",
+        "hepatitis C associated porphyria cutanea tarda clinical presentation"
+      ]
+    }
+  ]
+}

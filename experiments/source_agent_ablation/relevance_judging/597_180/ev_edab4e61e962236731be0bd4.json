@@ -1,0 +1,14 @@
+{
+  "case_id": "597_180",
+  "evidence_id": "ev_edab4e61e962236731be0bd4",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n26-year-old woman diagnosed with systemic lupus erythematosus, on treatment with hydroxychloroquine, who consults for a feeling of generalized weakness that has progressively set in over the last 15 days.\nThe physical examination reveals cutaneous pallor and the CBC shows Hb 7.4 g/dL, Hct 31%, MCV 108.\n\nClinical question:\nWhich of the following determinations will be most useful in deciding the course of action?\n\nEvidence passage:\nEvans syndrome is a rare disorder characterized by the simultaneous or sequential combination of autoimmune hemolytic anemia and immunological thrombocytopenia, together with a positive direct antiglobulin test. This syndrome, which can be primary or secondary, is a rare initial manifestation of autoimmune diseases, notably systemic lupus erythematosus, with 1.7-2.7% of patients with systemic lupus erythematosus developing secondary Evans syndrome, sometimes preceding the onset of systemic lupus erythematosus symptoms.\n",
+  "prompt_sha256": "fdd792427c50a159afe4598bb15cf016c2c91fa0b6894ee16423792f2216d909",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "NOT_RELEVANT",
+  "parsed_label": "NOT_RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRLs9tN8UhpuAvz7QqPTpObVRjT",
+  "timestamp": "2026-10-07T19:18:03.983355+00:00",
+  "elapsed_seconds": 0.925,
+  "gold_opened": false
+}

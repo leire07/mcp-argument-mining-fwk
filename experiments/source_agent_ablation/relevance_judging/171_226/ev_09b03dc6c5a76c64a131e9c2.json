@@ -1,0 +1,14 @@
+{
+  "case_id": "171_226",
+  "evidence_id": "ev_09b03dc6c5a76c64a131e9c2",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 26-year-old male patient, competitive athlete, is studied because his brother has had a sudden death.\nComplementary tests detect the existence of obstructive hypertrophic cardiomyopathy.\n\nClinical question:\nMark the FALSE option regarding this pathology:\n\nEvidence passage:\nThis international multidisciplinary document intends to provide clinicians with evidence-based practical patient-centered recommendations for evaluating patients and decedents with (aborted) sudden cardiac arrest and their families. The document includes a framework for the investigation of the family allowing steps to be taken, should an inherited condition be found, to minimize further events in affected relatives. Integral to the process is counseling of the patients and families, not only because of the emotionally charged subject, but because finding (or not finding) the cause of the arrest may influence management of family members. The formation of multidisciplinary teams is essential to provide a complete service to the patients and their families, and the varied expertise of the writing committee was formulated to reflect this need. The document sections were divided up and drafted by the writing committee members according to their expertise. The recommendations represent the consensus opinion of the entire writing committee, graded by Class of Recommendation and Level of Evidence. The recommendations were opened for public comment and reviewed by the relevant scientific and clinical document committees of the Asia Pacific Heart Rhythm Society (APHRS) and the Heart Rhythm Society (HRS); the document underwent external review and endorsement by the partner and collaborating societies. While the recommendations are for optimal care, it is recognized that not all resources will be available to all clinicians. Nevertheless, this document articulates the evaluation that the clinician should aspire to provide for patients with sudden cardiac arrest, decedents with sudden unexplained death, and their families.\n",
+  "prompt_sha256": "4c05d5449cafec0e05e52bf666fb3ce7e101aa78bf4c12cfa027ff59afe476b1",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "NOT_RELEVANT",
+  "parsed_label": "NOT_RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRRP0lZQzj2d8cMgPX7GdINq84x",
+  "timestamp": "2026-10-07T19:18:11.516546+00:00",
+  "elapsed_seconds": 2.543,
+  "gold_opened": false
+}

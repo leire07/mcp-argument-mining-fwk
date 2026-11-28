@@ -1,0 +1,40 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 45-year-old male patient with a history of uric lithiasis with repeated expulsive nephritic colic for 25 years, comes to the ED referring palpitations and intense right lumbar pain since 2 hours before.\nUrinalysis showed a pH of 5.5 and leukocyturia without proteinuria.\nThe ECG confirms a previously unknown atrial fibrillation.\nBlood biochemistry shows a creatinine of 0.9mg/dl, a calcium of 11mg/dl and an LDH of 950 U/l.\n\nQUESTION:\nWhat is the most useful diagnostic maneuver to perform?\n\nOPTIONS:\n1- Simple abdominal X-ray.\n2- IVU.\n3- CT with contrast.\n4- Abdominal echography.\n5- Doppler echocardiography.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

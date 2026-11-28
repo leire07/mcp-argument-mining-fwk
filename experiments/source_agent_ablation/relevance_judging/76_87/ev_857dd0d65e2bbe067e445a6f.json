@@ -1,0 +1,14 @@
+{
+  "case_id": "76_87",
+  "evidence_id": "ev_857dd0d65e2bbe067e445a6f",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n76-year-old woman with obesity and type 2 diabetes mellitus on metformin.\nShe comes to the emergency room because for 3 days she presents fever of 38ºC, polyuria, dysuria, intense thirst and progressive decrease in the level of consciousness.\nPhysical examination showed signs of dehydration, BP 95/54 mm Hg and no signs of neurological localization.\nThe CBC shows leukocytosis, creatinine of 1.8 mg/dL and blood glucose of 855 mg/dL.\n\nClinical question:\nWhat is the most likely diagnosis?\n\nEvidence passage:\nWhile DKA is defined by ketosis and metabolic acidosis, and HHS by profound hyperglycemia and hyperosmolality, overlap presentations combine both abnormalities. These patients face increased risks of cerebral edema, thromboembolism, and acute kidney injury. Standardized management protocols remain lacking, and treatment must balance fluid resuscitation, insulin therapy, and electrolyte correction, with distinct approaches for adults and children. Emerging issues such as SGLT2 inhibitor-induced euglycemic DKA and disparities in outcomes between high- and low-resource settings further complicate care.\n",
+  "prompt_sha256": "9a8ea357e16613c0db5c37210d1feee615bad5ac6f08981b35032c2c0cfd4b0c",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSFzH2nZEEs5iSxwSqsSd9pNsJH",
+  "timestamp": "2026-10-07T19:19:00.640177+00:00",
+  "elapsed_seconds": 1.21,
+  "gold_opened": false
+}

@@ -1,0 +1,40 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 17-year-old boy with Crohn's disease with colonic involvement of 2 years of evolution, in maintenance treatment with azathioprine, consults for the appearance for 5 days of subcutaneous purplish red, hot, painful, bilateral, pretibial localization nodules, associated with an increase in the number of stools and abdominal pain.\n\nQUESTION:\nThe most appropriate approach in this case is:\n\nOPTIONS:\n1- Recommend relative rest and warm cloths on both legs and add antidepressant treatment.\n2- Biopsy skin areas away from the injured areas and prescribe entry opioid analgesics.\n3- Suspect the existence of a malignant intestinal tumor lesion as a trigger of the cutaneous process.\n4- Suspect bilateral lower extremity ischemia of drug origin.\n5- Adjustment of bowel disease treatment.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n[E001] evidence_id=ev_9fd6fb648a87d18fb1913144\nTitle: Management of Paediatric Ulcerative Colitis, Part 1: Ambulatory Care-An Evidence-based Guideline From European Crohn's and Colitis Organization and European Society of Paediatric Gastroenterology, Hepatology and Nutrition.\nPassage: Background The contemporary management of ambulatory ulcerative colitis (UC) continues to be challenging with ∼20% of children needing a colectomy within childhood years. We thus aimed to standardize daily treatment of pediatric UC and inflammatory bowel diseases (IBD)-unclassified through detailed recommendations and practice points. Methods These guidelines are a joint effort of the European Crohn's and Colitis Organization (ECCO) and the Paediatric IBD Porto group of European Society of Paediatric Gastroenterology, Hepatology and Nutrition (ESPGHAN). An extensive literature search with subsequent evidence appraisal using robust methodology was performed before 2 face-to-face meetings. All 40 included recommendations and 86 practice points were endorsed by 43 experts in Paediatric IBD with at least an 88% consensus rate. Results These guidelines discuss how to optimize the use of mesalamine (including topical), systemic and locally active steroids, thiopurines and, for more severe disease, biologics. The use of other emerging therapies and the role of surgery are also covered. Algorithms are provided to aid therapeutic decision-making based on clinical assessment and the Paediatric UC Activity Index (PUCAI). Advice on contemporary therapeutic targets incorporating the use of calprotectin and the role of therapeutic drug monitoring are presented, as well as other management considerations around pouchitis, extraintestinal manifestations, nutrition, growth, psychology, and transition. A brief section on disease classification using the PIBD-classes criteria and IBD-unclassified is also part of these guidelines. Conclusions These guidelines provide a guide to clinicians managing children with UC and IBD-unclassified management to provide modern management strategies\nSource: europe_pmc; document_id=PMID:30044357; url=https://europepmc.org/article/MED/30044357\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

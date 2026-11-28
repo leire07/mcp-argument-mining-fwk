@@ -1,0 +1,3505 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "Despite the value of neuroimaging in the diagnostic workup of IIH, it does not replace the need for a measurement of lumbar opening pressure as imaging abnormalities show a large interindividual variation and none of the findings are pathognomonic of IIH hence imaging findings only serve as supportive evidence for the diagnosis of IIH.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 2,
+        "text": "Despite the value of neuroimaging in the diagnostic workup of IIH, it does not replace the need for a measurement of lumbar opening pressure as imaging abnormalities show a large interindividual variation and none of the findings are pathognomonic of IIH hence imaging findings only serve as supportive evidence for the diagnosis of IIH.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "Background Pediatric idiopathic intracranial hypertension can be challenging to diagnose; magnetic resonance imaging (MRI) signs are considered supportive, while lumbar puncture remains the diagnostic reference.",
+        "type": "L"
+      },
+      {
+        "nodeID": 4,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 5,
+        "text": "Background Pediatric idiopathic intracranial hypertension can be challenging to diagnose; magnetic resonance imaging (MRI) signs are considered supportive, while lumbar puncture remains the diagnostic reference.",
+        "type": "I"
+      },
+      {
+        "nodeID": 6,
+        "text": "Objective We evaluated whether a compact set of conventional magnetic resonance imaging markers, analyzed with supervised machine-learning, can assist in the diagnosis of idiopathic intracranial hypertension in children presenting with headache.",
+        "type": "L"
+      },
+      {
+        "nodeID": 7,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 8,
+        "text": "Objective We evaluated whether a compact set of conventional magnetic resonance imaging markers, analyzed with supervised machine-learning, can assist in the diagnosis of idiopathic intracranial hypertension in children presenting with headache.",
+        "type": "I"
+      },
+      {
+        "nodeID": 9,
+        "text": "Materials and methods In this retrospective single-center study, 62 pediatric patients with idiopathic intracranial hypertension and 62 headache controls without papilledema or structural pathology were analyzed.",
+        "type": "L"
+      },
+      {
+        "nodeID": 10,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 11,
+        "text": "Materials and methods In this retrospective single-center study, 62 pediatric patients with idiopathic intracranial hypertension and 62 headache controls without papilledema or structural pathology were analyzed.",
+        "type": "I"
+      },
+      {
+        "nodeID": 12,
+        "text": "All lumbar puncture procedures in the idiopathic intracranial hypertension group were performed under benzodiazepine sedation.",
+        "type": "L"
+      },
+      {
+        "nodeID": 13,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 14,
+        "text": "All lumbar puncture procedures in the idiopathic intracranial hypertension group were performed under benzodiazepine sedation.",
+        "type": "I"
+      },
+      {
+        "nodeID": 15,
+        "text": "Twenty-four demographic and quantitative MRI features (optic nerve sheath and globe metrics, pituitary measurements, venous sinus findings, and posterior fossa measures) were extracted.",
+        "type": "L"
+      },
+      {
+        "nodeID": 16,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 17,
+        "text": "Twenty-four demographic and quantitative MRI features (optic nerve sheath and globe metrics, pituitary measurements, venous sinus findings, and posterior fossa measures) were extracted.",
+        "type": "I"
+      },
+      {
+        "nodeID": 18,
+        "text": "Six classifiers (random forest, support vector machine, multilayer perceptron, XGBoost, k-nearest neighbors, and Bagging) were trained using repeated nested cross-validation with Bayesian hyperparameter optimization; performance was summarized on held-out folds.",
+        "type": "L"
+      },
+      {
+        "nodeID": 19,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 20,
+        "text": "Six classifiers (random forest, support vector machine, multilayer perceptron, XGBoost, k-nearest neighbors, and Bagging) were trained using repeated nested cross-validation with Bayesian hyperparameter optimization; performance was summarized on held-out folds.",
+        "type": "I"
+      },
+      {
+        "nodeID": 21,
+        "text": "Results Across models, accuracies were approximately 0.70-0.74, sensitivities approximately 0.64-0.72, and specificities approximately 0.69-0.84; among non-support vector machine models, the area under the receiver operating characteristic curve was approximately 0.80-0.82.",
+        "type": "L"
+      },
+      {
+        "nodeID": 22,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 23,
+        "text": "Results Across models, accuracies were approximately 0.70-0.74, sensitivities approximately 0.64-0.72, and specificities approximately 0.69-0.84; among non-support vector machine models, the area under the receiver operating characteristic curve was approximately 0.80-0.82.",
+        "type": "I"
+      },
+      {
+        "nodeID": 24,
+        "text": "Feature selection consistently retained anatomically plausible markers, led by optic nerve sheath measurements, posterior globe flattening, pituitary/sella configuration, and venous sinus abnormalities.",
+        "type": "L"
+      },
+      {
+        "nodeID": 25,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 26,
+        "text": "Feature selection consistently retained anatomically plausible markers, led by optic nerve sheath measurements, posterior globe flattening, pituitary/sella configuration, and venous sinus abnormalities.",
+        "type": "I"
+      },
+      {
+        "nodeID": 27,
+        "text": "The resulting models generate uncalibrated predicted probabilities for",
+        "type": "L"
+      },
+      {
+        "nodeID": 28,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 29,
+        "text": "The resulting models generate uncalibrated predicted probabilities for",
+        "type": "I"
+      },
+      {
+        "nodeID": 30,
+        "text": "The pseudotumor cerebri syndrome embraces disorders characterised by raised intracranial pressure, where the commonest symptom is headache (90%).",
+        "type": "L"
+      },
+      {
+        "nodeID": 31,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 32,
+        "text": "The pseudotumor cerebri syndrome embraces disorders characterised by raised intracranial pressure, where the commonest symptom is headache (90%).",
+        "type": "I"
+      },
+      {
+        "nodeID": 33,
+        "text": "Idiopathic intracranial hypertension without papilloedema (IIHWOP) is increasingly recognised as a source of refractory headache symptoms and resultant neurological disability.",
+        "type": "L"
+      },
+      {
+        "nodeID": 34,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 35,
+        "text": "Idiopathic intracranial hypertension without papilloedema (IIHWOP) is increasingly recognised as a source of refractory headache symptoms and resultant neurological disability.",
+        "type": "I"
+      },
+      {
+        "nodeID": 36,
+        "text": "Although the majority of patients with IIHWOP are phenotypically similar to those with idiopathic intracranial hypertension (IIH), it remains uncertain as to whether IIHWOP is nosologically distinct from IIH.",
+        "type": "L"
+      },
+      {
+        "nodeID": 37,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 38,
+        "text": "Although the majority of patients with IIHWOP are phenotypically similar to those with idiopathic intracranial hypertension (IIH), it remains uncertain as to whether IIHWOP is nosologically distinct from IIH.",
+        "type": "I"
+      },
+      {
+        "nodeID": 39,
+        "text": "The incidence, prevalence, and the degree of association with the world-wide obesity epidemic is unknown.",
+        "type": "L"
+      },
+      {
+        "nodeID": 40,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 41,
+        "text": "The incidence, prevalence, and the degree of association with the world-wide obesity epidemic is unknown.",
+        "type": "I"
+      },
+      {
+        "nodeID": 42,
+        "text": "Establishing a diagnosis of IIHWOP can be challenging, as often lumbar puncture is not routinely part of the work-up for refractory headaches.",
+        "type": "L"
+      },
+      {
+        "nodeID": 43,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 44,
+        "text": "Establishing a diagnosis of IIHWOP can be challenging, as often lumbar puncture is not routinely part of the work-up for refractory headaches.",
+        "type": "I"
+      },
+      {
+        "nodeID": 45,
+        "text": "There are published diagnostic criteria for IIHWOP; however, some report uncertainty regarding a pathologically acceptable cut off for a raised lumbar puncture opening pressure, which is a key criterion.",
+        "type": "L"
+      },
+      {
+        "nodeID": 46,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 47,
+        "text": "There are published diagnostic criteria for IIHWOP; however, some report uncertainty regarding a pathologically acceptable cut off for a raised lumbar puncture opening pressure, which is a key criterion.",
+        "type": "I"
+      },
+      {
+        "nodeID": 48,
+        "text": "The literature provides little information to help guide clinicians in managing patients with IIHWOP.",
+        "type": "L"
+      },
+      {
+        "nodeID": 49,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 50,
+        "text": "The literature provides little information to help guide clinicians in managing patients with IIHWOP.",
+        "type": "I"
+      },
+      {
+        "nodeID": 51,
+        "text": "Further research is therefore needed to better understand the mechanisms that drive the development of chronic daily headaches and a relationship to intracranial pressure; and indeed, whether such patients would benefit from therapies to lower intracranial pressure.",
+        "type": "L"
+      },
+      {
+        "nodeID": 52,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 53,
+        "text": "Further research is therefore needed to better understand the mechanisms that drive the development of chronic daily headaches and a relationship to intracranial pressure; and indeed, whether such patients would benefit from therapies to lower intracranial pressure.",
+        "type": "I"
+      },
+      {
+        "nodeID": 54,
+        "text": "The aim of this narrative review was to perform a detailed search of the scientific literature and provide a summary of historic and current opinion regarding IIHWOP.",
+        "type": "L"
+      },
+      {
+        "nodeID": 55,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 56,
+        "text": "The aim of this narrative review was to perform a detailed search of the scientific literature and provide a summary of historic and current opinion regarding IIHWOP.",
+        "type": "I"
+      },
+      {
+        "nodeID": 57,
+        "text": "Background Idiopathic Intracranial Hypertension (IIH) is characterized by an elevation of intracranial pressure (ICP no identifiable cause.",
+        "type": "L"
+      },
+      {
+        "nodeID": 58,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 59,
+        "text": "Background Idiopathic Intracranial Hypertension (IIH) is characterized by an elevation of intracranial pressure (ICP no identifiable cause.",
+        "type": "I"
+      },
+      {
+        "nodeID": 60,
+        "text": "The aetiology remains largely unknown, however observations made in a number of recent clinical studies are increasing the understanding of the disease and now provide the basis for evidence-based treatment strategies.",
+        "type": "L"
+      },
+      {
+        "nodeID": 61,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 62,
+        "text": "The aetiology remains largely unknown, however observations made in a number of recent clinical studies are increasing the understanding of the disease and now provide the basis for evidence-based treatment strategies.",
+        "type": "I"
+      },
+      {
+        "nodeID": 63,
+        "text": "Methods The Embase, CDSR, CENTRAL, DARE and MEDLINE databases were searched up to 1st June 2018.",
+        "type": "L"
+      },
+      {
+        "nodeID": 64,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 65,
+        "text": "Methods The Embase, CDSR, CENTRAL, DARE and MEDLINE databases were searched up to 1st June 2018.",
+        "type": "I"
+      },
+      {
+        "nodeID": 66,
+        "text": "We analyzed randomized controlled trials and systematic reviews that investigate IIH.",
+        "type": "L"
+      },
+      {
+        "nodeID": 67,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 68,
+        "text": "We analyzed randomized controlled trials and systematic reviews that investigate IIH.",
+        "type": "I"
+      },
+      {
+        "nodeID": 69,
+        "text": "Results Diagnostic uncertainty, headache morbidity and visual loss are among the highest concerns of clinicians and patients in this disease area.",
+        "type": "L"
+      },
+      {
+        "nodeID": 70,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 71,
+        "text": "Results Diagnostic uncertainty, headache morbidity and visual loss are among the highest concerns of clinicians and patients in this disease area.",
+        "type": "I"
+      },
+      {
+        "nodeID": 72,
+        "text": "Research in this field is infrequent due to the rarity of the disease and the lack of understanding of the underlying pathology.",
+        "type": "L"
+      },
+      {
+        "nodeID": 73,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 74,
+        "text": "Research in this field is infrequent due to the rarity of the disease and the lack of understanding of the underlying pathology.",
+        "type": "I"
+      },
+      {
+        "nodeID": 75,
+        "text": "Conclusions This European Headache Federation consensus paper provides evidence-based recommendations and practical advice on the investigation and management of IIH.",
+        "type": "L"
+      },
+      {
+        "nodeID": 76,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 77,
+        "text": "Conclusions This European Headache Federation consensus paper provides evidence-based recommendations and practical advice on the investigation and management of IIH.",
+        "type": "I"
+      },
+      {
+        "nodeID": 78,
+        "text": "LP is mandatory in the diagnostic algorithm of IIH.",
+        "type": "L"
+      },
+      {
+        "nodeID": 79,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 80,
+        "text": "LP is mandatory in the diagnostic algorithm of IIH.",
+        "type": "I"
+      },
+      {
+        "nodeID": 81,
+        "text": "In addition to a normal CSF composition, diagnostic criteria require that opening pressure, which should be measured in the lateral decubitus position with stretched legs and without sedative medications, should not exceed 25 cmH2O in adults and 28 cmH2O in children [2, 58, 59].",
+        "type": "L"
+      },
+      {
+        "nodeID": 82,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 83,
+        "text": "In addition to a normal CSF composition, diagnostic criteria require that opening pressure, which should be measured in the lateral decubitus position with stretched legs and without sedative medications, should not exceed 25 cmH2O in adults and 28 cmH2O in children [2, 58, 59].",
+        "type": "I"
+      },
+      {
+        "nodeID": 84,
+        "text": "Increases of ICP may also occur intermittently, in particular in IIH patients without papilloedema [60, 61].",
+        "type": "L"
+      },
+      {
+        "nodeID": 85,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 86,
+        "text": "Increases of ICP may also occur intermittently, in particular in IIH patients without papilloedema [60, 61].",
+        "type": "I"
+      },
+      {
+        "nodeID": 87,
+        "text": "Therefore, if IIH is suspected but opening pressure lies within the normal range during the initial assessment, a second measurement or even continuous monitoring could be considered [61–63].",
+        "type": "L"
+      },
+      {
+        "nodeID": 88,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 89,
+        "text": "Therefore, if IIH is suspected but opening pressure lies within the normal range during the initial assessment, a second measurement or even continuous monitoring could be considered [61–63].",
+        "type": "I"
+      },
+      {
+        "nodeID": 90,
+        "text": "Conversely, pressures above 25 cmH2O can occur in normality [64], with pressures in the range 25–30 cmH2O constituting a grey area that could be pathological or normal and should be interpreted with caution [43].",
+        "type": "L"
+      },
+      {
+        "nodeID": 91,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 92,
+        "text": "Conversely, pressures above 25 cmH2O can occur in normality [64], with pressures in the range 25–30 cmH2O constituting a grey area that could be pathological or normal and should be interpreted with caution [43].",
+        "type": "I"
+      },
+      {
+        "nodeID": 93,
+        "text": "Patients with pressures in this “grey zone” should be evaluated cautiously to ensure they meet the other aspects of the IIH diagnostic criteria [43].",
+        "type": "L"
+      },
+      {
+        "nodeID": 94,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 95,
+        "text": "Patients with pressures in this “grey zone” should be evaluated cautiously to ensure they meet the other aspects of the IIH diagnostic criteria [43].",
+        "type": "I"
+      },
+      {
+        "nodeID": 96,
+        "text": "decision support rather than binary diagnostic labels.",
+        "type": "L"
+      },
+      {
+        "nodeID": 97,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 98,
+        "text": "decision support rather than binary diagnostic labels.",
+        "type": "I"
+      },
+      {
+        "nodeID": 99,
+        "text": "Performance was estimated across repeated validation splits.",
+        "type": "L"
+      },
+      {
+        "nodeID": 100,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 101,
+        "text": "Performance was estimated across repeated validation splits.",
+        "type": "I"
+      },
+      {
+        "nodeID": 102,
+        "text": "Conclusion Machine-learning applied to routinely obtainable MRI markers yields moderate diagnostic performance for pediatric idiopathic intracranial hypertension.",
+        "type": "L"
+      },
+      {
+        "nodeID": 103,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 104,
+        "text": "Conclusion Machine-learning applied to routinely obtainable MRI markers yields moderate diagnostic performance for pediatric idiopathic intracranial hypertension.",
+        "type": "I"
+      },
+      {
+        "nodeID": 105,
+        "text": "Given that lumbar puncture remains the gold standard, these models are intended as decision-support tools to complement clinical assessment.",
+        "type": "L"
+      },
+      {
+        "nodeID": 106,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 107,
+        "text": "Given that lumbar puncture remains the gold standard, these models are intended as decision-support tools to complement clinical assessment.",
+        "type": "I"
+      },
+      {
+        "nodeID": 108,
+        "text": "The entire clinical syndrome of IIH is defined in the diagnostic criteria established by Friedman et al.",
+        "type": "L"
+      },
+      {
+        "nodeID": 109,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 110,
+        "text": "The entire clinical syndrome of IIH is defined in the diagnostic criteria established by Friedman et al.",
+        "type": "I"
+      },
+      {
+        "nodeID": 111,
+        "text": "[2] (Fig. 1) whereas the associated headache is defined in the Headache Classification of the International Headache Society (IHS)",
+        "type": "L"
+      },
+      {
+        "nodeID": 112,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 113,
+        "text": "[2] (Fig. 1) whereas the associated headache is defined in the Headache Classification of the International Headache Society (IHS)",
+        "type": "I"
+      },
+      {
+        "nodeID": 114,
+        "text": "[3] (Table 1).",
+        "type": "L"
+      },
+      {
+        "nodeID": 115,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 116,
+        "text": "[3] (Table 1).",
+        "type": "I"
+      },
+      {
+        "nodeID": 117,
+        "text": "The term ‘pseudotumor cerebri’, in the past commonly used as a synonym for IIH, is now used as an umbrella term that describes the chronic elevation of ICP regardless of its aetiology and further subdivides in the primary (IIH) and secondary forms [2].",
+        "type": "L"
+      },
+      {
+        "nodeID": 118,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 119,
+        "text": "The term ‘pseudotumor cerebri’, in the past commonly used as a synonym for IIH, is now used as an umbrella term that describes the chronic elevation of ICP regardless of its aetiology and further subdivides in the primary (IIH) and secondary forms [2].",
+        "type": "I"
+      },
+      {
+        "nodeID": 120,
+        "text": "The remit of this manuscript will exclusively focus on the diagnostic and therapeutic algorithm of primary IIH.",
+        "type": "L"
+      },
+      {
+        "nodeID": 121,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 122,
+        "text": "The remit of this manuscript will exclusively focus on the diagnostic and therapeutic algorithm of primary IIH.",
+        "type": "I"
+      },
+      {
+        "nodeID": 123,
+        "text": "The diagnostic criteria for definite IIHWOP are the same as for IIH, except there is no papilloedema, but unilateral or bilateral sixth nerve palsies may be present.",
+        "type": "L"
+      },
+      {
+        "nodeID": 124,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 125,
+        "text": "The diagnostic criteria for definite IIHWOP are the same as for IIH, except there is no papilloedema, but unilateral or bilateral sixth nerve palsies may be present.",
+        "type": "I"
+      },
+      {
+        "nodeID": 126,
+        "text": "A diagnosis of possible IIHWOP can be made without the presence of unilateral or bilateral sixth nerve palsies, however in this case at least 3 out of the following 4 features on brain imaging need to be present: an empty sella, flattening of the eye globe, widening of the space around the optic nerve and/or transverse venous sinus stenosis [2].",
+        "type": "L"
+      },
+      {
+        "nodeID": 127,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 128,
+        "text": "A diagnosis of possible IIHWOP can be made without the presence of unilateral or bilateral sixth nerve palsies, however in this case at least 3 out of the following 4 features on brain imaging need to be present: an empty sella, flattening of the eye globe, widening of the space around the optic nerve and/or transverse venous sinus stenosis [2].",
+        "type": "I"
+      },
+      {
+        "nodeID": 129,
+        "text": "In patients with IIHWOP risk of vision loss has not been identified and does not seem to develop over the disease course.",
+        "type": "L"
+      },
+      {
+        "nodeID": 130,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 131,
+        "text": "In patients with IIHWOP risk of vision loss has not been identified and does not seem to develop over the disease course.",
+        "type": "I"
+      },
+      {
+        "nodeID": 132,
+        "text": "The commonest symptoms of IIHWOP include headache, pulsatile tinnitus, visual phenomena such as visual obscurations, blurred vision, photopsia and diplopia (due to sixth nerve palsy)",
+        "type": "L"
+      },
+      {
+        "nodeID": 133,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 134,
+        "text": "The commonest symptoms of IIHWOP include headache, pulsatile tinnitus, visual phenomena such as visual obscurations, blurred vision, photopsia and diplopia (due to sixth nerve palsy)",
+        "type": "I"
+      },
+      {
+        "nodeID": 135,
+        "text": "[27].",
+        "type": "L"
+      },
+      {
+        "nodeID": 136,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 137,
+        "text": "[27].",
+        "type": "I"
+      },
+      {
+        "nodeID": 138,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 139,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 140,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 141,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 142,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 143,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 144,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 145,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 146,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 147,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 148,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 149,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 150,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 151,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 152,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 153,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 154,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 155,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 156,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 157,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 158,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 159,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 160,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 161,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 162,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 163,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 164,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 165,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 166,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 167,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 168,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 169,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 170,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 171,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 172,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 173,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 174,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 175,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 176,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 177,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 178,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 179,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 180,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 181,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 182,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 183,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 184,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 185,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 186,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 187,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 188,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 189,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 190,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 191,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 192,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 193,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 194,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 195,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 196,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 197,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 198,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 199,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 200,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 201,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 202,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 203,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 204,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 205,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 206,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 207,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 208,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 209,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 210,
+        "text": "Default Conflict",
+        "type": "CA"
+      },
+      {
+        "nodeID": 211,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 212,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 213,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 214,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 215,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 216,
+        "text": "Default Conflict",
+        "type": "CA"
+      },
+      {
+        "nodeID": 217,
+        "text": "Default Conflict",
+        "type": "CA"
+      },
+      {
+        "nodeID": 218,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 219,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 220,
+        "text": "Default Conflict",
+        "type": "CA"
+      },
+      {
+        "nodeID": 221,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 222,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 223,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 224,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 225,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 226,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 227,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 228,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 229,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 230,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 231,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 232,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 233,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 234,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 235,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 236,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 237,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 238,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 239,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 240,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 241,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 242,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 243,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 244,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 245,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 246,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 247,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 248,
+        "text": "Default Conflict",
+        "type": "CA"
+      },
+      {
+        "nodeID": 249,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 250,
+        "text": "Default Conflict",
+        "type": "CA"
+      },
+      {
+        "nodeID": 251,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 252,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 253,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 254,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 255,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 256,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 257,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 258,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 259,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 260,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 261,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 262,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 263,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 264,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 265,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 266,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 267,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 268,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 269,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 270,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 271,
+        "text": "Default Inference",
+        "type": "RA"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 1
+      },
+      {
+        "edgeID": 1,
+        "fromID": 1,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 3,
+        "toID": 4
+      },
+      {
+        "edgeID": 3,
+        "fromID": 4,
+        "toID": 5
+      },
+      {
+        "edgeID": 4,
+        "fromID": 6,
+        "toID": 7
+      },
+      {
+        "edgeID": 5,
+        "fromID": 7,
+        "toID": 8
+      },
+      {
+        "edgeID": 6,
+        "fromID": 9,
+        "toID": 10
+      },
+      {
+        "edgeID": 7,
+        "fromID": 10,
+        "toID": 11
+      },
+      {
+        "edgeID": 8,
+        "fromID": 12,
+        "toID": 13
+      },
+      {
+        "edgeID": 9,
+        "fromID": 13,
+        "toID": 14
+      },
+      {
+        "edgeID": 10,
+        "fromID": 15,
+        "toID": 16
+      },
+      {
+        "edgeID": 11,
+        "fromID": 16,
+        "toID": 17
+      },
+      {
+        "edgeID": 12,
+        "fromID": 18,
+        "toID": 19
+      },
+      {
+        "edgeID": 13,
+        "fromID": 19,
+        "toID": 20
+      },
+      {
+        "edgeID": 14,
+        "fromID": 21,
+        "toID": 22
+      },
+      {
+        "edgeID": 15,
+        "fromID": 22,
+        "toID": 23
+      },
+      {
+        "edgeID": 16,
+        "fromID": 24,
+        "toID": 25
+      },
+      {
+        "edgeID": 17,
+        "fromID": 25,
+        "toID": 26
+      },
+      {
+        "edgeID": 18,
+        "fromID": 27,
+        "toID": 28
+      },
+      {
+        "edgeID": 19,
+        "fromID": 28,
+        "toID": 29
+      },
+      {
+        "edgeID": 20,
+        "fromID": 30,
+        "toID": 31
+      },
+      {
+        "edgeID": 21,
+        "fromID": 31,
+        "toID": 32
+      },
+      {
+        "edgeID": 22,
+        "fromID": 33,
+        "toID": 34
+      },
+      {
+        "edgeID": 23,
+        "fromID": 34,
+        "toID": 35
+      },
+      {
+        "edgeID": 24,
+        "fromID": 36,
+        "toID": 37
+      },
+      {
+        "edgeID": 25,
+        "fromID": 37,
+        "toID": 38
+      },
+      {
+        "edgeID": 26,
+        "fromID": 39,
+        "toID": 40
+      },
+      {
+        "edgeID": 27,
+        "fromID": 40,
+        "toID": 41
+      },
+      {
+        "edgeID": 28,
+        "fromID": 42,
+        "toID": 43
+      },
+      {
+        "edgeID": 29,
+        "fromID": 43,
+        "toID": 44
+      },
+      {
+        "edgeID": 30,
+        "fromID": 45,
+        "toID": 46
+      },
+      {
+        "edgeID": 31,
+        "fromID": 46,
+        "toID": 47
+      },
+      {
+        "edgeID": 32,
+        "fromID": 48,
+        "toID": 49
+      },
+      {
+        "edgeID": 33,
+        "fromID": 49,
+        "toID": 50
+      },
+      {
+        "edgeID": 34,
+        "fromID": 51,
+        "toID": 52
+      },
+      {
+        "edgeID": 35,
+        "fromID": 52,
+        "toID": 53
+      },
+      {
+        "edgeID": 36,
+        "fromID": 54,
+        "toID": 55
+      },
+      {
+        "edgeID": 37,
+        "fromID": 55,
+        "toID": 56
+      },
+      {
+        "edgeID": 38,
+        "fromID": 57,
+        "toID": 58
+      },
+      {
+        "edgeID": 39,
+        "fromID": 58,
+        "toID": 59
+      },
+      {
+        "edgeID": 40,
+        "fromID": 60,
+        "toID": 61
+      },
+      {
+        "edgeID": 41,
+        "fromID": 61,
+        "toID": 62
+      },
+      {
+        "edgeID": 42,
+        "fromID": 63,
+        "toID": 64
+      },
+      {
+        "edgeID": 43,
+        "fromID": 64,
+        "toID": 65
+      },
+      {
+        "edgeID": 44,
+        "fromID": 66,
+        "toID": 67
+      },
+      {
+        "edgeID": 45,
+        "fromID": 67,
+        "toID": 68
+      },
+      {
+        "edgeID": 46,
+        "fromID": 69,
+        "toID": 70
+      },
+      {
+        "edgeID": 47,
+        "fromID": 70,
+        "toID": 71
+      },
+      {
+        "edgeID": 48,
+        "fromID": 72,
+        "toID": 73
+      },
+      {
+        "edgeID": 49,
+        "fromID": 73,
+        "toID": 74
+      },
+      {
+        "edgeID": 50,
+        "fromID": 75,
+        "toID": 76
+      },
+      {
+        "edgeID": 51,
+        "fromID": 76,
+        "toID": 77
+      },
+      {
+        "edgeID": 52,
+        "fromID": 78,
+        "toID": 79
+      },
+      {
+        "edgeID": 53,
+        "fromID": 79,
+        "toID": 80
+      },
+      {
+        "edgeID": 54,
+        "fromID": 81,
+        "toID": 82
+      },
+      {
+        "edgeID": 55,
+        "fromID": 82,
+        "toID": 83
+      },
+      {
+        "edgeID": 56,
+        "fromID": 84,
+        "toID": 85
+      },
+      {
+        "edgeID": 57,
+        "fromID": 85,
+        "toID": 86
+      },
+      {
+        "edgeID": 58,
+        "fromID": 87,
+        "toID": 88
+      },
+      {
+        "edgeID": 59,
+        "fromID": 88,
+        "toID": 89
+      },
+      {
+        "edgeID": 60,
+        "fromID": 90,
+        "toID": 91
+      },
+      {
+        "edgeID": 61,
+        "fromID": 91,
+        "toID": 92
+      },
+      {
+        "edgeID": 62,
+        "fromID": 93,
+        "toID": 94
+      },
+      {
+        "edgeID": 63,
+        "fromID": 94,
+        "toID": 95
+      },
+      {
+        "edgeID": 64,
+        "fromID": 96,
+        "toID": 97
+      },
+      {
+        "edgeID": 65,
+        "fromID": 97,
+        "toID": 98
+      },
+      {
+        "edgeID": 66,
+        "fromID": 99,
+        "toID": 100
+      },
+      {
+        "edgeID": 67,
+        "fromID": 100,
+        "toID": 101
+      },
+      {
+        "edgeID": 68,
+        "fromID": 102,
+        "toID": 103
+      },
+      {
+        "edgeID": 69,
+        "fromID": 103,
+        "toID": 104
+      },
+      {
+        "edgeID": 70,
+        "fromID": 105,
+        "toID": 106
+      },
+      {
+        "edgeID": 71,
+        "fromID": 106,
+        "toID": 107
+      },
+      {
+        "edgeID": 72,
+        "fromID": 108,
+        "toID": 109
+      },
+      {
+        "edgeID": 73,
+        "fromID": 109,
+        "toID": 110
+      },
+      {
+        "edgeID": 74,
+        "fromID": 111,
+        "toID": 112
+      },
+      {
+        "edgeID": 75,
+        "fromID": 112,
+        "toID": 113
+      },
+      {
+        "edgeID": 76,
+        "fromID": 114,
+        "toID": 115
+      },
+      {
+        "edgeID": 77,
+        "fromID": 115,
+        "toID": 116
+      },
+      {
+        "edgeID": 78,
+        "fromID": 117,
+        "toID": 118
+      },
+      {
+        "edgeID": 79,
+        "fromID": 118,
+        "toID": 119
+      },
+      {
+        "edgeID": 80,
+        "fromID": 120,
+        "toID": 121
+      },
+      {
+        "edgeID": 81,
+        "fromID": 121,
+        "toID": 122
+      },
+      {
+        "edgeID": 82,
+        "fromID": 123,
+        "toID": 124
+      },
+      {
+        "edgeID": 83,
+        "fromID": 124,
+        "toID": 125
+      },
+      {
+        "edgeID": 84,
+        "fromID": 126,
+        "toID": 127
+      },
+      {
+        "edgeID": 85,
+        "fromID": 127,
+        "toID": 128
+      },
+      {
+        "edgeID": 86,
+        "fromID": 129,
+        "toID": 130
+      },
+      {
+        "edgeID": 87,
+        "fromID": 130,
+        "toID": 131
+      },
+      {
+        "edgeID": 88,
+        "fromID": 132,
+        "toID": 133
+      },
+      {
+        "edgeID": 89,
+        "fromID": 133,
+        "toID": 134
+      },
+      {
+        "edgeID": 90,
+        "fromID": 135,
+        "toID": 136
+      },
+      {
+        "edgeID": 91,
+        "fromID": 136,
+        "toID": 137
+      },
+      {
+        "edgeID": 92,
+        "fromID": 5,
+        "toID": 138
+      },
+      {
+        "edgeID": 93,
+        "fromID": 138,
+        "toID": 8
+      },
+      {
+        "edgeID": 94,
+        "fromID": 5,
+        "toID": 139
+      },
+      {
+        "edgeID": 95,
+        "fromID": 139,
+        "toID": 11
+      },
+      {
+        "edgeID": 96,
+        "fromID": 5,
+        "toID": 140
+      },
+      {
+        "edgeID": 97,
+        "fromID": 140,
+        "toID": 14
+      },
+      {
+        "edgeID": 98,
+        "fromID": 5,
+        "toID": 141
+      },
+      {
+        "edgeID": 99,
+        "fromID": 141,
+        "toID": 17
+      },
+      {
+        "edgeID": 100,
+        "fromID": 5,
+        "toID": 142
+      },
+      {
+        "edgeID": 101,
+        "fromID": 142,
+        "toID": 20
+      },
+      {
+        "edgeID": 102,
+        "fromID": 5,
+        "toID": 143
+      },
+      {
+        "edgeID": 103,
+        "fromID": 143,
+        "toID": 23
+      },
+      {
+        "edgeID": 104,
+        "fromID": 5,
+        "toID": 144
+      },
+      {
+        "edgeID": 105,
+        "fromID": 144,
+        "toID": 26
+      },
+      {
+        "edgeID": 106,
+        "fromID": 5,
+        "toID": 145
+      },
+      {
+        "edgeID": 107,
+        "fromID": 145,
+        "toID": 29
+      },
+      {
+        "edgeID": 108,
+        "fromID": 8,
+        "toID": 146
+      },
+      {
+        "edgeID": 109,
+        "fromID": 146,
+        "toID": 11
+      },
+      {
+        "edgeID": 110,
+        "fromID": 8,
+        "toID": 147
+      },
+      {
+        "edgeID": 111,
+        "fromID": 147,
+        "toID": 14
+      },
+      {
+        "edgeID": 112,
+        "fromID": 8,
+        "toID": 148
+      },
+      {
+        "edgeID": 113,
+        "fromID": 148,
+        "toID": 17
+      },
+      {
+        "edgeID": 114,
+        "fromID": 8,
+        "toID": 149
+      },
+      {
+        "edgeID": 115,
+        "fromID": 149,
+        "toID": 20
+      },
+      {
+        "edgeID": 116,
+        "fromID": 8,
+        "toID": 150
+      },
+      {
+        "edgeID": 117,
+        "fromID": 150,
+        "toID": 23
+      },
+      {
+        "edgeID": 118,
+        "fromID": 8,
+        "toID": 151
+      },
+      {
+        "edgeID": 119,
+        "fromID": 151,
+        "toID": 26
+      },
+      {
+        "edgeID": 120,
+        "fromID": 8,
+        "toID": 152
+      },
+      {
+        "edgeID": 121,
+        "fromID": 152,
+        "toID": 29
+      },
+      {
+        "edgeID": 122,
+        "fromID": 11,
+        "toID": 153
+      },
+      {
+        "edgeID": 123,
+        "fromID": 153,
+        "toID": 14
+      },
+      {
+        "edgeID": 124,
+        "fromID": 11,
+        "toID": 154
+      },
+      {
+        "edgeID": 125,
+        "fromID": 154,
+        "toID": 17
+      },
+      {
+        "edgeID": 126,
+        "fromID": 11,
+        "toID": 155
+      },
+      {
+        "edgeID": 127,
+        "fromID": 155,
+        "toID": 20
+      },
+      {
+        "edgeID": 128,
+        "fromID": 11,
+        "toID": 156
+      },
+      {
+        "edgeID": 129,
+        "fromID": 156,
+        "toID": 23
+      },
+      {
+        "edgeID": 130,
+        "fromID": 11,
+        "toID": 157
+      },
+      {
+        "edgeID": 131,
+        "fromID": 157,
+        "toID": 26
+      },
+      {
+        "edgeID": 132,
+        "fromID": 11,
+        "toID": 158
+      },
+      {
+        "edgeID": 133,
+        "fromID": 158,
+        "toID": 29
+      },
+      {
+        "edgeID": 134,
+        "fromID": 14,
+        "toID": 159
+      },
+      {
+        "edgeID": 135,
+        "fromID": 159,
+        "toID": 17
+      },
+      {
+        "edgeID": 136,
+        "fromID": 14,
+        "toID": 160
+      },
+      {
+        "edgeID": 137,
+        "fromID": 160,
+        "toID": 20
+      },
+      {
+        "edgeID": 138,
+        "fromID": 14,
+        "toID": 161
+      },
+      {
+        "edgeID": 139,
+        "fromID": 161,
+        "toID": 23
+      },
+      {
+        "edgeID": 140,
+        "fromID": 14,
+        "toID": 162
+      },
+      {
+        "edgeID": 141,
+        "fromID": 162,
+        "toID": 26
+      },
+      {
+        "edgeID": 142,
+        "fromID": 14,
+        "toID": 163
+      },
+      {
+        "edgeID": 143,
+        "fromID": 163,
+        "toID": 29
+      },
+      {
+        "edgeID": 144,
+        "fromID": 17,
+        "toID": 164
+      },
+      {
+        "edgeID": 145,
+        "fromID": 164,
+        "toID": 20
+      },
+      {
+        "edgeID": 146,
+        "fromID": 17,
+        "toID": 165
+      },
+      {
+        "edgeID": 147,
+        "fromID": 165,
+        "toID": 23
+      },
+      {
+        "edgeID": 148,
+        "fromID": 17,
+        "toID": 166
+      },
+      {
+        "edgeID": 149,
+        "fromID": 166,
+        "toID": 26
+      },
+      {
+        "edgeID": 150,
+        "fromID": 17,
+        "toID": 167
+      },
+      {
+        "edgeID": 151,
+        "fromID": 167,
+        "toID": 29
+      },
+      {
+        "edgeID": 152,
+        "fromID": 20,
+        "toID": 168
+      },
+      {
+        "edgeID": 153,
+        "fromID": 168,
+        "toID": 23
+      },
+      {
+        "edgeID": 154,
+        "fromID": 20,
+        "toID": 169
+      },
+      {
+        "edgeID": 155,
+        "fromID": 169,
+        "toID": 26
+      },
+      {
+        "edgeID": 156,
+        "fromID": 20,
+        "toID": 170
+      },
+      {
+        "edgeID": 157,
+        "fromID": 170,
+        "toID": 29
+      },
+      {
+        "edgeID": 158,
+        "fromID": 23,
+        "toID": 171
+      },
+      {
+        "edgeID": 159,
+        "fromID": 171,
+        "toID": 26
+      },
+      {
+        "edgeID": 160,
+        "fromID": 23,
+        "toID": 172
+      },
+      {
+        "edgeID": 161,
+        "fromID": 172,
+        "toID": 29
+      },
+      {
+        "edgeID": 162,
+        "fromID": 26,
+        "toID": 173
+      },
+      {
+        "edgeID": 163,
+        "fromID": 173,
+        "toID": 29
+      },
+      {
+        "edgeID": 164,
+        "fromID": 32,
+        "toID": 174
+      },
+      {
+        "edgeID": 165,
+        "fromID": 174,
+        "toID": 35
+      },
+      {
+        "edgeID": 166,
+        "fromID": 32,
+        "toID": 175
+      },
+      {
+        "edgeID": 167,
+        "fromID": 175,
+        "toID": 38
+      },
+      {
+        "edgeID": 168,
+        "fromID": 32,
+        "toID": 176
+      },
+      {
+        "edgeID": 169,
+        "fromID": 176,
+        "toID": 41
+      },
+      {
+        "edgeID": 170,
+        "fromID": 32,
+        "toID": 177
+      },
+      {
+        "edgeID": 171,
+        "fromID": 177,
+        "toID": 44
+      },
+      {
+        "edgeID": 172,
+        "fromID": 32,
+        "toID": 178
+      },
+      {
+        "edgeID": 173,
+        "fromID": 178,
+        "toID": 47
+      },
+      {
+        "edgeID": 174,
+        "fromID": 32,
+        "toID": 179
+      },
+      {
+        "edgeID": 175,
+        "fromID": 179,
+        "toID": 50
+      },
+      {
+        "edgeID": 176,
+        "fromID": 32,
+        "toID": 180
+      },
+      {
+        "edgeID": 177,
+        "fromID": 180,
+        "toID": 53
+      },
+      {
+        "edgeID": 178,
+        "fromID": 32,
+        "toID": 181
+      },
+      {
+        "edgeID": 179,
+        "fromID": 181,
+        "toID": 56
+      },
+      {
+        "edgeID": 180,
+        "fromID": 35,
+        "toID": 182
+      },
+      {
+        "edgeID": 181,
+        "fromID": 182,
+        "toID": 38
+      },
+      {
+        "edgeID": 182,
+        "fromID": 35,
+        "toID": 183
+      },
+      {
+        "edgeID": 183,
+        "fromID": 183,
+        "toID": 41
+      },
+      {
+        "edgeID": 184,
+        "fromID": 35,
+        "toID": 184
+      },
+      {
+        "edgeID": 185,
+        "fromID": 184,
+        "toID": 44
+      },
+      {
+        "edgeID": 186,
+        "fromID": 35,
+        "toID": 185
+      },
+      {
+        "edgeID": 187,
+        "fromID": 185,
+        "toID": 47
+      },
+      {
+        "edgeID": 188,
+        "fromID": 35,
+        "toID": 186
+      },
+      {
+        "edgeID": 189,
+        "fromID": 186,
+        "toID": 50
+      },
+      {
+        "edgeID": 190,
+        "fromID": 35,
+        "toID": 187
+      },
+      {
+        "edgeID": 191,
+        "fromID": 187,
+        "toID": 53
+      },
+      {
+        "edgeID": 192,
+        "fromID": 35,
+        "toID": 188
+      },
+      {
+        "edgeID": 193,
+        "fromID": 188,
+        "toID": 56
+      },
+      {
+        "edgeID": 194,
+        "fromID": 38,
+        "toID": 189
+      },
+      {
+        "edgeID": 195,
+        "fromID": 189,
+        "toID": 41
+      },
+      {
+        "edgeID": 196,
+        "fromID": 38,
+        "toID": 190
+      },
+      {
+        "edgeID": 197,
+        "fromID": 190,
+        "toID": 44
+      },
+      {
+        "edgeID": 198,
+        "fromID": 38,
+        "toID": 191
+      },
+      {
+        "edgeID": 199,
+        "fromID": 191,
+        "toID": 47
+      },
+      {
+        "edgeID": 200,
+        "fromID": 38,
+        "toID": 192
+      },
+      {
+        "edgeID": 201,
+        "fromID": 192,
+        "toID": 50
+      },
+      {
+        "edgeID": 202,
+        "fromID": 38,
+        "toID": 193
+      },
+      {
+        "edgeID": 203,
+        "fromID": 193,
+        "toID": 53
+      },
+      {
+        "edgeID": 204,
+        "fromID": 38,
+        "toID": 194
+      },
+      {
+        "edgeID": 205,
+        "fromID": 194,
+        "toID": 56
+      },
+      {
+        "edgeID": 206,
+        "fromID": 41,
+        "toID": 195
+      },
+      {
+        "edgeID": 207,
+        "fromID": 195,
+        "toID": 44
+      },
+      {
+        "edgeID": 208,
+        "fromID": 41,
+        "toID": 196
+      },
+      {
+        "edgeID": 209,
+        "fromID": 196,
+        "toID": 47
+      },
+      {
+        "edgeID": 210,
+        "fromID": 41,
+        "toID": 197
+      },
+      {
+        "edgeID": 211,
+        "fromID": 197,
+        "toID": 50
+      },
+      {
+        "edgeID": 212,
+        "fromID": 41,
+        "toID": 198
+      },
+      {
+        "edgeID": 213,
+        "fromID": 198,
+        "toID": 53
+      },
+      {
+        "edgeID": 214,
+        "fromID": 41,
+        "toID": 199
+      },
+      {
+        "edgeID": 215,
+        "fromID": 199,
+        "toID": 56
+      },
+      {
+        "edgeID": 216,
+        "fromID": 44,
+        "toID": 200
+      },
+      {
+        "edgeID": 217,
+        "fromID": 200,
+        "toID": 47
+      },
+      {
+        "edgeID": 218,
+        "fromID": 44,
+        "toID": 201
+      },
+      {
+        "edgeID": 219,
+        "fromID": 201,
+        "toID": 50
+      },
+      {
+        "edgeID": 220,
+        "fromID": 44,
+        "toID": 202
+      },
+      {
+        "edgeID": 221,
+        "fromID": 202,
+        "toID": 53
+      },
+      {
+        "edgeID": 222,
+        "fromID": 44,
+        "toID": 203
+      },
+      {
+        "edgeID": 223,
+        "fromID": 203,
+        "toID": 56
+      },
+      {
+        "edgeID": 224,
+        "fromID": 47,
+        "toID": 204
+      },
+      {
+        "edgeID": 225,
+        "fromID": 204,
+        "toID": 50
+      },
+      {
+        "edgeID": 226,
+        "fromID": 47,
+        "toID": 205
+      },
+      {
+        "edgeID": 227,
+        "fromID": 205,
+        "toID": 53
+      },
+      {
+        "edgeID": 228,
+        "fromID": 47,
+        "toID": 206
+      },
+      {
+        "edgeID": 229,
+        "fromID": 206,
+        "toID": 56
+      },
+      {
+        "edgeID": 230,
+        "fromID": 50,
+        "toID": 207
+      },
+      {
+        "edgeID": 231,
+        "fromID": 207,
+        "toID": 53
+      },
+      {
+        "edgeID": 232,
+        "fromID": 50,
+        "toID": 208
+      },
+      {
+        "edgeID": 233,
+        "fromID": 208,
+        "toID": 56
+      },
+      {
+        "edgeID": 234,
+        "fromID": 53,
+        "toID": 209
+      },
+      {
+        "edgeID": 235,
+        "fromID": 209,
+        "toID": 56
+      },
+      {
+        "edgeID": 236,
+        "fromID": 59,
+        "toID": 210
+      },
+      {
+        "edgeID": 237,
+        "fromID": 210,
+        "toID": 62
+      },
+      {
+        "edgeID": 238,
+        "fromID": 59,
+        "toID": 211
+      },
+      {
+        "edgeID": 239,
+        "fromID": 211,
+        "toID": 65
+      },
+      {
+        "edgeID": 240,
+        "fromID": 59,
+        "toID": 212
+      },
+      {
+        "edgeID": 241,
+        "fromID": 212,
+        "toID": 68
+      },
+      {
+        "edgeID": 242,
+        "fromID": 59,
+        "toID": 213
+      },
+      {
+        "edgeID": 243,
+        "fromID": 213,
+        "toID": 71
+      },
+      {
+        "edgeID": 244,
+        "fromID": 59,
+        "toID": 214
+      },
+      {
+        "edgeID": 245,
+        "fromID": 214,
+        "toID": 74
+      },
+      {
+        "edgeID": 246,
+        "fromID": 59,
+        "toID": 215
+      },
+      {
+        "edgeID": 247,
+        "fromID": 215,
+        "toID": 77
+      },
+      {
+        "edgeID": 248,
+        "fromID": 62,
+        "toID": 216
+      },
+      {
+        "edgeID": 249,
+        "fromID": 216,
+        "toID": 65
+      },
+      {
+        "edgeID": 250,
+        "fromID": 62,
+        "toID": 217
+      },
+      {
+        "edgeID": 251,
+        "fromID": 217,
+        "toID": 68
+      },
+      {
+        "edgeID": 252,
+        "fromID": 62,
+        "toID": 218
+      },
+      {
+        "edgeID": 253,
+        "fromID": 218,
+        "toID": 71
+      },
+      {
+        "edgeID": 254,
+        "fromID": 62,
+        "toID": 219
+      },
+      {
+        "edgeID": 255,
+        "fromID": 219,
+        "toID": 74
+      },
+      {
+        "edgeID": 256,
+        "fromID": 62,
+        "toID": 220
+      },
+      {
+        "edgeID": 257,
+        "fromID": 220,
+        "toID": 77
+      },
+      {
+        "edgeID": 258,
+        "fromID": 65,
+        "toID": 221
+      },
+      {
+        "edgeID": 259,
+        "fromID": 221,
+        "toID": 68
+      },
+      {
+        "edgeID": 260,
+        "fromID": 65,
+        "toID": 222
+      },
+      {
+        "edgeID": 261,
+        "fromID": 222,
+        "toID": 71
+      },
+      {
+        "edgeID": 262,
+        "fromID": 65,
+        "toID": 223
+      },
+      {
+        "edgeID": 263,
+        "fromID": 223,
+        "toID": 74
+      },
+      {
+        "edgeID": 264,
+        "fromID": 65,
+        "toID": 224
+      },
+      {
+        "edgeID": 265,
+        "fromID": 224,
+        "toID": 77
+      },
+      {
+        "edgeID": 266,
+        "fromID": 68,
+        "toID": 225
+      },
+      {
+        "edgeID": 267,
+        "fromID": 225,
+        "toID": 71
+      },
+      {
+        "edgeID": 268,
+        "fromID": 68,
+        "toID": 226
+      },
+      {
+        "edgeID": 269,
+        "fromID": 226,
+        "toID": 74
+      },
+      {
+        "edgeID": 270,
+        "fromID": 68,
+        "toID": 227
+      },
+      {
+        "edgeID": 271,
+        "fromID": 227,
+        "toID": 77
+      },
+      {
+        "edgeID": 272,
+        "fromID": 71,
+        "toID": 228
+      },
+      {
+        "edgeID": 273,
+        "fromID": 228,
+        "toID": 74
+      },
+      {
+        "edgeID": 274,
+        "fromID": 71,
+        "toID": 229
+      },
+      {
+        "edgeID": 275,
+        "fromID": 229,
+        "toID": 77
+      },
+      {
+        "edgeID": 276,
+        "fromID": 74,
+        "toID": 230
+      },
+      {
+        "edgeID": 277,
+        "fromID": 230,
+        "toID": 77
+      },
+      {
+        "edgeID": 278,
+        "fromID": 80,
+        "toID": 231
+      },
+      {
+        "edgeID": 279,
+        "fromID": 231,
+        "toID": 83
+      },
+      {
+        "edgeID": 280,
+        "fromID": 80,
+        "toID": 232
+      },
+      {
+        "edgeID": 281,
+        "fromID": 232,
+        "toID": 86
+      },
+      {
+        "edgeID": 282,
+        "fromID": 80,
+        "toID": 233
+      },
+      {
+        "edgeID": 283,
+        "fromID": 233,
+        "toID": 89
+      },
+      {
+        "edgeID": 284,
+        "fromID": 80,
+        "toID": 234
+      },
+      {
+        "edgeID": 285,
+        "fromID": 234,
+        "toID": 92
+      },
+      {
+        "edgeID": 286,
+        "fromID": 80,
+        "toID": 235
+      },
+      {
+        "edgeID": 287,
+        "fromID": 235,
+        "toID": 95
+      },
+      {
+        "edgeID": 288,
+        "fromID": 83,
+        "toID": 236
+      },
+      {
+        "edgeID": 289,
+        "fromID": 236,
+        "toID": 86
+      },
+      {
+        "edgeID": 290,
+        "fromID": 83,
+        "toID": 237
+      },
+      {
+        "edgeID": 291,
+        "fromID": 237,
+        "toID": 89
+      },
+      {
+        "edgeID": 292,
+        "fromID": 83,
+        "toID": 238
+      },
+      {
+        "edgeID": 293,
+        "fromID": 238,
+        "toID": 92
+      },
+      {
+        "edgeID": 294,
+        "fromID": 83,
+        "toID": 239
+      },
+      {
+        "edgeID": 295,
+        "fromID": 239,
+        "toID": 95
+      },
+      {
+        "edgeID": 296,
+        "fromID": 86,
+        "toID": 240
+      },
+      {
+        "edgeID": 297,
+        "fromID": 240,
+        "toID": 89
+      },
+      {
+        "edgeID": 298,
+        "fromID": 86,
+        "toID": 241
+      },
+      {
+        "edgeID": 299,
+        "fromID": 241,
+        "toID": 92
+      },
+      {
+        "edgeID": 300,
+        "fromID": 86,
+        "toID": 242
+      },
+      {
+        "edgeID": 301,
+        "fromID": 242,
+        "toID": 95
+      },
+      {
+        "edgeID": 302,
+        "fromID": 89,
+        "toID": 243
+      },
+      {
+        "edgeID": 303,
+        "fromID": 243,
+        "toID": 92
+      },
+      {
+        "edgeID": 304,
+        "fromID": 89,
+        "toID": 244
+      },
+      {
+        "edgeID": 305,
+        "fromID": 244,
+        "toID": 95
+      },
+      {
+        "edgeID": 306,
+        "fromID": 92,
+        "toID": 245
+      },
+      {
+        "edgeID": 307,
+        "fromID": 245,
+        "toID": 95
+      },
+      {
+        "edgeID": 308,
+        "fromID": 98,
+        "toID": 246
+      },
+      {
+        "edgeID": 309,
+        "fromID": 246,
+        "toID": 101
+      },
+      {
+        "edgeID": 310,
+        "fromID": 98,
+        "toID": 247
+      },
+      {
+        "edgeID": 311,
+        "fromID": 247,
+        "toID": 104
+      },
+      {
+        "edgeID": 312,
+        "fromID": 98,
+        "toID": 248
+      },
+      {
+        "edgeID": 313,
+        "fromID": 248,
+        "toID": 107
+      },
+      {
+        "edgeID": 314,
+        "fromID": 101,
+        "toID": 249
+      },
+      {
+        "edgeID": 315,
+        "fromID": 249,
+        "toID": 104
+      },
+      {
+        "edgeID": 316,
+        "fromID": 101,
+        "toID": 250
+      },
+      {
+        "edgeID": 317,
+        "fromID": 250,
+        "toID": 107
+      },
+      {
+        "edgeID": 318,
+        "fromID": 104,
+        "toID": 251
+      },
+      {
+        "edgeID": 319,
+        "fromID": 251,
+        "toID": 107
+      },
+      {
+        "edgeID": 320,
+        "fromID": 110,
+        "toID": 252
+      },
+      {
+        "edgeID": 321,
+        "fromID": 252,
+        "toID": 113
+      },
+      {
+        "edgeID": 322,
+        "fromID": 110,
+        "toID": 253
+      },
+      {
+        "edgeID": 323,
+        "fromID": 253,
+        "toID": 116
+      },
+      {
+        "edgeID": 324,
+        "fromID": 110,
+        "toID": 254
+      },
+      {
+        "edgeID": 325,
+        "fromID": 254,
+        "toID": 119
+      },
+      {
+        "edgeID": 326,
+        "fromID": 110,
+        "toID": 255
+      },
+      {
+        "edgeID": 327,
+        "fromID": 255,
+        "toID": 122
+      },
+      {
+        "edgeID": 328,
+        "fromID": 113,
+        "toID": 256
+      },
+      {
+        "edgeID": 329,
+        "fromID": 256,
+        "toID": 116
+      },
+      {
+        "edgeID": 330,
+        "fromID": 113,
+        "toID": 257
+      },
+      {
+        "edgeID": 331,
+        "fromID": 257,
+        "toID": 119
+      },
+      {
+        "edgeID": 332,
+        "fromID": 113,
+        "toID": 258
+      },
+      {
+        "edgeID": 333,
+        "fromID": 258,
+        "toID": 122
+      },
+      {
+        "edgeID": 334,
+        "fromID": 116,
+        "toID": 259
+      },
+      {
+        "edgeID": 335,
+        "fromID": 259,
+        "toID": 119
+      },
+      {
+        "edgeID": 336,
+        "fromID": 116,
+        "toID": 260
+      },
+      {
+        "edgeID": 337,
+        "fromID": 260,
+        "toID": 122
+      },
+      {
+        "edgeID": 338,
+        "fromID": 119,
+        "toID": 261
+      },
+      {
+        "edgeID": 339,
+        "fromID": 261,
+        "toID": 122
+      },
+      {
+        "edgeID": 340,
+        "fromID": 125,
+        "toID": 262
+      },
+      {
+        "edgeID": 341,
+        "fromID": 262,
+        "toID": 128
+      },
+      {
+        "edgeID": 342,
+        "fromID": 125,
+        "toID": 263
+      },
+      {
+        "edgeID": 343,
+        "fromID": 263,
+        "toID": 131
+      },
+      {
+        "edgeID": 344,
+        "fromID": 125,
+        "toID": 264
+      },
+      {
+        "edgeID": 345,
+        "fromID": 264,
+        "toID": 134
+      },
+      {
+        "edgeID": 346,
+        "fromID": 125,
+        "toID": 265
+      },
+      {
+        "edgeID": 347,
+        "fromID": 265,
+        "toID": 137
+      },
+      {
+        "edgeID": 348,
+        "fromID": 128,
+        "toID": 266
+      },
+      {
+        "edgeID": 349,
+        "fromID": 266,
+        "toID": 131
+      },
+      {
+        "edgeID": 350,
+        "fromID": 128,
+        "toID": 267
+      },
+      {
+        "edgeID": 351,
+        "fromID": 267,
+        "toID": 134
+      },
+      {
+        "edgeID": 352,
+        "fromID": 128,
+        "toID": 268
+      },
+      {
+        "edgeID": 353,
+        "fromID": 268,
+        "toID": 137
+      },
+      {
+        "edgeID": 354,
+        "fromID": 131,
+        "toID": 269
+      },
+      {
+        "edgeID": 355,
+        "fromID": 269,
+        "toID": 134
+      },
+      {
+        "edgeID": 356,
+        "fromID": 131,
+        "toID": 270
+      },
+      {
+        "edgeID": 357,
+        "fromID": 270,
+        "toID": 137
+      },
+      {
+        "edgeID": 358,
+        "fromID": 134,
+        "toID": 271
+      },
+      {
+        "edgeID": 359,
+        "fromID": 271,
+        "toID": 137
+      }
+    ],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "Despite the value of neuroimaging in the diagnostic workup of IIH, it does not replace the need for a measurement of lumbar opening pressure as imaging abnormalities show a large interindividual variation and none of the findings are pathognomonic of IIH hence imaging findings only serve as supportive evidence for the diagnosis of IIH.\nBackground Pediatric idiopathic intracranial hypertension can be challenging to diagnose; magnetic resonance imaging (MRI) signs are considered supportive, while lumbar puncture remains the diagnostic reference.\nObjective We evaluated whether a compact set of conventional magnetic resonance imaging markers, analyzed with supervised machine-learning, can assist in the diagnosis of idiopathic intracranial hypertension in children presenting with headache.\nMaterials and methods In this retrospective single-center study, 62 pediatric patients with idiopathic intracranial hypertension and 62 headache controls without papilledema or structural pathology were analyzed.\nAll lumbar puncture procedures in the idiopathic intracranial hypertension group were performed under benzodiazepine sedation.\nTwenty-four demographic and quantitative MRI features (optic nerve sheath and globe metrics, pituitary measurements, venous sinus findings, and posterior fossa measures) were extracted.\nSix classifiers (random forest, support vector machine, multilayer perceptron, XGBoost, k-nearest neighbors, and Bagging) were trained using repeated nested cross-validation with Bayesian hyperparameter optimization; performance was summarized on held-out folds.\nResults Across models, accuracies were approximately 0.70-0.74, sensitivities approximately 0.64-0.72, and specificities approximately 0.69-0.84; among non-support vector machine models, the area under the receiver operating characteristic curve was approximately 0.80-0.82.\nFeature selection consistently retained anatomically plausible markers, led by optic nerve sheath measurements, posterior globe flattening, pituitary/sella configuration, and venous sinus abnormalities.\nThe resulting models generate uncalibrated predicted probabilities for\nThe pseudotumor cerebri syndrome embraces disorders characterised by raised intracranial pressure, where the commonest symptom is headache (90%).\nIdiopathic intracranial hypertension without papilloedema (IIHWOP) is increasingly recognised as a source of refractory headache symptoms and resultant neurological disability.\nAlthough the majority of patients with IIHWOP are phenotypically similar to those with idiopathic intracranial hypertension (IIH), it remains uncertain as to whether IIHWOP is nosologically distinct from IIH.\nThe incidence, prevalence, and the degree of association with the world-wide obesity epidemic is unknown.\nEstablishing a diagnosis of IIHWOP can be challenging, as often lumbar puncture is not routinely part of the work-up for refractory headaches.\nThere are published diagnostic criteria for IIHWOP; however, some report uncertainty regarding a pathologically acceptable cut off for a raised lumbar puncture opening pressure, which is a key criterion.\nThe literature provides little information to help guide clinicians in managing patients with IIHWOP.\nFurther research is therefore needed to better understand the mechanisms that drive the development of chronic daily headaches and a relationship to intracranial pressure; and indeed, whether such patients would benefit from therapies to lower intracranial pressure.\nThe aim of this narrative review was to perform a detailed search of the scientific literature and provide a summary of historic and current opinion regarding IIHWOP.\nBackground Idiopathic Intracranial Hypertension (IIH) is characterized by an elevation of intracranial pressure (ICP no identifiable cause.\nThe aetiology remains largely unknown, however observations made in a number of recent clinical studies are increasing the understanding of the disease and now provide the basis for evidence-based treatment strategies.\nMethods The Embase, CDSR, CENTRAL, DARE and MEDLINE databases were searched up to 1st June 2018.\nWe analyzed randomized controlled trials and systematic reviews that investigate IIH.\nResults Diagnostic uncertainty, headache morbidity and visual loss are among the highest concerns of clinicians and patients in this disease area.\nResearch in this field is infrequent due to the rarity of the disease and the lack of understanding of the underlying pathology.\nConclusions This European Headache Federation consensus paper provides evidence-based recommendations and practical advice on the investigation and management of IIH.\nLP is mandatory in the diagnostic algorithm of IIH.\nIn addition to a normal CSF composition, diagnostic criteria require that opening pressure, which should be measured in the lateral decubitus position with stretched legs and without sedative medications, should not exceed 25 cmH2O in adults and 28 cmH2O in children [2, 58, 59].\nIncreases of ICP may also occur intermittently, in particular in IIH patients without papilloedema [60, 61].\nTherefore, if IIH is suspected but opening pressure lies within the normal range during the initial assessment, a second measurement or even continuous monitoring could be considered [61–63].\nConversely, pressures above 25 cmH2O can occur in normality [64], with pressures in the range 25–30 cmH2O constituting a grey area that could be pathological or normal and should be interpreted with caution [43].\nPatients with pressures in this “grey zone” should be evaluated cautiously to ensure they meet the other aspects of the IIH diagnostic criteria [43].\ndecision support rather than binary diagnostic labels.\nPerformance was estimated across repeated validation splits.\nConclusion Machine-learning applied to routinely obtainable MRI markers yields moderate diagnostic performance for pediatric idiopathic intracranial hypertension.\nGiven that lumbar puncture remains the gold standard, these models are intended as decision-support tools to complement clinical assessment.\nThe entire clinical syndrome of IIH is defined in the diagnostic criteria established by Friedman et al.\n[2] (Fig. 1) whereas the associated headache is defined in the Headache Classification of the International Headache Society (IHS)\n[3] (Table 1).\nThe term ‘pseudotumor cerebri’, in the past commonly used as a synonym for IIH, is now used as an umbrella term that describes the chronic elevation of ICP regardless of its aetiology and further subdivides in the primary (IIH) and secondary forms [2].\nThe remit of this manuscript will exclusively focus on the diagnostic and therapeutic algorithm of primary IIH.\nThe diagnostic criteria for definite IIHWOP are the same as for IIH, except there is no papilloedema, but unilateral or bilateral sixth nerve palsies may be present.\nA diagnosis of possible IIHWOP can be made without the presence of unilateral or bilateral sixth nerve palsies, however in this case at least 3 out of the following 4 features on brain imaging need to be present: an empty sella, flattening of the eye globe, widening of the space around the optic nerve and/or transverse venous sinus stenosis [2].\nIn patients with IIHWOP risk of vision loss has not been identified and does not seem to develop over the disease course.\nThe commonest symptoms of IIHWOP include headache, pulsatile tinnitus, visual phenomena such as visual obscurations, blurred vision, photopsia and diplopia (due to sixth nerve palsy)\n[27]."
+  },
+  "oamfTrace": {
+    "schemaVersion": "1.0",
+    "experiment_id": "casimedicos-241_229-e2e-validation20_seed42_20260928",
+    "claim_mappings": [
+      {
+        "claim_id": "cl_eed17066577515c6b98f84a8",
+        "evidence_id": "ev_2b9d23fbe809b298ef750aff",
+        "span_id": "sp_f79d6b17f6630e7efde9cba5",
+        "l_node_id": 0,
+        "i_node_id": 2
+      },
+      {
+        "claim_id": "cl_82c32ca32c76e6a306d961ff",
+        "evidence_id": "ev_35a610b5148286a63337ca11",
+        "span_id": "sp_df8a6d8a40d793a813061ac3",
+        "l_node_id": 3,
+        "i_node_id": 5
+      },
+      {
+        "claim_id": "cl_9b7cb1058d0697d144fa739d",
+        "evidence_id": "ev_35a610b5148286a63337ca11",
+        "span_id": "sp_7ffba391e7fe55f802dd1923",
+        "l_node_id": 6,
+        "i_node_id": 8
+      },
+      {
+        "claim_id": "cl_b5467704029db6b848ba7b10",
+        "evidence_id": "ev_35a610b5148286a63337ca11",
+        "span_id": "sp_b4be258b186f89fcee2d9c53",
+        "l_node_id": 9,
+        "i_node_id": 11
+      },
+      {
+        "claim_id": "cl_dcdf954e272942c4383d0d15",
+        "evidence_id": "ev_35a610b5148286a63337ca11",
+        "span_id": "sp_641212f49ed2892693e65d90",
+        "l_node_id": 12,
+        "i_node_id": 14
+      },
+      {
+        "claim_id": "cl_f2147af88a704dc21ca6df99",
+        "evidence_id": "ev_35a610b5148286a63337ca11",
+        "span_id": "sp_2ba20bd857fd319a795154c6",
+        "l_node_id": 15,
+        "i_node_id": 17
+      },
+      {
+        "claim_id": "cl_22d9eefb40cb20a9860b9f53",
+        "evidence_id": "ev_35a610b5148286a63337ca11",
+        "span_id": "sp_9a2aeb1b91dca78d1c43da4e",
+        "l_node_id": 18,
+        "i_node_id": 20
+      },
+      {
+        "claim_id": "cl_dd9ceab1df6f39c300218e97",
+        "evidence_id": "ev_35a610b5148286a63337ca11",
+        "span_id": "sp_3a12761b79e94f8e77cb36cc",
+        "l_node_id": 21,
+        "i_node_id": 23
+      },
+      {
+        "claim_id": "cl_b78c9f8bd52e40706cd7e7f2",
+        "evidence_id": "ev_35a610b5148286a63337ca11",
+        "span_id": "sp_4cda3f8b94de9fc6f1716b62",
+        "l_node_id": 24,
+        "i_node_id": 26
+      },
+      {
+        "claim_id": "cl_24081efa153fa44050109d47",
+        "evidence_id": "ev_35a610b5148286a63337ca11",
+        "span_id": "sp_ce3439136fed0f4c6ceafad8",
+        "l_node_id": 27,
+        "i_node_id": 29
+      },
+      {
+        "claim_id": "cl_0528fbc826e8b32816eae862",
+        "evidence_id": "ev_67ad7cebed14b5db0434ee19",
+        "span_id": "sp_1621708892be70b2eafc08cd",
+        "l_node_id": 30,
+        "i_node_id": 32
+      },
+      {
+        "claim_id": "cl_fd1c68b99116ae53ee648916",
+        "evidence_id": "ev_67ad7cebed14b5db0434ee19",
+        "span_id": "sp_833b278a1c1b515c0ee145f9",
+        "l_node_id": 33,
+        "i_node_id": 35
+      },
+      {
+        "claim_id": "cl_6e7f83971c5a7eaef7c759f1",
+        "evidence_id": "ev_67ad7cebed14b5db0434ee19",
+        "span_id": "sp_3efa515c8eaeb5045e3441a8",
+        "l_node_id": 36,
+        "i_node_id": 38
+      },
+      {
+        "claim_id": "cl_252e3f05e37bee6f1e5d568b",
+        "evidence_id": "ev_67ad7cebed14b5db0434ee19",
+        "span_id": "sp_e4208ca0c99fd56761a45bf3",
+        "l_node_id": 39,
+        "i_node_id": 41
+      },
+      {
+        "claim_id": "cl_d2226b93cb33e4904e00bf83",
+        "evidence_id": "ev_67ad7cebed14b5db0434ee19",
+        "span_id": "sp_ace44e85d769f2fb1eda573d",
+        "l_node_id": 42,
+        "i_node_id": 44
+      },
+      {
+        "claim_id": "cl_1694fae58444d72dba3aa95a",
+        "evidence_id": "ev_67ad7cebed14b5db0434ee19",
+        "span_id": "sp_22b03c5bad447c4d303c63b5",
+        "l_node_id": 45,
+        "i_node_id": 47
+      },
+      {
+        "claim_id": "cl_55f163ca795db0c3da28cbfd",
+        "evidence_id": "ev_67ad7cebed14b5db0434ee19",
+        "span_id": "sp_6e8dcb748e4c0059cd6643d7",
+        "l_node_id": 48,
+        "i_node_id": 50
+      },
+      {
+        "claim_id": "cl_8e439d857f480011b72a18df",
+        "evidence_id": "ev_67ad7cebed14b5db0434ee19",
+        "span_id": "sp_ff2f799f4e3b12492759cb88",
+        "l_node_id": 51,
+        "i_node_id": 53
+      },
+      {
+        "claim_id": "cl_37f0e6035ffadb0be76eabd6",
+        "evidence_id": "ev_67ad7cebed14b5db0434ee19",
+        "span_id": "sp_6452e1a565e86ace3445cd12",
+        "l_node_id": 54,
+        "i_node_id": 56
+      },
+      {
+        "claim_id": "cl_a2c8e107c7f55a704a4106e2",
+        "evidence_id": "ev_b2fc24c84feb18e986756711",
+        "span_id": "sp_61731892b3bd5fe9400196a7",
+        "l_node_id": 57,
+        "i_node_id": 59
+      },
+      {
+        "claim_id": "cl_72c129acf9d74bb509a2ccab",
+        "evidence_id": "ev_b2fc24c84feb18e986756711",
+        "span_id": "sp_806ecaaa40fa9c311ba86ee6",
+        "l_node_id": 60,
+        "i_node_id": 62
+      },
+      {
+        "claim_id": "cl_72b622e33d04431ecd1dbe1b",
+        "evidence_id": "ev_b2fc24c84feb18e986756711",
+        "span_id": "sp_d83ff33869f0fb5fc7cc43cf",
+        "l_node_id": 63,
+        "i_node_id": 65
+      },
+      {
+        "claim_id": "cl_1798b5a0ccc3834d15f7f9e4",
+        "evidence_id": "ev_b2fc24c84feb18e986756711",
+        "span_id": "sp_9e43d9158d935504b030dbf5",
+        "l_node_id": 66,
+        "i_node_id": 68
+      },
+      {
+        "claim_id": "cl_383ff86830f0419e8e1073e2",
+        "evidence_id": "ev_b2fc24c84feb18e986756711",
+        "span_id": "sp_1962a2b21a5bab338272a6e0",
+        "l_node_id": 69,
+        "i_node_id": 71
+      },
+      {
+        "claim_id": "cl_2e0c97dc69d14ab9ae470dce",
+        "evidence_id": "ev_b2fc24c84feb18e986756711",
+        "span_id": "sp_a52dd8dbbcb388d11a168b8b",
+        "l_node_id": 72,
+        "i_node_id": 74
+      },
+      {
+        "claim_id": "cl_97041aa8025d64d947c5a78a",
+        "evidence_id": "ev_b2fc24c84feb18e986756711",
+        "span_id": "sp_654758d6de6703f13c5ebecb",
+        "l_node_id": 75,
+        "i_node_id": 77
+      },
+      {
+        "claim_id": "cl_e099890ded493fa8bd19d720",
+        "evidence_id": "ev_b48dce85ad76f491666aec3f",
+        "span_id": "sp_e0f902e3b2022aa068d48685",
+        "l_node_id": 78,
+        "i_node_id": 80
+      },
+      {
+        "claim_id": "cl_04e4764edc2ad3eff5caf58e",
+        "evidence_id": "ev_b48dce85ad76f491666aec3f",
+        "span_id": "sp_54f29a8687faea0741df3911",
+        "l_node_id": 81,
+        "i_node_id": 83
+      },
+      {
+        "claim_id": "cl_7755d26fd77d6aad5c963787",
+        "evidence_id": "ev_b48dce85ad76f491666aec3f",
+        "span_id": "sp_6bc1d7667a41d79ab83bd354",
+        "l_node_id": 84,
+        "i_node_id": 86
+      },
+      {
+        "claim_id": "cl_601d6bb94fad4798559a8ba9",
+        "evidence_id": "ev_b48dce85ad76f491666aec3f",
+        "span_id": "sp_a3de2e8f36614138c2c37c90",
+        "l_node_id": 87,
+        "i_node_id": 89
+      },
+      {
+        "claim_id": "cl_657437b86e026c15d7790944",
+        "evidence_id": "ev_b48dce85ad76f491666aec3f",
+        "span_id": "sp_82f1c2c048b144347e561dd3",
+        "l_node_id": 90,
+        "i_node_id": 92
+      },
+      {
+        "claim_id": "cl_9832815321122452d3a4175f",
+        "evidence_id": "ev_b48dce85ad76f491666aec3f",
+        "span_id": "sp_3d31d71842c143e171801d33",
+        "l_node_id": 93,
+        "i_node_id": 95
+      },
+      {
+        "claim_id": "cl_7470a19319d19f89589601da",
+        "evidence_id": "ev_d8d2cd9c64593aa7aece77ef",
+        "span_id": "sp_ae13b485bc5711937e282c51",
+        "l_node_id": 96,
+        "i_node_id": 98
+      },
+      {
+        "claim_id": "cl_c0e1884266c96b75abd82cb5",
+        "evidence_id": "ev_d8d2cd9c64593aa7aece77ef",
+        "span_id": "sp_b4881d5c510e72e50873bb6d",
+        "l_node_id": 99,
+        "i_node_id": 101
+      },
+      {
+        "claim_id": "cl_6bcc4e01ea767aa1156704ec",
+        "evidence_id": "ev_d8d2cd9c64593aa7aece77ef",
+        "span_id": "sp_0d7522226de69f6a3d34d057",
+        "l_node_id": 102,
+        "i_node_id": 104
+      },
+      {
+        "claim_id": "cl_6892701c6a6f9c01c1d77bf6",
+        "evidence_id": "ev_d8d2cd9c64593aa7aece77ef",
+        "span_id": "sp_51ed10b3c548884feda0c730",
+        "l_node_id": 105,
+        "i_node_id": 107
+      },
+      {
+        "claim_id": "cl_9ae9098c39aa68f6d0643df8",
+        "evidence_id": "ev_223397d016a8bc1b1e3cbb6a",
+        "span_id": "sp_46533710cff51ebe19d476ed",
+        "l_node_id": 108,
+        "i_node_id": 110
+      },
+      {
+        "claim_id": "cl_32048b4ed62886ae432303c0",
+        "evidence_id": "ev_223397d016a8bc1b1e3cbb6a",
+        "span_id": "sp_23e61aa647412556385346a1",
+        "l_node_id": 111,
+        "i_node_id": 113
+      },
+      {
+        "claim_id": "cl_20883af5e9586e439816d5a7",
+        "evidence_id": "ev_223397d016a8bc1b1e3cbb6a",
+        "span_id": "sp_3e824716321ac6272acba586",
+        "l_node_id": 114,
+        "i_node_id": 116
+      },
+      {
+        "claim_id": "cl_51736c75ef603bd98d9f961e",
+        "evidence_id": "ev_223397d016a8bc1b1e3cbb6a",
+        "span_id": "sp_4a88aa3079420a426f7a0124",
+        "l_node_id": 117,
+        "i_node_id": 119
+      },
+      {
+        "claim_id": "cl_526211000182d5b89db22d54",
+        "evidence_id": "ev_223397d016a8bc1b1e3cbb6a",
+        "span_id": "sp_8230a48d80f334e9bd648d1f",
+        "l_node_id": 120,
+        "i_node_id": 122
+      },
+      {
+        "claim_id": "cl_f44dc37d167b0b5e5f959379",
+        "evidence_id": "ev_a3cddefbfd469e69fa8eab19",
+        "span_id": "sp_71262fd75ef14ffd67641aa5",
+        "l_node_id": 123,
+        "i_node_id": 125
+      },
+      {
+        "claim_id": "cl_4d685b511159629e81377842",
+        "evidence_id": "ev_a3cddefbfd469e69fa8eab19",
+        "span_id": "sp_caaa05fe0b1516ca3327be45",
+        "l_node_id": 126,
+        "i_node_id": 128
+      },
+      {
+        "claim_id": "cl_050c3e1ec5667c6b0422cb77",
+        "evidence_id": "ev_a3cddefbfd469e69fa8eab19",
+        "span_id": "sp_be119c1077468f18c7dfe03d",
+        "l_node_id": 129,
+        "i_node_id": 131
+      },
+      {
+        "claim_id": "cl_7a4999845fb78cf9845e2aa6",
+        "evidence_id": "ev_a3cddefbfd469e69fa8eab19",
+        "span_id": "sp_a849b0076940fe4a3021b902",
+        "l_node_id": 132,
+        "i_node_id": 134
+      },
+      {
+        "claim_id": "cl_dc4a33b445b389d0093ce121",
+        "evidence_id": "ev_a3cddefbfd469e69fa8eab19",
+        "span_id": "sp_8bc7d01ba10a2c94b2085c11",
+        "l_node_id": 135,
+        "i_node_id": 137
+      }
+    ]
+  }
+}

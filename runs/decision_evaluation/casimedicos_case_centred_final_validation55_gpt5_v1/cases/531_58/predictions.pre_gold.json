@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "531_58",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "4- Diagnosis of carcinoma with infiltration of the mandibular canal.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-5",
+    "run_id": "case-centred-final-531_58",
+    "timestamp": "2026-10-03T22:48:58.793204+00:00",
+    "prompt_sha256": "7d8737073e61d750038552279da0877375c6f85c1f53feaa64677fb358fbedd7",
+    "input_hashes": {
+      "case": "070189498cfdd780e0e604fb760a85f6edb950c4ce809eeaf7efd645a77e5608"
+    },
+    "provider_response_id": "chatcmpl-EV2pGZyDVqKAT2C2eH4tZVEF14fVx"
+  },
+  {
+    "case_id": "531_58",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "4- Diagnosis of carcinoma with infiltration of the mandibular canal.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-5",
+    "run_id": "case-centred-final-531_58",
+    "timestamp": "2026-10-03T22:48:59.723513+00:00",
+    "prompt_sha256": "63f8b0da64f4f3911170490da54a130691d10440a675760905504847f787dd97",
+    "input_hashes": {
+      "case": "070189498cfdd780e0e604fb760a85f6edb950c4ce809eeaf7efd645a77e5608",
+      "evidence": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "provider_response_id": "chatcmpl-EV2pHk2OWJN43l1131Ja3vlpGBrzu"
+  },
+  {
+    "case_id": "531_58",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "4- Diagnosis of carcinoma with infiltration of the mandibular canal.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-5",
+    "run_id": "case-centred-final-531_58",
+    "timestamp": "2026-10-03T22:49:00.721022+00:00",
+    "prompt_sha256": "90c06c18270f895081ce44b25a37b52fc06c24ab911cb731c43426d9163dd601",
+    "input_hashes": {
+      "case": "070189498cfdd780e0e604fb760a85f6edb950c4ce809eeaf7efd645a77e5608",
+      "propositions": "ce16fc05ee2788cb1affa23a18c984b246636cb3bffe2c9d336c1643df862d74"
+    },
+    "provider_response_id": "chatcmpl-EV2pHcTsRd2F7292EDFj4nbrHe0zE"
+  },
+  {
+    "case_id": "531_58",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "4- Diagnosis of carcinoma with infiltration of the mandibular canal.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-5",
+    "run_id": "case-centred-final-531_58",
+    "timestamp": "2026-10-03T22:49:01.481593+00:00",
+    "prompt_sha256": "38462532a9452cf5e808f061389a2de5501af5d296862c9cabdc621d1698b958",
+    "input_hashes": {
+      "case": "070189498cfdd780e0e604fb760a85f6edb950c4ce809eeaf7efd645a77e5608",
+      "xaif": "c76fda974a00515168c040a51342bd96634fa2e5242b84316824cec821f38e2a",
+      "provenance": "4d693728031177da5aa3085d03c5a3f186c9c9e54c15abf4c6d585eddb54a7a9"
+    },
+    "provider_response_id": "chatcmpl-EV2pIBGhozWyY2MRwDAiqGRvQ23aN"
+  }
+]

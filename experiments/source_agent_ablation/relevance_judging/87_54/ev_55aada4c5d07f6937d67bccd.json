@@ -1,0 +1,14 @@
+{
+  "case_id": "87_54",
+  "evidence_id": "ev_55aada4c5d07f6937d67bccd",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nAn 81-year-old patient consults for an episode of syncope.\nHe reports dyspnea on exertion for a year.\nOn cardiac auscultation there is a 3/6 systolic murmur on the left sternal border radiating to the carotids and tip.\n\nClinical question:\nWhich pathology seems most likely?\n\nEvidence passage:\nWe present a case of a 61 year old man who presented with a 3 week history of easy bruising and ecchymoses in both thighs and right arm without significant trauma. Physical exam was remarkable for oozing gums, diminished second heart sound, a systolic ejection murmur at the aortic position with radiation to carotids, and delayed pulses. Laboratories were remarkable for iron deficiency anemia. Echocardiogram was consistent with severe aortic stenosis. Colonoscopy revealed several arteriovenous malformations throughout the colon. There is an association between severe aortic stenosis and gastrointestinal bleeding. The pathogenesis of Heyde's Syndrome involves iron deficiency anemia due to acquired von Willebrand factor (vWF) deficiency and ultimately gastrointestinal angiodysplasia. Correct diagnosis and management warrants a multidisciplinary approach.\n",
+  "prompt_sha256": "648217935f3f5c0ddecd45cd8d0aa17102e42477752405d23eab356d1d004473",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQMRPHR9YsDLohnPAOkEZlZompm",
+  "timestamp": "2026-10-07T19:17:02.827381+00:00",
+  "elapsed_seconds": 0.966,
+  "gold_opened": false
+}

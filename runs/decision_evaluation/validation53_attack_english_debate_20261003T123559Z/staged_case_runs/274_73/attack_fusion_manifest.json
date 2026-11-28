@@ -1,0 +1,48 @@
+{
+  "case_id": "274_73",
+  "created_at": "2026-10-03T13:54:13.262596+00:00",
+  "source_run": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\274_73\\validation55_frozen_20260928",
+  "source_xaif_sha256": "87b422c680c2787d68157582e9cf3d7c8191a1d5ec59ecf59b4f12f7b51bc934",
+  "augmented_xaif_sha256": "0a5ab047f886e1688679a27493790479114096ea03f7dcbbc8b883246a981dfe",
+  "candidate_generation": "frozen within_passage_all_ordered_pairs",
+  "candidate_count": 630,
+  "model": "raruidol/ArgumentMining-EN-ARI-Debate",
+  "model_revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+  "input_contract": "tokenizer(source_text, target_text)",
+  "direction": "source_text -> target_text",
+  "fusion_rule": "replace SARIM NONE with ATTACK only when detector predicts ATTACK",
+  "support_overridden": false,
+  "existing_relations_removed": false,
+  "injected_attack_count": 4,
+  "injected_relations": [
+    {
+      "source_proposition_id": "cl_f408c750db03d812ecfbb5ec",
+      "target_proposition_id": "cl_9c4a124a51a2fccd9add53fa",
+      "xaif_relation_node_id": 474,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_d759b8efa6450e43b7d92dec",
+      "target_proposition_id": "cl_f90b1dff05fe56290a7c3b67",
+      "xaif_relation_node_id": 475,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_7e4690fcb0b602daf45b9c8a",
+      "target_proposition_id": "cl_2e7d6ca30bb4d61963efdfb1",
+      "xaif_relation_node_id": 476,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_ad4a9c3da530196a6bf8b13f",
+      "target_proposition_id": "cl_33be6c71a97568d097888ef7",
+      "xaif_relation_node_id": 477,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    }
+  ],
+  "gold_read": false
+}

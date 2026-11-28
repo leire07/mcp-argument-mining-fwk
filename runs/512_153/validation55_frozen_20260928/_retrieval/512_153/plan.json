@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Initial nonfulminant Clostridioides difficile infection after antibiotic exposure",
+    "Lack of clinical response after 4 days of metronidazole therapy",
+    "Criteria for escalation from metronidazole to oral vancomycin in CDI",
+    "Indications for surgical management in fulminant/refractory CDI",
+    "Current guideline recommendations for first-line and salvage therapy of CDI"
+  ],
+  "rationale": "The key issue is evidence-based escalation of therapy in a clinically stable patient with CDI not improving on metronidazole. Current guidelines and comparative studies are needed to determine recommended next-line medical therapy and distinguish situations requiring surgery, which is usually reserved for fulminant disease or complications. Both guideline and literature searches are complementary because recommendations for CDI treatment have evolved substantially over time.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify current guideline recommendations for management of Clostridioides difficile infection with inadequate response to metronidazole and indications for vancomycin versus surgical intervention.",
+      "queries": [
+        "Clostridioides difficile infection guideline metronidazole nonresponse oral vancomycin",
+        "IDSA SHEA guideline initial Clostridioides difficile infection treatment vancomycin metronidazole",
+        "ESCMID guideline refractory Clostridioides difficile infection surgery indications",
+        "fulminant Clostridioides difficile colectomy loop ileostomy guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve comparative studies and reviews on outcomes of metronidazole versus oral vancomycin in CDI and evidence defining indications for surgical management in severe or fulminant disease.",
+      "queries": [
+        "metronidazole versus oral vancomycin Clostridioides difficile randomized trial",
+        "Clostridium difficile infection treatment failure metronidazole switch to vancomycin",
+        "systematic review oral vancomycin metronidazole C difficile infection",
+        "surgical management fulminant Clostridioides difficile colectomy loop ileostomy review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "233_104",
+  "evidence_id": "ev_1710c9c236b401bd32cc6893",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nIn a 29-year-old woman the following parameters are found in the course of a routine blood test: Hb 11.5 g/dL, MCV 70 fl, MCH 28 pg, Ferritin 10 ng/mL, leukocytes 5,200/mm3, platelets 335,000/mm3.\nPhysical examination is normal.\n\nClinical question:\nThe most indicated examination in this situation is:\n\nEvidence passage:\nIron deficiency anemia is often attributed to menstrual blood loss in premenopausal women. The aims of this study were to determine the diagnostic yield of endoscopy and to evaluate the clinical outcome in these women.\n",
+  "prompt_sha256": "204ca6f95a0f6eca88c4f3655a4fa23c705570603ebef69ad08d5864804a2c0a",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPeKnAisqh3eI4MFrOQz1NIybT2",
+  "timestamp": "2026-10-07T19:16:18.784651+00:00",
+  "elapsed_seconds": 1.02,
+  "gold_opened": false
+}

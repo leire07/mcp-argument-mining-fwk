@@ -1,0 +1,14 @@
+{
+  "case_id": "299_104",
+  "evidence_id": "ev_a0f50cfe1350aaf99d8433f5",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 46-year-old male parenteral drug user came to the emergency department with fever with chills, mental confusion, diffuse myalgias and intense pain in the left hand of 24 hours of evolution without clear local phlogosis signs.\nShe does not refer any traumatic history.\nExamination revealed: temperature 38.9°C, 120 beats per minute, respiratory rate 30/min, blood pressure 90/54 mm Hg.\nLaboratory tests showed leukocytosis with left deviation (25,000 leukocytes/mm3, 80% neutrophils); increased creatinine (1.6 mg/dL) and CK (138 U/L).\n\nClinical question:\nAmong the following, which is the most likely diagnosis:\n\nEvidence passage:\nNecrotizing fasciitis (NF) is a rare complication of varicella zoster (chicken pox) infection. Its diagnosis can be delayed or missed, which increases mortality and morbidity, because it initially presents similarly to cellulitis. We present the case of a 5-year-old boy who presented with a swollen leg, the difficulties in the diagnosis of NF, and a review of the literature. Necrotizing fasciitis complicating varicella zoster in children is associated with 3.4% mortality, although this rises to 13.6% in streptococcal toxic shock syndrome. Seventy-one percent of cases are confirmed as being caused by group A β-hemolytic Streptococcus. The association of NF with chicken pox is discussed along with the difficulties in diagnosis and treatment options. Necrotizing fasciitis is a surgical emergency and should be considered by all emergency department acute care practitioners in cases of varicella in which fever is enduring and swelling or pain is disproportionate. Because of the difficulty in diagnosis, senior opinion should be sought early.\n",
+  "prompt_sha256": "826d5f5dc8403d7b6e558ae9e5d2ee58d92b7b4d74a543c373b2d17179679091",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQQ3uDsOUqVb9L0VJ8hnwQ5qGFa",
+  "timestamp": "2026-10-07T19:17:06.895160+00:00",
+  "elapsed_seconds": 0.74,
+  "gold_opened": false
+}

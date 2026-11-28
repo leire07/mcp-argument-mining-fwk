@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "231_180",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "1- Bile duct atresia.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-231_180",
+    "timestamp": "2026-09-28T13:29:30.630728+00:00",
+    "prompt_sha256": "cdb5aa02a48652245f37dfef69ccfc63859dc0c1fa73925107080175a8daf4ff",
+    "input_hashes": {
+      "case": "5249e5e554c766758c9d266e24137683fc552b26e822b6fb2dfe28135d0c5118"
+    },
+    "provider_response_id": "chatcmpl-ET5i7OInbdApNOt1aEFtmZ5ufnmfp"
+  },
+  {
+    "case_id": "231_180",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "2- Breastfeeding jaundice.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-231_180",
+    "timestamp": "2026-09-28T13:29:31.959916+00:00",
+    "prompt_sha256": "65476fa97679a8b7e4f60cdc7d47aad463f1b9bdf1412eda74d33787ecff5ef2",
+    "input_hashes": {
+      "case": "5249e5e554c766758c9d266e24137683fc552b26e822b6fb2dfe28135d0c5118",
+      "evidence": "86109bb38c9cbeb1290d9ab74f105639e42d0ce950a65244ff2f5e238a6efd70"
+    },
+    "provider_response_id": "chatcmpl-ET5i8DnHX9eWKc8Tdk83IS0AeYwRj"
+  },
+  {
+    "case_id": "231_180",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "2- Breastfeeding jaundice.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-231_180",
+    "timestamp": "2026-09-28T13:29:33.113414+00:00",
+    "prompt_sha256": "f66298bde592f334e120299ecc10bb0824daec4514fdf44b833e9d68f2b92470",
+    "input_hashes": {
+      "case": "5249e5e554c766758c9d266e24137683fc552b26e822b6fb2dfe28135d0c5118",
+      "propositions": "62f64f6c9b303a94c566f4d693fbf8684ce3ed7c88b1b337d4b70ce595c1e01e"
+    },
+    "provider_response_id": "chatcmpl-ET5i9ZIkLJy56sSTZniPJh3CUgbvj"
+  },
+  {
+    "case_id": "231_180",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "2- Breastfeeding jaundice.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-231_180",
+    "timestamp": "2026-09-28T13:29:35.033736+00:00",
+    "prompt_sha256": "710761a9cfa96d20343d2909c87f0691362b21e55242a922433262138f0502dc",
+    "input_hashes": {
+      "case": "5249e5e554c766758c9d266e24137683fc552b26e822b6fb2dfe28135d0c5118",
+      "xaif": "efc64701b865f98c33430dea19c096bdd564c5c90dc55beb392b5924af8ab2b6",
+      "provenance": "c15d9ab2768e4a22e67458d00258c46b3440f66f5be7f4b3772686ed4057afbe"
+    },
+    "provider_response_id": "chatcmpl-ET5iBUEZOywpdFXrihjQ9R17JzAI0"
+  }
+]

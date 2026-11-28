@@ -1,0 +1,14 @@
+{
+  "case_id": "456_200",
+  "evidence_id": "ev_13fa909850ab4784352d0aac",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 67-year-old man, diabetic and asthmatic, with primary open-angle glaucoma in both eyes.\nHe has an ocular pressure of 34 mmHg in his right eye and 31 mmHg in his left eye.\n\nClinical question:\nWhich of the following pharmacological groups is the most indicated as first choice as hypotensive treatment?\n\nEvidence passage:\nThe 18 eligible trials involved 23 comparisons of FC versus Mt, and 5 of FC versus UC. The FCs were less efficacious than UCs (MeD: 0.69, 95% CI: 0.29 to 1.08). In comparison with timolol Mt, the latanoprost/timolol FC led to a greater IOP reduction (MeD: -2.74, 95% CI: -3.24 to -2.23) than the bimatoprost/timolol FC (MeD: -1.49, 95% CI: -1.86 to -1.12) or the travoprost/timolol FC (MeD: -1.93, 95%CI: -2.98 to -0.88). The FCs led to a lower hyperemia risk than UCs [relative risk (RR): 0.70, 95% CI: 0.43 to 1.14] and PGA Mt (RR: 0.61, 95% CI: 0.53 to 0.70).\n",
+  "prompt_sha256": "690b44f38bd525e6203d16971cc09e00f77149e35cb4149490856beac3e76a6e",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRU4NDRol7Nx6Vl25H0eYCrY8gPa",
+  "timestamp": "2026-10-07T19:20:53.330106+00:00",
+  "elapsed_seconds": 0.888,
+  "gold_opened": false
+}

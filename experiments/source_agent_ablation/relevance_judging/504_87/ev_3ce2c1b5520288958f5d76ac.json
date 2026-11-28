@@ -1,0 +1,14 @@
+{
+  "case_id": "504_87",
+  "evidence_id": "ev_3ce2c1b5520288958f5d76ac",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nGiven sudden-onset obsessive-compulsive disorder (OCD) in a 9-year-old boy who also has tics and chorea as neurologic manifestations, an infection by should be ruled out:\n\nClinical question:\nGiven sudden-onset obsessive-compulsive disorder (OCD) in a 9-year-old boy who also has tics and chorea as neurologic manifestations, an infection by should be ruled out:\n\nEvidence passage:\nRheumatic fever is an immunologically mediated disease that follows infection by group A beta-hemolytic Streptococcus (GABHS). In rheumatic fever, antibodies generated against GABHS cross-react with the heart, joints, skin, and other sites, inducing an inflammatory, multisystem disease. Brain tissue-specific antibodies have been demonstrated in a subset of children with Sydenham chorea (a component of the Jones criteria for the diagnosis of rheumatic fever), and most Sydenham chorea patients manifest obsessive-compulsive symptoms very similar to those in traditional obsessive-compulsive disorder. The parallels drawn from the paradigm of Sydenham's chorea to Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS) is an area of active controversy. Newly emerging information on the role of GABHS superantigens in the pathogenesis of rheumatic fever is of particular interest. In this article, we review the microbial characteristics of GABHS and the subsequent immune responses to GABHS as a possible etiology of PANDAS.\n",
+  "prompt_sha256": "9de9ee145ec08f8543b52d91ebfd3d6bf58ca11c2408d7bedf269fa0d88a578a",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSQYFXBvIplEf1NCzbNirRgMKWw",
+  "timestamp": "2026-10-07T19:19:11.486794+00:00",
+  "elapsed_seconds": 0.923,
+  "gold_opened": false
+}
