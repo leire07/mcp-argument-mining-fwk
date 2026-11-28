@@ -1,0 +1,63 @@
+STATE (the exact string passed in the System One `state` field):
+
+TASK:
+Determine whether SOURCE argumentatively attacks TARGET.
+
+DEFINITION:
+ATTACK(SOURCE, TARGET) exists when SOURCE provides an argumentative reason to reject, weaken, question, or reduce the acceptability of TARGET.
+An ATTACK may include factual contradiction or conflict; evidence that refutes TARGET; an exception that limits or invalidates TARGET; a negative consequence that is a reason against TARGET; a relevant incompatibility; or an undercut where SOURCE questions a premise, evidence, or inference used to sustain TARGET.
+NO_ATTACK includes support; absence of a relation; two merely different statements; statements about different alternatives without conflict; thematic similarity; and lack of entailment.
+Do not treat a pair as ATTACK merely because SOURCE and TARGET differ or mention different outcomes.
+
+DIRECTION:
+SOURCE -> TARGET
+
+EXAMPLES:
+
+Example 1
+SOURCE: Neither would it be a hypochondriacal disorder
+TARGET: Hypochondriac disorder
+ANSWER: ATTACK
+
+Example 2
+SOURCE: As for the rest, anti-Sm are specific to SLE
+TARGET: The anti-Sm antibodies are not specific for this pathology
+ANSWER: ATTACK
+
+Example 3
+SOURCE: A patent ductus would give cyanosis: ruled out
+TARGET: Patent ductus arteriosus
+ANSWER: ATTACK
+
+Example 4
+SOURCE: Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia
+TARGET: Membranoproliferative glomerulonephritis
+ANSWER: NO_ATTACK
+
+Example 5
+SOURCE: When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab
+TARGET: Intravenous cyclosporine 2mg/kg
+ANSWER: NO_ATTACK
+
+Example 6
+SOURCE: Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)
+TARGET: 22q11 deletion study (Di George or Velo-cardio-facial syndrome)
+ANSWER: NO_ATTACK
+
+INSTANCE:
+SOURCE: {source}
+TARGET: {target}
+
+QUESTION (the exact System One `noul` question):
+
+instructions:
+Does SOURCE argumentatively attack TARGET? Decide only from the directed pair and the definition and fixed examples in STATE.
+
+criteria.false:
+NO — SOURCE does not argumentatively attack TARGET.
+
+criteria.true:
+YES — SOURCE argumentatively attacks TARGET.
+
+DECISION:
+ATTACK iff p(true) > p(false); otherwise NO_ATTACK.

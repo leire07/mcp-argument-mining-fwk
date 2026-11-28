@@ -1,0 +1,113 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "External evidence passage.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 2,
+        "text": "External evidence passage.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "Synthetic case: a 67-year-old patient wi",
+        "type": "L"
+      },
+      {
+        "nodeID": 4,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 5,
+        "text": "Synthetic case: a 67-year-old patient wi",
+        "type": "I"
+      },
+      {
+        "nodeID": 6,
+        "text": "Default Inference",
+        "type": "RA"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 1
+      },
+      {
+        "edgeID": 1,
+        "fromID": 1,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 3,
+        "toID": 4
+      },
+      {
+        "edgeID": 3,
+        "fromID": 4,
+        "toID": 5
+      },
+      {
+        "edgeID": 4,
+        "fromID": 2,
+        "toID": 6
+      },
+      {
+        "edgeID": 5,
+        "fromID": 6,
+        "toID": 5
+      }
+    ],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "External evidence passage.\nSynthetic case: a 67-year-old patient wi"
+  },
+  "frameworkTrace": {
+    "schemaVersion": "1.1",
+    "run_id": "example-001",
+    "proposition_mappings": [
+      {
+        "proposition_id": "p1",
+        "i_node_id": 2,
+        "span_id": "span_external",
+        "origin_type": "external",
+        "clinical_case_id": null,
+        "evidence_id": "ev_example"
+      },
+      {
+        "proposition_id": "p2",
+        "i_node_id": 5,
+        "span_id": "span_clinical",
+        "origin_type": "clinical_case",
+        "clinical_case_id": "synthetic_t2d_ckd_001",
+        "evidence_id": null
+      }
+    ],
+    "relation_mappings": [
+      {
+        "relation_id": "r1",
+        "relation_node_id": 6,
+        "source_proposition_id": "p1",
+        "target_proposition_id": "p2",
+        "relation_type": "support"
+      }
+    ]
+  }
+}

@@ -1,0 +1,638 @@
+{
+  "schema_version": "1.1",
+  "count": 18,
+  "external_count": 14,
+  "clinical_count": 4,
+  "spans": [
+    {
+      "span_id": "sp_ebe783a14cff9a2fe6e99c5c",
+      "text": "Many clinical nurses find the concept of acid/base balance confusing.",
+      "evidence_id": "ev_8b3b0f09461a2a1e409f091e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_8b3b0f09461a2a1e409f091e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "48357979929d90685ea1fc10ca5bd2dc201c26b4f99166568f9b2623036ac56a",
+        "response_sha256": "97f900ce6e2bdb3168ae5bd0f27d6190a85897f3960504c3ca00b31d84d7cf56",
+        "started_at": "2026-09-28T12:25:34.509305+00:00",
+        "completed_at": "2026-09-28T12:25:35.305809+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 69
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_8b3b0f09461a2a1e409f091e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_8b3b0f09461a2a1e409f091e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_73bf58bdaa5c9d2d2a84b63a",
+      "text": "This article presents a step-by-step approach to arterial blood gas (ABG) analysis.",
+      "evidence_id": "ev_8b3b0f09461a2a1e409f091e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_8b3b0f09461a2a1e409f091e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "48357979929d90685ea1fc10ca5bd2dc201c26b4f99166568f9b2623036ac56a",
+        "response_sha256": "97f900ce6e2bdb3168ae5bd0f27d6190a85897f3960504c3ca00b31d84d7cf56",
+        "started_at": "2026-09-28T12:25:34.509305+00:00",
+        "completed_at": "2026-09-28T12:25:35.305809+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 70,
+        "end_char": 153
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_8b3b0f09461a2a1e409f091e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_8b3b0f09461a2a1e409f091e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5a5db430068db1aa5579b540",
+      "text": "In addition, the components of ABGs (pH, PCO2 and HCO3) are presented; metabolic and respiratory abnormalities (acidosis and alkalosis) are discussed in relation to cause and signs and symptoms; the concept of compensation is reviewed; the degrees of compensation are explained; the five steps of ABG analysis are outlined; and practice problems are provided and explained.",
+      "evidence_id": "ev_8b3b0f09461a2a1e409f091e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_8b3b0f09461a2a1e409f091e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "48357979929d90685ea1fc10ca5bd2dc201c26b4f99166568f9b2623036ac56a",
+        "response_sha256": "97f900ce6e2bdb3168ae5bd0f27d6190a85897f3960504c3ca00b31d84d7cf56",
+        "started_at": "2026-09-28T12:25:34.509305+00:00",
+        "completed_at": "2026-09-28T12:25:35.305809+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 154,
+        "end_char": 527
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_8b3b0f09461a2a1e409f091e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_8b3b0f09461a2a1e409f091e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9e95a19cbc67ff440da7d128",
+      "text": "By using this approach, the nurse can analyze the ABG values confidently and make a wise choice about appropriate nursing actions.",
+      "evidence_id": "ev_8b3b0f09461a2a1e409f091e",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_8b3b0f09461a2a1e409f091e"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "48357979929d90685ea1fc10ca5bd2dc201c26b4f99166568f9b2623036ac56a",
+        "response_sha256": "97f900ce6e2bdb3168ae5bd0f27d6190a85897f3960504c3ca00b31d84d7cf56",
+        "started_at": "2026-09-28T12:25:34.509305+00:00",
+        "completed_at": "2026-09-28T12:25:35.305809+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 528,
+        "end_char": 658
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_8b3b0f09461a2a1e409f091e.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_8b3b0f09461a2a1e409f091e.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_438667a906bf34f4f35451c6",
+      "text": "The decision to intubate a patient with acute hypoxemic respiratory failure who is not in apparent respiratory distress is one of the most difficult clinical decisions faced by intensivists.",
+      "evidence_id": "ev_ca4c6bbd354e76b5eb537945",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ca4c6bbd354e76b5eb537945"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "47df929645247082b7b85a899d3effea9756a373ec207d7be9526b71e9de6eca",
+        "response_sha256": "31c1816937c91386a8ebe387fde5b3d45631a5c5d7b19784d9bdc717b740c48e",
+        "started_at": "2026-09-28T12:25:35.313000+00:00",
+        "completed_at": "2026-09-28T12:25:36.056608+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 190
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ca4c6bbd354e76b5eb537945.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ca4c6bbd354e76b5eb537945.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c83a86039da6cab819117dab",
+      "text": "A conservative approach exposes patients to the dangers of hypoxemia, while a liberal approach exposes them to the dangers of inserting an endotracheal tube and invasive mechanical ventilation.",
+      "evidence_id": "ev_ca4c6bbd354e76b5eb537945",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ca4c6bbd354e76b5eb537945"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "47df929645247082b7b85a899d3effea9756a373ec207d7be9526b71e9de6eca",
+        "response_sha256": "31c1816937c91386a8ebe387fde5b3d45631a5c5d7b19784d9bdc717b740c48e",
+        "started_at": "2026-09-28T12:25:35.313000+00:00",
+        "completed_at": "2026-09-28T12:25:36.056608+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 191,
+        "end_char": 384
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ca4c6bbd354e76b5eb537945.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ca4c6bbd354e76b5eb537945.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_88d4ea3e749ec282e9ff993c",
+      "text": "To assist intensivists in this decision, investigators have used various thresholds of peripheral or arterial oxygen saturation, partial pressure of oxygen, partial pressure of oxygen-to-fraction of inspired oxygen ratio, and arterial oxygen content.",
+      "evidence_id": "ev_ca4c6bbd354e76b5eb537945",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ca4c6bbd354e76b5eb537945"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "47df929645247082b7b85a899d3effea9756a373ec207d7be9526b71e9de6eca",
+        "response_sha256": "31c1816937c91386a8ebe387fde5b3d45631a5c5d7b19784d9bdc717b740c48e",
+        "started_at": "2026-09-28T12:25:35.313000+00:00",
+        "completed_at": "2026-09-28T12:25:36.056608+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 385,
+        "end_char": 635
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ca4c6bbd354e76b5eb537945.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ca4c6bbd354e76b5eb537945.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_409837ae93d540f21022305b",
+      "text": "In this review we will discuss how each of these oxygenation indices provides inaccurate information about the volume of oxygen transported in the arterial blood (convective oxygen delivery) or the pressure gradient driving oxygen from the capillaries to the cells (diffusive oxygen delivery).",
+      "evidence_id": "ev_ca4c6bbd354e76b5eb537945",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ca4c6bbd354e76b5eb537945"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "47df929645247082b7b85a899d3effea9756a373ec207d7be9526b71e9de6eca",
+        "response_sha256": "31c1816937c91386a8ebe387fde5b3d45631a5c5d7b19784d9bdc717b740c48e",
+        "started_at": "2026-09-28T12:25:35.313000+00:00",
+        "completed_at": "2026-09-28T12:25:36.056608+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 636,
+        "end_char": 929
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ca4c6bbd354e76b5eb537945.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ca4c6bbd354e76b5eb537945.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e9c0dbb45b7235ed6df024ed",
+      "text": "The decision to intubate hypoxemic patients is further complicated by our nescience of the critical point below which global and cerebral oxygen supply become delivery-dependent in the individual patient.",
+      "evidence_id": "ev_ca4c6bbd354e76b5eb537945",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ca4c6bbd354e76b5eb537945"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "47df929645247082b7b85a899d3effea9756a373ec207d7be9526b71e9de6eca",
+        "response_sha256": "31c1816937c91386a8ebe387fde5b3d45631a5c5d7b19784d9bdc717b740c48e",
+        "started_at": "2026-09-28T12:25:35.313000+00:00",
+        "completed_at": "2026-09-28T12:25:36.056608+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 930,
+        "end_char": 1134
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ca4c6bbd354e76b5eb537945.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ca4c6bbd354e76b5eb537945.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b2758784d9d3cd66c3b4393c",
+      "text": "Accordingly, intubation requires a nuanced understanding of oxygenation indexes.",
+      "evidence_id": "ev_ca4c6bbd354e76b5eb537945",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ca4c6bbd354e76b5eb537945"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "47df929645247082b7b85a899d3effea9756a373ec207d7be9526b71e9de6eca",
+        "response_sha256": "31c1816937c91386a8ebe387fde5b3d45631a5c5d7b19784d9bdc717b740c48e",
+        "started_at": "2026-09-28T12:25:35.313000+00:00",
+        "completed_at": "2026-09-28T12:25:36.056608+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1135,
+        "end_char": 1215
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ca4c6bbd354e76b5eb537945.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ca4c6bbd354e76b5eb537945.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_30d33360f9e55d2f60a087f1",
+      "text": "In this review, we will also discuss our approach to intubation based on clinical observations and physiologic principles.",
+      "evidence_id": "ev_ca4c6bbd354e76b5eb537945",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ca4c6bbd354e76b5eb537945"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "47df929645247082b7b85a899d3effea9756a373ec207d7be9526b71e9de6eca",
+        "response_sha256": "31c1816937c91386a8ebe387fde5b3d45631a5c5d7b19784d9bdc717b740c48e",
+        "started_at": "2026-09-28T12:25:35.313000+00:00",
+        "completed_at": "2026-09-28T12:25:36.056608+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1216,
+        "end_char": 1338
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ca4c6bbd354e76b5eb537945.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ca4c6bbd354e76b5eb537945.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_22521fc8b3b1e4107687a119",
+      "text": "Specifically, we consider intubation when hypoxemic patients, who are neither in apparent respiratory distress nor in shock, become cognitively impaired suggesting emergent cerebral hypoxia.",
+      "evidence_id": "ev_ca4c6bbd354e76b5eb537945",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ca4c6bbd354e76b5eb537945"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "47df929645247082b7b85a899d3effea9756a373ec207d7be9526b71e9de6eca",
+        "response_sha256": "31c1816937c91386a8ebe387fde5b3d45631a5c5d7b19784d9bdc717b740c48e",
+        "started_at": "2026-09-28T12:25:35.313000+00:00",
+        "completed_at": "2026-09-28T12:25:36.056608+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1339,
+        "end_char": 1529
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ca4c6bbd354e76b5eb537945.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ca4c6bbd354e76b5eb537945.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a586fe97c28f92a00b1b1e22",
+      "text": "When deciding to intubate, we also consider additional factors including estimates of cardiac function, peripheral perfusion, arterial oxygen content and its determinants.",
+      "evidence_id": "ev_ca4c6bbd354e76b5eb537945",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ca4c6bbd354e76b5eb537945"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "47df929645247082b7b85a899d3effea9756a373ec207d7be9526b71e9de6eca",
+        "response_sha256": "31c1816937c91386a8ebe387fde5b3d45631a5c5d7b19784d9bdc717b740c48e",
+        "started_at": "2026-09-28T12:25:35.313000+00:00",
+        "completed_at": "2026-09-28T12:25:36.056608+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1530,
+        "end_char": 1701
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ca4c6bbd354e76b5eb537945.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ca4c6bbd354e76b5eb537945.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_eacfd27e4e0c8a1875d5f269",
+      "text": "It is not possible, however, to pick an oxygenation breakpoint below which the benefits of",
+      "evidence_id": "ev_ca4c6bbd354e76b5eb537945",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ca4c6bbd354e76b5eb537945"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-74_63-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "47df929645247082b7b85a899d3effea9756a373ec207d7be9526b71e9de6eca",
+        "response_sha256": "31c1816937c91386a8ebe387fde5b3d45631a5c5d7b19784d9bdc717b740c48e",
+        "started_at": "2026-09-28T12:25:35.313000+00:00",
+        "completed_at": "2026-09-28T12:25:36.056608+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1702,
+        "end_char": 1792
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ca4c6bbd354e76b5eb537945.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ca4c6bbd354e76b5eb537945.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_1956b36aaa160f42c63915ff",
+      "text": "A 67-year-old woman with a history of congestive heart failure (treated with ramipril and furosemide) and type 2 diabetes (treated with insulin) comes to the emergency room for dyspnea.",
+      "evidence_id": null,
+      "clinical_case_id": "74_63",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:32:56.390661+00:00",
+        "completed_at": "2026-10-03T19:32:56.691259+00:00",
+        "elapsed_seconds": 0.301,
+        "input_sha256": "c9962c947d31e63f54c0f55820ab4ab43d60393059f0f8762fe7bb60406612f8",
+        "response_sha256": "1487c918828bf57fadd2db2a733a46b7829e7f633131f3a6af900b2339625063",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 185
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_5fde47753fbb85d3f0a48488",
+      "text": "Blood gas analysis performed while breathing room air shows pH 7.45, paO2 56, PaCO2 30 mm",
+      "evidence_id": null,
+      "clinical_case_id": "74_63",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:32:56.390661+00:00",
+        "completed_at": "2026-10-03T19:32:56.691259+00:00",
+        "elapsed_seconds": 0.301,
+        "input_sha256": "c9962c947d31e63f54c0f55820ab4ab43d60393059f0f8762fe7bb60406612f8",
+        "response_sha256": "1487c918828bf57fadd2db2a733a46b7829e7f633131f3a6af900b2339625063",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 186,
+        "end_char": 275
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_340c6d0bdce39a913fe3be02",
+      "text": "Hg, HCO3 26 mm",
+      "evidence_id": null,
+      "clinical_case_id": "74_63",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:32:56.390661+00:00",
+        "completed_at": "2026-10-03T19:32:56.691259+00:00",
+        "elapsed_seconds": 0.301,
+        "input_sha256": "c9962c947d31e63f54c0f55820ab4ab43d60393059f0f8762fe7bb60406612f8",
+        "response_sha256": "1487c918828bf57fadd2db2a733a46b7829e7f633131f3a6af900b2339625063",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 276,
+        "end_char": 290
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_995dc9bf06a717102840b05a",
+      "text": "Hg.",
+      "evidence_id": null,
+      "clinical_case_id": "74_63",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:32:56.390661+00:00",
+        "completed_at": "2026-10-03T19:32:56.691259+00:00",
+        "elapsed_seconds": 0.301,
+        "input_sha256": "c9962c947d31e63f54c0f55820ab4ab43d60393059f0f8762fe7bb60406612f8",
+        "response_sha256": "1487c918828bf57fadd2db2a733a46b7829e7f633131f3a6af900b2339625063",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 291,
+        "end_char": 294
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

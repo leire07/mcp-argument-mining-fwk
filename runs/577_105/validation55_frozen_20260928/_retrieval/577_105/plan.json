@@ -1,0 +1,33 @@
+{
+  "clinical_aspects": [
+    "Early-onset dementia in a 45-year-old man",
+    "Progressive memory impairment with loss of independence",
+    "Severe leukoencephalopathy on brain MRI",
+    "History of migraine and transient focal neurological episodes",
+    "Differential diagnosis of hereditary cerebral small vessel disease versus neurodegenerative dementia",
+    "Indications for genetic testing in suspected CADASIL and other inherited dementias"
+  ],
+  "rationale": "The combination of early-onset cognitive decline, migraine, transient neurological deficits, and extensive leukoencephalopathy strongly suggests a hereditary small vessel disease such as CADASIL related to NOTCH3 mutations. Evidence is needed from guidelines and primary literature on diagnostic criteria, characteristic MRI patterns, and recommended genetic testing strategies compared with other inherited dementia causes such as PSEN1 or progranulin-associated disease.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline and consensus recommendations for diagnostic evaluation of early-onset dementia with leukoencephalopathy and suspected CADASIL, including indications for NOTCH3 testing.",
+      "queries": [
+        "CADASIL guideline NOTCH3 genetic testing MRI migraine dementia",
+        "European consensus hereditary cerebral small vessel disease CADASIL diagnosis",
+        "early onset dementia guideline leukoencephalopathy genetic testing",
+        "CADASIL diagnostic criteria transient ischemic episodes migraine white matter hyperintensities"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and key studies describing the clinical and MRI features distinguishing CADASIL/NOTCH3 disease from Alzheimer disease (PSEN1) and frontotemporal dementia (progranulin mutations) in younger adults with dementia.",
+      "queries": [
+        "CADASIL clinical features migraine cognitive decline leukoencephalopathy review",
+        "NOTCH3 mutation dementia MRI anterior temporal lobe external capsule",
+        "PSEN1 early onset Alzheimer disease white matter changes differential diagnosis",
+        "progranulin mutation dementia leukoencephalopathy versus CADASIL review"
+      ]
+    }
+  ]
+}

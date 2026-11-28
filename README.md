@@ -11,6 +11,7 @@ La decisión clínica y el razonamiento AF/QBAF quedan fuera del sistema. La cap
 - [Inicio rápido](#inicio-rapido)
 - [Origen del caso de ejemplo](#caso)
 - [Arquitectura y recorrido completo](#arquitectura)
+- [Arquitectura modular](docs/architecture.md)
 - [Instalación y configuración](#configuracion)
 - [Comandos y entrada](#comandos)
 - [Herramientas y fuentes](#herramientas)

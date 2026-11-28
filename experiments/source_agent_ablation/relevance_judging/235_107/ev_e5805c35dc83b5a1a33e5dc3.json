@@ -1,0 +1,14 @@
+{
+  "case_id": "235_107",
+  "evidence_id": "ev_e5805c35dc83b5a1a33e5dc3",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.\n\nClinical question:\nWhat would be the fundamental therapeutic approach?\n\nEvidence passage:\nMost acquired aplastic anemia is the result of immune-mediated destruction of hematopoietic stem cells causing pancytopenia and an empty bone marrow, which can be successfully treated with either immunosuppressive therapy or hematopoietic stem-cell transplantation.\n",
+  "prompt_sha256": "ac327d3c2e7cc97e12ae3da26b321f6636e4af6d206fdfdb6d0a7ff74b860245",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQj1hcGX6H46GlogYdCKdRsJ5F7",
+  "timestamp": "2026-10-07T19:17:26.761600+00:00",
+  "elapsed_seconds": 1.098,
+  "gold_opened": false
+}

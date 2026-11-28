@@ -1,0 +1,14 @@
+{
+  "case_id": "13_150",
+  "evidence_id": "ev_248d116310485e66680986b0",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA one-and-a-half-year-old boy presents to the emergency department with abdominal pain and jaundice.\nOn examination, an abdominal mass is palpated.\nAn ultrasound shows the presence of a common bile duct cyst.\n\nClinical question:\nWhat therapeutic approach should we adopt?\n\nEvidence passage:\nPreoperative imaging is essential for pediatric choledochal cyst management, and the combination of ultrasound and MRCP enables precise surgical planning and better prognosis.\n",
+  "prompt_sha256": "aa521fd33d0e68e475c6688216477c1891f1f5f694ef9f5215205e855b1a588f",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRShsV5Y7Cx7IKucTBAsBrxRdtIk",
+  "timestamp": "2026-10-07T19:19:28.399812+00:00",
+  "elapsed_seconds": 1.032,
+  "gold_opened": false
+}

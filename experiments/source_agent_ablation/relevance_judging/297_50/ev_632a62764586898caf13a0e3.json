@@ -1,0 +1,14 @@
+{
+  "case_id": "297_50",
+  "evidence_id": "ev_632a62764586898caf13a0e3",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 58-year-old man reported a weeks-long history of progressive, mildly painful skin lesions on his left arm.\nIt had started as an erythematous lesion on his left thumb.\nHe had visible reddish striae as connecting lines between the lesions.\nThe patient had no fever or other general symptoms.\nHe had been working in his garden but did not remember any injuries.\nThe etiologic diagnosis was made by culture of a skin biopsy.\n\nClinical question:\nWhat is the most likely causative agent of this process?\n\nEvidence passage:\nThe skin lesions observed in sporotrichosis, leishmaniasis, nocardiosis, and tularemia caninitially develop as papules or nodules that typically ulcerate. In cutaneous mycobacteriosis, the primary focus tends to be nodular. Only F. tularensis commonly causes excruciatingly painful ulcers, which explains its description as “chancriform”. In addition to tularemia and nocardiosis, none of the common causes of sporotrichoid lesions are associated with pain at the inoculum site. Nocardia lesions may exude frank purulent material, while mycobacterial lesions usually have a more sparse seropurulent drainage. Multiple satellite lesions can be seen with these organisms. Lymphangitic nodules can sometimes progress to suppurative ulcers, particularly in Nocardia infections. F. tularensis prominently involves regional lymph nodes, as implied by the designation “ulcero-glandular tularemia”; the associated lymphadenitis is usually painful and may overshadow the primary skin lesion. Regional lymphadenopathy develops less frequently in patients infected with N. brasiliensis and is unusual in Sporothrix or M. marinum infections. Leishmaniasis can occasionally be associated with a moderate and non-painful enlargement of a solitary regional lymph node [2,11,14].\n",
+  "prompt_sha256": "74b7df3302150a305726fdb8bbf6abc98d3d8317792815348d26c07341fb1bb7",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRvxvIavI2jevT5ZIaUBXEv6RYL",
+  "timestamp": "2026-10-07T19:18:39.615940+00:00",
+  "elapsed_seconds": 0.66,
+  "gold_opened": false
+}

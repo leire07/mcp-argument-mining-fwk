@@ -1,0 +1,68 @@
+CLINICAL CASE:
+A 46-year-old male parenteral drug user came to the emergency department with fever with chills, mental confusion, diffuse myalgias and intense pain in the left hand of 24 hours of evolution without clear local phlogosis signs.
+She does not refer any traumatic history.
+Examination revealed: temperature 38.9°C, 120 beats per minute, respiratory rate 30/min, blood pressure 90/54 mm Hg.
+Laboratory tests showed leukocytosis with left deviation (25,000 leukocytes/mm3, 80% neutrophils); increased creatinine (1.6 mg/dL) and CK (138 U/L).
+
+QUESTION:
+Among the following, which is the most likely diagnosis:
+
+OPTIONS:
+1- Streptococcal necrotizing fasciitis.
+2- Gangrene due to Clostridium spp.
+3- Mycobacterial cellulitis.
+4- Erysipelas.
+
+CONDITION: CASE_XAIF
+ADDITIONAL MATERIAL:
+ARGUMENTS:
+[A001] claim_id=cl_7c29b27e57f7a149782c6ca0; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Necrotizing fasciitis (NF) is a rare complication of varicella zoster (chicken pox) infection.
+[A002] claim_id=cl_8aebae37cb88785ccd20cec1; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Its diagnosis can be delayed or missed, which increases mortality and morbidity, because it initially presents similarly to cellulitis.
+[A003] claim_id=cl_8ce0e33dec5695cd098efc7a; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=We present the case of a 5-year-old boy who presented with a swollen leg, the difficulties in the diagnosis of NF, and a review of the literature.
+[A004] claim_id=cl_56f966ef9b97d850dd9e089e; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Necrotizing fasciitis complicating varicella zoster in children is associated with 3.4% mortality, although this rises to 13.6% in streptococcal toxic shock syndrome.
+[A005] claim_id=cl_1346414b05694aebaf70ce67; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Seventy-one percent of cases are confirmed as being caused by group A β-hemolytic Streptococcus.
+[A006] claim_id=cl_6c1dddcef9092185f32b7376; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=The association of NF with chicken pox is discussed along with the difficulties in diagnosis and treatment options.
+[A007] claim_id=cl_5cea4576f55ccb94870227e6; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Necrotizing fasciitis is a surgical emergency and should be considered by all emergency department acute care practitioners in cases of varicella in which fever is enduring and swelling or pain is disproportionate.
+[A008] claim_id=cl_4e4142a0dc55a4da5f7e0ae9; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Because of the difficulty in diagnosis, senior opinion should be sought early.
+
+RELATIONS:
+[A001] SUPPORTS [A002]  # cl_7c29b27e57f7a149782c6ca0 -> cl_8aebae37cb88785ccd20cec1
+[A001] SUPPORTS [A003]  # cl_7c29b27e57f7a149782c6ca0 -> cl_8ce0e33dec5695cd098efc7a
+[A001] SUPPORTS [A004]  # cl_7c29b27e57f7a149782c6ca0 -> cl_56f966ef9b97d850dd9e089e
+[A001] SUPPORTS [A005]  # cl_7c29b27e57f7a149782c6ca0 -> cl_1346414b05694aebaf70ce67
+[A001] SUPPORTS [A006]  # cl_7c29b27e57f7a149782c6ca0 -> cl_6c1dddcef9092185f32b7376
+[A001] SUPPORTS [A007]  # cl_7c29b27e57f7a149782c6ca0 -> cl_5cea4576f55ccb94870227e6
+[A001] SUPPORTS [A008]  # cl_7c29b27e57f7a149782c6ca0 -> cl_4e4142a0dc55a4da5f7e0ae9
+[A002] SUPPORTS [A003]  # cl_8aebae37cb88785ccd20cec1 -> cl_8ce0e33dec5695cd098efc7a
+[A002] SUPPORTS [A004]  # cl_8aebae37cb88785ccd20cec1 -> cl_56f966ef9b97d850dd9e089e
+[A002] SUPPORTS [A005]  # cl_8aebae37cb88785ccd20cec1 -> cl_1346414b05694aebaf70ce67
+[A002] SUPPORTS [A006]  # cl_8aebae37cb88785ccd20cec1 -> cl_6c1dddcef9092185f32b7376
+[A002] SUPPORTS [A007]  # cl_8aebae37cb88785ccd20cec1 -> cl_5cea4576f55ccb94870227e6
+[A002] SUPPORTS [A008]  # cl_8aebae37cb88785ccd20cec1 -> cl_4e4142a0dc55a4da5f7e0ae9
+[A003] SUPPORTS [A004]  # cl_8ce0e33dec5695cd098efc7a -> cl_56f966ef9b97d850dd9e089e
+[A003] SUPPORTS [A005]  # cl_8ce0e33dec5695cd098efc7a -> cl_1346414b05694aebaf70ce67
+[A003] SUPPORTS [A006]  # cl_8ce0e33dec5695cd098efc7a -> cl_6c1dddcef9092185f32b7376
+[A003] SUPPORTS [A007]  # cl_8ce0e33dec5695cd098efc7a -> cl_5cea4576f55ccb94870227e6
+[A003] SUPPORTS [A008]  # cl_8ce0e33dec5695cd098efc7a -> cl_4e4142a0dc55a4da5f7e0ae9
+[A004] SUPPORTS [A005]  # cl_56f966ef9b97d850dd9e089e -> cl_1346414b05694aebaf70ce67
+[A004] SUPPORTS [A006]  # cl_56f966ef9b97d850dd9e089e -> cl_6c1dddcef9092185f32b7376
+[A004] SUPPORTS [A007]  # cl_56f966ef9b97d850dd9e089e -> cl_5cea4576f55ccb94870227e6
+[A004] SUPPORTS [A008]  # cl_56f966ef9b97d850dd9e089e -> cl_4e4142a0dc55a4da5f7e0ae9
+[A005] SUPPORTS [A006]  # cl_1346414b05694aebaf70ce67 -> cl_6c1dddcef9092185f32b7376
+[A005] SUPPORTS [A007]  # cl_1346414b05694aebaf70ce67 -> cl_5cea4576f55ccb94870227e6
+[A005] SUPPORTS [A008]  # cl_1346414b05694aebaf70ce67 -> cl_4e4142a0dc55a4da5f7e0ae9
+[A006] SUPPORTS [A007]  # cl_6c1dddcef9092185f32b7376 -> cl_5cea4576f55ccb94870227e6
+[A006] SUPPORTS [A008]  # cl_6c1dddcef9092185f32b7376 -> cl_4e4142a0dc55a4da5f7e0ae9
+[A007] SUPPORTS [A008]  # cl_5cea4576f55ccb94870227e6 -> cl_4e4142a0dc55a4da5f7e0ae9
+
+SOURCES:
+[A001] -> evidence_id=ev_a0f50cfe1350aaf99d8433f5; document_id=PMID:25356828; title=Going Out on a Limb: Do Not Delay Diagnosis of Necrotizing Fasciitis in Varicella Infection.; source=europe_pmc; url=https://europepmc.org/article/MED/25356828
+[A002] -> evidence_id=ev_a0f50cfe1350aaf99d8433f5; document_id=PMID:25356828; title=Going Out on a Limb: Do Not Delay Diagnosis of Necrotizing Fasciitis in Varicella Infection.; source=europe_pmc; url=https://europepmc.org/article/MED/25356828
+[A003] -> evidence_id=ev_a0f50cfe1350aaf99d8433f5; document_id=PMID:25356828; title=Going Out on a Limb: Do Not Delay Diagnosis of Necrotizing Fasciitis in Varicella Infection.; source=europe_pmc; url=https://europepmc.org/article/MED/25356828
+[A004] -> evidence_id=ev_a0f50cfe1350aaf99d8433f5; document_id=PMID:25356828; title=Going Out on a Limb: Do Not Delay Diagnosis of Necrotizing Fasciitis in Varicella Infection.; source=europe_pmc; url=https://europepmc.org/article/MED/25356828
+[A005] -> evidence_id=ev_a0f50cfe1350aaf99d8433f5; document_id=PMID:25356828; title=Going Out on a Limb: Do Not Delay Diagnosis of Necrotizing Fasciitis in Varicella Infection.; source=europe_pmc; url=https://europepmc.org/article/MED/25356828
+[A006] -> evidence_id=ev_a0f50cfe1350aaf99d8433f5; document_id=PMID:25356828; title=Going Out on a Limb: Do Not Delay Diagnosis of Necrotizing Fasciitis in Varicella Infection.; source=europe_pmc; url=https://europepmc.org/article/MED/25356828
+[A007] -> evidence_id=ev_a0f50cfe1350aaf99d8433f5; document_id=PMID:25356828; title=Going Out on a Limb: Do Not Delay Diagnosis of Necrotizing Fasciitis in Varicella Infection.; source=europe_pmc; url=https://europepmc.org/article/MED/25356828
+[A008] -> evidence_id=ev_a0f50cfe1350aaf99d8433f5; document_id=PMID:25356828; title=Going Out on a Limb: Do Not Delay Diagnosis of Necrotizing Fasciitis in Varicella Infection.; source=europe_pmc; url=https://europepmc.org/article/MED/25356828
+
+Select the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.

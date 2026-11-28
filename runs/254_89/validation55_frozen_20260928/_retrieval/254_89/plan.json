@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Isolated unconjugated hyperbilirubinemia in an adolescent",
+    "Intermittent scleral/conjunctival jaundice with normal liver enzymes",
+    "Normal abdominal ultrasound and absence of hemolysis",
+    "Differential diagnosis of hereditary hyperbilirubinemias (Gilbert syndrome, Dubin-Johnson syndrome, Rotor syndrome)",
+    "Distinguishing unconjugated from conjugated hyperbilirubinemia"
+  ],
+  "rationale": "The question asks for the most likely diagnosis in a patient with isolated indirect hyperbilirubinemia and otherwise normal evaluation. Evidence is needed on diagnostic criteria and differential diagnosis of hereditary bilirubin metabolism disorders. Guidelines can summarize recommended diagnostic approaches, while primary reviews/articles can clarify distinguishing laboratory patterns between Gilbert, Dubin-Johnson, and Rotor syndromes.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline or expert recommendation sources on evaluation of isolated unconjugated hyperbilirubinemia and diagnosis of Gilbert syndrome versus other hereditary hyperbilirubinemias.",
+      "queries": [
+        "isolated unconjugated hyperbilirubinemia evaluation guideline",
+        "Gilbert syndrome diagnosis guideline indirect hyperbilirubinemia",
+        "approach to asymptomatic jaundice normal liver enzymes guideline",
+        "hereditary hyperbilirubinemia Dubin-Johnson Rotor Gilbert review guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews or clinical studies describing the characteristic clinical and laboratory features differentiating Gilbert syndrome, Dubin-Johnson syndrome, Rotor syndrome, hepatitis, and obstructive jaundice.",
+      "queries": [
+        "Gilbert syndrome clinical features intermittent jaundice normal liver enzymes review",
+        "Dubin-Johnson versus Rotor syndrome conjugated hyperbilirubinemia review",
+        "isolated indirect hyperbilirubinemia adolescent differential diagnosis review",
+        "hereditary bilirubin metabolism disorders laboratory patterns review"
+      ]
+    }
+  ]
+}

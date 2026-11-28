@@ -1,0 +1,31 @@
+{
+  "clinical_aspects": [
+    "Primary open-angle glaucoma first-line pharmacologic therapy",
+    "Comparative efficacy and safety of prostaglandin analogs versus beta-blockers, alpha-2 agonists, and carbonic anhydrase inhibitors",
+    "Impact of comorbid asthma on beta-blocker use in glaucoma",
+    "Intraocular pressure reduction targets in newly treated open-angle glaucoma"
+  ],
+  "rationale": "The question asks for the most appropriate first-choice hypotensive drug class in primary open-angle glaucoma, with relevant comorbidities including asthma and diabetes. Current ophthalmology guidelines are essential to identify recommended first-line therapy and contraindications. Comparative literature is complementary to assess efficacy and safety among medication classes, especially regarding beta-blocker risks in asthma.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify current guideline recommendations for first-line pharmacologic treatment of primary open-angle glaucoma and contraindications related to asthma or diabetes.",
+      "queries": [
+        "primary open-angle glaucoma first-line medical therapy guideline prostaglandin analog beta blocker asthma",
+        "AAO Preferred Practice Pattern primary open-angle glaucoma prostaglandin analog first line",
+        "NICE glaucoma guideline initial treatment prostaglandin analogue",
+        "open-angle glaucoma topical beta blockers contraindicated asthma guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve comparative evidence on efficacy and safety of prostaglandin analogs versus other ocular hypotensive drug classes in primary open-angle glaucoma, including respiratory safety of beta-blockers.",
+      "queries": [
+        "prostaglandin analogs versus beta blockers intraocular pressure reduction primary open-angle glaucoma systematic review",
+        "topical beta blocker glaucoma asthma adverse respiratory effects review",
+        "first-line topical medications primary open-angle glaucoma comparative efficacy meta-analysis",
+        "open-angle glaucoma prostaglandin analog efficacy compared with alpha-2 agonists and carbonic anhydrase inhibitors"
+      ]
+    }
+  ]
+}

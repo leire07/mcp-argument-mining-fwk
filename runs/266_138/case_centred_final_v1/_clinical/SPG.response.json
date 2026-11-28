@@ -1,0 +1,67 @@
+{
+  "AIF": {
+    "descriptorfulfillments": null,
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 3
+      },
+      {
+        "edgeID": 1,
+        "fromID": 3,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 1,
+        "toID": 5
+      },
+      {
+        "edgeID": 3,
+        "fromID": 5,
+        "toID": 4
+      }
+    ],
+    "locutions": [],
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "In a patient with mild chronic obstructive pulmonary disease (COPD) in stable phase, polyglobulia and respiratory insufficiency are evident.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "In the chest X-ray there are no notable alterations.",
+        "type": "L"
+      },
+      {
+        "nodeID": 2,
+        "text": "In a patient with mild chronic obstructive pulmonary disease (COPD) in stable phase, polyglobulia and respiratory insufficiency are evident.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 4,
+        "text": "In the chest X-ray there are no notable alterations.",
+        "type": "I"
+      },
+      {
+        "nodeID": 5,
+        "text": "Default Illocuting",
+        "type": "YA"
+      }
+    ],
+    "participants": [],
+    "schemefulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "In a patient with mild chronic obstructive pulmonary disease (COPD) in stable phase, polyglobulia and respiratory insufficiency are evident.\nIn the chest X-ray there are no notable alterations."
+  }
+}

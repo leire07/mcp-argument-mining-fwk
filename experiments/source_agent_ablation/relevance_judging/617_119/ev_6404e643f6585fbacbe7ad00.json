@@ -1,0 +1,14 @@
+{
+  "case_id": "617_119",
+  "evidence_id": "ev_6404e643f6585fbacbe7ad00",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n13-year-old female, with no relevant history, with menarche 3 months ago, followed since the age of 10 years for idiopathic scoliosis that has worsened.\n\nClinical question:\nIn the physical examination she presents a hump of 7 degrees in the Adams test and in the scoliogram a T4-L1 thoracolumbar curve of 35 degrees of Cobb and a Risser 0:\n\nEvidence passage:\nThis systematic review and meta-analysis suggest that therapeutic exercises can be effective in preventing Cobb angle progression in AIS. Specifically, targeted therapeutic exercises led to a greater reduction in Cobb angle compared with general exercises both in the short and long term. Although no significant difference was found between therapeutic exercises and minimal intervention in the short term, combining therapeutic exercises with bracing demonstrated a significant short term advantage over bracing alone. In the long term, bracing was found to be more effective than therapeutic exercises in preventing Cobb angle progression. Given the varied outcomes across different interventions and time frames, further high-quality trials are needed to establish optimal treatment protocols for managing AIS.\n",
+  "prompt_sha256": "0cffb2a0a4ab1c1a430543ecad0e413ea38f022a7a527282a37409774c8a58cb",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPxn88hRNQ1WM8sfWvxclQZrnNl",
+  "timestamp": "2026-10-07T19:16:38.796386+00:00",
+  "elapsed_seconds": 1.128,
+  "gold_opened": false
+}

@@ -1,0 +1,34 @@
+{
+  "clinical_aspects": [
+    "Papillary thyroid carcinoma, tall cell variant",
+    "Post-thyroidectomy management",
+    "Risk stratification in differentiated thyroid cancer",
+    "Role of radioactive iodine ablation after surgery",
+    "Interpretation of early postoperative thyroglobulin",
+    "TSH-suppressive levothyroxine therapy",
+    "Indications for additional lymph node surgery or imaging"
+  ],
+  "rationale": "The question asks for the most appropriate next management step after thyroidectomy in a patient with tall cell variant papillary thyroid carcinoma and detectable postoperative thyroglobulin. Current guideline recommendations are essential for risk stratification and indications for radioactive iodine, TSH suppression, imaging, and further surgery. Complementary literature is needed because tall cell variant and postoperative thyroglobulin thresholds may influence recurrence risk and adjuvant treatment decisions beyond guideline summaries.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations for postoperative management of papillary thyroid carcinoma, especially tall cell variant, including indications for radioactive iodine ablation, TSH suppression, postoperative thyroglobulin interpretation, and need for additional imaging or lymph node dissection.",
+      "queries": [
+        "ATA guidelines differentiated thyroid cancer tall cell variant radioactive iodine",
+        "NCCN thyroid carcinoma postoperative management thyroglobulin TSH suppression",
+        "European Thyroid Association papillary thyroid carcinoma radioiodine ablation indications",
+        "postoperative management papillary thyroid carcinoma detectable thyroglobulin central neck dissection guidelines"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve evidence on prognosis and management implications of tall cell variant papillary thyroid carcinoma and the predictive value of early postoperative thyroglobulin for residual disease and radioactive iodine decisions.",
+      "queries": [
+        "tall cell variant papillary thyroid carcinoma outcomes radioactive iodine",
+        "postoperative thyroglobulin after thyroidectomy predicting residual disease papillary thyroid carcinoma",
+        "early postoperative thyroglobulin and radioiodine ablation differentiated thyroid cancer",
+        "systematic review tall cell variant papillary thyroid carcinoma management"
+      ]
+    }
+  ]
+}

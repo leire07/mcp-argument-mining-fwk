@@ -1,0 +1,14 @@
+{
+  "case_id": "467_92",
+  "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA woman presenting with difficulty walking after gynecologic surgery.\nShe has mild thigh pain and leg failure on support.\nOn examination she has weakness in hip flexion and knee extension, and dysesthesias in the anterior aspect of the thigh.\n\nClinical question:\nWhat is the most probable diagnosis of suspicion:\n\nEvidence passage:\nLow back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.\n",
+  "prompt_sha256": "9fc573f0e42db561b535597c3bab77e954d8e6b45f25804c0d14dad35b059f59",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPo5mbGt9eWCBjvU1qvyK71iP7b",
+  "timestamp": "2026-10-07T19:16:29.817738+00:00",
+  "elapsed_seconds": 1.102,
+  "gold_opened": false
+}

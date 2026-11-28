@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "597_180",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "2- Coombs test.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-597_180",
+    "timestamp": "2026-10-03T17:32:36.690807+00:00",
+    "prompt_sha256": "96a70e09d2921b35561d95a5d3ab22965b741f3e47fa5cef85aff49fcf46e27a",
+    "input_hashes": {
+      "case": "3735299de1b5c513ae5534867120d800dc4e6748d9c65e161b22098404bbc87d"
+    },
+    "provider_response_id": "chatcmpl-EUxt6rWbWPKYEZbhXLN5NHCwKbSZr"
+  },
+  {
+    "case_id": "597_180",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "2- Coombs test.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-597_180",
+    "timestamp": "2026-10-03T17:32:37.105336+00:00",
+    "prompt_sha256": "da07422c4af873894c83ea74ca4604f86f6a64c241cf4765e6ac07f7d1b68b82",
+    "input_hashes": {
+      "case": "3735299de1b5c513ae5534867120d800dc4e6748d9c65e161b22098404bbc87d",
+      "evidence": "55a7f79b366a56500ebec4f1ffffe62b1b8d0dadc4382e8d34af191c42c17fa0"
+    },
+    "provider_response_id": "chatcmpl-EUxt73TIEDVEaQ0JjOtqqv9LhSegT"
+  },
+  {
+    "case_id": "597_180",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "2- Coombs test.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-597_180",
+    "timestamp": "2026-10-03T17:32:37.573067+00:00",
+    "prompt_sha256": "340ca343a8a5d4606e380b7da2fc7a8c8cd4881f23c97ff5bd21bea7e81f180e",
+    "input_hashes": {
+      "case": "3735299de1b5c513ae5534867120d800dc4e6748d9c65e161b22098404bbc87d",
+      "propositions": "5dbbede7396c01a92a9cf43bca165743a00b16eeeed393d4a83a215e59e45779"
+    },
+    "provider_response_id": "chatcmpl-EUxt7f43SIy1fkyy6WIgxl8soICkK"
+  },
+  {
+    "case_id": "597_180",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "2- Coombs test.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-597_180",
+    "timestamp": "2026-10-03T17:32:38.022549+00:00",
+    "prompt_sha256": "292c660714406823ec9dbb22eae79d4c16b79e00f8f45fc3705150546aed8efa",
+    "input_hashes": {
+      "case": "3735299de1b5c513ae5534867120d800dc4e6748d9c65e161b22098404bbc87d",
+      "xaif": "a8810c5231cfca15c072dc851d0f5e3fa6ee3b6939f4a59efb9070a332f6361e",
+      "provenance": "32086836d1da0a956be2052baef33f5e1270dcba014f348b70897c5c41c67875"
+    },
+    "provider_response_id": "chatcmpl-EUxt8iNwCCm54VNDXyLDOgX9GRt0e"
+  }
+]

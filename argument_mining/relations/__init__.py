@@ -12,6 +12,10 @@ RELATION_MODULES = (DAMGRelations, SARIMRelations, ARIRRelations, DRIGRelations,
                     TARGERAMRelations, DSRMRelations, DTERGRelations)
 RELATION_IDENTIFIERS = {cls.module_id: cls for cls in RELATION_MODULES}
 
+# Compatibility alias with an explicit backend role. SARIM remains experimental
+# for the clinical domain and is not selected by the RelationAgent itself.
+SARIMBackend = SARIMRelations
+
 
 def create_relation_identifier(spec, client) -> RelationIdentificationModule:
     try:
@@ -20,5 +24,5 @@ def create_relation_identifier(spec, client) -> RelationIdentificationModule:
         raise ValueError(f"Identificador de relaciones sin adaptador: {spec.module_id}") from exc
 
 
-__all__ = ["RelationIdentificationModule", "RelationIdentificationOutput",
-           "create_relation_identifier"]
+__all__ = ["RelationIdentificationModule", "RelationIdentificationOutput", "SARIMBackend",
+           "SARIMRelations", "create_relation_identifier"]

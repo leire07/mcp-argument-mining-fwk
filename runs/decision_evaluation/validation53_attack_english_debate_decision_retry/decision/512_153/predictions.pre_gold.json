@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "512_153",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "1- Change metronidazole for oral vancomycin (125 mg, four times a day for 10 days).",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-512_153",
+    "timestamp": "2026-10-03T17:34:47.544433+00:00",
+    "prompt_sha256": "674368a8f1cf1c69cfd7545449efbd066f45957278ddb208d5278ceaed12fc3a",
+    "input_hashes": {
+      "case": "437897e635efd573dda15ccce9a2b153f8437102666187b78f3d914156d098d5"
+    },
+    "provider_response_id": "chatcmpl-EUxvDsuRjsDrm50NT7F90zQTK8OXV"
+  },
+  {
+    "case_id": "512_153",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "1- Change metronidazole for oral vancomycin (125 mg, four times a day for 10 days).",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-512_153",
+    "timestamp": "2026-10-03T17:34:48.132277+00:00",
+    "prompt_sha256": "83d05854a32db810cd231a7c75c0b59072c410474698b15f711961968260fa0c",
+    "input_hashes": {
+      "case": "437897e635efd573dda15ccce9a2b153f8437102666187b78f3d914156d098d5",
+      "evidence": "b02ab8e60090c2a127d0af6bf88dc994dd3aaacbad7151c95827cdfa4cd4803f"
+    },
+    "provider_response_id": "chatcmpl-EUxvEE6z71hI68KeBUqNRgXa3azyB"
+  },
+  {
+    "case_id": "512_153",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "1- Change metronidazole for oral vancomycin (125 mg, four times a day for 10 days).",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-512_153",
+    "timestamp": "2026-10-03T17:34:48.727935+00:00",
+    "prompt_sha256": "fb0ed5e91ab8f2bb68b23494ef5b87434f493711e9f4f57cd2d4366da2a70bb8",
+    "input_hashes": {
+      "case": "437897e635efd573dda15ccce9a2b153f8437102666187b78f3d914156d098d5",
+      "propositions": "63476b4e3b6f03c90aadc71e49f84e8395c481901de7d995ac324816e817385d"
+    },
+    "provider_response_id": "chatcmpl-EUxvEwU1pdJ58rQCXFyXhf36ydx0B"
+  },
+  {
+    "case_id": "512_153",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "1- Change metronidazole for oral vancomycin (125 mg, four times a day for 10 days).",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-512_153",
+    "timestamp": "2026-10-03T17:34:49.994939+00:00",
+    "prompt_sha256": "9a7473669b98c75f4d4388a9edef45cd158bb9792b8c901d68319d35e2dca5d9",
+    "input_hashes": {
+      "case": "437897e635efd573dda15ccce9a2b153f8437102666187b78f3d914156d098d5",
+      "xaif": "23b369bd0020321fd4da11262399087b51073945c437d19a12028b61149a434a",
+      "provenance": "5d5bcf8affcf3c44fe6c835df0339dfb98b593e2cc2ad64079225f91901766b6"
+    },
+    "provider_response_id": "chatcmpl-EUxvFBqliYFJoksDbJzRJKMf9sKuH"
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "pair_index": 1,
+    "case_id": "274_73",
+    "source_component_id": "gold_274_73_009",
+    "target_component_id": "gold_274_73_010",
+    "source_text": "This is a grade IIa ulcer (Forrest classification), with a high risk of recurrence.",
+    "target_text": "Therefore, endoscopic treatment and hospitalization with intravenous treatment with PPIs (in our setting it is usually omeprazole) for at least 72 hours is clearly indicated.",
+    "direction": "source_text -> target_text",
+    "gold": "SUPPORT",
+    "prediction": "SUPPORT",
+    "predicted_label_id": 1,
+    "logits": [
+      0.014280848205089569,
+      3.378281354904175,
+      -3.7133002281188965
+    ],
+    "probabilities": {
+      "NONE": 0.03341280668973923,
+      "SUPPORT": 0.9657835960388184,
+      "ATTACK": 0.0008036096696741879
+    },
+    "encoded_tokens": 68,
+    "gold_passed_to_model": false
+  },
+  {
+    "pair_index": 2,
+    "case_id": "274_73",
+    "source_component_id": "gold_274_73_001",
+    "target_component_id": "gold_274_73_011",
+    "source_text": "A 52-year-old man with no concomitant diseases comes to the emergency department for melena of 24 hours evolution without hemodynamic repercussions.",
+    "target_text": "Surgery is indicated in massive bleeding or bleeding refractory to medical treatment.",
+    "direction": "source_text -> target_text",
+    "gold": "ATTACK",
+    "prediction": "SUPPORT",
+    "predicted_label_id": 1,
+    "logits": [
+      -0.7477384805679321,
+      4.078579902648926,
+      -3.4428622722625732
+    ],
+    "probabilities": {
+      "NONE": 0.007947966456413269,
+      "SUPPORT": 0.9915152788162231,
+      "ATTACK": 0.0005367579287849367
+    },
+    "encoded_tokens": 62,
+    "gold_passed_to_model": false
+  },
+  {
+    "pair_index": 3,
+    "case_id": "233_104",
+    "source_component_id": "gold_233_104_008",
+    "target_component_id": "gold_233_104_003",
+    "source_text": "The most frequent cause of microcytic iron deficiency anemia in young women is chronic gynecologic leaks.",
+    "target_text": "Gynecological examination.",
+    "direction": "source_text -> target_text",
+    "gold": "SUPPORT",
+    "prediction": "SUPPORT",
+    "predicted_label_id": 1,
+    "logits": [
+      1.883625864982605,
+      2.1036453247070312,
+      -3.958173990249634
+    ],
+    "probabilities": {
+      "NONE": 0.4446411430835724,
+      "SUPPORT": 0.5540677905082703,
+      "ATTACK": 0.0012910657096654177
+    },
+    "encoded_tokens": 37,
+    "gold_passed_to_model": false
+  },
+  {
+    "pair_index": 4,
+    "case_id": "235_107",
+    "source_component_id": "gold_235_107_008",
+    "target_component_id": "gold_235_107_004",
+    "source_text": "Antisuppressants seem to be the most suitable.",
+    "target_text": "Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin.",
+    "direction": "source_text -> target_text",
+    "gold": "SUPPORT",
+    "prediction": "SUPPORT",
+    "predicted_label_id": 1,
+    "logits": [
+      0.8276504874229431,
+      2.4904415607452393,
+      -3.1332452297210693
+    ],
+    "probabilities": {
+      "NONE": 0.1589052826166153,
+      "SUPPORT": 0.8380681276321411,
+      "ATTACK": 0.0030265175737440586
+    },
+    "encoded_tokens": 39,
+    "gold_passed_to_model": false
+  },
+  {
+    "pair_index": 5,
+    "case_id": "235_107",
+    "source_component_id": "gold_235_107_007",
+    "target_component_id": "gold_235_107_006",
+    "source_text": "Severe aplastic anemia and not a candidate for allogeneic transplant because of his age.",
+    "target_text": "Chemotherapy and if response autologous transplantation of hematopoietic progenitors.",
+    "direction": "source_text -> target_text",
+    "gold": "ATTACK",
+    "prediction": "SUPPORT",
+    "predicted_label_id": 1,
+    "logits": [
+      0.26646482944488525,
+      2.4617903232574463,
+      -2.259380340576172
+    ],
+    "probabilities": {
+      "NONE": 0.09937480092048645,
+      "SUPPORT": 0.8926762342453003,
+      "ATTACK": 0.007949058897793293
+    },
+    "encoded_tokens": 46,
+    "gold_passed_to_model": false
+  },
+  {
+    "pair_index": 6,
+    "case_id": "266_138",
+    "source_component_id": "gold_266_138_009",
+    "target_component_id": "gold_266_138_008",
+    "source_text": "it could also be correct 2 (echocardiogram) in the case of suspicion of associated cardiopathy, less frequent but also possible.",
+    "target_text": "The correct answer could be respiratory polygraphy, especially in the case of an obese patient, which we do not know,",
+    "direction": "source_text -> target_text",
+    "gold": "ATTACK",
+    "prediction": "SUPPORT",
+    "predicted_label_id": 1,
+    "logits": [
+      -1.4320950508117676,
+      1.2523971796035767,
+      1.1382285356521606
+    ],
+    "probabilities": {
+      "NONE": 0.034817956387996674,
+      "SUPPORT": 0.5101094841957092,
+      "ATTACK": 0.4550724923610687
+    },
+    "encoded_tokens": 62,
+    "gold_passed_to_model": false
+  },
+  {
+    "pair_index": 7,
+    "case_id": "266_138",
+    "source_component_id": "gold_266_138_008",
+    "target_component_id": "gold_266_138_003",
+    "source_text": "The correct answer could be respiratory polygraphy, especially in the case of an obese patient, which we do not know,",
+    "target_text": "Respiratory polygraphy.",
+    "direction": "source_text -> target_text",
+    "gold": "SUPPORT",
+    "prediction": "SUPPORT",
+    "predicted_label_id": 1,
+    "logits": [
+      -2.789288282394409,
+      4.391960144042969,
+      -1.6777608394622803
+    ],
+    "probabilities": {
+      "NONE": 0.0007583872065879405,
+      "SUPPORT": 0.9969369173049927,
+      "ATTACK": 0.002304736291989684
+    },
+    "encoded_tokens": 38,
+    "gold_passed_to_model": false
+  },
+  {
+    "pair_index": 8,
+    "case_id": "266_138",
+    "source_component_id": "gold_266_138_009",
+    "target_component_id": "gold_266_138_004",
+    "source_text": "it could also be correct 2 (echocardiogram) in the case of suspicion of associated cardiopathy, less frequent but also possible.",
+    "target_text": "Echocardiogram.",
+    "direction": "source_text -> target_text",
+    "gold": "SUPPORT",
+    "prediction": "SUPPORT",
+    "predicted_label_id": 1,
+    "logits": [
+      1.1126230955123901,
+      1.7279232740402222,
+      -2.1564884185791016
+    ],
+    "probabilities": {
+      "NONE": 0.346230149269104,
+      "SUPPORT": 0.6405991315841675,
+      "ATTACK": 0.013170666061341763
+    },
+    "encoded_tokens": 41,
+    "gold_passed_to_model": false
+  },
+  {
+    "pair_index": 9,
+    "case_id": "13_150",
+    "source_component_id": "gold_13_150_009",
+    "target_component_id": "gold_13_150_007",
+    "source_text": "I believe that the correct answer is 4",
+    "target_text": "A cholangioresonance will be performed to delimit the cyst and a laparotomy will be indicated for resection of the cyst and anastomosis of the biliary tract.",
+    "direction": "source_text -> target_text",
+    "gold": "SUPPORT",
+    "prediction": "NONE",
+    "predicted_label_id": 0,
+    "logits": [
+      4.571238994598389,
+      -1.777235746383667,
+      -2.5826938152313232
+    ],
+    "probabilities": {
+      "NONE": 0.9974752068519592,
+      "SUPPORT": 0.0017449968727305532,
+      "ATTACK": 0.0007798097794875503
+    },
+    "encoded_tokens": 55,
+    "gold_passed_to_model": false
+  },
+  {
+    "pair_index": 10,
+    "case_id": "13_150",
+    "source_component_id": "gold_13_150_011",
+    "target_component_id": "gold_13_150_007",
+    "source_text": "its treatment is surgical and consists of resection of the cyst and hepaticojejunosotomy.",
+    "target_text": "A cholangioresonance will be performed to delimit the cyst and a laparotomy will be indicated for resection of the cyst and anastomosis of the biliary tract.",
+    "direction": "source_text -> target_text",
+    "gold": "SUPPORT",
+    "prediction": "SUPPORT",
+    "predicted_label_id": 1,
+    "logits": [
+      1.2688359022140503,
+      2.1601035594940186,
+      -3.407499313354492
+    ],
+    "probabilities": {
+      "NONE": 0.2900626063346863,
+      "SUPPORT": 0.7072360515594482,
+      "ATTACK": 0.0027013763319700956
+    },
+    "encoded_tokens": 72,
+    "gold_passed_to_model": false
+  },
+  {
+    "pair_index": 11,
+    "case_id": "13_150",
+    "source_component_id": "gold_13_150_011",
+    "target_component_id": "gold_13_150_009",
+    "source_text": "its treatment is surgical and consists of resection of the cyst and hepaticojejunosotomy.",
+    "target_text": "I believe that the correct answer is 4",
+    "direction": "source_text -> target_text",
+    "gold": "SUPPORT",
+    "prediction": "NONE",
+    "predicted_label_id": 0,
+    "logits": [
+      2.4913206100463867,
+      0.69966059923172,
+      -3.13327956199646
+    ],
+    "probabilities": {
+      "NONE": 0.8544881939888,
+      "SUPPORT": 0.14242884516716003,
+      "ATTACK": 0.0030829973984509706
+    },
+    "encoded_tokens": 37,
+    "gold_passed_to_model": false
+  },
+  {
+    "pair_index": 12,
+    "case_id": "13_150",
+    "source_component_id": "gold_13_150_012",
+    "target_component_id": "gold_13_150_007",
+    "source_text": "Cholangioresonance is necessary to choose the appropriate technique for the four existing classes of common bile duct cyst (Todani classification).",
+    "target_text": "A cholangioresonance will be performed to delimit the cyst and a laparotomy will be indicated for resection of the cyst and anastomosis of the biliary tract.",
+    "direction": "source_text -> target_text",
+    "gold": "SUPPORT",
+    "prediction": "SUPPORT",
+    "predicted_label_id": 1,
+    "logits": [
+      0.4256706237792969,
+      2.586178779602051,
+      -3.0211150646209717
+    ],
+    "probabilities": {
+      "NONE": 0.1030142679810524,
+      "SUPPORT": 0.8937049508094788,
+      "ATTACK": 0.0032807812094688416
+    },
+    "encoded_tokens": 77,
+    "gold_passed_to_model": false
+  }
+]

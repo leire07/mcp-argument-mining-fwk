@@ -1,0 +1,14 @@
+{
+  "case_id": "617_119",
+  "evidence_id": "ev_56b5a671401cc8a6795b8a13",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n13-year-old female, with no relevant history, with menarche 3 months ago, followed since the age of 10 years for idiopathic scoliosis that has worsened.\n\nClinical question:\nIn the physical examination she presents a hump of 7 degrees in the Adams test and in the scoliogram a T4-L1 thoracolumbar curve of 35 degrees of Cobb and a Risser 0:\n\nEvidence passage:\nWe conducted a multicenter study that included patients with typical indications for bracing due to their age, skeletal immaturity, and degree of scoliosis. Both a randomized cohort and a preference cohort were enrolled. Of 242 patients included in the analysis, 116 were randomly assigned to bracing or observation, and 126 chose between bracing and observation. Patients in the bracing group were instructed to wear the brace at least 18 hours per day. The primary outcomes were curve progression to 50 degrees or more (treatment failure) and skeletal maturity without this degree of curve progression (treatment success).\n",
+  "prompt_sha256": "a7ed7f928b9ac2edcc50519bebe486882b0c5d4b9878e268b03a88430f16ab45",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPsEBCeJDh4I1NgPwEJWD3f6waG",
+  "timestamp": "2026-10-07T19:16:33.487362+00:00",
+  "elapsed_seconds": 0.892,
+  "gold_opened": false
+}

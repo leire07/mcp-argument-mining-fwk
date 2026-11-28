@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nLuis is a 25-year-old young man who underwent splenectomy after a bicycle accident 1 year ago.\nHe has a dog that bit him 24 hours ago and has caused a small wound on his right hand.\nShe comes to her health center (located 3 hours from the nearest hospital) with fever of 39°C, pain in the wound and general malaise.\nOn examination, BP 100/60 mm Hg, HR 110 beats per minute, slight swelling in the wound without pus.\n\nQUESTION:\nWhich of the following actions is most indicated at this time?\n\nOPTIONS:\n1- Send to hospital for rabies and tetanus vaccination and keep under observation.\n2- Clean the wound and administer intramuscular nonspecific gamma globulin.\n3- Give 400 mg of oral moxifloxacin and send to hospital.\n4- Give clindamycin 600 mg orally every 8 hours and observation.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n[E001] evidence_id=ev_5c174a9ac210b521ab08db50\nTitle: Biting the hand that feeds you: Management of human and animal bites.\nPassage: Bites from animal and humans represent a very small proportion of all the patients presenting to emergency departments, However, they require prompt medical and surgical intervention in order to minimise the risk of infection, that may lead to limb and life-threatening complications. In this review article we synthesise the existing literature for treatment of human and animal bites and offer practical considerations when managing bite injuries.\nSource: europe_pmc; document_id=PMID:34838260; url=https://europepmc.org/article/MED/34838260\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

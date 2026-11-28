@@ -1,0 +1,40 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA one-and-a-half-year-old boy presents to the emergency department with abdominal pain and jaundice.\nOn examination, an abdominal mass is palpated.\nAn ultrasound shows the presence of a common bile duct cyst.\n\nQUESTION:\nWhat therapeutic approach should we adopt?\n\nOPTIONS:\n1- A percutaneous puncture will be performed for peritoneal lavage to check that the cyst contains bile in order to leave a drainage to improve abdominal pain.\n2- Radical resection of the entire bile duct is indicated to replace it with a loop of bowel.\n3- An exploratory laparotomy and drainage of the cyst will be indicated and when the dilatation subsides the drainage will be removed.\n4- A cholangioresonance will be performed to delimit the cyst and a laparotomy will be indicated for resection of the cyst and anastomosis of the biliary tract.\n5- HIDA scintigraphy is necessary to delimit the cyst and to be able to perform percutaneous drainage safely.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

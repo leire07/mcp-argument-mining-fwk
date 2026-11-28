@@ -1,0 +1,38 @@
+{
+  "case_overlap_count": 0,
+  "case_overlap": [],
+  "directed_text_pair_overlap_count": 3,
+  "directed_text_pair_overlap_samples": [
+    [
+      "answer 1 correct",
+      "meniscal injury"
+    ],
+    [
+      "the correct answer is 3",
+      "chronic hypertension"
+    ],
+    [
+      "thrombocytopenia induced by infection.",
+      "disseminated intravascular coagulation."
+    ]
+  ],
+  "train_contradictory_pairs": [
+    {
+      "case_id": "113_93",
+      "source": "the first thing that comes to mind is that it is an arregenerative anemia, since the bone marrow has not responded with an exaltation of erythropoiesis; in this way we have already eliminated the options that speak of regenerative anemia",
+      "target": "central anemia, arregenerative, due to folic acid deficiency",
+      "labels": [
+        "ATTACK",
+        "SUPPORT"
+      ]
+    }
+  ],
+  "validation_contradictory_pairs": [],
+  "positive_none_overlap": {
+    "train": 0,
+    "validation": 0
+  },
+  "direction_preserved": true,
+  "validation_rules_derived_from_train_only": true,
+  "test_used": false
+}

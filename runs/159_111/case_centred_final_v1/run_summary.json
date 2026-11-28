@@ -1,0 +1,67 @@
+{
+  "status": "completed",
+  "case_id": "159_111",
+  "method": "simplified_case_centred_reusing_historical_external_relations_v1",
+  "historical_run": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\159_111\\validation55_frozen_20260928",
+  "elapsed_seconds": 0.649,
+  "counts": {
+    "clinical_spans": 4,
+    "clinical_propositions": 4,
+    "external_propositions": 48,
+    "historical_relations": 300
+  },
+  "calls_this_invocation": {
+    "DSG": 1,
+    "SPG": 1,
+    "SARIM": 0,
+    "retrieval": 0,
+    "English_Debate": 0,
+    "DecisionAgent": 0
+  },
+  "calls_total_for_run": {
+    "DSG": 1,
+    "SPG": 1,
+    "SARIM": 0,
+    "retrieval": 0,
+    "English_Debate": 0
+  },
+  "checks": {
+    "clinical_propositions_present": true,
+    "external_propositions_present": true,
+    "historical_relation_file_byte_identical": true,
+    "historical_graph_prefix_preserved": true,
+    "clinical_evidence_ids_all_null": true,
+    "gold_opened": false,
+    "new_relations_generated": 0
+  },
+  "graph_preservation": {
+    "historical_nodes": 444,
+    "historical_edges": 696,
+    "historical_relations": 300,
+    "clinical_nodes_added": 12,
+    "clinical_edges_added": 8
+  },
+  "traceability_metrics": {
+    "total_clinical_propositions": 4,
+    "clinical_traceable_to_clinical_case": 4,
+    "total_external_propositions": 48,
+    "external_traceable_to_span": 48,
+    "external_traceable_to_evidence_record": 48,
+    "external_traceable_to_passage": 48,
+    "external_traceable_to_source_document": 48,
+    "external_traceable_to_retrieval_agent_tool_query": 48,
+    "total_positive_relations": 300,
+    "relations_with_both_endpoints_traceable": 300
+  },
+  "artifacts": {
+    "00_input.json": "37eec9e2e296e3dfe705a69eab7fd7ed116d4b609858209cdade85d03d745fe4",
+    "03_evidence_records.json": "df3818bdd411dad1b8e243e673992f9007f7bba26732d6f2962781c340ed9502",
+    "04_segmentation.json": "2f1a5e999a90d10763a2017e702f4506eda2a4622818c21041118b956dc0bb7a",
+    "05_propositions.json": "6ebdb729c82bce1a09368d8d009e4ab36f163c6f345c263c8d745513b73e1979",
+    "07_relations.json": "226d113202c77cbf8cbde1e647569f1aae426a9eec65b720eb5c918060951c14",
+    "08_graph.predicted.xaif.json": "cd895ab6fd03ab7ff9dd88040e243d536aead987c31a14c56d7828699b65708a",
+    "09_provenance.json": "4136b1ef27d874e83c5c6c5aaf0d96810d29044abb6f856134741bec7561b549",
+    "traceability.json": "80a8ebcc39bd51548bc5b22543c75918b966b362233a4b4a422583ab8ecca0d8",
+    "traceability_metrics.json": "9c8287f45dd4a32f7b34d856f8c07b5b68319d698ee7fd415d9356177522b4e1"
+  }
+}

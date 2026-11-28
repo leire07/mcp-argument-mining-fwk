@@ -1,0 +1,22 @@
+{
+  "clinical_aspects": [
+    "Postoperative lower limb neuropathy after gynecologic surgery",
+    "Pattern of weakness involving hip flexion and knee extension",
+    "Anterior thigh dysesthesia/sensory loss",
+    "Differential diagnosis between femoral neuropathy, meralgia paresthetica, obturator neuropathy, and sciatic neuropathy",
+    "Localization of peripheral nerve injury based on motor and sensory findings"
+  ],
+  "rationale": "The question requires identifying the neuropathy pattern associated with postoperative gait difficulty and anterior thigh sensory symptoms after gynecologic surgery. Evidence is most likely found in neurology reviews, postoperative neuropathy literature, and clinical localization resources rather than formal guidelines alone. Literature search is sufficient because the task is diagnostic pattern recognition and differential diagnosis rather than management recommendations.",
+  "tasks": [
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and clinical studies describing femoral neuropathy after pelvic/gynecologic surgery and differentiating features from other lower limb mononeuropathies.",
+      "queries": [
+        "femoral neuropathy after gynecologic surgery anterior thigh sensory loss knee extension weakness",
+        "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+        "femoral neuropathy clinical features compared with meralgia paresthetica obturator neuropathy sciatic neuropathy",
+        "lower extremity mononeuropathies localization anterior thigh dysesthesia quadriceps weakness review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "299_104",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "1- Streptococcal necrotizing fasciitis.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-299_104",
+    "timestamp": "2026-10-03T17:31:53.670670+00:00",
+    "prompt_sha256": "343579290e06d1c507e89261da4d3c72e6574528c44c912045a7c98774b53385",
+    "input_hashes": {
+      "case": "b3c80d58427078b1ea31461a52587d661d6114e172fd14776460ab614cf2e444"
+    },
+    "provider_response_id": "chatcmpl-EUxsPCWupgAGGFgn9ayIs9kY8MYBi"
+  },
+  {
+    "case_id": "299_104",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "1- Streptococcal necrotizing fasciitis.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-299_104",
+    "timestamp": "2026-10-03T17:31:54.356312+00:00",
+    "prompt_sha256": "9ec0e8a3c1c64eb3db18570b0e76227463e138e6ca2f3e5c3f2084cdc2075ea7",
+    "input_hashes": {
+      "case": "b3c80d58427078b1ea31461a52587d661d6114e172fd14776460ab614cf2e444",
+      "evidence": "6f3d6402df046b4c1b3dd314ca83bb93e68738144de2b2c57165c206d26c2789"
+    },
+    "provider_response_id": "chatcmpl-EUxsQ3QrtN9qz1XEfMI6n7uOAaBB6"
+  },
+  {
+    "case_id": "299_104",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "1- Streptococcal necrotizing fasciitis.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-299_104",
+    "timestamp": "2026-10-03T17:31:55.089967+00:00",
+    "prompt_sha256": "7cda99c5b97aa26aca5bc9ea1fd0bbd37ea1f71bf9f8a67d5aeafa5e8fdcfef6",
+    "input_hashes": {
+      "case": "b3c80d58427078b1ea31461a52587d661d6114e172fd14776460ab614cf2e444",
+      "propositions": "08a92c3ff75e2f1e1e2687380ba6c1040e80eece9cd20f289558d27f0907f1f7"
+    },
+    "provider_response_id": "chatcmpl-EUxsQkrk25MB1TBhxSaA6iZ6xbI37"
+  },
+  {
+    "case_id": "299_104",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "1- Streptococcal necrotizing fasciitis.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-299_104",
+    "timestamp": "2026-10-03T17:31:55.893020+00:00",
+    "prompt_sha256": "03cf21c2e18a25ff7840a8b982b416c43f62f075732e1d2c2455b3b1b2cdf789",
+    "input_hashes": {
+      "case": "b3c80d58427078b1ea31461a52587d661d6114e172fd14776460ab614cf2e444",
+      "xaif": "1a8cb8ad932c776ff3eadfebf1f131bcf5e674891501fd645d2b3b214300780b",
+      "provenance": "add1af23d53fa3fdead7d6c452e42b86d13ec2e98189c6f40e2f70fe84d402d4"
+    },
+    "provider_response_id": "chatcmpl-EUxsRrdEVNFWoildF5DehiW5iNwbn"
+  }
+]

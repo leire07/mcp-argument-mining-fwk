@@ -1,0 +1,269 @@
+{
+  "model": "jaredpalmer/kev-0.8b",
+  "preflight": {
+    "compact_noul": {
+      "state_tokens": 51,
+      "total_tokens": 397,
+      "max_state": 384,
+      "max_branch_row": 1024,
+      "fits_training_context": true
+    },
+    "compact_choice": {
+      "state_tokens": 51,
+      "total_tokens": 397,
+      "max_state": 384,
+      "max_branch_row": 1024,
+      "fits_training_context": true
+    }
+  },
+  "samples": {
+    "selection": {
+      "NONE": 10,
+      "ATTACK": 20,
+      "SUPPORT": 10
+    },
+    "calibration": {
+      "ATTACK": 30,
+      "SUPPORT": 15,
+      "NONE": 15
+    },
+    "validation": {
+      "NONE": 371,
+      "SUPPORT": 273,
+      "ATTACK": 98
+    },
+    "selection_cases": 40,
+    "calibration_cases": 60,
+    "validation_cases": 55
+  },
+  "selection": {
+    "winner": "compact_noul",
+    "variants": {
+      "compact_noul": {
+        "threshold": 0.298847958445549,
+        "metrics": {
+          "attack": {
+            "precision": 0.8333333333333334,
+            "recall": 0.75,
+            "f1": 0.7894736842105262,
+            "support": 20
+          },
+          "no_attack": {
+            "precision": 0.7727272727272727,
+            "recall": 0.85,
+            "f1": 0.8095238095238095,
+            "support": 20
+          },
+          "threshold": 0.298847958445549,
+          "macro_f1": 0.7994987468671679,
+          "balanced_accuracy": 0.8,
+          "accuracy": 0.8,
+          "confusion_matrix": {
+            "rows": [
+              "ATTACK",
+              "NO_ATTACK"
+            ],
+            "columns": [
+              "ATTACK",
+              "NO_ATTACK"
+            ],
+            "values": [
+              [
+                15,
+                5
+              ],
+              [
+                3,
+                17
+              ]
+            ]
+          }
+        },
+        "auc": 0.8525
+      },
+      "compact_choice": {
+        "threshold": 0.2857868820428848,
+        "metrics": {
+          "attack": {
+            "precision": 0.8235294117647058,
+            "recall": 0.7,
+            "f1": 0.7567567567567567,
+            "support": 20
+          },
+          "no_attack": {
+            "precision": 0.7391304347826086,
+            "recall": 0.85,
+            "f1": 0.7906976744186046,
+            "support": 20
+          },
+          "threshold": 0.2857868820428848,
+          "macro_f1": 0.7737272155876807,
+          "balanced_accuracy": 0.7749999999999999,
+          "accuracy": 0.775,
+          "confusion_matrix": {
+            "rows": [
+              "ATTACK",
+              "NO_ATTACK"
+            ],
+            "columns": [
+              "ATTACK",
+              "NO_ATTACK"
+            ],
+            "values": [
+              [
+                14,
+                6
+              ],
+              [
+                3,
+                17
+              ]
+            ]
+          }
+        },
+        "auc": 0.8375
+      }
+    }
+  },
+  "frozen_configuration": {
+    "variant": "compact_noul",
+    "threshold": 0.3312741070985794,
+    "selection": {
+      "threshold": 0.298847958445549,
+      "metrics": {
+        "attack": {
+          "precision": 0.8333333333333334,
+          "recall": 0.75,
+          "f1": 0.7894736842105262,
+          "support": 20
+        },
+        "no_attack": {
+          "precision": 0.7727272727272727,
+          "recall": 0.85,
+          "f1": 0.8095238095238095,
+          "support": 20
+        },
+        "threshold": 0.298847958445549,
+        "macro_f1": 0.7994987468671679,
+        "balanced_accuracy": 0.8,
+        "accuracy": 0.8,
+        "confusion_matrix": {
+          "rows": [
+            "ATTACK",
+            "NO_ATTACK"
+          ],
+          "columns": [
+            "ATTACK",
+            "NO_ATTACK"
+          ],
+          "values": [
+            [
+              15,
+              5
+            ],
+            [
+              3,
+              17
+            ]
+          ]
+        }
+      },
+      "auc": 0.8525
+    },
+    "calibration_metrics": {
+      "attack": {
+        "precision": 0.8333333333333334,
+        "recall": 0.5,
+        "f1": 0.625,
+        "support": 30
+      },
+      "no_attack": {
+        "precision": 0.6428571428571429,
+        "recall": 0.9,
+        "f1": 0.75,
+        "support": 30
+      },
+      "threshold": 0.3312741070985794,
+      "macro_f1": 0.6875,
+      "balanced_accuracy": 0.7,
+      "accuracy": 0.7,
+      "confusion_matrix": {
+        "rows": [
+          "ATTACK",
+          "NO_ATTACK"
+        ],
+        "columns": [
+          "ATTACK",
+          "NO_ATTACK"
+        ],
+        "values": [
+          [
+            15,
+            15
+          ],
+          [
+            3,
+            27
+          ]
+        ]
+      }
+    },
+    "calibration_auc": 0.6433333333333333
+  },
+  "validation": {
+    "metrics": {
+      "attack": {
+        "precision": 0.24598930481283424,
+        "recall": 0.46938775510204084,
+        "f1": 0.32280701754385965,
+        "support": 98
+      },
+      "no_attack": {
+        "precision": 0.9063063063063063,
+        "recall": 0.781055900621118,
+        "f1": 0.8390325271059215,
+        "support": 644
+      },
+      "threshold": 0.3312741070985794,
+      "macro_f1": 0.5809197723248906,
+      "balanced_accuracy": 0.6252218278615794,
+      "accuracy": 0.7398921832884097,
+      "confusion_matrix": {
+        "rows": [
+          "ATTACK",
+          "NO_ATTACK"
+        ],
+        "columns": [
+          "ATTACK",
+          "NO_ATTACK"
+        ],
+        "values": [
+          [
+            46,
+            52
+          ],
+          [
+            141,
+            503
+          ]
+        ]
+      }
+    },
+    "auc": 0.676131322094055
+  },
+  "runtime": {
+    "total_seconds": 4702.576860099973,
+    "peak_process_rss_gb": 3.4448814392089844,
+    "device": "cpu",
+    "dtype": "float32"
+  },
+  "integrity": {
+    "train_validation_case_overlap": 0,
+    "primer_selection_case_overlap": 0,
+    "primer_calibration_case_overlap": 0,
+    "selection_calibration_case_overlap": 0,
+    "validation_rows_unchanged": true,
+    "oracle_used": false,
+    "test_used": false
+  }
+}

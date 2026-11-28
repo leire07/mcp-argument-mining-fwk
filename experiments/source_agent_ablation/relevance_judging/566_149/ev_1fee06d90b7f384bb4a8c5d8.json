@@ -1,0 +1,14 @@
+{
+  "case_id": "566_149",
+  "evidence_id": "ev_1fee06d90b7f384bb4a8c5d8",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 67-year-old woman with chronic kidney disease secondary to diabetic nephropathy.\nShe currently has a creatinine of 3.2 mg/dL with estimated glomerular filtration rate (CKD-EPI) 14 ml/min.\n\nClinical question:\nWhich of the following is true?\n\nEvidence passage:\nRenal involvement is one of the major microvascular complications of both type 1 and type 2 diabetes mellitus. Diabetic nephropathy is the major cause of end-stage renal failure in most Western nations and is associated with increased morbidity and mortality as compared to other causes of renal disease. The pathogenesis of renal involvement in diabetes is presumed to be the result of the interplay of metabolic and hemodynamic factors. Significant advances in the prevention and treatment of progression of diabetic nephropathy have been achieved with intensive glycemic control and the treatment of elevated blood pressure. Patients with diabetes should thus be screened regularly for the appearance of any of the risk factors for renal or other complications and treated intensively according to established guidelines for control of hyperglycemia and hypertension. Ancillary therapeutic measures include treatment of hyperlipidemia, low-protein diet, and the cessation of smoking.\n",
+  "prompt_sha256": "1ba695ea32c52cbca0966962e9a2c751e11b885ab44fabaa5d524055fcc1cc33",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQUlmsi0KOIVvkfcE7PS5fBAUVU",
+  "timestamp": "2026-10-07T19:17:10.600259+00:00",
+  "elapsed_seconds": 0.789,
+  "gold_opened": false
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "320_142",
+  "evidence_id": "ev_491990c8cdbd3626d33ff9a9",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 40-year-old man, with no history of interest, presents with acute arthritis of the right knee of 5 days of evolution as well as fever up to 37.7°C.\nHe has no history of trauma.\nHe presented with joint effusion, warmth on palpation and functional limitation due to pain.\nDiagnostic arthrocentesis was performed and showed 30000 cels/microliter with predominance of neutrophils.\nPolarized light examination revealed rhomboidal and cylindrical crystals with weakly positive birefringence.\nOn plain radiograph of the knee, radiodense deposits are found in the external meniscus of the knee.\n\nClinical question:\nMark the FALSE answer:\n\nEvidence passage:\nNine key recommendations were generated, including topics for general management, treatment of acute attacks, prophylaxis against recurrent acute attacks and management of chronic symptoms. It was recommended that optimal treatment requires both non-pharmacological and pharmacological treatments. For acute CPP crystal arthritis, cool packs, temporary rest and joint aspiration combined with steroid injection are often sufficient. For prophylaxis or chronic inflammatory arthritis with CPPD, oral non-steroidal anti-inflammatory drugs with gastroprotective treatment and/or low-dose colchicine 0.5-1.0 mg daily may be used. Other recommendations included parenteral or oral corticosteroid for acute CPP arthritis in those unresponsive or unsuited to other measures, and low-dose corticosteroid, methotrexate or hydroxychloroquine for chronic inflammatory arthritis with CPPD. Asymptomatic CPPD requires no treatment. Strength of recommendations varies from 79% to 95%.\n",
+  "prompt_sha256": "67b4b106d1ccd134f3f9add310a5eba08e2d0812b05da9dfe5aa90f7f0d6b4f0",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQ0rw0V5WAxBbYfgOvdvotU1gg8",
+  "timestamp": "2026-10-07T19:16:41.118559+00:00",
+  "elapsed_seconds": 0.867,
+  "gold_opened": false
+}

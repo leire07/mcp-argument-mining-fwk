@@ -1,0 +1,677 @@
+CLINICAL CASE:
+Patient diagnosed with acute diverticulitis, treated with amoxicillin/clavulanic acid.
+After 5 days he starts with fever and diarrhea.
+He was diagnosed with Clostridium difficile colitis, amoxicillin/clavulanic acid was discontinued and metronidazole was prescribed.
+After 4 days he has not responded to metronidazole, but is clinically stable.
+
+QUESTION:
+The next step of treatment is:
+
+OPTIONS:
+1- Change metronidazole for oral vancomycin (125 mg, four times a day for 10 days).
+2- Change metronidazole to piperacillin/ tazobactam (4 g piperacillin/0.5 g tazobactam every 8 hours).
+3- Indicate a subtotal colectomy.
+4- Loop ileostomy with antegrade polyethylene glycol lavage.
+
+CONDITION: CASE_XAIF
+ADDITIONAL MATERIAL:
+CLINICAL ARGUMENTS:
+[A093] proposition_id=cp_5f9def6ff79551b2763e6f21; origin=clinical_case; evidence_id=(none); text=Patient diagnosed with acute diverticulitis, treated with amoxicillin/clavulanic acid.
+[A094] proposition_id=cp_7bb7d02236a05fd65226dd9b; origin=clinical_case; evidence_id=(none); text=After 5 days he starts with fever and diarrhea.
+[A095] proposition_id=cp_4c4ed090652726c223f65d46; origin=clinical_case; evidence_id=(none); text=He was diagnosed with Clostridium difficile colitis, amoxicillin/clavulanic acid was discontinued and metronidazole was prescribed.
+[A096] proposition_id=cp_b583e939b0d48ef13368020a; origin=clinical_case; evidence_id=(none); text=After 4 days he has not responded to metronidazole, but is clinically stable.
+
+EXTERNAL ARGUMENTS:
+[A001] proposition_id=cl_c7982e030adbe0bbfce945f3; origin=external_evidence; evidence_id=ev_45fb38adfc69c13a382f44db; text=recurrence and consideration of microbiota restoration therapy to prevent recurrence.
+[A002] proposition_id=cl_5c940ff1f7f56b2437c78a79; origin=external_evidence; evidence_id=ev_45fb38adfc69c13a382f44db; text=BEST PRACTICE ADVICE 8: Fecal microbiota-based therapies (fecal microbiota spores, live-brpk, fecal microbiota, live-jslm, or conventional fecal microbiota transplant) should be offered after treatment of a second recurrence (third C difficile infection episode).
+[A003] proposition_id=cl_2e78bebbd2878f72d41910cb; origin=external_evidence; evidence_id=ev_45fb38adfc69c13a382f44db; text=Microbiota restoration therapy may be considered after treatment of an initial infection or first recurrence in patients who are at high risk for further recurrence or in patients whose initial C difficile infection episode was particularly morbid or difficult to treat.
+[A004] proposition_id=cl_fd69efa192d04d9fe8bfc501; origin=external_evidence; evidence_id=ev_45fb38adfc69c13a382f44db; text=BEST PRACTICE ADVICE 9: Prolonged, low dose, suppressive vancomycin regimen (125 mg daily) for secondary prophylaxis may be considered in patients with multiple recurrent episodes who are not candidates for fecal microbiota-based therapies due to ongoing comorbidities, limited life expectancy, or ongoing/frequent systemic antibiotics or who have failed multiple courses of fecal microbiota-based therapy.
+[A005] proposition_id=cl_ab8330aaccbaf5e9d31aa104; origin=external_evidence; evidence_id=ev_45fb38adfc69c13a382f44db; text=BEST PRACTICE ADVICE 10: Fulminant C difficile infection should be managed by a multidisciplinary team (gastroenterology/infectious disease, surgery, medicine/critical care) and treated with high-dose vancomycin 500 mg every 6 hours (oral or enteral), with metronidazole 500 mg intravenously every 8 hours, and if ileus is present, rectal vancomycin 500 mg every 6 hours should be added.
+[A006] proposition_id=cl_f2b2efdbe638f8a00a8e7bcb; origin=external_evidence; evidence_id=ev_45fb38adfc69c13a382f44db; text=BEST PRACTICE ADVICE 11: Multi-dose fecal microbiota transplantation (fresh-directed donors, or institutional stool banks) delivered via lower endoscopy, should be considered in individuals with fulminant C difficile infection.
+[A007] proposition_id=cl_b844c8943d64f15bfc0003ed; origin=external_evidence; evidence_id=ev_45fb38adfc69c13a382f44db; text=Fecal microbiota, live-jslm (Rebyota), and fecal microbiota spores, live-brpk (Vowst) have not been studied and are not approved for treatment of severe
+[A008] proposition_id=cl_cf9bb59f8d53b6db1db9beb5; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=preferred for best diagnostic accuracy; however, patients with discordant testing who have a high clinical suspicion for C difficile infection should be treated.
+[A009] proposition_id=cl_b66bb210d0a4b2dba10acce7; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=BEST PRACTICE ADVICE 3:
+[A010] proposition_id=cl_c3f27f3edb8bff2fb1c378f1; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=: Clinicians should classify hospitalized patients with C difficile infection as having nonsevere, severe, or fulminant disease at diagnosis.
+[A011] proposition_id=cl_6cd1283d427f20d95b00ccc2; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=White blood cell count >15,000 cells/uL and/or creatinine >1.5 × baseline are indicative of severe C difficile infection and increased risk for recurrence and poor outcomes.
+[A012] proposition_id=cl_0fdc2b0a1a5885b6f976a3a7; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=Patients with additional findings of shock, ileus, or megacolon have fulminant C difficile infection, which can be fatal.
+[A013] proposition_id=cl_f87079d7891aeb9e143f6425; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=BEST PRACTICE ADVICE 4: Fidaxomicin (200 mg twice daily oral for 10 days) is a narrower spectrum agent, and given lower recurrence rates, is favored as first-line therapy for nonfulminant C difficile infection.
+[A014] proposition_id=cl_12682d6a7c7f49e6ab0be893; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=However, given practical considerations, vancomycin (125 mg 4 times daily oral for 10 days) is also acceptable therapy.
+[A015] proposition_id=cl_5414f6882e5bb6d1d9f9bd7b; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=Metronidazole should not be used outside of fulminant disease.
+[A016] proposition_id=cl_d8b2643313e3ed1cec841db6; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=BEST PRACTICE ADVICE 5: Cholestyramine and other bile acid-binding agents should not be used as monotherapy or concurrently with oral vancomycin or fidaxomicin.
+[A017] proposition_id=cl_088484ea916be9a84f1d6ae0; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=Psyllium fiber can be used to bulk stools in patients who have recovered from the infection.
+[A018] proposition_id=cl_c54aa174dd3436abded5205b; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=BEST PRACTICE ADVICE 6: Following treatment of C difficile infection, clinicians should not perform routine test of cure.
+[A019] proposition_id=cl_dc24c8684f086ac4283f91c8; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=Stool testing should only be performed for persistent worsening of diarrheal symptoms.
+[A020] proposition_id=cl_13804fb6a248cb2789a8955d; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=BEST PRACTICE ADVICE 7: First C difficile infection recurrence (second episode) within 8 weeks of completing anti-C difficile infection therapy should be treated with either a tapering course of vancomycin or fidaxomicin.
+[A021] proposition_id=cl_f9522594da4f67dc2ac5ec40; origin=external_evidence; evidence_id=ev_ad81c53261648f5150c6f5fb; text=Treatment of C difficile infection should include a risk assessment for C difficile infection
+[A022] proposition_id=cl_5266bd48761a245c6a02d836; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=In 2009 the first European Society of Clinical Microbiology and Infection (ESCMID) treatment guidance document for Clostridium difficile infection (CDI) was published.
+[A023] proposition_id=cl_d687f5229a8907583a1df1bb; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=The guideline has been applied widely in clinical practice.
+[A024] proposition_id=cl_c57ba612f7a8e42b5f58f296; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=In this document an update and review on the comparative effectiveness of the currently available treatment modalities of CDI is given, thereby providing evidence-based recommendations on this issue.
+[A025] proposition_id=cl_059b5c093332d8cf0146540b; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=A computerized literature search was carried out to investigate randomized and non-randomized trials investigating the effect of an intervention on the clinical outcome of CDI.
+[A026] proposition_id=cl_a3bea1efc1b7a4d820105cfb; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=The Grades of Recommendation Assessment, Development and Evaluation (GRADE) system was used to grade the strength of our recommendations and the quality of the evidence.
+[A027] proposition_id=cl_b316e6bcc380042dcbe9073a; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=The ESCMID and an international team of experts from 11 European countries supported the process.
+[A028] proposition_id=cl_569107752335dd8848a25743; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=To improve clinical guidance in the treatment of CDI, recommendations are specified for various patient groups, e.g. initial non-severe disease, severe CDI, first recurrence or risk for recurrent disease, multiple recurrences and treatment of CDI when oral administration is not possible.
+[A029] proposition_id=cl_26eb32a4d05f39960792fdb8; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=Treatment options that are reviewed include: antibiotics, toxin-binding resins and polymers, immunotherapy, probiotics, and faecal or bacterial intestinal transplantation.
+[A030] proposition_id=cl_c584a4a32bdd561456e755b2; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=Except for very mild CDI that is clearly induced by antibiotic usage antibiotic treatment is advised.
+[A031] proposition_id=cl_701bc39e3194a067a5857550; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=The main antibiotics that are recommended are metronidazole, vancomycin and fidaxomicin.
+[A032] proposition_id=cl_4f2f67153917a8eb6dddd48c; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=Faecal transplantation is strongly recommended for multiple recurrent CDI.
+[A033] proposition_id=cl_5c9409e7d43a2b681fb55517; origin=external_evidence; evidence_id=ev_f4805c859e287b17579f7cb1; text=In case of perforation of the colon and/or systemic inflammation and deteriorating clinical condition despite antibiotic therapy, total abdominal colectomy or diverting loop ileostomy combined with
+[A034] proposition_id=cl_1a0886b1cec8553de6524f2a; origin=external_evidence; evidence_id=ev_2b68f5e872566fc1e9fb1f71; text=At present, vancomycin (VCM) and metronidazole (MNZ) are used for the first-line standard treatment of Clostridioides difficile infection (CDI).
+[A035] proposition_id=cl_154642ae0557035726bf5e12; origin=external_evidence; evidence_id=ev_2b68f5e872566fc1e9fb1f71; text=However, their differential use has not been sufficiently investigated.
+[A036] proposition_id=cl_b3516dec5f9d3d1574dd5da0; origin=external_evidence; evidence_id=ev_2b68f5e872566fc1e9fb1f71; text=In this study, a meta-analysis on differences in the efficacy for CDI between VCM and MNZ was performed.
+[A037] proposition_id=cl_7a3444f9dea213daead64d9c; origin=external_evidence; evidence_id=ev_2b68f5e872566fc1e9fb1f71; text=Reports of randomized controlled studies using VCM or MNZ to treat CDI were surveyed.
+[A038] proposition_id=cl_208cbe2bb189b12aa9197b4f; origin=external_evidence; evidence_id=ev_2b68f5e872566fc1e9fb1f71; text=Meta-analysis was performed using the Mantel-Haenszel method and random-effects model, and the risk ratio and 95% confidence interval were calculated.
+[A039] proposition_id=cl_9d2a01b7f5fc78f07dbbcaca; origin=external_evidence; evidence_id=ev_2b68f5e872566fc1e9fb1f71; text=Excluding overlapping reports, 1043 reports were extracted and 5 randomized controlled studies were extracted.
+[A040] proposition_id=cl_fc671a4027b0696749489fb3; origin=external_evidence; evidence_id=ev_2b68f5e872566fc1e9fb1f71; text=There was no difference in therapeutic effects for CDI between VCM and MNZ (RR = 1.08, 95% CI (0.99-1.17), p = 0.09, I2 = 37%).
+[A041] proposition_id=cl_f4dc303c76459f75c0164102; origin=external_evidence; evidence_id=ev_2b68f5e872566fc1e9fb1f71; text=On subgroup analysis by the severity, there was no difference in the clinical effects for CDI between VCM and MNZ in non-severe cases (risk ratio: 1.09, 95% confidence interval: 1.00-1.19, p = 0.06), but the clinical effects of VCM were significantly higher than those of MNZ in severe cases (risk ratio: 1.19, 95% confidence interval: 1.02-1.39, p = 0.03).
+[A042] proposition_id=cl_ab91e294cd8451fc937b1baf; origin=external_evidence; evidence_id=ev_2b68f5e872566fc1e9fb1f71; text=No significant difference was noted in the recurrence rate, incidence of adverse event, time to exhibit therapeutic effects, or judgment of the bacteriological effects.
+[A043] proposition_id=cl_41b974c8641ade4b5108a4b7; origin=external_evidence; evidence_id=ev_2b68f5e872566fc1e9fb1f71; text=As the therapeutic effects of VCM were superior in severe CDI cases, VCM should be considered first in severe cases.
+[A044] proposition_id=cl_b76dbe9466fa78ed83b943b2; origin=external_evidence; evidence_id=ev_dd97f87769b6eb8b8786fbef; text=Metronidazole is no longer advised for management of outpatient CDI.
+[A045] proposition_id=cl_7ef2676c205cbe73c7062f60; origin=external_evidence; evidence_id=ev_dd97f87769b6eb8b8786fbef; text=The preferred medication of choice for a first episode is oral vancomycin or fidaxomicin.
+[A046] proposition_id=cl_c1d6828153e11772bd942ee0; origin=external_evidence; evidence_id=ev_dd97f87769b6eb8b8786fbef; text=For those patients who recur after the first episode, vancomycin taper pulse or fidaxomicin can be used.
+[A047] proposition_id=cl_d3f0654206744f650a6c4fd2; origin=external_evidence; evidence_id=ev_dd97f87769b6eb8b8786fbef; text=Intravenous bezlotoxumab, a monoclonal antibody, is available to prevent recurrences.
+[A048] proposition_id=cl_12a92968b3f7b9ed9c6f9333; origin=external_evidence; evidence_id=ev_dd97f87769b6eb8b8786fbef; text=There are now two FDA-approved microbiome-based therapies or live biotherapeutics for prevention of recurrent CDI, for any recurrent CDI and not necessarily multiply recurrent C difficile.
+[A049] proposition_id=cl_d31179b7a8d0b6fc56ca2f63; origin=external_evidence; evidence_id=ev_dd97f87769b6eb8b8786fbef; text=Fecal microbiota transplantation remains available in limited settings for recurrent CDI.
+[A050] proposition_id=cl_3d54e1c052428da30dc47ce8; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=Twenty-two studies (3215 participants) were included.
+[A051] proposition_id=cl_730a1b406f90eb626ee8050f; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=The majority of studies enrolled patients with mild to moderate CDI who could tolerate oral antibiotics.
+[A052] proposition_id=cl_94e85a4d509391632b362110; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=Sixteen of the included studies excluded patients with severe CDI and few patients with severe CDI were included in the other six studies.
+[A053] proposition_id=cl_272b35eaf929a48ec02e8a8e; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=Twelve different antibiotics were investigated: vancomycin, metronidazole, fusidic acid, nitazoxanide, teicoplanin, rifampin, rifaximin, bacitracin, cadazolid, LFF517, surotomycin and fidaxomicin.
+[A054] proposition_id=cl_4592b4b8cc1e7aebcb42f811; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=Most of the studies were active comparator studies comparing vancomycin with other antibiotics.
+[A055] proposition_id=cl_e820d57c99be43888c341220; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=One small study compared vancomycin to placebo.
+[A056] proposition_id=cl_eebf0f966842a9d03bdf7082; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=There were no other studies that compared antibiotic treatment to a placebo or a 'no treatment' control group.
+[A057] proposition_id=cl_e5356fdf618901a540e944dd; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=The risk of bias was rated as high for 17 of 22 included studies.
+[A058] proposition_id=cl_e253ad429ee2cd4a7d135520; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=Vancomycin was found to be more effective than metronidazole for achieving symptomatic cure.
+[A059] proposition_id=cl_00b073ac34762dd6f3b71be2; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=Seventy-two per cent (318/444) of metronidazole patients achieved symptomatic cure compared to 79% (339/428) of vancomycin patients (RR 0.90, 95% CI 0.84 to 0.97; moderate quality evidence).
+[A060] proposition_id=cl_0e8c4fd404501e2d49134adc; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=Fidaxomicin was found to be more effective than vancomycin for achieving symptomatic cure.
+[A061] proposition_id=cl_eaa3f7a483df6b574a65b8f4; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=Seventy-one per cent (407/572) of fidaxomicin patients achieved symptomatic cure compared to 61% (361/592) of vancomycin patients (RR 1.17, 95% CI 1.04 to 1.31; moderate quality evidence).
+[A062] proposition_id=cl_a1c8cfa28df3e97c46aa988a; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=Teicoplanin may be more effective than vancomycin for achieving a symptomatic cure.
+[A063] proposition_id=cl_212ae974fdb99fc47e225e85; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=Eightly-seven per cent (48/55) of teicoplanin patients achieved symptomatic cure compared to 73% (40/55) of vancomycin patients (RR 1.21, 95% CI 1.00 to 1.46; very low quality evidence).
+[A064] proposition_id=cl_3ed3585b3163807b138b8181; origin=external_evidence; evidence_id=ev_593ee60db6c6782e9c66ae1b; text=For other comparisons including the one placebo-controlled study the quality of evidence was low or very low due to imprecision and in many cases
+[A065] proposition_id=cl_f39a063210bb65b71c990420; origin=external_evidence; evidence_id=ev_c24782dd0b31a32428714527; text=No firm conclusions can be drawn regarding the efficacy of antibiotic treatment in severe CDI as most studies excluded patients with severe disease.
+[A066] proposition_id=cl_3c67ef9223e18540032f7489; origin=external_evidence; evidence_id=ev_c24782dd0b31a32428714527; text=The lack of any 'no treatment' control studies does not allow for any conclusions regarding the need for antibiotic treatment in patients with mild CDI beyond withdrawal of the initiating antibiotic.
+[A067] proposition_id=cl_dbaa5acb55e39d222a39eae2; origin=external_evidence; evidence_id=ev_c24782dd0b31a32428714527; text=Nonetheless, moderate quality evidence suggests that vancomycin is superior to metronidazole and fidaxomicin is superior to vancomycin.
+[A068] proposition_id=cl_8a09a76c6c90bfbd45e64db9; origin=external_evidence; evidence_id=ev_c24782dd0b31a32428714527; text=The differences in effectiveness between these antibiotics were not too large and the advantage of metronidazole is its far lower cost compared to the other two antibiotics.
+[A069] proposition_id=cl_08a93c8737dc035d0db9d191; origin=external_evidence; evidence_id=ev_c24782dd0b31a32428714527; text=The quality of evidence for teicoplanin is very low.
+[A070] proposition_id=cl_35cc60a17378b24f7c6a747c; origin=external_evidence; evidence_id=ev_c24782dd0b31a32428714527; text=Adequately powered studies are needed to determine if teicoplanin performs as well as the other antibiotics.
+[A071] proposition_id=cl_c382eee89f4df0ae8402c1bf; origin=external_evidence; evidence_id=ev_c24782dd0b31a32428714527; text=A trial comparing the two cheapest antibiotics, metronidazole and teicoplanin, would be of interest.
+[A072] proposition_id=cl_ab002472355e7410ccb792a0; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=This document gathers the opinion of a multidisciplinary forum of experts on different aspects of the diagnosis and treatment of Clostridioides difficile infection (CDI) in Spain.
+[A073] proposition_id=cl_52d99d3a0420b7463524c812; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=It has been structured around a series of questions that the attendees considered relevant and in which a consensus opinion was reached.
+[A074] proposition_id=cl_3f07e5bb4c8b3f0ba4fb3825; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=The main messages were as follows: CDI should be suspected in patients older than 2 years of age in the presence of diarrhea, paralytic ileus and unexplained leukocytosis, even in the absence of classical risk factors.
+[A075] proposition_id=cl_9686f646c74c59477333e103; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=With a few exceptions, a single stool sample is sufficient for diagnosis, which can be sent to the laboratory with or without transportation media for enteropathogenic bacteria.
+[A076] proposition_id=cl_16d1659ab415814a58674f43; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=In the absence of diarrhoea, rectal swabs may be valid.
+[A077] proposition_id=cl_2d28d1a25e6a98d4fe603e93; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=The microbiology laboratory should include C. difficile among the pathogens routinely searched in patients with diarrhoea.
+[A078] proposition_id=cl_82ab4669a5ae1364d0545416; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=Laboratory tests in different order and sequence schemes include GDH detection, presence of toxins, molecular tests and toxigenic culture.
+[A079] proposition_id=cl_0033205376d3fe1bd76d7e69; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=Immediate determination of sensitivity to drugs such as vancomycin, metronidazole or fidaxomycin is not required.
+[A080] proposition_id=cl_4bc9de42c3ad9f68a19be52a; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=The evolution of toxin persistence is not a suitable test for follow up.
+[A081] proposition_id=cl_131717f9d5b59afb9991a61c; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=Laboratory diagnosis of CDI should be rapid and results reported and interpreted to clinicians immediately.
+[A082] proposition_id=cl_6206df9dbc1f5633363ece8a; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=In addition to the basic support of all diarrheic episodes, CDI treatment requires the suppression of antiperistaltic agents, proton pump inhibitors and antibiotics, where possible.
+[A083] proposition_id=cl_91fe24a3c50ac8fea16cae71; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=Oral vancomycin and fidaxomycin are the antibacterials of choice in treatment, intravenous metronidazole being restricted for patients in whom the presence of the above drugs in the intestinal lumen cannot be assured.
+[A084] proposition_id=cl_bd11decab8db13075e77439b; origin=external_evidence; evidence_id=ev_fc668bec711a453be5a7e11a; text=Fecal material transplantation is the treatment of choice for patients
+[A085] proposition_id=cl_ac832d374b5ba5fd1543fd17; origin=external_evidence; evidence_id=ev_0df78d917dbe2f953e678e93; text=colonic lavage is recommended.
+[A086] proposition_id=cl_8db2afa61f47c3842f81d475; origin=external_evidence; evidence_id=ev_add4c19ee6ab063e293762ee; text=C. difficile infection is the most common healthcare-associated infection in the United States.
+[A087] proposition_id=cl_e6d1c42c6fdcace307131e31; origin=external_evidence; evidence_id=ev_add4c19ee6ab063e293762ee; text=Antibiotics are the most significant C. difficile infection risk factor, and among antibiotics, cephalosporins, clindamycin, carbapenems, fluoroquinolones, and piperacillin-tazobactam confer the highest risk.
+[A088] proposition_id=cl_3d51cc95faf2353ef46b6b19; origin=external_evidence; evidence_id=ev_add4c19ee6ab063e293762ee; text=Age, diabetes mellitus, inflammatory bowel disease, and end-stage renal disease are risk factors for C. difficile infection development and mortality.
+[A089] proposition_id=cl_08e55ab01449943858053107; origin=external_evidence; evidence_id=ev_add4c19ee6ab063e293762ee; text=C. difficile infection diagnosis is based on testing appropriately selected patients with diarrhea or on clinical suspicion for patients with ileus.
+[A090] proposition_id=cl_2b9b2ef90fa62e9caff1dbc9; origin=external_evidence; evidence_id=ev_add4c19ee6ab063e293762ee; text=Patients with fulminant disease (C. difficile infection with hypotension, shock, ileus, or megacolon) should be treated with oral vancomycin and IV metronidazole, as well as rectal vancomycin in case of ileus.
+[A091] proposition_id=cl_587695edbd36576068790e52; origin=external_evidence; evidence_id=ev_add4c19ee6ab063e293762ee; text=Patients who do not respond to initial therapy should be considered for fecal microbiota transplant or surgery.
+[A092] proposition_id=cl_b9ff83c1008cd61e73060155; origin=external_evidence; evidence_id=ev_add4c19ee6ab063e293762ee; text=Proper infection prevention practices decrease C. difficile infection risk.
+
+RELATIONS:
+[A001] SUPPORTS [A002]  # cl_c7982e030adbe0bbfce945f3 -> cl_5c940ff1f7f56b2437c78a79
+[A001] SUPPORTS [A003]  # cl_c7982e030adbe0bbfce945f3 -> cl_2e78bebbd2878f72d41910cb
+[A001] SUPPORTS [A004]  # cl_c7982e030adbe0bbfce945f3 -> cl_fd69efa192d04d9fe8bfc501
+[A001] SUPPORTS [A005]  # cl_c7982e030adbe0bbfce945f3 -> cl_ab8330aaccbaf5e9d31aa104
+[A001] SUPPORTS [A006]  # cl_c7982e030adbe0bbfce945f3 -> cl_f2b2efdbe638f8a00a8e7bcb
+[A001] SUPPORTS [A007]  # cl_c7982e030adbe0bbfce945f3 -> cl_b844c8943d64f15bfc0003ed
+[A002] SUPPORTS [A003]  # cl_5c940ff1f7f56b2437c78a79 -> cl_2e78bebbd2878f72d41910cb
+[A002] SUPPORTS [A004]  # cl_5c940ff1f7f56b2437c78a79 -> cl_fd69efa192d04d9fe8bfc501
+[A002] SUPPORTS [A005]  # cl_5c940ff1f7f56b2437c78a79 -> cl_ab8330aaccbaf5e9d31aa104
+[A002] SUPPORTS [A006]  # cl_5c940ff1f7f56b2437c78a79 -> cl_f2b2efdbe638f8a00a8e7bcb
+[A002] SUPPORTS [A007]  # cl_5c940ff1f7f56b2437c78a79 -> cl_b844c8943d64f15bfc0003ed
+[A003] SUPPORTS [A004]  # cl_2e78bebbd2878f72d41910cb -> cl_fd69efa192d04d9fe8bfc501
+[A003] SUPPORTS [A005]  # cl_2e78bebbd2878f72d41910cb -> cl_ab8330aaccbaf5e9d31aa104
+[A003] SUPPORTS [A006]  # cl_2e78bebbd2878f72d41910cb -> cl_f2b2efdbe638f8a00a8e7bcb
+[A003] SUPPORTS [A007]  # cl_2e78bebbd2878f72d41910cb -> cl_b844c8943d64f15bfc0003ed
+[A004] SUPPORTS [A005]  # cl_fd69efa192d04d9fe8bfc501 -> cl_ab8330aaccbaf5e9d31aa104
+[A004] SUPPORTS [A006]  # cl_fd69efa192d04d9fe8bfc501 -> cl_f2b2efdbe638f8a00a8e7bcb
+[A004] SUPPORTS [A007]  # cl_fd69efa192d04d9fe8bfc501 -> cl_b844c8943d64f15bfc0003ed
+[A005] SUPPORTS [A006]  # cl_ab8330aaccbaf5e9d31aa104 -> cl_f2b2efdbe638f8a00a8e7bcb
+[A005] SUPPORTS [A007]  # cl_ab8330aaccbaf5e9d31aa104 -> cl_b844c8943d64f15bfc0003ed
+[A006] SUPPORTS [A007]  # cl_f2b2efdbe638f8a00a8e7bcb -> cl_b844c8943d64f15bfc0003ed
+[A008] SUPPORTS [A009]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_b66bb210d0a4b2dba10acce7
+[A008] SUPPORTS [A010]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_c3f27f3edb8bff2fb1c378f1
+[A008] SUPPORTS [A011]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_6cd1283d427f20d95b00ccc2
+[A008] SUPPORTS [A012]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_0fdc2b0a1a5885b6f976a3a7
+[A008] SUPPORTS [A013]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_f87079d7891aeb9e143f6425
+[A008] SUPPORTS [A014]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_12682d6a7c7f49e6ab0be893
+[A008] SUPPORTS [A015]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_5414f6882e5bb6d1d9f9bd7b
+[A008] SUPPORTS [A016]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_d8b2643313e3ed1cec841db6
+[A008] SUPPORTS [A017]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_088484ea916be9a84f1d6ae0
+[A008] SUPPORTS [A018]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_c54aa174dd3436abded5205b
+[A008] SUPPORTS [A019]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_dc24c8684f086ac4283f91c8
+[A008] SUPPORTS [A020]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_13804fb6a248cb2789a8955d
+[A008] SUPPORTS [A021]  # cl_cf9bb59f8d53b6db1db9beb5 -> cl_f9522594da4f67dc2ac5ec40
+[A009] SUPPORTS [A010]  # cl_b66bb210d0a4b2dba10acce7 -> cl_c3f27f3edb8bff2fb1c378f1
+[A009] SUPPORTS [A011]  # cl_b66bb210d0a4b2dba10acce7 -> cl_6cd1283d427f20d95b00ccc2
+[A009] SUPPORTS [A012]  # cl_b66bb210d0a4b2dba10acce7 -> cl_0fdc2b0a1a5885b6f976a3a7
+[A009] SUPPORTS [A013]  # cl_b66bb210d0a4b2dba10acce7 -> cl_f87079d7891aeb9e143f6425
+[A009] SUPPORTS [A014]  # cl_b66bb210d0a4b2dba10acce7 -> cl_12682d6a7c7f49e6ab0be893
+[A009] SUPPORTS [A015]  # cl_b66bb210d0a4b2dba10acce7 -> cl_5414f6882e5bb6d1d9f9bd7b
+[A009] SUPPORTS [A016]  # cl_b66bb210d0a4b2dba10acce7 -> cl_d8b2643313e3ed1cec841db6
+[A009] SUPPORTS [A017]  # cl_b66bb210d0a4b2dba10acce7 -> cl_088484ea916be9a84f1d6ae0
+[A009] SUPPORTS [A018]  # cl_b66bb210d0a4b2dba10acce7 -> cl_c54aa174dd3436abded5205b
+[A009] SUPPORTS [A019]  # cl_b66bb210d0a4b2dba10acce7 -> cl_dc24c8684f086ac4283f91c8
+[A009] SUPPORTS [A020]  # cl_b66bb210d0a4b2dba10acce7 -> cl_13804fb6a248cb2789a8955d
+[A009] SUPPORTS [A021]  # cl_b66bb210d0a4b2dba10acce7 -> cl_f9522594da4f67dc2ac5ec40
+[A010] SUPPORTS [A011]  # cl_c3f27f3edb8bff2fb1c378f1 -> cl_6cd1283d427f20d95b00ccc2
+[A010] SUPPORTS [A012]  # cl_c3f27f3edb8bff2fb1c378f1 -> cl_0fdc2b0a1a5885b6f976a3a7
+[A010] SUPPORTS [A013]  # cl_c3f27f3edb8bff2fb1c378f1 -> cl_f87079d7891aeb9e143f6425
+[A010] SUPPORTS [A014]  # cl_c3f27f3edb8bff2fb1c378f1 -> cl_12682d6a7c7f49e6ab0be893
+[A010] SUPPORTS [A015]  # cl_c3f27f3edb8bff2fb1c378f1 -> cl_5414f6882e5bb6d1d9f9bd7b
+[A010] SUPPORTS [A016]  # cl_c3f27f3edb8bff2fb1c378f1 -> cl_d8b2643313e3ed1cec841db6
+[A010] SUPPORTS [A017]  # cl_c3f27f3edb8bff2fb1c378f1 -> cl_088484ea916be9a84f1d6ae0
+[A010] SUPPORTS [A018]  # cl_c3f27f3edb8bff2fb1c378f1 -> cl_c54aa174dd3436abded5205b
+[A010] SUPPORTS [A019]  # cl_c3f27f3edb8bff2fb1c378f1 -> cl_dc24c8684f086ac4283f91c8
+[A010] SUPPORTS [A020]  # cl_c3f27f3edb8bff2fb1c378f1 -> cl_13804fb6a248cb2789a8955d
+[A010] SUPPORTS [A021]  # cl_c3f27f3edb8bff2fb1c378f1 -> cl_f9522594da4f67dc2ac5ec40
+[A011] SUPPORTS [A012]  # cl_6cd1283d427f20d95b00ccc2 -> cl_0fdc2b0a1a5885b6f976a3a7
+[A011] SUPPORTS [A013]  # cl_6cd1283d427f20d95b00ccc2 -> cl_f87079d7891aeb9e143f6425
+[A011] SUPPORTS [A014]  # cl_6cd1283d427f20d95b00ccc2 -> cl_12682d6a7c7f49e6ab0be893
+[A011] SUPPORTS [A015]  # cl_6cd1283d427f20d95b00ccc2 -> cl_5414f6882e5bb6d1d9f9bd7b
+[A011] SUPPORTS [A016]  # cl_6cd1283d427f20d95b00ccc2 -> cl_d8b2643313e3ed1cec841db6
+[A011] SUPPORTS [A017]  # cl_6cd1283d427f20d95b00ccc2 -> cl_088484ea916be9a84f1d6ae0
+[A011] SUPPORTS [A018]  # cl_6cd1283d427f20d95b00ccc2 -> cl_c54aa174dd3436abded5205b
+[A011] SUPPORTS [A019]  # cl_6cd1283d427f20d95b00ccc2 -> cl_dc24c8684f086ac4283f91c8
+[A011] SUPPORTS [A020]  # cl_6cd1283d427f20d95b00ccc2 -> cl_13804fb6a248cb2789a8955d
+[A011] SUPPORTS [A021]  # cl_6cd1283d427f20d95b00ccc2 -> cl_f9522594da4f67dc2ac5ec40
+[A012] SUPPORTS [A013]  # cl_0fdc2b0a1a5885b6f976a3a7 -> cl_f87079d7891aeb9e143f6425
+[A012] SUPPORTS [A014]  # cl_0fdc2b0a1a5885b6f976a3a7 -> cl_12682d6a7c7f49e6ab0be893
+[A012] SUPPORTS [A015]  # cl_0fdc2b0a1a5885b6f976a3a7 -> cl_5414f6882e5bb6d1d9f9bd7b
+[A012] SUPPORTS [A016]  # cl_0fdc2b0a1a5885b6f976a3a7 -> cl_d8b2643313e3ed1cec841db6
+[A012] SUPPORTS [A017]  # cl_0fdc2b0a1a5885b6f976a3a7 -> cl_088484ea916be9a84f1d6ae0
+[A012] SUPPORTS [A018]  # cl_0fdc2b0a1a5885b6f976a3a7 -> cl_c54aa174dd3436abded5205b
+[A012] SUPPORTS [A019]  # cl_0fdc2b0a1a5885b6f976a3a7 -> cl_dc24c8684f086ac4283f91c8
+[A012] SUPPORTS [A020]  # cl_0fdc2b0a1a5885b6f976a3a7 -> cl_13804fb6a248cb2789a8955d
+[A012] SUPPORTS [A021]  # cl_0fdc2b0a1a5885b6f976a3a7 -> cl_f9522594da4f67dc2ac5ec40
+[A013] SUPPORTS [A014]  # cl_f87079d7891aeb9e143f6425 -> cl_12682d6a7c7f49e6ab0be893
+[A013] SUPPORTS [A015]  # cl_f87079d7891aeb9e143f6425 -> cl_5414f6882e5bb6d1d9f9bd7b
+[A013] SUPPORTS [A016]  # cl_f87079d7891aeb9e143f6425 -> cl_d8b2643313e3ed1cec841db6
+[A013] SUPPORTS [A017]  # cl_f87079d7891aeb9e143f6425 -> cl_088484ea916be9a84f1d6ae0
+[A013] SUPPORTS [A018]  # cl_f87079d7891aeb9e143f6425 -> cl_c54aa174dd3436abded5205b
+[A013] SUPPORTS [A019]  # cl_f87079d7891aeb9e143f6425 -> cl_dc24c8684f086ac4283f91c8
+[A013] SUPPORTS [A020]  # cl_f87079d7891aeb9e143f6425 -> cl_13804fb6a248cb2789a8955d
+[A013] SUPPORTS [A021]  # cl_f87079d7891aeb9e143f6425 -> cl_f9522594da4f67dc2ac5ec40
+[A014] SUPPORTS [A015]  # cl_12682d6a7c7f49e6ab0be893 -> cl_5414f6882e5bb6d1d9f9bd7b
+[A014] SUPPORTS [A016]  # cl_12682d6a7c7f49e6ab0be893 -> cl_d8b2643313e3ed1cec841db6
+[A014] SUPPORTS [A017]  # cl_12682d6a7c7f49e6ab0be893 -> cl_088484ea916be9a84f1d6ae0
+[A014] SUPPORTS [A018]  # cl_12682d6a7c7f49e6ab0be893 -> cl_c54aa174dd3436abded5205b
+[A014] SUPPORTS [A019]  # cl_12682d6a7c7f49e6ab0be893 -> cl_dc24c8684f086ac4283f91c8
+[A014] SUPPORTS [A020]  # cl_12682d6a7c7f49e6ab0be893 -> cl_13804fb6a248cb2789a8955d
+[A014] SUPPORTS [A021]  # cl_12682d6a7c7f49e6ab0be893 -> cl_f9522594da4f67dc2ac5ec40
+[A015] SUPPORTS [A016]  # cl_5414f6882e5bb6d1d9f9bd7b -> cl_d8b2643313e3ed1cec841db6
+[A015] SUPPORTS [A017]  # cl_5414f6882e5bb6d1d9f9bd7b -> cl_088484ea916be9a84f1d6ae0
+[A015] SUPPORTS [A018]  # cl_5414f6882e5bb6d1d9f9bd7b -> cl_c54aa174dd3436abded5205b
+[A015] SUPPORTS [A019]  # cl_5414f6882e5bb6d1d9f9bd7b -> cl_dc24c8684f086ac4283f91c8
+[A015] SUPPORTS [A020]  # cl_5414f6882e5bb6d1d9f9bd7b -> cl_13804fb6a248cb2789a8955d
+[A015] SUPPORTS [A021]  # cl_5414f6882e5bb6d1d9f9bd7b -> cl_f9522594da4f67dc2ac5ec40
+[A016] SUPPORTS [A017]  # cl_d8b2643313e3ed1cec841db6 -> cl_088484ea916be9a84f1d6ae0
+[A016] SUPPORTS [A018]  # cl_d8b2643313e3ed1cec841db6 -> cl_c54aa174dd3436abded5205b
+[A016] SUPPORTS [A019]  # cl_d8b2643313e3ed1cec841db6 -> cl_dc24c8684f086ac4283f91c8
+[A016] SUPPORTS [A020]  # cl_d8b2643313e3ed1cec841db6 -> cl_13804fb6a248cb2789a8955d
+[A016] SUPPORTS [A021]  # cl_d8b2643313e3ed1cec841db6 -> cl_f9522594da4f67dc2ac5ec40
+[A017] SUPPORTS [A018]  # cl_088484ea916be9a84f1d6ae0 -> cl_c54aa174dd3436abded5205b
+[A017] SUPPORTS [A019]  # cl_088484ea916be9a84f1d6ae0 -> cl_dc24c8684f086ac4283f91c8
+[A017] SUPPORTS [A020]  # cl_088484ea916be9a84f1d6ae0 -> cl_13804fb6a248cb2789a8955d
+[A017] SUPPORTS [A021]  # cl_088484ea916be9a84f1d6ae0 -> cl_f9522594da4f67dc2ac5ec40
+[A018] SUPPORTS [A019]  # cl_c54aa174dd3436abded5205b -> cl_dc24c8684f086ac4283f91c8
+[A018] SUPPORTS [A020]  # cl_c54aa174dd3436abded5205b -> cl_13804fb6a248cb2789a8955d
+[A018] SUPPORTS [A021]  # cl_c54aa174dd3436abded5205b -> cl_f9522594da4f67dc2ac5ec40
+[A019] SUPPORTS [A020]  # cl_dc24c8684f086ac4283f91c8 -> cl_13804fb6a248cb2789a8955d
+[A019] SUPPORTS [A021]  # cl_dc24c8684f086ac4283f91c8 -> cl_f9522594da4f67dc2ac5ec40
+[A020] SUPPORTS [A021]  # cl_13804fb6a248cb2789a8955d -> cl_f9522594da4f67dc2ac5ec40
+[A022] SUPPORTS [A023]  # cl_5266bd48761a245c6a02d836 -> cl_d687f5229a8907583a1df1bb
+[A022] SUPPORTS [A024]  # cl_5266bd48761a245c6a02d836 -> cl_c57ba612f7a8e42b5f58f296
+[A022] SUPPORTS [A025]  # cl_5266bd48761a245c6a02d836 -> cl_059b5c093332d8cf0146540b
+[A022] SUPPORTS [A026]  # cl_5266bd48761a245c6a02d836 -> cl_a3bea1efc1b7a4d820105cfb
+[A022] SUPPORTS [A027]  # cl_5266bd48761a245c6a02d836 -> cl_b316e6bcc380042dcbe9073a
+[A022] SUPPORTS [A028]  # cl_5266bd48761a245c6a02d836 -> cl_569107752335dd8848a25743
+[A022] SUPPORTS [A029]  # cl_5266bd48761a245c6a02d836 -> cl_26eb32a4d05f39960792fdb8
+[A022] SUPPORTS [A030]  # cl_5266bd48761a245c6a02d836 -> cl_c584a4a32bdd561456e755b2
+[A022] SUPPORTS [A031]  # cl_5266bd48761a245c6a02d836 -> cl_701bc39e3194a067a5857550
+[A022] SUPPORTS [A032]  # cl_5266bd48761a245c6a02d836 -> cl_4f2f67153917a8eb6dddd48c
+[A022] SUPPORTS [A033]  # cl_5266bd48761a245c6a02d836 -> cl_5c9409e7d43a2b681fb55517
+[A023] SUPPORTS [A024]  # cl_d687f5229a8907583a1df1bb -> cl_c57ba612f7a8e42b5f58f296
+[A023] SUPPORTS [A025]  # cl_d687f5229a8907583a1df1bb -> cl_059b5c093332d8cf0146540b
+[A023] SUPPORTS [A026]  # cl_d687f5229a8907583a1df1bb -> cl_a3bea1efc1b7a4d820105cfb
+[A023] SUPPORTS [A027]  # cl_d687f5229a8907583a1df1bb -> cl_b316e6bcc380042dcbe9073a
+[A023] SUPPORTS [A028]  # cl_d687f5229a8907583a1df1bb -> cl_569107752335dd8848a25743
+[A023] SUPPORTS [A029]  # cl_d687f5229a8907583a1df1bb -> cl_26eb32a4d05f39960792fdb8
+[A023] SUPPORTS [A030]  # cl_d687f5229a8907583a1df1bb -> cl_c584a4a32bdd561456e755b2
+[A023] SUPPORTS [A031]  # cl_d687f5229a8907583a1df1bb -> cl_701bc39e3194a067a5857550
+[A023] SUPPORTS [A032]  # cl_d687f5229a8907583a1df1bb -> cl_4f2f67153917a8eb6dddd48c
+[A023] SUPPORTS [A033]  # cl_d687f5229a8907583a1df1bb -> cl_5c9409e7d43a2b681fb55517
+[A024] SUPPORTS [A025]  # cl_c57ba612f7a8e42b5f58f296 -> cl_059b5c093332d8cf0146540b
+[A024] SUPPORTS [A026]  # cl_c57ba612f7a8e42b5f58f296 -> cl_a3bea1efc1b7a4d820105cfb
+[A024] SUPPORTS [A027]  # cl_c57ba612f7a8e42b5f58f296 -> cl_b316e6bcc380042dcbe9073a
+[A024] SUPPORTS [A028]  # cl_c57ba612f7a8e42b5f58f296 -> cl_569107752335dd8848a25743
+[A024] SUPPORTS [A029]  # cl_c57ba612f7a8e42b5f58f296 -> cl_26eb32a4d05f39960792fdb8
+[A024] SUPPORTS [A030]  # cl_c57ba612f7a8e42b5f58f296 -> cl_c584a4a32bdd561456e755b2
+[A024] SUPPORTS [A031]  # cl_c57ba612f7a8e42b5f58f296 -> cl_701bc39e3194a067a5857550
+[A024] SUPPORTS [A032]  # cl_c57ba612f7a8e42b5f58f296 -> cl_4f2f67153917a8eb6dddd48c
+[A024] SUPPORTS [A033]  # cl_c57ba612f7a8e42b5f58f296 -> cl_5c9409e7d43a2b681fb55517
+[A025] SUPPORTS [A026]  # cl_059b5c093332d8cf0146540b -> cl_a3bea1efc1b7a4d820105cfb
+[A025] SUPPORTS [A027]  # cl_059b5c093332d8cf0146540b -> cl_b316e6bcc380042dcbe9073a
+[A025] SUPPORTS [A028]  # cl_059b5c093332d8cf0146540b -> cl_569107752335dd8848a25743
+[A025] SUPPORTS [A029]  # cl_059b5c093332d8cf0146540b -> cl_26eb32a4d05f39960792fdb8
+[A025] SUPPORTS [A030]  # cl_059b5c093332d8cf0146540b -> cl_c584a4a32bdd561456e755b2
+[A025] SUPPORTS [A031]  # cl_059b5c093332d8cf0146540b -> cl_701bc39e3194a067a5857550
+[A025] SUPPORTS [A032]  # cl_059b5c093332d8cf0146540b -> cl_4f2f67153917a8eb6dddd48c
+[A025] SUPPORTS [A033]  # cl_059b5c093332d8cf0146540b -> cl_5c9409e7d43a2b681fb55517
+[A026] SUPPORTS [A027]  # cl_a3bea1efc1b7a4d820105cfb -> cl_b316e6bcc380042dcbe9073a
+[A026] SUPPORTS [A028]  # cl_a3bea1efc1b7a4d820105cfb -> cl_569107752335dd8848a25743
+[A026] SUPPORTS [A029]  # cl_a3bea1efc1b7a4d820105cfb -> cl_26eb32a4d05f39960792fdb8
+[A026] SUPPORTS [A030]  # cl_a3bea1efc1b7a4d820105cfb -> cl_c584a4a32bdd561456e755b2
+[A026] SUPPORTS [A031]  # cl_a3bea1efc1b7a4d820105cfb -> cl_701bc39e3194a067a5857550
+[A026] SUPPORTS [A032]  # cl_a3bea1efc1b7a4d820105cfb -> cl_4f2f67153917a8eb6dddd48c
+[A026] SUPPORTS [A033]  # cl_a3bea1efc1b7a4d820105cfb -> cl_5c9409e7d43a2b681fb55517
+[A027] SUPPORTS [A028]  # cl_b316e6bcc380042dcbe9073a -> cl_569107752335dd8848a25743
+[A027] SUPPORTS [A029]  # cl_b316e6bcc380042dcbe9073a -> cl_26eb32a4d05f39960792fdb8
+[A027] SUPPORTS [A030]  # cl_b316e6bcc380042dcbe9073a -> cl_c584a4a32bdd561456e755b2
+[A027] SUPPORTS [A031]  # cl_b316e6bcc380042dcbe9073a -> cl_701bc39e3194a067a5857550
+[A027] SUPPORTS [A032]  # cl_b316e6bcc380042dcbe9073a -> cl_4f2f67153917a8eb6dddd48c
+[A027] SUPPORTS [A033]  # cl_b316e6bcc380042dcbe9073a -> cl_5c9409e7d43a2b681fb55517
+[A028] SUPPORTS [A029]  # cl_569107752335dd8848a25743 -> cl_26eb32a4d05f39960792fdb8
+[A028] SUPPORTS [A030]  # cl_569107752335dd8848a25743 -> cl_c584a4a32bdd561456e755b2
+[A028] SUPPORTS [A031]  # cl_569107752335dd8848a25743 -> cl_701bc39e3194a067a5857550
+[A028] SUPPORTS [A032]  # cl_569107752335dd8848a25743 -> cl_4f2f67153917a8eb6dddd48c
+[A028] SUPPORTS [A033]  # cl_569107752335dd8848a25743 -> cl_5c9409e7d43a2b681fb55517
+[A029] SUPPORTS [A030]  # cl_26eb32a4d05f39960792fdb8 -> cl_c584a4a32bdd561456e755b2
+[A029] SUPPORTS [A031]  # cl_26eb32a4d05f39960792fdb8 -> cl_701bc39e3194a067a5857550
+[A029] SUPPORTS [A032]  # cl_26eb32a4d05f39960792fdb8 -> cl_4f2f67153917a8eb6dddd48c
+[A029] SUPPORTS [A033]  # cl_26eb32a4d05f39960792fdb8 -> cl_5c9409e7d43a2b681fb55517
+[A030] SUPPORTS [A031]  # cl_c584a4a32bdd561456e755b2 -> cl_701bc39e3194a067a5857550
+[A030] SUPPORTS [A032]  # cl_c584a4a32bdd561456e755b2 -> cl_4f2f67153917a8eb6dddd48c
+[A030] SUPPORTS [A033]  # cl_c584a4a32bdd561456e755b2 -> cl_5c9409e7d43a2b681fb55517
+[A031] SUPPORTS [A032]  # cl_701bc39e3194a067a5857550 -> cl_4f2f67153917a8eb6dddd48c
+[A031] SUPPORTS [A033]  # cl_701bc39e3194a067a5857550 -> cl_5c9409e7d43a2b681fb55517
+[A032] SUPPORTS [A033]  # cl_4f2f67153917a8eb6dddd48c -> cl_5c9409e7d43a2b681fb55517
+[A034] SUPPORTS [A035]  # cl_1a0886b1cec8553de6524f2a -> cl_154642ae0557035726bf5e12
+[A034] SUPPORTS [A036]  # cl_1a0886b1cec8553de6524f2a -> cl_b3516dec5f9d3d1574dd5da0
+[A034] SUPPORTS [A037]  # cl_1a0886b1cec8553de6524f2a -> cl_7a3444f9dea213daead64d9c
+[A034] SUPPORTS [A038]  # cl_1a0886b1cec8553de6524f2a -> cl_208cbe2bb189b12aa9197b4f
+[A034] SUPPORTS [A039]  # cl_1a0886b1cec8553de6524f2a -> cl_9d2a01b7f5fc78f07dbbcaca
+[A034] SUPPORTS [A040]  # cl_1a0886b1cec8553de6524f2a -> cl_fc671a4027b0696749489fb3
+[A034] SUPPORTS [A041]  # cl_1a0886b1cec8553de6524f2a -> cl_f4dc303c76459f75c0164102
+[A034] SUPPORTS [A042]  # cl_1a0886b1cec8553de6524f2a -> cl_ab91e294cd8451fc937b1baf
+[A034] SUPPORTS [A043]  # cl_1a0886b1cec8553de6524f2a -> cl_41b974c8641ade4b5108a4b7
+[A035] SUPPORTS [A036]  # cl_154642ae0557035726bf5e12 -> cl_b3516dec5f9d3d1574dd5da0
+[A035] SUPPORTS [A037]  # cl_154642ae0557035726bf5e12 -> cl_7a3444f9dea213daead64d9c
+[A035] SUPPORTS [A038]  # cl_154642ae0557035726bf5e12 -> cl_208cbe2bb189b12aa9197b4f
+[A035] SUPPORTS [A039]  # cl_154642ae0557035726bf5e12 -> cl_9d2a01b7f5fc78f07dbbcaca
+[A035] SUPPORTS [A040]  # cl_154642ae0557035726bf5e12 -> cl_fc671a4027b0696749489fb3
+[A035] SUPPORTS [A041]  # cl_154642ae0557035726bf5e12 -> cl_f4dc303c76459f75c0164102
+[A035] ATTACKS [A042]  # cl_154642ae0557035726bf5e12 -> cl_ab91e294cd8451fc937b1baf
+[A035] SUPPORTS [A043]  # cl_154642ae0557035726bf5e12 -> cl_41b974c8641ade4b5108a4b7
+[A036] SUPPORTS [A037]  # cl_b3516dec5f9d3d1574dd5da0 -> cl_7a3444f9dea213daead64d9c
+[A036] SUPPORTS [A038]  # cl_b3516dec5f9d3d1574dd5da0 -> cl_208cbe2bb189b12aa9197b4f
+[A036] SUPPORTS [A039]  # cl_b3516dec5f9d3d1574dd5da0 -> cl_9d2a01b7f5fc78f07dbbcaca
+[A036] SUPPORTS [A040]  # cl_b3516dec5f9d3d1574dd5da0 -> cl_fc671a4027b0696749489fb3
+[A036] SUPPORTS [A041]  # cl_b3516dec5f9d3d1574dd5da0 -> cl_f4dc303c76459f75c0164102
+[A036] ATTACKS [A042]  # cl_b3516dec5f9d3d1574dd5da0 -> cl_ab91e294cd8451fc937b1baf
+[A036] SUPPORTS [A043]  # cl_b3516dec5f9d3d1574dd5da0 -> cl_41b974c8641ade4b5108a4b7
+[A037] SUPPORTS [A038]  # cl_7a3444f9dea213daead64d9c -> cl_208cbe2bb189b12aa9197b4f
+[A037] SUPPORTS [A039]  # cl_7a3444f9dea213daead64d9c -> cl_9d2a01b7f5fc78f07dbbcaca
+[A037] SUPPORTS [A040]  # cl_7a3444f9dea213daead64d9c -> cl_fc671a4027b0696749489fb3
+[A037] SUPPORTS [A041]  # cl_7a3444f9dea213daead64d9c -> cl_f4dc303c76459f75c0164102
+[A037] SUPPORTS [A042]  # cl_7a3444f9dea213daead64d9c -> cl_ab91e294cd8451fc937b1baf
+[A037] SUPPORTS [A043]  # cl_7a3444f9dea213daead64d9c -> cl_41b974c8641ade4b5108a4b7
+[A038] SUPPORTS [A039]  # cl_208cbe2bb189b12aa9197b4f -> cl_9d2a01b7f5fc78f07dbbcaca
+[A038] SUPPORTS [A040]  # cl_208cbe2bb189b12aa9197b4f -> cl_fc671a4027b0696749489fb3
+[A038] SUPPORTS [A041]  # cl_208cbe2bb189b12aa9197b4f -> cl_f4dc303c76459f75c0164102
+[A038] SUPPORTS [A042]  # cl_208cbe2bb189b12aa9197b4f -> cl_ab91e294cd8451fc937b1baf
+[A038] SUPPORTS [A043]  # cl_208cbe2bb189b12aa9197b4f -> cl_41b974c8641ade4b5108a4b7
+[A039] SUPPORTS [A040]  # cl_9d2a01b7f5fc78f07dbbcaca -> cl_fc671a4027b0696749489fb3
+[A039] SUPPORTS [A041]  # cl_9d2a01b7f5fc78f07dbbcaca -> cl_f4dc303c76459f75c0164102
+[A039] SUPPORTS [A042]  # cl_9d2a01b7f5fc78f07dbbcaca -> cl_ab91e294cd8451fc937b1baf
+[A039] SUPPORTS [A043]  # cl_9d2a01b7f5fc78f07dbbcaca -> cl_41b974c8641ade4b5108a4b7
+[A040] SUPPORTS [A041]  # cl_fc671a4027b0696749489fb3 -> cl_f4dc303c76459f75c0164102
+[A040] SUPPORTS [A042]  # cl_fc671a4027b0696749489fb3 -> cl_ab91e294cd8451fc937b1baf
+[A040] SUPPORTS [A043]  # cl_fc671a4027b0696749489fb3 -> cl_41b974c8641ade4b5108a4b7
+[A041] SUPPORTS [A042]  # cl_f4dc303c76459f75c0164102 -> cl_ab91e294cd8451fc937b1baf
+[A041] SUPPORTS [A043]  # cl_f4dc303c76459f75c0164102 -> cl_41b974c8641ade4b5108a4b7
+[A042] SUPPORTS [A043]  # cl_ab91e294cd8451fc937b1baf -> cl_41b974c8641ade4b5108a4b7
+[A044] SUPPORTS [A045]  # cl_b76dbe9466fa78ed83b943b2 -> cl_7ef2676c205cbe73c7062f60
+[A044] SUPPORTS [A046]  # cl_b76dbe9466fa78ed83b943b2 -> cl_c1d6828153e11772bd942ee0
+[A044] SUPPORTS [A047]  # cl_b76dbe9466fa78ed83b943b2 -> cl_d3f0654206744f650a6c4fd2
+[A044] SUPPORTS [A048]  # cl_b76dbe9466fa78ed83b943b2 -> cl_12a92968b3f7b9ed9c6f9333
+[A044] ATTACKS [A049]  # cl_b76dbe9466fa78ed83b943b2 -> cl_d31179b7a8d0b6fc56ca2f63
+[A045] SUPPORTS [A046]  # cl_7ef2676c205cbe73c7062f60 -> cl_c1d6828153e11772bd942ee0
+[A045] SUPPORTS [A047]  # cl_7ef2676c205cbe73c7062f60 -> cl_d3f0654206744f650a6c4fd2
+[A045] SUPPORTS [A048]  # cl_7ef2676c205cbe73c7062f60 -> cl_12a92968b3f7b9ed9c6f9333
+[A045] SUPPORTS [A049]  # cl_7ef2676c205cbe73c7062f60 -> cl_d31179b7a8d0b6fc56ca2f63
+[A046] SUPPORTS [A047]  # cl_c1d6828153e11772bd942ee0 -> cl_d3f0654206744f650a6c4fd2
+[A046] SUPPORTS [A048]  # cl_c1d6828153e11772bd942ee0 -> cl_12a92968b3f7b9ed9c6f9333
+[A046] SUPPORTS [A049]  # cl_c1d6828153e11772bd942ee0 -> cl_d31179b7a8d0b6fc56ca2f63
+[A047] SUPPORTS [A048]  # cl_d3f0654206744f650a6c4fd2 -> cl_12a92968b3f7b9ed9c6f9333
+[A047] SUPPORTS [A049]  # cl_d3f0654206744f650a6c4fd2 -> cl_d31179b7a8d0b6fc56ca2f63
+[A048] SUPPORTS [A049]  # cl_12a92968b3f7b9ed9c6f9333 -> cl_d31179b7a8d0b6fc56ca2f63
+[A050] SUPPORTS [A051]  # cl_3d54e1c052428da30dc47ce8 -> cl_730a1b406f90eb626ee8050f
+[A050] SUPPORTS [A052]  # cl_3d54e1c052428da30dc47ce8 -> cl_94e85a4d509391632b362110
+[A050] SUPPORTS [A053]  # cl_3d54e1c052428da30dc47ce8 -> cl_272b35eaf929a48ec02e8a8e
+[A050] SUPPORTS [A054]  # cl_3d54e1c052428da30dc47ce8 -> cl_4592b4b8cc1e7aebcb42f811
+[A050] SUPPORTS [A055]  # cl_3d54e1c052428da30dc47ce8 -> cl_e820d57c99be43888c341220
+[A050] SUPPORTS [A056]  # cl_3d54e1c052428da30dc47ce8 -> cl_eebf0f966842a9d03bdf7082
+[A050] SUPPORTS [A057]  # cl_3d54e1c052428da30dc47ce8 -> cl_e5356fdf618901a540e944dd
+[A050] SUPPORTS [A058]  # cl_3d54e1c052428da30dc47ce8 -> cl_e253ad429ee2cd4a7d135520
+[A050] SUPPORTS [A059]  # cl_3d54e1c052428da30dc47ce8 -> cl_00b073ac34762dd6f3b71be2
+[A050] SUPPORTS [A060]  # cl_3d54e1c052428da30dc47ce8 -> cl_0e8c4fd404501e2d49134adc
+[A050] SUPPORTS [A061]  # cl_3d54e1c052428da30dc47ce8 -> cl_eaa3f7a483df6b574a65b8f4
+[A050] SUPPORTS [A062]  # cl_3d54e1c052428da30dc47ce8 -> cl_a1c8cfa28df3e97c46aa988a
+[A050] SUPPORTS [A063]  # cl_3d54e1c052428da30dc47ce8 -> cl_212ae974fdb99fc47e225e85
+[A050] SUPPORTS [A064]  # cl_3d54e1c052428da30dc47ce8 -> cl_3ed3585b3163807b138b8181
+[A051] SUPPORTS [A052]  # cl_730a1b406f90eb626ee8050f -> cl_94e85a4d509391632b362110
+[A051] SUPPORTS [A053]  # cl_730a1b406f90eb626ee8050f -> cl_272b35eaf929a48ec02e8a8e
+[A051] SUPPORTS [A054]  # cl_730a1b406f90eb626ee8050f -> cl_4592b4b8cc1e7aebcb42f811
+[A051] SUPPORTS [A055]  # cl_730a1b406f90eb626ee8050f -> cl_e820d57c99be43888c341220
+[A051] SUPPORTS [A056]  # cl_730a1b406f90eb626ee8050f -> cl_eebf0f966842a9d03bdf7082
+[A051] SUPPORTS [A057]  # cl_730a1b406f90eb626ee8050f -> cl_e5356fdf618901a540e944dd
+[A051] SUPPORTS [A058]  # cl_730a1b406f90eb626ee8050f -> cl_e253ad429ee2cd4a7d135520
+[A051] SUPPORTS [A059]  # cl_730a1b406f90eb626ee8050f -> cl_00b073ac34762dd6f3b71be2
+[A051] SUPPORTS [A060]  # cl_730a1b406f90eb626ee8050f -> cl_0e8c4fd404501e2d49134adc
+[A051] SUPPORTS [A061]  # cl_730a1b406f90eb626ee8050f -> cl_eaa3f7a483df6b574a65b8f4
+[A051] SUPPORTS [A062]  # cl_730a1b406f90eb626ee8050f -> cl_a1c8cfa28df3e97c46aa988a
+[A051] SUPPORTS [A063]  # cl_730a1b406f90eb626ee8050f -> cl_212ae974fdb99fc47e225e85
+[A051] SUPPORTS [A064]  # cl_730a1b406f90eb626ee8050f -> cl_3ed3585b3163807b138b8181
+[A052] SUPPORTS [A053]  # cl_94e85a4d509391632b362110 -> cl_272b35eaf929a48ec02e8a8e
+[A052] SUPPORTS [A054]  # cl_94e85a4d509391632b362110 -> cl_4592b4b8cc1e7aebcb42f811
+[A052] SUPPORTS [A055]  # cl_94e85a4d509391632b362110 -> cl_e820d57c99be43888c341220
+[A052] SUPPORTS [A056]  # cl_94e85a4d509391632b362110 -> cl_eebf0f966842a9d03bdf7082
+[A052] SUPPORTS [A057]  # cl_94e85a4d509391632b362110 -> cl_e5356fdf618901a540e944dd
+[A052] SUPPORTS [A058]  # cl_94e85a4d509391632b362110 -> cl_e253ad429ee2cd4a7d135520
+[A052] SUPPORTS [A059]  # cl_94e85a4d509391632b362110 -> cl_00b073ac34762dd6f3b71be2
+[A052] SUPPORTS [A060]  # cl_94e85a4d509391632b362110 -> cl_0e8c4fd404501e2d49134adc
+[A052] SUPPORTS [A061]  # cl_94e85a4d509391632b362110 -> cl_eaa3f7a483df6b574a65b8f4
+[A052] SUPPORTS [A062]  # cl_94e85a4d509391632b362110 -> cl_a1c8cfa28df3e97c46aa988a
+[A052] SUPPORTS [A063]  # cl_94e85a4d509391632b362110 -> cl_212ae974fdb99fc47e225e85
+[A052] SUPPORTS [A064]  # cl_94e85a4d509391632b362110 -> cl_3ed3585b3163807b138b8181
+[A053] SUPPORTS [A054]  # cl_272b35eaf929a48ec02e8a8e -> cl_4592b4b8cc1e7aebcb42f811
+[A053] SUPPORTS [A055]  # cl_272b35eaf929a48ec02e8a8e -> cl_e820d57c99be43888c341220
+[A053] SUPPORTS [A056]  # cl_272b35eaf929a48ec02e8a8e -> cl_eebf0f966842a9d03bdf7082
+[A053] SUPPORTS [A057]  # cl_272b35eaf929a48ec02e8a8e -> cl_e5356fdf618901a540e944dd
+[A053] SUPPORTS [A058]  # cl_272b35eaf929a48ec02e8a8e -> cl_e253ad429ee2cd4a7d135520
+[A053] SUPPORTS [A059]  # cl_272b35eaf929a48ec02e8a8e -> cl_00b073ac34762dd6f3b71be2
+[A053] SUPPORTS [A060]  # cl_272b35eaf929a48ec02e8a8e -> cl_0e8c4fd404501e2d49134adc
+[A053] SUPPORTS [A061]  # cl_272b35eaf929a48ec02e8a8e -> cl_eaa3f7a483df6b574a65b8f4
+[A053] SUPPORTS [A062]  # cl_272b35eaf929a48ec02e8a8e -> cl_a1c8cfa28df3e97c46aa988a
+[A053] SUPPORTS [A063]  # cl_272b35eaf929a48ec02e8a8e -> cl_212ae974fdb99fc47e225e85
+[A053] SUPPORTS [A064]  # cl_272b35eaf929a48ec02e8a8e -> cl_3ed3585b3163807b138b8181
+[A054] SUPPORTS [A055]  # cl_4592b4b8cc1e7aebcb42f811 -> cl_e820d57c99be43888c341220
+[A054] SUPPORTS [A056]  # cl_4592b4b8cc1e7aebcb42f811 -> cl_eebf0f966842a9d03bdf7082
+[A054] SUPPORTS [A057]  # cl_4592b4b8cc1e7aebcb42f811 -> cl_e5356fdf618901a540e944dd
+[A054] SUPPORTS [A058]  # cl_4592b4b8cc1e7aebcb42f811 -> cl_e253ad429ee2cd4a7d135520
+[A054] SUPPORTS [A059]  # cl_4592b4b8cc1e7aebcb42f811 -> cl_00b073ac34762dd6f3b71be2
+[A054] SUPPORTS [A060]  # cl_4592b4b8cc1e7aebcb42f811 -> cl_0e8c4fd404501e2d49134adc
+[A054] SUPPORTS [A061]  # cl_4592b4b8cc1e7aebcb42f811 -> cl_eaa3f7a483df6b574a65b8f4
+[A054] SUPPORTS [A062]  # cl_4592b4b8cc1e7aebcb42f811 -> cl_a1c8cfa28df3e97c46aa988a
+[A054] SUPPORTS [A063]  # cl_4592b4b8cc1e7aebcb42f811 -> cl_212ae974fdb99fc47e225e85
+[A054] SUPPORTS [A064]  # cl_4592b4b8cc1e7aebcb42f811 -> cl_3ed3585b3163807b138b8181
+[A055] SUPPORTS [A056]  # cl_e820d57c99be43888c341220 -> cl_eebf0f966842a9d03bdf7082
+[A055] SUPPORTS [A057]  # cl_e820d57c99be43888c341220 -> cl_e5356fdf618901a540e944dd
+[A055] SUPPORTS [A058]  # cl_e820d57c99be43888c341220 -> cl_e253ad429ee2cd4a7d135520
+[A055] SUPPORTS [A059]  # cl_e820d57c99be43888c341220 -> cl_00b073ac34762dd6f3b71be2
+[A055] SUPPORTS [A060]  # cl_e820d57c99be43888c341220 -> cl_0e8c4fd404501e2d49134adc
+[A055] SUPPORTS [A061]  # cl_e820d57c99be43888c341220 -> cl_eaa3f7a483df6b574a65b8f4
+[A055] SUPPORTS [A062]  # cl_e820d57c99be43888c341220 -> cl_a1c8cfa28df3e97c46aa988a
+[A055] SUPPORTS [A063]  # cl_e820d57c99be43888c341220 -> cl_212ae974fdb99fc47e225e85
+[A055] SUPPORTS [A064]  # cl_e820d57c99be43888c341220 -> cl_3ed3585b3163807b138b8181
+[A056] SUPPORTS [A057]  # cl_eebf0f966842a9d03bdf7082 -> cl_e5356fdf618901a540e944dd
+[A056] SUPPORTS [A058]  # cl_eebf0f966842a9d03bdf7082 -> cl_e253ad429ee2cd4a7d135520
+[A056] SUPPORTS [A059]  # cl_eebf0f966842a9d03bdf7082 -> cl_00b073ac34762dd6f3b71be2
+[A056] SUPPORTS [A060]  # cl_eebf0f966842a9d03bdf7082 -> cl_0e8c4fd404501e2d49134adc
+[A056] SUPPORTS [A061]  # cl_eebf0f966842a9d03bdf7082 -> cl_eaa3f7a483df6b574a65b8f4
+[A056] SUPPORTS [A062]  # cl_eebf0f966842a9d03bdf7082 -> cl_a1c8cfa28df3e97c46aa988a
+[A056] SUPPORTS [A063]  # cl_eebf0f966842a9d03bdf7082 -> cl_212ae974fdb99fc47e225e85
+[A056] SUPPORTS [A064]  # cl_eebf0f966842a9d03bdf7082 -> cl_3ed3585b3163807b138b8181
+[A057] SUPPORTS [A058]  # cl_e5356fdf618901a540e944dd -> cl_e253ad429ee2cd4a7d135520
+[A057] SUPPORTS [A059]  # cl_e5356fdf618901a540e944dd -> cl_00b073ac34762dd6f3b71be2
+[A057] SUPPORTS [A060]  # cl_e5356fdf618901a540e944dd -> cl_0e8c4fd404501e2d49134adc
+[A057] SUPPORTS [A061]  # cl_e5356fdf618901a540e944dd -> cl_eaa3f7a483df6b574a65b8f4
+[A057] SUPPORTS [A062]  # cl_e5356fdf618901a540e944dd -> cl_a1c8cfa28df3e97c46aa988a
+[A057] SUPPORTS [A063]  # cl_e5356fdf618901a540e944dd -> cl_212ae974fdb99fc47e225e85
+[A057] SUPPORTS [A064]  # cl_e5356fdf618901a540e944dd -> cl_3ed3585b3163807b138b8181
+[A058] SUPPORTS [A059]  # cl_e253ad429ee2cd4a7d135520 -> cl_00b073ac34762dd6f3b71be2
+[A058] SUPPORTS [A060]  # cl_e253ad429ee2cd4a7d135520 -> cl_0e8c4fd404501e2d49134adc
+[A058] SUPPORTS [A061]  # cl_e253ad429ee2cd4a7d135520 -> cl_eaa3f7a483df6b574a65b8f4
+[A058] SUPPORTS [A062]  # cl_e253ad429ee2cd4a7d135520 -> cl_a1c8cfa28df3e97c46aa988a
+[A058] SUPPORTS [A063]  # cl_e253ad429ee2cd4a7d135520 -> cl_212ae974fdb99fc47e225e85
+[A058] SUPPORTS [A064]  # cl_e253ad429ee2cd4a7d135520 -> cl_3ed3585b3163807b138b8181
+[A059] SUPPORTS [A060]  # cl_00b073ac34762dd6f3b71be2 -> cl_0e8c4fd404501e2d49134adc
+[A059] SUPPORTS [A061]  # cl_00b073ac34762dd6f3b71be2 -> cl_eaa3f7a483df6b574a65b8f4
+[A059] SUPPORTS [A062]  # cl_00b073ac34762dd6f3b71be2 -> cl_a1c8cfa28df3e97c46aa988a
+[A059] SUPPORTS [A063]  # cl_00b073ac34762dd6f3b71be2 -> cl_212ae974fdb99fc47e225e85
+[A059] SUPPORTS [A064]  # cl_00b073ac34762dd6f3b71be2 -> cl_3ed3585b3163807b138b8181
+[A060] SUPPORTS [A061]  # cl_0e8c4fd404501e2d49134adc -> cl_eaa3f7a483df6b574a65b8f4
+[A060] SUPPORTS [A062]  # cl_0e8c4fd404501e2d49134adc -> cl_a1c8cfa28df3e97c46aa988a
+[A060] SUPPORTS [A063]  # cl_0e8c4fd404501e2d49134adc -> cl_212ae974fdb99fc47e225e85
+[A060] SUPPORTS [A064]  # cl_0e8c4fd404501e2d49134adc -> cl_3ed3585b3163807b138b8181
+[A061] SUPPORTS [A062]  # cl_eaa3f7a483df6b574a65b8f4 -> cl_a1c8cfa28df3e97c46aa988a
+[A061] SUPPORTS [A063]  # cl_eaa3f7a483df6b574a65b8f4 -> cl_212ae974fdb99fc47e225e85
+[A061] SUPPORTS [A064]  # cl_eaa3f7a483df6b574a65b8f4 -> cl_3ed3585b3163807b138b8181
+[A062] SUPPORTS [A063]  # cl_a1c8cfa28df3e97c46aa988a -> cl_212ae974fdb99fc47e225e85
+[A062] SUPPORTS [A064]  # cl_a1c8cfa28df3e97c46aa988a -> cl_3ed3585b3163807b138b8181
+[A063] SUPPORTS [A064]  # cl_212ae974fdb99fc47e225e85 -> cl_3ed3585b3163807b138b8181
+[A065] SUPPORTS [A066]  # cl_f39a063210bb65b71c990420 -> cl_3c67ef9223e18540032f7489
+[A065] SUPPORTS [A067]  # cl_f39a063210bb65b71c990420 -> cl_dbaa5acb55e39d222a39eae2
+[A065] SUPPORTS [A068]  # cl_f39a063210bb65b71c990420 -> cl_8a09a76c6c90bfbd45e64db9
+[A065] SUPPORTS [A069]  # cl_f39a063210bb65b71c990420 -> cl_08a93c8737dc035d0db9d191
+[A065] SUPPORTS [A070]  # cl_f39a063210bb65b71c990420 -> cl_35cc60a17378b24f7c6a747c
+[A065] SUPPORTS [A071]  # cl_f39a063210bb65b71c990420 -> cl_c382eee89f4df0ae8402c1bf
+[A066] SUPPORTS [A067]  # cl_3c67ef9223e18540032f7489 -> cl_dbaa5acb55e39d222a39eae2
+[A066] SUPPORTS [A068]  # cl_3c67ef9223e18540032f7489 -> cl_8a09a76c6c90bfbd45e64db9
+[A066] SUPPORTS [A069]  # cl_3c67ef9223e18540032f7489 -> cl_08a93c8737dc035d0db9d191
+[A066] SUPPORTS [A070]  # cl_3c67ef9223e18540032f7489 -> cl_35cc60a17378b24f7c6a747c
+[A066] SUPPORTS [A071]  # cl_3c67ef9223e18540032f7489 -> cl_c382eee89f4df0ae8402c1bf
+[A067] SUPPORTS [A068]  # cl_dbaa5acb55e39d222a39eae2 -> cl_8a09a76c6c90bfbd45e64db9
+[A067] SUPPORTS [A069]  # cl_dbaa5acb55e39d222a39eae2 -> cl_08a93c8737dc035d0db9d191
+[A067] SUPPORTS [A070]  # cl_dbaa5acb55e39d222a39eae2 -> cl_35cc60a17378b24f7c6a747c
+[A067] SUPPORTS [A071]  # cl_dbaa5acb55e39d222a39eae2 -> cl_c382eee89f4df0ae8402c1bf
+[A068] SUPPORTS [A069]  # cl_8a09a76c6c90bfbd45e64db9 -> cl_08a93c8737dc035d0db9d191
+[A068] SUPPORTS [A070]  # cl_8a09a76c6c90bfbd45e64db9 -> cl_35cc60a17378b24f7c6a747c
+[A068] SUPPORTS [A071]  # cl_8a09a76c6c90bfbd45e64db9 -> cl_c382eee89f4df0ae8402c1bf
+[A069] SUPPORTS [A070]  # cl_08a93c8737dc035d0db9d191 -> cl_35cc60a17378b24f7c6a747c
+[A069] SUPPORTS [A071]  # cl_08a93c8737dc035d0db9d191 -> cl_c382eee89f4df0ae8402c1bf
+[A070] SUPPORTS [A071]  # cl_35cc60a17378b24f7c6a747c -> cl_c382eee89f4df0ae8402c1bf
+[A072] SUPPORTS [A073]  # cl_ab002472355e7410ccb792a0 -> cl_52d99d3a0420b7463524c812
+[A072] SUPPORTS [A074]  # cl_ab002472355e7410ccb792a0 -> cl_3f07e5bb4c8b3f0ba4fb3825
+[A072] SUPPORTS [A075]  # cl_ab002472355e7410ccb792a0 -> cl_9686f646c74c59477333e103
+[A072] SUPPORTS [A076]  # cl_ab002472355e7410ccb792a0 -> cl_16d1659ab415814a58674f43
+[A072] SUPPORTS [A077]  # cl_ab002472355e7410ccb792a0 -> cl_2d28d1a25e6a98d4fe603e93
+[A072] SUPPORTS [A078]  # cl_ab002472355e7410ccb792a0 -> cl_82ab4669a5ae1364d0545416
+[A072] SUPPORTS [A079]  # cl_ab002472355e7410ccb792a0 -> cl_0033205376d3fe1bd76d7e69
+[A072] SUPPORTS [A080]  # cl_ab002472355e7410ccb792a0 -> cl_4bc9de42c3ad9f68a19be52a
+[A072] SUPPORTS [A081]  # cl_ab002472355e7410ccb792a0 -> cl_131717f9d5b59afb9991a61c
+[A072] SUPPORTS [A082]  # cl_ab002472355e7410ccb792a0 -> cl_6206df9dbc1f5633363ece8a
+[A072] SUPPORTS [A083]  # cl_ab002472355e7410ccb792a0 -> cl_91fe24a3c50ac8fea16cae71
+[A072] SUPPORTS [A084]  # cl_ab002472355e7410ccb792a0 -> cl_bd11decab8db13075e77439b
+[A073] SUPPORTS [A074]  # cl_52d99d3a0420b7463524c812 -> cl_3f07e5bb4c8b3f0ba4fb3825
+[A073] SUPPORTS [A075]  # cl_52d99d3a0420b7463524c812 -> cl_9686f646c74c59477333e103
+[A073] SUPPORTS [A076]  # cl_52d99d3a0420b7463524c812 -> cl_16d1659ab415814a58674f43
+[A073] SUPPORTS [A077]  # cl_52d99d3a0420b7463524c812 -> cl_2d28d1a25e6a98d4fe603e93
+[A073] SUPPORTS [A078]  # cl_52d99d3a0420b7463524c812 -> cl_82ab4669a5ae1364d0545416
+[A073] SUPPORTS [A079]  # cl_52d99d3a0420b7463524c812 -> cl_0033205376d3fe1bd76d7e69
+[A073] SUPPORTS [A080]  # cl_52d99d3a0420b7463524c812 -> cl_4bc9de42c3ad9f68a19be52a
+[A073] SUPPORTS [A081]  # cl_52d99d3a0420b7463524c812 -> cl_131717f9d5b59afb9991a61c
+[A073] SUPPORTS [A082]  # cl_52d99d3a0420b7463524c812 -> cl_6206df9dbc1f5633363ece8a
+[A073] SUPPORTS [A083]  # cl_52d99d3a0420b7463524c812 -> cl_91fe24a3c50ac8fea16cae71
+[A073] SUPPORTS [A084]  # cl_52d99d3a0420b7463524c812 -> cl_bd11decab8db13075e77439b
+[A074] SUPPORTS [A075]  # cl_3f07e5bb4c8b3f0ba4fb3825 -> cl_9686f646c74c59477333e103
+[A074] SUPPORTS [A076]  # cl_3f07e5bb4c8b3f0ba4fb3825 -> cl_16d1659ab415814a58674f43
+[A074] SUPPORTS [A077]  # cl_3f07e5bb4c8b3f0ba4fb3825 -> cl_2d28d1a25e6a98d4fe603e93
+[A074] SUPPORTS [A078]  # cl_3f07e5bb4c8b3f0ba4fb3825 -> cl_82ab4669a5ae1364d0545416
+[A074] SUPPORTS [A079]  # cl_3f07e5bb4c8b3f0ba4fb3825 -> cl_0033205376d3fe1bd76d7e69
+[A074] SUPPORTS [A080]  # cl_3f07e5bb4c8b3f0ba4fb3825 -> cl_4bc9de42c3ad9f68a19be52a
+[A074] SUPPORTS [A081]  # cl_3f07e5bb4c8b3f0ba4fb3825 -> cl_131717f9d5b59afb9991a61c
+[A074] SUPPORTS [A082]  # cl_3f07e5bb4c8b3f0ba4fb3825 -> cl_6206df9dbc1f5633363ece8a
+[A074] SUPPORTS [A083]  # cl_3f07e5bb4c8b3f0ba4fb3825 -> cl_91fe24a3c50ac8fea16cae71
+[A074] SUPPORTS [A084]  # cl_3f07e5bb4c8b3f0ba4fb3825 -> cl_bd11decab8db13075e77439b
+[A075] SUPPORTS [A076]  # cl_9686f646c74c59477333e103 -> cl_16d1659ab415814a58674f43
+[A075] SUPPORTS [A077]  # cl_9686f646c74c59477333e103 -> cl_2d28d1a25e6a98d4fe603e93
+[A075] SUPPORTS [A078]  # cl_9686f646c74c59477333e103 -> cl_82ab4669a5ae1364d0545416
+[A075] SUPPORTS [A079]  # cl_9686f646c74c59477333e103 -> cl_0033205376d3fe1bd76d7e69
+[A075] SUPPORTS [A080]  # cl_9686f646c74c59477333e103 -> cl_4bc9de42c3ad9f68a19be52a
+[A075] SUPPORTS [A081]  # cl_9686f646c74c59477333e103 -> cl_131717f9d5b59afb9991a61c
+[A075] SUPPORTS [A082]  # cl_9686f646c74c59477333e103 -> cl_6206df9dbc1f5633363ece8a
+[A075] SUPPORTS [A083]  # cl_9686f646c74c59477333e103 -> cl_91fe24a3c50ac8fea16cae71
+[A075] SUPPORTS [A084]  # cl_9686f646c74c59477333e103 -> cl_bd11decab8db13075e77439b
+[A076] SUPPORTS [A077]  # cl_16d1659ab415814a58674f43 -> cl_2d28d1a25e6a98d4fe603e93
+[A076] SUPPORTS [A078]  # cl_16d1659ab415814a58674f43 -> cl_82ab4669a5ae1364d0545416
+[A076] SUPPORTS [A079]  # cl_16d1659ab415814a58674f43 -> cl_0033205376d3fe1bd76d7e69
+[A076] SUPPORTS [A080]  # cl_16d1659ab415814a58674f43 -> cl_4bc9de42c3ad9f68a19be52a
+[A076] SUPPORTS [A081]  # cl_16d1659ab415814a58674f43 -> cl_131717f9d5b59afb9991a61c
+[A076] SUPPORTS [A082]  # cl_16d1659ab415814a58674f43 -> cl_6206df9dbc1f5633363ece8a
+[A076] SUPPORTS [A083]  # cl_16d1659ab415814a58674f43 -> cl_91fe24a3c50ac8fea16cae71
+[A076] SUPPORTS [A084]  # cl_16d1659ab415814a58674f43 -> cl_bd11decab8db13075e77439b
+[A077] SUPPORTS [A078]  # cl_2d28d1a25e6a98d4fe603e93 -> cl_82ab4669a5ae1364d0545416
+[A077] SUPPORTS [A079]  # cl_2d28d1a25e6a98d4fe603e93 -> cl_0033205376d3fe1bd76d7e69
+[A077] SUPPORTS [A080]  # cl_2d28d1a25e6a98d4fe603e93 -> cl_4bc9de42c3ad9f68a19be52a
+[A077] SUPPORTS [A081]  # cl_2d28d1a25e6a98d4fe603e93 -> cl_131717f9d5b59afb9991a61c
+[A077] SUPPORTS [A082]  # cl_2d28d1a25e6a98d4fe603e93 -> cl_6206df9dbc1f5633363ece8a
+[A077] SUPPORTS [A083]  # cl_2d28d1a25e6a98d4fe603e93 -> cl_91fe24a3c50ac8fea16cae71
+[A077] SUPPORTS [A084]  # cl_2d28d1a25e6a98d4fe603e93 -> cl_bd11decab8db13075e77439b
+[A078] SUPPORTS [A079]  # cl_82ab4669a5ae1364d0545416 -> cl_0033205376d3fe1bd76d7e69
+[A078] SUPPORTS [A080]  # cl_82ab4669a5ae1364d0545416 -> cl_4bc9de42c3ad9f68a19be52a
+[A078] SUPPORTS [A081]  # cl_82ab4669a5ae1364d0545416 -> cl_131717f9d5b59afb9991a61c
+[A078] SUPPORTS [A082]  # cl_82ab4669a5ae1364d0545416 -> cl_6206df9dbc1f5633363ece8a
+[A078] SUPPORTS [A083]  # cl_82ab4669a5ae1364d0545416 -> cl_91fe24a3c50ac8fea16cae71
+[A078] SUPPORTS [A084]  # cl_82ab4669a5ae1364d0545416 -> cl_bd11decab8db13075e77439b
+[A079] SUPPORTS [A080]  # cl_0033205376d3fe1bd76d7e69 -> cl_4bc9de42c3ad9f68a19be52a
+[A079] SUPPORTS [A081]  # cl_0033205376d3fe1bd76d7e69 -> cl_131717f9d5b59afb9991a61c
+[A079] SUPPORTS [A082]  # cl_0033205376d3fe1bd76d7e69 -> cl_6206df9dbc1f5633363ece8a
+[A079] SUPPORTS [A083]  # cl_0033205376d3fe1bd76d7e69 -> cl_91fe24a3c50ac8fea16cae71
+[A079] SUPPORTS [A084]  # cl_0033205376d3fe1bd76d7e69 -> cl_bd11decab8db13075e77439b
+[A080] SUPPORTS [A081]  # cl_4bc9de42c3ad9f68a19be52a -> cl_131717f9d5b59afb9991a61c
+[A080] SUPPORTS [A082]  # cl_4bc9de42c3ad9f68a19be52a -> cl_6206df9dbc1f5633363ece8a
+[A080] SUPPORTS [A083]  # cl_4bc9de42c3ad9f68a19be52a -> cl_91fe24a3c50ac8fea16cae71
+[A080] SUPPORTS [A084]  # cl_4bc9de42c3ad9f68a19be52a -> cl_bd11decab8db13075e77439b
+[A081] SUPPORTS [A082]  # cl_131717f9d5b59afb9991a61c -> cl_6206df9dbc1f5633363ece8a
+[A081] SUPPORTS [A083]  # cl_131717f9d5b59afb9991a61c -> cl_91fe24a3c50ac8fea16cae71
+[A081] SUPPORTS [A084]  # cl_131717f9d5b59afb9991a61c -> cl_bd11decab8db13075e77439b
+[A082] SUPPORTS [A083]  # cl_6206df9dbc1f5633363ece8a -> cl_91fe24a3c50ac8fea16cae71
+[A082] SUPPORTS [A084]  # cl_6206df9dbc1f5633363ece8a -> cl_bd11decab8db13075e77439b
+[A083] SUPPORTS [A084]  # cl_91fe24a3c50ac8fea16cae71 -> cl_bd11decab8db13075e77439b
+[A086] SUPPORTS [A087]  # cl_8db2afa61f47c3842f81d475 -> cl_e6d1c42c6fdcace307131e31
+[A086] SUPPORTS [A088]  # cl_8db2afa61f47c3842f81d475 -> cl_3d51cc95faf2353ef46b6b19
+[A086] SUPPORTS [A089]  # cl_8db2afa61f47c3842f81d475 -> cl_08e55ab01449943858053107
+[A086] SUPPORTS [A090]  # cl_8db2afa61f47c3842f81d475 -> cl_2b9b2ef90fa62e9caff1dbc9
+[A086] SUPPORTS [A091]  # cl_8db2afa61f47c3842f81d475 -> cl_587695edbd36576068790e52
+[A086] SUPPORTS [A092]  # cl_8db2afa61f47c3842f81d475 -> cl_b9ff83c1008cd61e73060155
+[A087] SUPPORTS [A088]  # cl_e6d1c42c6fdcace307131e31 -> cl_3d51cc95faf2353ef46b6b19
+[A087] SUPPORTS [A089]  # cl_e6d1c42c6fdcace307131e31 -> cl_08e55ab01449943858053107
+[A087] SUPPORTS [A090]  # cl_e6d1c42c6fdcace307131e31 -> cl_2b9b2ef90fa62e9caff1dbc9
+[A087] SUPPORTS [A091]  # cl_e6d1c42c6fdcace307131e31 -> cl_587695edbd36576068790e52
+[A087] SUPPORTS [A092]  # cl_e6d1c42c6fdcace307131e31 -> cl_b9ff83c1008cd61e73060155
+[A088] SUPPORTS [A089]  # cl_3d51cc95faf2353ef46b6b19 -> cl_08e55ab01449943858053107
+[A088] SUPPORTS [A090]  # cl_3d51cc95faf2353ef46b6b19 -> cl_2b9b2ef90fa62e9caff1dbc9
+[A088] SUPPORTS [A091]  # cl_3d51cc95faf2353ef46b6b19 -> cl_587695edbd36576068790e52
+[A088] SUPPORTS [A092]  # cl_3d51cc95faf2353ef46b6b19 -> cl_b9ff83c1008cd61e73060155
+[A089] SUPPORTS [A090]  # cl_08e55ab01449943858053107 -> cl_2b9b2ef90fa62e9caff1dbc9
+[A089] SUPPORTS [A091]  # cl_08e55ab01449943858053107 -> cl_587695edbd36576068790e52
+[A089] SUPPORTS [A092]  # cl_08e55ab01449943858053107 -> cl_b9ff83c1008cd61e73060155
+[A090] SUPPORTS [A091]  # cl_2b9b2ef90fa62e9caff1dbc9 -> cl_587695edbd36576068790e52
+[A090] SUPPORTS [A092]  # cl_2b9b2ef90fa62e9caff1dbc9 -> cl_b9ff83c1008cd61e73060155
+[A091] SUPPORTS [A092]  # cl_587695edbd36576068790e52 -> cl_b9ff83c1008cd61e73060155
+
+SOURCES:
+[A001] -> evidence_id=ev_45fb38adfc69c13a382f44db; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A002] -> evidence_id=ev_45fb38adfc69c13a382f44db; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A003] -> evidence_id=ev_45fb38adfc69c13a382f44db; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A004] -> evidence_id=ev_45fb38adfc69c13a382f44db; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A005] -> evidence_id=ev_45fb38adfc69c13a382f44db; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A006] -> evidence_id=ev_45fb38adfc69c13a382f44db; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A007] -> evidence_id=ev_45fb38adfc69c13a382f44db; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A008] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A009] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A010] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A011] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A012] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A013] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A014] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A015] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A016] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A017] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A018] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A019] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A020] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A021] -> evidence_id=ev_ad81c53261648f5150c6f5fb; document_id=PMID:42383946; title=AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review.; source=europe_pmc; url=https://europepmc.org/article/MED/42383946
+[A022] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A023] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A024] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A025] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A026] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A027] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A028] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A029] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A030] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A031] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A032] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A033] -> evidence_id=ev_f4805c859e287b17579f7cb1; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A034] -> evidence_id=ev_2b68f5e872566fc1e9fb1f71; document_id=PMID:30170735; title=Oral vancomycin versus metronidazole for the treatment of Clostridioides difficile infection: Meta-analysis of randomized controlled trials.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/30170735/
+[A035] -> evidence_id=ev_2b68f5e872566fc1e9fb1f71; document_id=PMID:30170735; title=Oral vancomycin versus metronidazole for the treatment of Clostridioides difficile infection: Meta-analysis of randomized controlled trials.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/30170735/
+[A036] -> evidence_id=ev_2b68f5e872566fc1e9fb1f71; document_id=PMID:30170735; title=Oral vancomycin versus metronidazole for the treatment of Clostridioides difficile infection: Meta-analysis of randomized controlled trials.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/30170735/
+[A037] -> evidence_id=ev_2b68f5e872566fc1e9fb1f71; document_id=PMID:30170735; title=Oral vancomycin versus metronidazole for the treatment of Clostridioides difficile infection: Meta-analysis of randomized controlled trials.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/30170735/
+[A038] -> evidence_id=ev_2b68f5e872566fc1e9fb1f71; document_id=PMID:30170735; title=Oral vancomycin versus metronidazole for the treatment of Clostridioides difficile infection: Meta-analysis of randomized controlled trials.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/30170735/
+[A039] -> evidence_id=ev_2b68f5e872566fc1e9fb1f71; document_id=PMID:30170735; title=Oral vancomycin versus metronidazole for the treatment of Clostridioides difficile infection: Meta-analysis of randomized controlled trials.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/30170735/
+[A040] -> evidence_id=ev_2b68f5e872566fc1e9fb1f71; document_id=PMID:30170735; title=Oral vancomycin versus metronidazole for the treatment of Clostridioides difficile infection: Meta-analysis of randomized controlled trials.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/30170735/
+[A041] -> evidence_id=ev_2b68f5e872566fc1e9fb1f71; document_id=PMID:30170735; title=Oral vancomycin versus metronidazole for the treatment of Clostridioides difficile infection: Meta-analysis of randomized controlled trials.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/30170735/
+[A042] -> evidence_id=ev_2b68f5e872566fc1e9fb1f71; document_id=PMID:30170735; title=Oral vancomycin versus metronidazole for the treatment of Clostridioides difficile infection: Meta-analysis of randomized controlled trials.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/30170735/
+[A043] -> evidence_id=ev_2b68f5e872566fc1e9fb1f71; document_id=PMID:30170735; title=Oral vancomycin versus metronidazole for the treatment of Clostridioides difficile infection: Meta-analysis of randomized controlled trials.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/30170735/
+[A044] -> evidence_id=ev_dd97f87769b6eb8b8786fbef; document_id=PMID:37606962; title=Therapeutics for Clostridioides difficile infection: molecules and microbes.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/37606962/
+[A045] -> evidence_id=ev_dd97f87769b6eb8b8786fbef; document_id=PMID:37606962; title=Therapeutics for Clostridioides difficile infection: molecules and microbes.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/37606962/
+[A046] -> evidence_id=ev_dd97f87769b6eb8b8786fbef; document_id=PMID:37606962; title=Therapeutics for Clostridioides difficile infection: molecules and microbes.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/37606962/
+[A047] -> evidence_id=ev_dd97f87769b6eb8b8786fbef; document_id=PMID:37606962; title=Therapeutics for Clostridioides difficile infection: molecules and microbes.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/37606962/
+[A048] -> evidence_id=ev_dd97f87769b6eb8b8786fbef; document_id=PMID:37606962; title=Therapeutics for Clostridioides difficile infection: molecules and microbes.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/37606962/
+[A049] -> evidence_id=ev_dd97f87769b6eb8b8786fbef; document_id=PMID:37606962; title=Therapeutics for Clostridioides difficile infection: molecules and microbes.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/37606962/
+[A050] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A051] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A052] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A053] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A054] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A055] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A056] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A057] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A058] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A059] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A060] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A061] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A062] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A063] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A064] -> evidence_id=ev_593ee60db6c6782e9c66ae1b; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A065] -> evidence_id=ev_c24782dd0b31a32428714527; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A066] -> evidence_id=ev_c24782dd0b31a32428714527; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A067] -> evidence_id=ev_c24782dd0b31a32428714527; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A068] -> evidence_id=ev_c24782dd0b31a32428714527; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A069] -> evidence_id=ev_c24782dd0b31a32428714527; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A070] -> evidence_id=ev_c24782dd0b31a32428714527; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A071] -> evidence_id=ev_c24782dd0b31a32428714527; document_id=PMID:28257555; title=Antibiotic treatment for Clostridium difficile-associated diarrhoea in adults.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/28257555/
+[A072] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A073] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A074] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A075] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A076] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A077] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A078] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A079] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A080] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A081] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A082] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A083] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A084] -> evidence_id=ev_fc668bec711a453be5a7e11a; document_id=PMID:32080996; title=Recommendations for the diagnosis and treatment of Clostridioides difficile infection: An official clinical practice guideline of the Spanish Society of Chemotherapy (SEQ), Spanish Society of Internal Medicine (SEMI) and the working group of Postoperative Infection of the Spanish Society of Anesthesia and Reanimation (SEDAR).; source=europe_pmc; url=https://europepmc.org/article/MED/32080996
+[A085] -> evidence_id=ev_0df78d917dbe2f953e678e93; document_id=PMID:24118601; title=European Society of Clinical Microbiology and Infectious Diseases: update of the treatment guidance document for Clostridium difficile infection.; source=europe_pmc; url=https://europepmc.org/article/MED/24118601
+[A086] -> evidence_id=ev_add4c19ee6ab063e293762ee; document_id=PMID:33156122; title=Critical Care Management of the Patient with Clostridioides difficile.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/33156122/
+[A087] -> evidence_id=ev_add4c19ee6ab063e293762ee; document_id=PMID:33156122; title=Critical Care Management of the Patient with Clostridioides difficile.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/33156122/
+[A088] -> evidence_id=ev_add4c19ee6ab063e293762ee; document_id=PMID:33156122; title=Critical Care Management of the Patient with Clostridioides difficile.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/33156122/
+[A089] -> evidence_id=ev_add4c19ee6ab063e293762ee; document_id=PMID:33156122; title=Critical Care Management of the Patient with Clostridioides difficile.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/33156122/
+[A090] -> evidence_id=ev_add4c19ee6ab063e293762ee; document_id=PMID:33156122; title=Critical Care Management of the Patient with Clostridioides difficile.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/33156122/
+[A091] -> evidence_id=ev_add4c19ee6ab063e293762ee; document_id=PMID:33156122; title=Critical Care Management of the Patient with Clostridioides difficile.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/33156122/
+[A092] -> evidence_id=ev_add4c19ee6ab063e293762ee; document_id=PMID:33156122; title=Critical Care Management of the Patient with Clostridioides difficile.; source=pubmed; url=https://pubmed.ncbi.nlm.nih.gov/33156122/
+
+Select the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.

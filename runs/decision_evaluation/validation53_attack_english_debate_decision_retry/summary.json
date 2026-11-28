@@ -1,0 +1,479 @@
+{
+  "status": "partial",
+  "created_at": "2026-10-03T17:35:23.525096+00:00",
+  "completed_cases": 52,
+  "failed_cases": 1,
+  "metrics": {
+    "CASE_ONLY": {
+      "correct": 48,
+      "total": 52,
+      "accuracy": 0.9230769230769231
+    },
+    "CASE_EVIDENCE": {
+      "correct": 49,
+      "total": 52,
+      "accuracy": 0.9423076923076923
+    },
+    "CASE_PROPOSITIONS": {
+      "correct": 47,
+      "total": 52,
+      "accuracy": 0.9038461538461539
+    },
+    "CASE_XAIF": {
+      "correct": 47,
+      "total": 52,
+      "accuracy": 0.9038461538461539
+    }
+  },
+  "transitions": {
+    "CASE_ONLY_to_CASE_EVIDENCE": {
+      "corrections": 2,
+      "correction_case_ids": [
+        "235_107",
+        "266_138"
+      ],
+      "regressions": 1,
+      "regression_case_ids": [
+        "231_180"
+      ]
+    },
+    "CASE_EVIDENCE_to_CASE_PROPOSITIONS": {
+      "corrections": 0,
+      "correction_case_ids": [],
+      "regressions": 2,
+      "regression_case_ids": [
+        "235_107",
+        "159_111"
+      ]
+    },
+    "CASE_PROPOSITIONS_to_CASE_XAIF": {
+      "corrections": 1,
+      "correction_case_ids": [
+        "235_107"
+      ],
+      "regressions": 1,
+      "regression_case_ids": [
+        "333_90"
+      ]
+    }
+  },
+  "cases_with_prediction_change": {
+    "count": 5,
+    "case_ids": [
+      "235_107",
+      "333_90",
+      "266_138",
+      "231_180",
+      "159_111"
+    ]
+  },
+  "attack_module": {
+    "model": "raruidol/ArgumentMining-EN-ARI-Debate",
+    "model_revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+    "total_candidates": 19746,
+    "injected_attacks": 150,
+    "cases_with_injected_attacks": 29
+  },
+  "frozen_no_new_attack_module_metrics": {
+    "CASE_ONLY": {
+      "n": 53,
+      "correct": 47,
+      "incorrect": 6,
+      "accuracy": 0.8867924528301887
+    },
+    "CASE_EVIDENCE": {
+      "n": 53,
+      "correct": 49,
+      "incorrect": 4,
+      "accuracy": 0.9245283018867925
+    },
+    "CASE_PROPOSITIONS": {
+      "n": 53,
+      "correct": 49,
+      "incorrect": 4,
+      "accuracy": 0.9245283018867925
+    },
+    "CASE_XAIF": {
+      "n": 53,
+      "correct": 49,
+      "incorrect": 4,
+      "accuracy": 0.9245283018867925
+    }
+  },
+  "comparability_note": "Only CASE_XAIF contains the Attack-augmented graph. The other three conditions are repeated controls; API variation can change their predictions.",
+  "decision_runs": [
+    {
+      "case_id": "571_170",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.857,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\571_170.log"
+    },
+    {
+      "case_id": "121_114",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 6.28,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\121_114.log"
+    },
+    {
+      "case_id": "233_104",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.718,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\233_104.log"
+    },
+    {
+      "case_id": "354_166",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 6.193,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\354_166.log"
+    },
+    {
+      "case_id": "467_92",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.048,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\467_92.log"
+    },
+    {
+      "case_id": "617_119",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.294,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\617_119.log"
+    },
+    {
+      "case_id": "320_142",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.178,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\320_142.log"
+    },
+    {
+      "case_id": "241_229",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.255,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\241_229.log"
+    },
+    {
+      "case_id": "16_131",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.278,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\16_131.log"
+    },
+    {
+      "case_id": "91_35",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.37,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\91_35.log"
+    },
+    {
+      "case_id": "87_54",
+      "status": "failed",
+      "returncode": 1,
+      "elapsed_seconds": 24.803,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\87_54.log"
+    },
+    {
+      "case_id": "299_104",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.224,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\299_104.log"
+    },
+    {
+      "case_id": "566_149",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.601,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\566_149.log"
+    },
+    {
+      "case_id": "460_174",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.997,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\460_174.log"
+    },
+    {
+      "case_id": "235_107",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.798,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\235_107.log"
+    },
+    {
+      "case_id": "615_118",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.059,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\615_118.log"
+    },
+    {
+      "case_id": "50_160",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.628,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\50_160.log"
+    },
+    {
+      "case_id": "555_51",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.041,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\555_51.log"
+    },
+    {
+      "case_id": "531_58",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.052,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\531_58.log"
+    },
+    {
+      "case_id": "61_92",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 3.617,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\61_92.log"
+    },
+    {
+      "case_id": "597_180",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 3.322,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\597_180.log"
+    },
+    {
+      "case_id": "171_226",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.208,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\171_226.log"
+    },
+    {
+      "case_id": "74_63",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 3.866,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\74_63.log"
+    },
+    {
+      "case_id": "493_107",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.11,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\493_107.log"
+    },
+    {
+      "case_id": "114_96",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.66,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\114_96.log"
+    },
+    {
+      "case_id": "449_151",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.392,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\449_151.log"
+    },
+    {
+      "case_id": "577_105",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.929,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\577_105.log"
+    },
+    {
+      "case_id": "297_50",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.116,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\297_50.log"
+    },
+    {
+      "case_id": "274_73",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.127,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\274_73.log"
+    },
+    {
+      "case_id": "52_144",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.774,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\52_144.log"
+    },
+    {
+      "case_id": "76_87",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.855,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\76_87.log"
+    },
+    {
+      "case_id": "175_53",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 6.552,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\175_53.log"
+    },
+    {
+      "case_id": "504_87",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.734,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\504_87.log"
+    },
+    {
+      "case_id": "333_90",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 7.818,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\333_90.log"
+    },
+    {
+      "case_id": "13_150",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 3.814,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\13_150.log"
+    },
+    {
+      "case_id": "326_173",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 3.842,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\326_173.log"
+    },
+    {
+      "case_id": "296_17",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 6.547,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\296_17.log"
+    },
+    {
+      "case_id": "266_138",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.022,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\266_138.log"
+    },
+    {
+      "case_id": "484_175",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.067,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\484_175.log"
+    },
+    {
+      "case_id": "185_66",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.382,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\185_66.log"
+    },
+    {
+      "case_id": "65_218",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 7.482,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\65_218.log"
+    },
+    {
+      "case_id": "466_91",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.994,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\466_91.log"
+    },
+    {
+      "case_id": "231_180",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.711,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\231_180.log"
+    },
+    {
+      "case_id": "576_103",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.715,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\576_103.log"
+    },
+    {
+      "case_id": "433_118",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.865,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\433_118.log"
+    },
+    {
+      "case_id": "512_153",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.355,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\512_153.log"
+    },
+    {
+      "case_id": "456_200",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 3.676,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\456_200.log"
+    },
+    {
+      "case_id": "390_188",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.339,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\390_188.log"
+    },
+    {
+      "case_id": "146_231",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.307,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\146_231.log"
+    },
+    {
+      "case_id": "367_119",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.315,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\367_119.log"
+    },
+    {
+      "case_id": "93_31",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 7.648,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\93_31.log"
+    },
+    {
+      "case_id": "159_111",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.087,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\159_111.log"
+    },
+    {
+      "case_id": "107_206",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 4.719,
+      "log": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_decision_retry\\logs\\107_206.log"
+    }
+  ],
+  "attack_artifacts_reused_from": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_20261003T123559Z",
+  "attack_model_rerun": false
+}

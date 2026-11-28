@@ -1,0 +1,14 @@
+{
+  "case_id": "566_149",
+  "evidence_id": "ev_7c260c3b896c93fcb6661ecd",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 67-year-old woman with chronic kidney disease secondary to diabetic nephropathy.\nShe currently has a creatinine of 3.2 mg/dL with estimated glomerular filtration rate (CKD-EPI) 14 ml/min.\n\nClinical question:\nWhich of the following is true?\n\nEvidence passage:\nBackground : Diabetic kidney disease (DKD) is one of the leading causes of chronic kidney disease and kidney failure worldwide. Although most patients with diabetes are diagnosed clinically on the basis of albuminuria, estimated glomerular filtration rate decline, and diabetic retinopathy, clinical parameters alone may not reliably distinguish biopsy-proven diabetic nephropathy (DN) from non-diabetic kidney disease (NDKD) or mixed lesions. The role of kidney biopsy in diabetic patients therefore remains selective rather than routine, but its diagnostic and prognostic value is increasingly relevant in precision nephrology.  Methods : This narrative review summarizes clinicopathological evidence on kidney biopsy in patients with diabetes, with particular emphasis on the Renal Pathology Society classification of DN, the prognostic significance of glomerular, tubulointerstitial, and vascular lesions, indications for biopsy, and emerging digital and molecular approaches to renal tissue assessment.  Results:  Histopathological evaluation provides information that cannot be fully captured by routine clinical markers. While glomerular lesions remain central to the classification of DN, tubulointerstitial fibrosis and tubular atrophy are among the strongest predictors of kidney disease progression. Vascular lesions, particularly arteriolar hyalinosis, also carry renal and cardiovascular prognostic significance. Kidney biopsy is especially valuable in patients with atypical clinical features, including rapid decline in kidney function, acute-onset nephrotic-range proteinuria, active urinary sediment, short diabetes duration, absence of diabetic retinopathy, or suspicion of immune-mediated glomerular disease. In these settings, biopsy may identify NDKD or mixed DN/NDKD, with\n",
+  "prompt_sha256": "7ee27a663644182ab0ec7e1a6b27bbac3f80b4877fbc908839bd9738ecbe1d99",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQUs3GH6MQgONQeWS8ci7XYfxjY",
+  "timestamp": "2026-10-07T19:17:11.545141+00:00",
+  "elapsed_seconds": 0.94,
+  "gold_opened": false
+}

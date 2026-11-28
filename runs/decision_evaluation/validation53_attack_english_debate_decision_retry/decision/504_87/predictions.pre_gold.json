@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "504_87",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- Beta-hemolytic streptococcus, group A.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-504_87",
+    "timestamp": "2026-10-03T17:33:37.786885+00:00",
+    "prompt_sha256": "7c75d797a352886bcbd36096947be13a5efba0c8cf4815ee1e19d5be4d145005",
+    "input_hashes": {
+      "case": "59c0fa4db772f21218a3b5e5355ef5df54b0cd68dddc14af48987067cf2d1b58"
+    },
+    "provider_response_id": "chatcmpl-EUxu5k4OhDuBqBHITGe4VIs3N7L6C"
+  },
+  {
+    "case_id": "504_87",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- Beta-hemolytic streptococcus, group A.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-504_87",
+    "timestamp": "2026-10-03T17:33:39.199669+00:00",
+    "prompt_sha256": "73db19b1c1bf837e089644b2f8b070ca128ccb0711887bc0a8f72081ea2c9de2",
+    "input_hashes": {
+      "case": "59c0fa4db772f21218a3b5e5355ef5df54b0cd68dddc14af48987067cf2d1b58",
+      "evidence": "ee2d98511f745252fbee6d68b0f4cacdc5a66284a3c787abfb75a85b1e9c903e"
+    },
+    "provider_response_id": "chatcmpl-EUxu6fzr0AdS1pN3Yyl9Qt0qrntA1"
+  },
+  {
+    "case_id": "504_87",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "3- Beta-hemolytic streptococcus, group A.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-504_87",
+    "timestamp": "2026-10-03T17:33:40.212401+00:00",
+    "prompt_sha256": "64d0f8ef3df5a3de7d418366d21deaa76345cad680911186decbcfe6e514755a",
+    "input_hashes": {
+      "case": "59c0fa4db772f21218a3b5e5355ef5df54b0cd68dddc14af48987067cf2d1b58",
+      "propositions": "f737554fb2e5de51477c77861ed2105923e47d1282820f679357dd6682d2711a"
+    },
+    "provider_response_id": "chatcmpl-EUxu7mjtd1Bqb04eJBlfYBc9oZQ80"
+  },
+  {
+    "case_id": "504_87",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "3- Beta-hemolytic streptococcus, group A.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-504_87",
+    "timestamp": "2026-10-03T17:33:41.371964+00:00",
+    "prompt_sha256": "f293699136f6bd8d0d21837205411ade6676ebb3829c0ead295fcc484994732f",
+    "input_hashes": {
+      "case": "59c0fa4db772f21218a3b5e5355ef5df54b0cd68dddc14af48987067cf2d1b58",
+      "xaif": "e9e4550a8bbb571607e34e044d4066c4b694a4053fd5cf8d417e756aa660b06f",
+      "provenance": "67a487d04920b03439dacbb19edd908cbf95b5c3123da1e76249c1f069f8ef85"
+    },
+    "provider_response_id": "chatcmpl-EUxu8LQ0iEjQGdu593NTOGzBra34k"
+  }
+]

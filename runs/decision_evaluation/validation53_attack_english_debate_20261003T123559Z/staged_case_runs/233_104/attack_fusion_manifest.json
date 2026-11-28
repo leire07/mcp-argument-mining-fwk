@@ -1,0 +1,69 @@
+{
+  "case_id": "233_104",
+  "created_at": "2026-10-03T12:46:07.932615+00:00",
+  "source_run": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\233_104\\validation20_seed42_20260928",
+  "source_xaif_sha256": "a28d9a06f4fac593fe45bb49c293156ba8148b99caa8a2a392939f171618d8ef",
+  "augmented_xaif_sha256": "12db5d55e89a9f141eaa3075b8390293fde6256782f55e5b204764a24e720b25",
+  "candidate_generation": "frozen within_passage_all_ordered_pairs",
+  "candidate_count": 526,
+  "model": "raruidol/ArgumentMining-EN-ARI-Debate",
+  "model_revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+  "input_contract": "tokenizer(source_text, target_text)",
+  "direction": "source_text -> target_text",
+  "fusion_rule": "replace SARIM NONE with ATTACK only when detector predicts ATTACK",
+  "support_overridden": false,
+  "existing_relations_removed": false,
+  "injected_attack_count": 7,
+  "injected_relations": [
+    {
+      "source_proposition_id": "cl_2b4816917cd5005ad167c2e6",
+      "target_proposition_id": "cl_714b5ff94323e5aabc63dec0",
+      "xaif_relation_node_id": 428,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_2b4816917cd5005ad167c2e6",
+      "target_proposition_id": "cl_c621d7af1a84b7ea9c25bf92",
+      "xaif_relation_node_id": 429,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_2b4816917cd5005ad167c2e6",
+      "target_proposition_id": "cl_e6c2bab5dda882fd9fe6cc0d",
+      "xaif_relation_node_id": 430,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_1e5cdb5ef78f03de7d93cb41",
+      "target_proposition_id": "cl_8a3805dc108737b8c5a80d51",
+      "xaif_relation_node_id": 431,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_73b82c83a3fb5f2d0689c6de",
+      "target_proposition_id": "cl_8a3805dc108737b8c5a80d51",
+      "xaif_relation_node_id": 432,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_73b82c83a3fb5f2d0689c6de",
+      "target_proposition_id": "cl_995d288e75c483dcc69630a9",
+      "xaif_relation_node_id": 433,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    },
+    {
+      "source_proposition_id": "cl_df2ad900cef83e7ad1bfabc5",
+      "target_proposition_id": "cl_8a3805dc108737b8c5a80d51",
+      "xaif_relation_node_id": 434,
+      "xaif_relation_type": "CA",
+      "rule": "SARIM NONE -> ATTACK when English Debate predicts ATTACK"
+    }
+  ],
+  "gold_read": false
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "617_119",
+  "evidence_id": "ev_1180f1e34fbe28eed3caf454",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n13-year-old female, with no relevant history, with menarche 3 months ago, followed since the age of 10 years for idiopathic scoliosis that has worsened.\n\nClinical question:\nIn the physical examination she presents a hump of 7 degrees in the Adams test and in the scoliogram a T4-L1 thoracolumbar curve of 35 degrees of Cobb and a Risser 0:\n\nEvidence passage:\nIdiopathic scoliosis, defined as a lateral curvature of the spine of above 10 degrees (Cobb angle), is seen in 2-3% of the growing age population, while curves above 20 degrees , requiring conservative treatment, are found in 0.3-0.5%. In our observation, both under-treatment of progressive curves and over-treatment of stable cases are common during conservative management of scoliosis.\n",
+  "prompt_sha256": "17a569381c3ad91b6ddf5a4e64e7a1993ffa0c64594c064526c707561336cfbd",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPwBu2sIURPeqDbOS5iiOiwVZiZ",
+  "timestamp": "2026-10-07T19:16:37.664140+00:00",
+  "elapsed_seconds": 1.023,
+  "gold_opened": false
+}

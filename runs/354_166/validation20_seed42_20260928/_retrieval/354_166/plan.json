@@ -1,0 +1,31 @@
+{
+  "clinical_aspects": [
+    "Hypertension detected at 10 weeks of pregnancy",
+    "Differential diagnosis of chronic hypertension vs gestational hypertension vs preeclampsia/eclampsia",
+    "Diagnostic timing criteria for hypertensive disorders of pregnancy",
+    "Role of proteinuria and severe features in classification of hypertensive disorders during pregnancy"
+  ],
+  "rationale": "The key issue is classification of hypertension early in pregnancy. Current guidelines are central because diagnostic definitions for chronic hypertension, gestational hypertension, preeclampsia, and eclampsia are standardized and time-based. A complementary literature search may help identify review articles summarizing diagnostic criteria and timing thresholds in early pregnancy.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline definitions and diagnostic criteria for hypertensive disorders in pregnancy, especially hypertension before 20 weeks gestation and the distinction between chronic hypertension, gestational hypertension, preeclampsia, and eclampsia.",
+      "queries": [
+        "hypertensive disorders of pregnancy guideline chronic hypertension before 20 weeks",
+        "ACOG chronic hypertension pregnancy diagnostic criteria gestational hypertension preeclampsia",
+        "ISSHP guideline classification hypertension in pregnancy before 20 weeks",
+        "NICE guideline hypertension in pregnancy chronic vs gestational hypertension"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve review articles or consensus summaries on diagnosis and classification of hypertension presenting in the first trimester of pregnancy.",
+      "queries": [
+        "review diagnosis chronic hypertension versus gestational hypertension pregnancy first trimester",
+        "hypertension before 20 weeks pregnancy classification review",
+        "preeclampsia diagnostic criteria proteinuria timing review",
+        "eclampsia and preeclampsia definitions pregnancy review article"
+      ]
+    }
+  ]
+}

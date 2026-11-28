@@ -1,0 +1,85 @@
+{
+  "AIF": {
+    "descriptorfulfillments": null,
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 3
+      },
+      {
+        "edgeID": 1,
+        "fromID": 3,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 1,
+        "toID": 5
+      },
+      {
+        "edgeID": 3,
+        "fromID": 5,
+        "toID": 4
+      },
+      {
+        "edgeID": 80000,
+        "fromID": 2,
+        "toID": 90000
+      },
+      {
+        "edgeID": 80001,
+        "fromID": 90000,
+        "toID": 4
+      }
+    ],
+    "locutions": [],
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "Cluster headache is a relatively rare, disabling primary headache disorder with a major impact on patients' quality of life.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "This work presents evidence-based recommendations for the treatment of cluster headache derived from a systematic review of the literature and consensus among a panel of experts.",
+        "type": "L"
+      },
+      {
+        "nodeID": 2,
+        "text": "Cluster headache is a relatively rare, disabling primary headache disorder with a major impact on patients' quality of life.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 4,
+        "text": "This work presents evidence-based recommendations for the treatment of cluster headache derived from a systematic review of the literature and consensus among a panel of experts.",
+        "type": "I"
+      },
+      {
+        "nodeID": 5,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 90000,
+        "scheme": "Default Inference",
+        "schemeID": "72",
+        "text": "Default Inference",
+        "timestamp": "",
+        "type": "RA"
+      }
+    ],
+    "participants": [],
+    "schemefulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "Cluster headache is a relatively rare, disabling primary headache disorder with a major impact on patients' quality of life.\nThis work presents evidence-based recommendations for the treatment of cluster headache derived from a systematic review of the literature and consensus among a panel of experts."
+  }
+}

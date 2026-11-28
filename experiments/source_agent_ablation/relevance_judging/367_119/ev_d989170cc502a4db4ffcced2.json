@@ -1,0 +1,14 @@
+{
+  "case_id": "367_119",
+  "evidence_id": "ev_d989170cc502a4db4ffcced2",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 38-year-old nonsmoking woman previously diagnosed with atopic rhinitis presents with a two-month history of intermittent cough and wheezing, predominantly at night.\nChest X-ray was normal.\nSpirometry within the normal range with negative bronchodilator test.\n\nClinical question:\nWhich of the following tests would you request next?\n\nEvidence passage:\nThe study included 108 cases (50.0% diagnosed with asthma and 51.9% cases starting with methacholine). The percentage of cases positive to methacholine and mannitol were 30.6% and 25.0% respectively. Kappa values were 0.40 (p<0.001). The diagnostic profile for methacholine was sensitivity 59.3% and specificity 98.1%, while for mannitol it was sensitivity 48.1% and specificity 98.1%. Variables associated with a positive methacholine response included sex, atopy, FEV1, FEV1/FVC and FENO, whereas they were FEV1/FVC and FENO for mannitol. A FENO value>26ppb, FEV1≤103.3% and female sex correctly classified 78.7% of methacholine responders. FENO value>26ppb was enough to correctly classify 81.5% of mannitol responders.\n",
+  "prompt_sha256": "f8bd110ba8672e4d4b0dd0cb304239f2f3cbd47b7c3605208227f46ad2da649c",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRUGeZMwdHYDGOEUp2liLUSSgAUJ",
+  "timestamp": "2026-10-07T19:21:05.379161+00:00",
+  "elapsed_seconds": 0.778,
+  "gold_opened": false
+}

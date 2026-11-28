@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "case_id": "531_58",
+  "source_run": "C:/Users/leire/Escritorio/AAMAS/2027/FWK-MAS/runs/531_58/validation20_seed42_20260928/_retrieval/531_58",
+  "tool_events_raw": [
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "TITLE_ABS:(numb chin syndrome mandibular gingival carcinoma inferior alveolar nerve infiltration)",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "TITLE_ABS:(mental nerve neuropathy oral squamous cell carcinoma mandibular canal involvement)",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 14.391000000000531,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"TITLE_ABS:(mental nerve neuropathy oral squamous cell carcinoma mandibular canal involvement)\",\n  \"raw_files\": [\n    \"raw/3f51cfbf1fa84933a86fa79cff388baf.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 14.438000000000102,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"TITLE_ABS:(numb chin syndrome mandibular gingival carcinoma inferior alveolar nerve infiltration)\",\n  \"raw_files\": [\n    \"raw/bcc71b68fdb2436c87adb3e7b711f721.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "numb chin syndrome oral squamous cell carcinoma mandibular canal",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "inferior alveolar nerve paresthesia oral cancer mandibular invasion review",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.5320000000001528,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"numb chin syndrome oral squamous cell carcinoma mandibular canal\",\n  \"raw_files\": [\n    \"raw/1cc7e09b2a43415da8deca47d3ef75a4.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.8130000000001019,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"inferior alveolar nerve paresthesia oral cancer mandibular invasion review\",\n  \"raw_files\": [\n    \"raw/57a23c01ebab4437b82d07f5aee427cc.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "args": {
+        "evidence_ids": [],
+        "relevance_scores": [],
+        "reasons": []
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "seconds": 0.0,
+      "response": {
+        "recorded": 0
+      }
+    }
+  ],
+  "results_before_selection": [],
+  "result_count": 0,
+  "selection_rule": "max_agent_relevance_then_source_rank; uncalibrated LLM scores"
+}

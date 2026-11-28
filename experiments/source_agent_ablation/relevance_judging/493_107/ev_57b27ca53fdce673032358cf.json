@@ -1,0 +1,14 @@
+{
+  "case_id": "493_107",
+  "evidence_id": "ev_57b27ca53fdce673032358cf",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nAn 18-year-old patient comes to the emergency department with epistaxis of several days' evolution, with no personal or family history of interest.\nOn examination he is afebrile, multiple ecchymoses are observed, no splenomegaly is palpable.\nLaboratory tests: leukocytes 7.2 x103/μL, Hb 12.3 g/dL, platelets 6.0 x103/μL.\nThrombocytopenia is confirmed in the smear, where platelets of increased size are observed.\nCoagulation and biochemistry studies are normal.\n\nClinical question:\nWhat do you consider the most probable diagnosis?\n\nEvidence passage:\nA 53-year-old male presented with fevers, chills, a productive cough and severe haemoptysis. Blood work was remarkable for leukocytosis, severe thrombocytopenia and hyponatraemia. Computed tomography (CT) imaging showed left lower lobe lung consolidation, and a peripheral blood smear showed giant platelets consistent with ITP. Legionella urine antigen testing returned positive. He was treated with intravenous immunoglobin, steroid taper and a ten-day course of azithromycin, which led to normalisation of his platelet count and resolution of the pneumonia.\n",
+  "prompt_sha256": "cf75ad5a46d6160019f2b0025468e05f342d8bbb0956312f031b82301ed3e8cb",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRZ3u5ZsMd3jqYUFAckKnWCrSoz",
+  "timestamp": "2026-10-07T19:18:18.381346+00:00",
+  "elapsed_seconds": 0.668,
+  "gold_opened": false
+}

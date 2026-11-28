@@ -1,0 +1,65 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "Faced with a patient presenting with an ulcerovegetating lesion on the mandibular gingiva at the level of the molar region of 5 months of evolution, the appearance of hypoesthesia in the mentonian region requires ruling out:",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 2,
+        "text": "Faced with a patient presenting with an ulcerovegetating lesion on the mandibular gingiva at the level of the molar region of 5 months of evolution, the appearance of hypoesthesia in the mentonian region requires ruling out:",
+        "type": "I"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 1
+      },
+      {
+        "edgeID": 1,
+        "fromID": 1,
+        "toID": 2
+      }
+    ],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "Faced with a patient presenting with an ulcerovegetating lesion on the mandibular gingiva at the level of the molar region of 5 months of evolution, the appearance of hypoesthesia in the mentonian region requires ruling out:"
+  },
+  "oamfTrace": {
+    "schemaVersion": "1.0",
+    "experiment_id": "casimedicos-531_58-e2e-validation20_seed42_20260928",
+    "claim_mappings": []
+  },
+  "frameworkTrace": {
+    "schemaVersion": "1.1",
+    "case_id": "531_58",
+    "construction": "append_clinical_propositions_preserve_historical_external_graph_v1",
+    "proposition_mappings": [
+      {
+        "proposition_id": "cp_19d14003276112a78ac0ce43",
+        "i_node_id": 2,
+        "span_id": "csp_509a500de6b4f594668fbc29",
+        "origin_type": "clinical_case",
+        "evidence_id": null,
+        "clinical_case_id": "531_58"
+      }
+    ],
+    "relation_mappings": [],
+    "new_relations_generated": 0,
+    "sarim_called": false
+  }
+}

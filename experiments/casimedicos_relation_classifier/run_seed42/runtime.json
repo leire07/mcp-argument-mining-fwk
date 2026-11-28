@@ -1,0 +1,38 @@
+{
+  "status": "aborted_hardware_infeasible",
+  "started_at_epoch_seconds": 1790027142.7657583,
+  "device": "cpu",
+  "cuda_device": null,
+  "cuda_available": false,
+  "mixed_precision": "none",
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "effective_train_batch_size": 16,
+  "per_device_eval_batch_size": 2,
+  "gradient_checkpointing": true,
+  "train_examples": 4760,
+  "validation_examples": 742,
+  "train_sha256": "3213f24fc638ac9e0be59ab50c410d0e2f03f1a6e9989ac9016eeaf80938f9c4",
+  "validation_sha256": "68dbd8c724c423a879f833112737b897a72fa964ea6fd68f5f193274448d940e",
+  "versions": {
+    "python": "3.11.9",
+    "torch": "2.14.0+cpu",
+    "transformers": "4.57.6",
+    "accelerate": "1.12.0",
+    "scikit_learn": "1.7.2"
+  },
+  "hardware_at_start": {
+    "logical_cpu_count": 8,
+    "total_ram_gb": 15.747,
+    "available_ram_gb": 2.417
+  },
+  "model_loaded_at_epoch_seconds": 1790027269.88038,
+  "optimizer_steps_planned": 894,
+  "optimizer_steps_completed": 0,
+  "observed_elapsed_before_abort_seconds": 688.0,
+  "observed_process_rss_gb": 2.96,
+  "observed_system_available_ram_gb": 1.07,
+  "validation_evaluated": false,
+  "checkpoint_written": false,
+  "abort_reason": "CPU-only host with 15.747 GB RAM did not finish the first optimizer step after more than 11 minutes; projected runtime was several days and AdamW state had not yet been fully materialized."
+}

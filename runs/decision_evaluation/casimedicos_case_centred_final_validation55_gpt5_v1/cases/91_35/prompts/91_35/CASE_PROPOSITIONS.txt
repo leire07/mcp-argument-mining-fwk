@@ -1,0 +1,29 @@
+CLINICAL CASE:
+A 26-year-old woman presenting with fecal incontinence after a prolonged instrumental delivery.
+An endoanal ultrasound was performed showing a section of the external anal sphincter of 30º amplitude.
+The electrophysiological study shows normal innervation.
+
+QUESTION:
+What is the most indicated treatment?
+
+OPTIONS:
+1- Medical treatment with hygienic and dietary norms.
+2- Sphincter biofeedback.
+3- Surgical sphincteroplasty.
+4- Surgical repair of the pelvic floor.
+5- Artificial anal sphincter.
+
+CONDITION: CASE_PROPOSITIONS
+ADDITIONAL MATERIAL:
+CLINICAL PROPOSITIONS:
+[CP001] proposition_id=cp_aac866cf7fb9cd08db8d72d7; text=A 26-year-old woman presenting with fecal incontinence after a prolonged instrumental delivery.
+[CP002] proposition_id=cp_6f26887df9d30b71adf4e90d; text=An endoanal ultrasound was performed showing a section of the external anal sphincter of 30º amplitude.
+[CP003] proposition_id=cp_2c3e1589168f2d15f589d33a; text=The electrophysiological study shows normal innervation.
+
+EXTERNAL PROPOSITIONS:
+[EP001] proposition_id=cl_cd6877b161a19176777fd707; evidence_id=ev_580644be1c681f57fb93e876; text=Obstetrical care providers caring for women with OASIS have the option of repairing the anal sphincter using end-to-end or overlapping techniques.
+[EP002] proposition_id=cl_efc1b7fd53366ef62e1c9260; evidence_id=ev_580644be1c681f57fb93e876; text=They may also be involved in counselling women with prior OASIS regarding the route of delivery for future pregnancies.
+[EP003] proposition_id=cl_ef66aac7df19abd453db5aae; evidence_id=ev_eae377fbdc1808796d5bbfd3; text=To review the evidence relating to obstetrical anal sphincter injuries (OASIS) with respect to diagnosis, repair techniques and outcomes.
+[EP004] proposition_id=cl_cea80129386b44c55c4494f1; evidence_id=ev_eae377fbdc1808796d5bbfd3; text=To formulate recommendations as to patient counselling regarding route of delivery for subsequent pregnancy after OASIS.
+
+Select the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.

@@ -1,0 +1,14 @@
+{
+  "case_id": "175_53",
+  "evidence_id": "ev_a78390c5b87efaa300870d90",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n71-year-old male, retired waiter, non-smoker, who consults for nocturnal snoring.\nThe patient has a body mass index of 31.5 kg/m2 and reports mild postprandial daytime sleepiness (Epworth Sleepiness Scale of 3) with no other relevant symptoms, signs or clinical history.\nThe apnea-hypopnea index obtained in the polysomnography was 18.\n\nClinical question:\nWith these data, what is the most appropriate measure to adopt in this patient?\n\nEvidence passage:\nThere are now a small number of trials assessing different surgical techniques with inactive and active control treatments. The studies assembled in the review do not provide evidence to support the use of surgery in sleep apnoea/hypopnoea syndrome, as overall significant benefit has not been demonstrated. The participants recruited to the studies had mixed levels of AHI, but tended to suffer from moderate daytime sleepiness where this was measured. Short-term outcomes are unlikely to consistently identify suitable candidates for surgery. Long-term follow-up of patients who undergo surgical correction of upper airway obstruction is required. This would help to determine whether surgery is a curative intervention, or whether there is a tendency for the signs and symptoms of sleep apnoea to re-assert themselves, prompting patients to seek further treatment for sleep apnoea.\n",
+  "prompt_sha256": "cefa3f0cf6beb5dd4c746a504c06d2f1784de3305ddc444b094b4c12b8858ee4",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSKip6QuZOWAxHi7qWFXpjy577L",
+  "timestamp": "2026-10-07T19:19:05.123280+00:00",
+  "elapsed_seconds": 1.009,
+  "gold_opened": false
+}

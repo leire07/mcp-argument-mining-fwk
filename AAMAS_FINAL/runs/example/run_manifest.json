@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "run_id": "example-001",
+  "case_id": "synthetic_t2d_ckd_001",
+  "started_at": "2026-10-08T18:12:56.368147+00:00",
+  "completed_at": "2026-10-08T18:12:56.377871+00:00",
+  "status": "completed",
+  "stages": {
+    "planning": {
+      "port": "RetrievalPlanningPort",
+      "adapter": "ExamplePlanningAdapter",
+      "backend": "offline example",
+      "version": null,
+      "model": null,
+      "config": {},
+      "experimental": false,
+      "artifacts": [
+        "00_input.json",
+        "01_retrieval_plan.json"
+      ],
+      "warnings": [],
+      "errors": []
+    },
+    "retrieval": {
+      "port": "RetrievalPort",
+      "adapter": "ExampleRetrievalAdapter",
+      "backend": "offline example",
+      "version": null,
+      "model": null,
+      "config": {},
+      "experimental": false,
+      "artifacts": [
+        "03_evidence_records.json"
+      ],
+      "warnings": [],
+      "errors": []
+    },
+    "segmentation": {
+      "port": "SegmentationPort",
+      "adapter": "ExampleSegmentationAdapter",
+      "backend": "offline example",
+      "version": null,
+      "model": null,
+      "config": {},
+      "experimental": false,
+      "artifacts": [
+        "04_spans.json"
+      ],
+      "warnings": [],
+      "errors": []
+    },
+    "proposition_construction": {
+      "port": "PropositionConstructionPort",
+      "adapter": "ExamplePropositionAdapter",
+      "backend": "offline example",
+      "version": null,
+      "model": null,
+      "config": {},
+      "experimental": false,
+      "artifacts": [
+        "05_propositions.json"
+      ],
+      "warnings": [],
+      "errors": []
+    },
+    "relation_identification": {
+      "port": "RelationIdentificationPort",
+      "adapter": "ExampleRelationAdapter",
+      "backend": "offline example",
+      "version": null,
+      "model": null,
+      "config": {},
+      "experimental": false,
+      "artifacts": [
+        "07_relations.json"
+      ],
+      "warnings": [],
+      "errors": []
+    },
+    "argument_graph": {
+      "port": "ArgumentGraphPort",
+      "adapter": "XAIFAdapter",
+      "backend": "xAIF 2.0 serializer",
+      "version": null,
+      "model": null,
+      "config": {},
+      "experimental": false,
+      "artifacts": [
+        "08_graph.xaif.json"
+      ],
+      "warnings": [],
+      "errors": []
+    }
+  },
+  "artifacts": [
+    {
+      "role": "input",
+      "path": "00_input.json",
+      "sha256": "70459517f9bf916d02711f4f6a490ba46008a5d80f32923a5eeb766f84c08f18",
+      "producer_stage": "planning"
+    },
+    {
+      "role": "retrieval_plan",
+      "path": "01_retrieval_plan.json",
+      "sha256": "5a8b5b7d8bf6d608c2f9496740de9d6beec2507dfbe27be52840cc2a5c0daa48",
+      "producer_stage": "planning"
+    },
+    {
+      "role": "evidence_records",
+      "path": "03_evidence_records.json",
+      "sha256": "71f6ce801acda5ab1e4febb958523f01a89ffdc6bda38fe90397982c5abf4943",
+      "producer_stage": "retrieval"
+    },
+    {
+      "role": "spans",
+      "path": "04_spans.json",
+      "sha256": "f9c4951938c8e85c0df262fa19264e1bca406604da0a7598ab1214594b640426",
+      "producer_stage": "segmentation"
+    },
+    {
+      "role": "propositions",
+      "path": "05_propositions.json",
+      "sha256": "91797407be15a2de3c433ede606765fa22a760a3c5d48551c4b6710e62d4cd89",
+      "producer_stage": "proposition_construction"
+    },
+    {
+      "role": "relations",
+      "path": "07_relations.json",
+      "sha256": "0a963bad3f43f51b2e4bf77cc5ca3d4620bb62417ee164130325cba5095c992f",
+      "producer_stage": "relation_identification"
+    },
+    {
+      "role": "argument_graph",
+      "path": "08_graph.xaif.json",
+      "sha256": "3db10a14e0f1867f57d891bfd5e3f77db7a1ee1d1520be03d03bd58dd540692a",
+      "producer_stage": "argument_graph"
+    },
+    {
+      "role": "traceability_index",
+      "path": "traceability.json",
+      "sha256": "f0599e0e807a8c1d1d4e5da38e4658404126c27906ad5847764ebc35cb57906d",
+      "producer_stage": "provenance"
+    },
+    {
+      "role": "traceability_metrics",
+      "path": "traceability_metrics.json",
+      "sha256": "414d8b2aa7b32fdcc993f422da301a4748535c0c52f3ee01ef978e64c567f67a",
+      "producer_stage": "provenance"
+    }
+  ],
+  "warnings": [],
+  "errors": []
+}

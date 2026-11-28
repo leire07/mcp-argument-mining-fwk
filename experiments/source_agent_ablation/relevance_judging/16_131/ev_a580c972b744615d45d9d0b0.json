@@ -1,0 +1,14 @@
+{
+  "case_id": "16_131",
+  "evidence_id": "ev_a580c972b744615d45d9d0b0",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 62-year-old man with a history of significant alcohol abuse, carrier of hepatitis C virus, treated with Ibuprofen for tendinitis of the right shoulder, goes to his dermatologist because after spending two weeks on vacation at the beach he notices the appearance of tense blisters on the dorsum of his hands.\nOn examination, in addition to localization and slight malar hypertrichosis.\n\nClinical question:\nThe most likely diagnosis is:\n\nEvidence passage:\nDiagnosis of porphyria cutanea tarda is usually fairly straightforward because of the characteristic clinical findings. Blisters and erosions develop acutely on sun-exposed skin, sometimes accompanied by hypertrichosis, abnormal pigmentation, and milia formation. Iron stores are usually elevated, and liver transaminases and blood glucose levels are often above normal as well. Gross examination of the urine can provide a valuable clue, since urine of porphyria cutanea tarda patients is red to brown in natural light and pink to red in fluorescent light. Biopsy of a bullous lesion is useful to rule out other diseases. Confirmation of porphyria cutanea tarda requires measurement of porphyrin levels in a 24-hour urine collection. Once the diagnosis is confirmed, it appears reasonable to screen all patients with porphyria cutanea tarda for hepatitis C and possibly B, but especially those less than 30 years old who have extremely high liver transaminase levels. Therapeutic measures for porphyria cutanea tarda include avoidance of exacerbating factors, especially ultraviolet light, ethanol, and certain medications. Phlebotomy or chloroquine therapy is reserved for patients in whom conservative measures fail.\n",
+  "prompt_sha256": "4797bf851e34c274a30d029c13b6455ad23682ecc21d52177b84e84b0351a625",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQImxeSEAz2ZSZDMEAI3qEtF7fF",
+  "timestamp": "2026-10-07T19:16:59.162713+00:00",
+  "elapsed_seconds": 0.895,
+  "gold_opened": false
+}

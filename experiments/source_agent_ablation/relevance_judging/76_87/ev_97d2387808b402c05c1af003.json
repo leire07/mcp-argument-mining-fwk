@@ -1,0 +1,14 @@
+{
+  "case_id": "76_87",
+  "evidence_id": "ev_97d2387808b402c05c1af003",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n76-year-old woman with obesity and type 2 diabetes mellitus on metformin.\nShe comes to the emergency room because for 3 days she presents fever of 38ºC, polyuria, dysuria, intense thirst and progressive decrease in the level of consciousness.\nPhysical examination showed signs of dehydration, BP 95/54 mm Hg and no signs of neurological localization.\nThe CBC shows leukocytosis, creatinine of 1.8 mg/dL and blood glucose of 855 mg/dL.\n\nClinical question:\nWhat is the most likely diagnosis?\n\nEvidence passage:\nAcute cognitive impairment may not be necessarily present, may be associated with dehydration but is not specific to the condition. Alterations in cognitive status are more common when the osmolality rises >330 mOsm/kg. HHS can have marked effects on cerebral function and be associated with transient changes in cognitive performance and also with longer‐term effects. This may be due to a number of things including, but not limited to: cerebral oedema in severe cases, the presence of significant electrolyte disturbances, acute changes in osmolality, dehydration, infection/sepsis, hypoglycaemia during treatment or kidney injury. A daily assessment of cognition during admission with a comparison to the pre‐morbid state should accompany the full history, physical examination and review of drug therapy on admission.\n",
+  "prompt_sha256": "dcec116f01db888b88f1ed7c17b26c7c60a98ca3463c61f613908db71308f0a2",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSECt1LaLOuJTsIakegiPw18cUh",
+  "timestamp": "2026-10-07T19:18:59.426846+00:00",
+  "elapsed_seconds": 0.788,
+  "gold_opened": false
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "433_118",
+  "evidence_id": "ev_4d5bfdc00bf6415d1413ee90",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nLuis is a 25-year-old young man who underwent splenectomy after a bicycle accident 1 year ago.\nHe has a dog that bit him 24 hours ago and has caused a small wound on his right hand.\nShe comes to her health center (located 3 hours from the nearest hospital) with fever of 39°C, pain in the wound and general malaise.\nOn examination, BP 100/60 mm Hg, HR 110 beats per minute, slight swelling in the wound without pus.\n\nClinical question:\nWhich of the following actions is most indicated at this time?\n\nEvidence passage:\nWe present a case of Capnocytophaga canimorsus fulminant infection linked to a dog bite in a splenectomized patient. Capnocytophaga canimorsus is a gram-negative rod that typically causes septicaemia with disseminated intravascular coagulation in both immunocompromised and immunocompetent hosts. It is associated with high mortality. We also reviewed the literature and provide some recommendations on the management of bite wound as well as on both prevention and treatment of infection in asplenic state.\n",
+  "prompt_sha256": "03d4d4bd64d2d10c74059a5b56e0412e21214d5e95090a76d7cc3c3a6371aea7",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTjQqf7gUR3dB0lqzUVzDBeLMHg",
+  "timestamp": "2026-10-07T19:20:32.091758+00:00",
+  "elapsed_seconds": 0.798,
+  "gold_opened": false
+}

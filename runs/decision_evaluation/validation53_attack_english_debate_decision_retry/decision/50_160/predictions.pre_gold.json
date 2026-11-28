@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "50_160",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "4- Genetic study of the RET c634 proto-oncogene mutation, and if positive, prophylactic radical thyroidectomy will be performed at this age.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-50_160",
+    "timestamp": "2026-10-03T17:32:18.557820+00:00",
+    "prompt_sha256": "182d648051c8c0bdc7a802535ce52a9ca8d60dae54d6b4c53616aeca5d89cd24",
+    "input_hashes": {
+      "case": "a8517a0ffaf37b9598def00b4893d72a0a26c8731b5280f7282cb30ea34aa600"
+    },
+    "provider_response_id": "chatcmpl-EUxsobQ47Iuo74beOzXLi0aSUcBGG"
+  },
+  {
+    "case_id": "50_160",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "4- Genetic study of the RET c634 proto-oncogene mutation, and if positive, prophylactic radical thyroidectomy will be performed at this age.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-50_160",
+    "timestamp": "2026-10-03T17:32:19.428890+00:00",
+    "prompt_sha256": "b8c26a196a16f4b27cafb18cef177ffbca9b1547f891f8bea03eb58fe7d9e78f",
+    "input_hashes": {
+      "case": "a8517a0ffaf37b9598def00b4893d72a0a26c8731b5280f7282cb30ea34aa600",
+      "evidence": "7fe4b1e971854ffa7ce173bcb07fca6456ab3ce02eb7803c50583e19d0eb20c7"
+    },
+    "provider_response_id": "chatcmpl-EUxsp68sw8x1U94DMppKRYP66LWhq"
+  },
+  {
+    "case_id": "50_160",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "4- Genetic study of the RET c634 proto-oncogene mutation, and if positive, prophylactic radical thyroidectomy will be performed at this age.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-50_160",
+    "timestamp": "2026-10-03T17:32:20.307223+00:00",
+    "prompt_sha256": "3b42e8c4295611d039aa6fb2d737b1adbbded3cd75bc6aa4c05b8800322f77bc",
+    "input_hashes": {
+      "case": "a8517a0ffaf37b9598def00b4893d72a0a26c8731b5280f7282cb30ea34aa600",
+      "propositions": "6af20fc3c4849722fc68429e9f5d8f86995c4669a88cbf0a96e3f16099ff2c6d"
+    },
+    "provider_response_id": "chatcmpl-EUxspXKTXRVyNlJ3f2DqFZdekhbBK"
+  },
+  {
+    "case_id": "50_160",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "4- Genetic study of the RET c634 proto-oncogene mutation, and if positive, prophylactic radical thyroidectomy will be performed at this age.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-50_160",
+    "timestamp": "2026-10-03T17:32:21.965580+00:00",
+    "prompt_sha256": "c5d2ec5e7137fd3798df3172e4c299c0101bacc010a099a4f35e25669bc20775",
+    "input_hashes": {
+      "case": "a8517a0ffaf37b9598def00b4893d72a0a26c8731b5280f7282cb30ea34aa600",
+      "xaif": "1049f174a8150a5b813e65fa35b1d3acc7a7329a88124a8b0564463078881fe0",
+      "provenance": "729472a93936a003e13fa4a1a387b9e7b79f01ecec3bb45018d94b19bd6ef37d"
+    },
+    "provider_response_id": "chatcmpl-EUxsrQ0FRLk6Q46DoYeTpDG1CTbPA"
+  }
+]

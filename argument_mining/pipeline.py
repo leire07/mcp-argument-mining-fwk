@@ -5,6 +5,7 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
+from .agents import PropositionAgent, RelationAgent, SegmentationAgent
 from .client import OAMFClient
 from .errors import ArgumentMiningError, ProvenanceError, SerializationError
 from .models import (ArgumentRelation, ArgumentSpan, Claim, EndToEndConfig, EvidenceRecord,
@@ -14,6 +15,9 @@ from .provenance import build_provenance_map, validate_claims
 from .relations import create_relation_identifier
 from .segmentation import create_segmenter
 from .xaif import final_xaif
+
+
+_AUTO_AGENT = object()
 
 
 def read_evidence(path: Path) -> tuple[list[dict[str, Any]], list[EvidenceRecord]]:
@@ -75,25 +79,50 @@ def selected_spec(spec: ModuleSpec, endpoint: str | None = None, version: str | 
 
 
 class ArgumentMiningPipeline:
-    def __init__(self, client: OAMFClient | None = None):
+    def __init__(
+        self,
+        client: OAMFClient | None = None,
+        *,
+        segmentation_agent: SegmentationAgent | None = None,
+        proposition_agent: PropositionAgent | None = None,
+        relation_agent: RelationAgent | None | object = _AUTO_AGENT,
+    ):
         self.client = client or OAMFClient()
+        self._segmentation_agent = segmentation_agent
+        self._proposition_agent = proposition_agent
+        self._relation_agent = relation_agent
+
+    def _resolve_segmentation_agent(self, spec: ModuleSpec) -> SegmentationAgent:
+        return self._segmentation_agent or SegmentationAgent(create_segmenter(spec, self.client))
+
+    def _resolve_proposition_agent(self, spec: ModuleSpec) -> PropositionAgent:
+        return self._proposition_agent or PropositionAgent(create_propositionaliser(spec, self.client))
+
+    def _resolve_relation_agent(self, spec: ModuleSpec | None) -> RelationAgent:
+        if self._relation_agent is _AUTO_AGENT:
+            if spec is None:
+                return RelationAgent.disabled()
+            return RelationAgent(create_relation_identifier(spec, self.client))
+        if self._relation_agent is None:
+            return RelationAgent.disabled()
+        return self._relation_agent
 
     def segment(self, raw_evidence: list[dict], evidence: list[EvidenceRecord], spec: ModuleSpec,
                 output: Path, experiment_id: str, dataset_version: str = "unreported") -> list[ArgumentSpan]:
         output.mkdir(parents=True, exist_ok=False)
         write_json(output / "evidence.json", raw_evidence)
+        agent = self._resolve_segmentation_agent(spec)
         manifest = ExperimentManifest(experiment_id=experiment_id, run_kind="segmentation",
                                       dataset_version=dataset_version,
                                       input_kind={"segmentation": "raw_evidence"},
-                                      modules={"segmentation": spec})
+                                      modules={"segmentation": agent.backend_spec})
         write_json(output / "manifest.json", manifest)
         spans: list[ArgumentSpan] = []
         module_runs = []
         try:
-            module = create_segmenter(spec, self.client)
             for item in evidence:
                 try:
-                    result = module.run(item, experiment_id)
+                    result = agent.run(item, experiment_id)
                 except Exception as exc:
                     if hasattr(exc, "module_run"):
                         module_runs.append(exc.module_run)
@@ -131,18 +160,18 @@ class ArgumentMiningPipeline:
         output.mkdir(parents=True, exist_ok=False)
         write_json(output / "evidence.json", raw_evidence)
         write_json(output / "argument_spans.json", spans)
+        agent = self._resolve_proposition_agent(spec)
         manifest = ExperimentManifest(
             experiment_id=experiment_id, run_kind="propositionalisation",
             dataset_version=dataset_version, gold_version=gold_version,
             input_kind={"propositionalisation": input_kind},
-            modules={"propositionalisation": spec},
+            modules={"propositionalisation": agent.backend_spec},
         )
         write_json(output / "manifest.json", manifest)
         evidence_by_id = {item.evidence_id: item for item in evidence}
         claims: list[Claim] = []
         module_runs = []
         try:
-            module = create_propositionaliser(spec, self.client)
             grouped: dict[str, list[ArgumentSpan]] = defaultdict(list)
             for span in spans:
                 if span.evidence_id not in evidence_by_id:
@@ -150,7 +179,7 @@ class ArgumentMiningPipeline:
                 grouped[span.evidence_id].append(span)
             for evidence_id, item_spans in grouped.items():
                 try:
-                    result = module.run(evidence_by_id[evidence_id], item_spans, experiment_id, input_kind)
+                    result = agent.run(evidence_by_id[evidence_id], item_spans, experiment_id, input_kind)
                 except Exception as exc:
                     if hasattr(exc, "module_run"):
                         module_runs.append(exc.module_run)
@@ -184,48 +213,52 @@ class ArgumentMiningPipeline:
         return claims
 
     def identify_relations(self, raw_evidence: list[dict], evidence: list[EvidenceRecord],
-                           claims: list[Claim], spec: ModuleSpec, pair_generation: PairGeneration,
+                           claims: list[Claim], spec: ModuleSpec | None, pair_generation: PairGeneration,
                            output: Path, experiment_id: str, input_kind: str = "predicted",
                            dataset_version: str = "unreported", gold_version: str | None = None
                            ) -> list[ArgumentRelation]:
         output.mkdir(parents=True, exist_ok=False)
         write_json(output / "evidence.json", raw_evidence)
         write_json(output / "claims.json", claims)
+        agent = self._resolve_relation_agent(spec)
         manifest = ExperimentManifest(
             experiment_id=experiment_id, run_kind="relation_identification",
             dataset_version=dataset_version, gold_version=gold_version,
-            input_kind={"relation_identification": input_kind},
-            modules={"relation_identification": spec}, pair_generation=pair_generation,
+            input_kind={"relation_identification": input_kind if agent.enabled else "disabled"},
+            modules={"relation_identification": agent.backend_spec}, pair_generation=pair_generation,
         )
         write_json(output / "manifest.json", manifest)
         evidence_by_id = {item.evidence_id: item for item in evidence}
         relations: list[ArgumentRelation] = []
         module_runs = []
         try:
-            module = create_relation_identifier(spec, self.client)
             validate_claims(claims, evidence_by_id)
             candidate_pairs = []
-            for group_id, group in self._pair_groups(claims, evidence_by_id, pair_generation.strategy):
-                if len(group) < 2:
-                    continue
-                candidate_pairs.extend(
-                    {"group_id": group_id, "source_claim_id": source.claim_id,
-                     "target_claim_id": target.claim_id}
-                    for source in group for target in group if source.claim_id != target.claim_id
-                )
-                try:
-                    result = module.run(group, experiment_id, input_kind)
-                except Exception as exc:
-                    if hasattr(exc, "module_run"):
-                        module_runs.append(exc.module_run)
-                        write_json(output / "module_runs.json", module_runs)
-                    self._write_failed_call(output, "relation_identification", group_id, exc)
-                    raise
-                module_runs.append(result.module_run)
-                write_json(output / "module_runs.json", module_runs)
-                write_json(output / "relation_identification" / "inputs" / f"{group_id}.json", result.xaif_input)
-                write_json(output / "relation_identification" / "raw" / f"{group_id}.json", result.xaif_response)
-                relations.extend(result.relations)
+            if agent.enabled:
+                for group_id, group in self._pair_groups(claims, evidence_by_id, pair_generation.strategy):
+                    if len(group) < 2:
+                        continue
+                    candidate_pairs.extend(
+                        {"group_id": group_id, "source_claim_id": source.claim_id,
+                         "target_claim_id": target.claim_id}
+                        for source in group for target in group if source.claim_id != target.claim_id
+                    )
+                    try:
+                        result = agent.run(group, experiment_id, input_kind)
+                    except Exception as exc:
+                        if hasattr(exc, "module_run"):
+                            module_runs.append(exc.module_run)
+                            write_json(output / "module_runs.json", module_runs)
+                        self._write_failed_call(output, "relation_identification", group_id, exc)
+                        raise
+                    if result is None:  # Defensive guard for custom agent implementations.
+                        continue
+                    module_runs.append(result.module_run)
+                    write_json(output / "module_runs.json", module_runs)
+                    write_json(output / "relation_identification" / "inputs" / f"{group_id}.json", result.xaif_input)
+                    write_json(output / "relation_identification" / "raw" / f"{group_id}.json", result.xaif_response)
+                    relations.extend(result.relations)
+            write_json(output / "module_runs.json", module_runs)
             write_json(output / "candidate_pairs.json", candidate_pairs)
             write_json(output / "relations.json", relations)
             xaif = final_xaif(claims, relations, experiment_id)
@@ -234,8 +267,9 @@ class ArgumentMiningPipeline:
             manifest.outputs.update(relations="relations.json", xaif="xaif.json",
                                     evidence="evidence.json", provenance_map="provenance_map.json",
                                     candidate_pairs="candidate_pairs.json",
-                                    module_runs="module_runs.json",
-                                    raw="relation_identification/raw/")
+                                    module_runs="module_runs.json")
+            if agent.enabled:
+                manifest.outputs["raw"] = "relation_identification/raw/"
             manifest.status = "completed"
         except Exception as exc:
             self._fail(manifest, exc)
@@ -283,13 +317,21 @@ class ArgumentMiningPipeline:
                    specs: dict[str, ModuleSpec], output: Path) -> tuple[list[ArgumentSpan], list[Claim], list[ArgumentRelation]]:
         output.mkdir(parents=True, exist_ok=False)
         write_json(output / "evidence.json", raw_evidence)
+        segmentation_agent = self._resolve_segmentation_agent(specs["segmentation"])
+        proposition_agent = self._resolve_proposition_agent(specs["propositionalisation"])
+        relation_spec = specs.get("relation_identification")
+        relation_agent = self._resolve_relation_agent(relation_spec)
+        manifest_modules: dict[str, ModuleSpec | None] = dict(specs)
+        manifest_modules["segmentation"] = segmentation_agent.backend_spec
+        manifest_modules["propositionalisation"] = proposition_agent.backend_spec
+        manifest_modules["relation_identification"] = relation_agent.backend_spec
         manifest = ExperimentManifest(
             experiment_id=config.experiment_id, run_kind="end_to_end",
             dataset_version=config.dataset_version, gold_version=config.gold_version,
             random_seed=config.random_seed,
             input_kind={"segmentation": "raw_evidence", "propositionalisation": "predicted",
-                        "relation_identification": "predicted"},
-            modules=specs, pair_generation=config.pair_generation,
+                        "relation_identification": "predicted" if relation_agent.enabled else "disabled"},
+            modules=manifest_modules, pair_generation=config.pair_generation,
         )
         write_json(output / "manifest.json", manifest)
         try:
@@ -300,7 +342,7 @@ class ArgumentMiningPipeline:
                                            output / "propositionalisation", config.experiment_id,
                                            dataset_version=config.dataset_version)
             relations = self.identify_relations(
-                raw_evidence, evidence, claims, specs["relation_identification"], config.pair_generation,
+                raw_evidence, evidence, claims, relation_spec, config.pair_generation,
                 output / "relation_identification", config.experiment_id,
                 dataset_version=config.dataset_version,
             )

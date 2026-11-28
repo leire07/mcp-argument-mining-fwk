@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Syncope in an elderly patient",
+    "Progressive exertional dyspnea",
+    "Systolic ejection murmur radiating to the carotids",
+    "Differential diagnosis of systolic murmurs",
+    "Clinical presentation and diagnosis of aortic stenosis versus hypertrophic cardiomyopathy and mitral regurgitation"
+  ],
+  "rationale": "The question asks for the most likely diagnosis based on classic clinical findings. Evidence from cardiology guidelines can clarify hallmark presentation and physical examination findings of valvular heart disease and related differential diagnoses. Complementary literature searches can retrieve reviews on diagnostic features of systolic murmurs and syncope associated with aortic stenosis.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline-based diagnostic features and typical clinical presentation of aortic stenosis and differentiate it from other causes of systolic murmurs and syncope.",
+      "queries": [
+        "aortic stenosis guideline syncope exertional dyspnea systolic murmur carotid radiation",
+        "ESC guideline valvular heart disease aortic stenosis physical examination",
+        "ACC AHA guideline aortic stenosis classic symptoms murmur",
+        "hypertrophic cardiomyopathy guideline systolic murmur differential diagnosis"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve review articles and clinical studies describing the diagnostic value of murmur characteristics and symptom patterns in aortic stenosis and competing diagnoses.",
+      "queries": [
+        "aortic stenosis classic triad syncope dyspnea angina review",
+        "systolic murmur radiating to carotids diagnostic significance aortic stenosis",
+        "differential diagnosis systolic ejection murmur elderly review",
+        "clinical features distinguishing aortic stenosis from hypertrophic cardiomyopathy and mitral regurgitation"
+      ]
+    }
+  ]
+}

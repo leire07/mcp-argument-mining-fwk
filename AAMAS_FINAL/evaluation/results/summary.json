@@ -1,0 +1,1685 @@
+﻿{
+    "schema_version":  "1.0",
+    "status":  "completed",
+    "experiment_id":  "casimedicos_case_centred_final_validation55_gpt5_v1",
+    "dataset":  {
+                    "name":  "HiTZ/casimedicos-arg",
+                    "configuration":  "en",
+                    "split":  "validation",
+                    "validation_cases":  63,
+                    "eligible_cases":  55,
+                    "completed_cases":  55,
+                    "failed_cases":  0,
+                    "eligibility_rule":  "text is not null",
+                    "excluded_null_text":  [
+                                               {
+                                                   "validation_row_index":  2,
+                                                   "case_id":  "315_136",
+                                                   "reason":  "null_text"
+                                               },
+                                               {
+                                                   "validation_row_index":  4,
+                                                   "case_id":  "429_114",
+                                                   "reason":  "null_text"
+                                               },
+                                               {
+                                                   "validation_row_index":  5,
+                                                   "case_id":  "540_4",
+                                                   "reason":  "null_text"
+                                               },
+                                               {
+                                                   "validation_row_index":  15,
+                                                   "case_id":  "444_104",
+                                                   "reason":  "null_text"
+                                               },
+                                               {
+                                                   "validation_row_index":  22,
+                                                   "case_id":  "423_89",
+                                                   "reason":  "null_text"
+                                               },
+                                               {
+                                                   "validation_row_index":  32,
+                                                   "case_id":  "288_227",
+                                                   "reason":  "null_text"
+                                               },
+                                               {
+                                                   "validation_row_index":  41,
+                                                   "case_id":  "102_87",
+                                                   "reason":  "null_text"
+                                               },
+                                               {
+                                                   "validation_row_index":  43,
+                                                   "case_id":  "218_123",
+                                                   "reason":  "null_text"
+                                               }
+                                           ],
+                    "test_used":  false
+                },
+    "conditions":  [
+                       "CASE_ONLY",
+                       "CASE_EVIDENCE",
+                       "CASE_PROPOSITIONS",
+                       "CASE_XAIF"
+                   ],
+    "decision_agent":  {
+                           "model":  "gpt-5",
+                           "temperature":  0.0,
+                           "gold_loaded_only_after_prediction":  true
+                       },
+    "metrics":  {
+                    "CASE_ONLY":  {
+                                      "correct":  50,
+                                      "total":  55,
+                                      "accuracy":  0.9090909090909091
+                                  },
+                    "CASE_EVIDENCE":  {
+                                          "correct":  51,
+                                          "total":  55,
+                                          "accuracy":  0.9272727272727272
+                                      },
+                    "CASE_PROPOSITIONS":  {
+                                              "correct":  51,
+                                              "total":  55,
+                                              "accuracy":  0.9272727272727272
+                                          },
+                    "CASE_XAIF":  {
+                                      "correct":  51,
+                                      "total":  55,
+                                      "accuracy":  0.9272727272727272
+                                  }
+                },
+    "paired_transitions":  {
+                               "CASE_ONLY_to_CASE_EVIDENCE":  {
+                                                                  "corrections":  [
+                                                                                      "159_111"
+                                                                                  ],
+                                                                  "regressions":  [
+
+                                                                                  ],
+                                                                  "changed_predictions":  [
+                                                                                              "159_111"
+                                                                                          ]
+                                                              },
+                               "CASE_EVIDENCE_to_CASE_PROPOSITIONS":  {
+                                                                          "corrections":  [
+
+                                                                                          ],
+                                                                          "regressions":  [
+
+                                                                                          ],
+                                                                          "changed_predictions":  [
+
+                                                                                                  ]
+                                                                      },
+                               "CASE_PROPOSITIONS_to_CASE_XAIF":  {
+                                                                      "corrections":  [
+
+                                                                                      ],
+                                                                      "regressions":  [
+
+                                                                                      ],
+                                                                      "changed_predictions":  [
+
+                                                                                              ]
+                                                                  }
+                           },
+    "calls_total":  {
+                        "retrieval":  0,
+                        "DSG":  55,
+                        "SPG":  55,
+                        "SARIM":  0,
+                        "English_Debate":  0,
+                        "DecisionAgent":  220
+                    },
+    "integrity":  {
+                      "retrieval_reexecuted":  false,
+                      "sarim_reexecuted":  false,
+                      "english_debate_used":  false,
+                      "new_relations_generated":  0,
+                      "all_historical_relation_files_preserved":  true,
+                      "all_historical_graph_prefixes_preserved":  true,
+                      "all_gold_checks_false":  true
+                  },
+    "cases":  [
+                  {
+                      "case_id":  "571_170",
+                      "status":  "completed",
+                      "elapsed_seconds":  9.877,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  50,
+                                     "historical_relations":  169
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "121_114",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.543,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  27,
+                                     "historical_relations":  127
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "233_104",
+                      "status":  "completed",
+                      "elapsed_seconds":  7.363,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  55,
+                                     "historical_relations":  263
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "354_166",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.935,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  76,
+                                     "historical_relations":  450
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "467_92",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.804,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  14,
+                                     "historical_relations":  43
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "617_119",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.588,
+                      "counts":  {
+                                     "clinical_spans":  1,
+                                     "clinical_propositions":  1,
+                                     "external_propositions":  41,
+                                     "historical_relations":  82
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "320_142",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.772,
+                      "counts":  {
+                                     "clinical_spans":  6,
+                                     "clinical_propositions":  6,
+                                     "external_propositions":  44,
+                                     "historical_relations":  159
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "241_229",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.97,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  46,
+                                     "historical_relations":  134
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "16_131",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.672,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  56,
+                                     "historical_relations":  305
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "91_35",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.131,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  4,
+                                     "historical_relations":  2
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "87_54",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.56,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  28,
+                                     "historical_relations":  91
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "299_104",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.143,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  8,
+                                     "historical_relations":  28
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "566_149",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.842,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  52,
+                                     "historical_relations":  235
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "460_174",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.812,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  41,
+                                     "historical_relations":  161
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "235_107",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.829,
+                      "counts":  {
+                                     "clinical_spans":  1,
+                                     "clinical_propositions":  1,
+                                     "external_propositions":  46,
+                                     "historical_relations":  166
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "615_118",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.429,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  42,
+                                     "historical_relations":  107
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "50_160",
+                      "status":  "completed",
+                      "elapsed_seconds":  7.611,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  90,
+                                     "historical_relations":  500
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "555_51",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.266,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  53,
+                                     "historical_relations":  191
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "531_58",
+                      "status":  "completed",
+                      "elapsed_seconds":  4.981,
+                      "counts":  {
+                                     "clinical_spans":  1,
+                                     "clinical_propositions":  1,
+                                     "external_propositions":  0,
+                                     "historical_relations":  0
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  false,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "61_92",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.03,
+                      "counts":  {
+                                     "clinical_spans":  5,
+                                     "clinical_propositions":  5,
+                                     "external_propositions":  21,
+                                     "historical_relations":  37
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "597_180",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.124,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  10,
+                                     "historical_relations":  14
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "171_226",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.677,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  33,
+                                     "historical_relations":  103
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "74_63",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.662,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  14,
+                                     "historical_relations":  51
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "493_107",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.268,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  25,
+                                     "historical_relations":  67
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "114_96",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.845,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  60,
+                                     "historical_relations":  289
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "449_151",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.418,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  28,
+                                     "historical_relations":  122
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "577_105",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.544,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  39,
+                                     "historical_relations":  146
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "297_50",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.055,
+                      "counts":  {
+                                     "clinical_spans":  6,
+                                     "clinical_propositions":  6,
+                                     "external_propositions":  40,
+                                     "historical_relations":  161
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "274_73",
+                      "status":  "completed",
+                      "elapsed_seconds":  7.382,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  53,
+                                     "historical_relations":  315
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "52_144",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.523,
+                      "counts":  {
+                                     "clinical_spans":  5,
+                                     "clinical_propositions":  5,
+                                     "external_propositions":  65,
+                                     "historical_relations":  297
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "254_89",
+                      "status":  "completed",
+                      "elapsed_seconds":  4.899,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  0,
+                                     "historical_relations":  0
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  false,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "76_87",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.199,
+                      "counts":  {
+                                     "clinical_spans":  5,
+                                     "clinical_propositions":  5,
+                                     "external_propositions":  36,
+                                     "historical_relations":  78
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "175_53",
+                      "status":  "completed",
+                      "elapsed_seconds":  8.692,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  73,
+                                     "historical_relations":  403
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "504_87",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.661,
+                      "counts":  {
+                                     "clinical_spans":  1,
+                                     "clinical_propositions":  1,
+                                     "external_propositions":  47,
+                                     "historical_relations":  182
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "333_90",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.395,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  73,
+                                     "historical_relations":  417
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "13_150",
+                      "status":  "completed",
+                      "elapsed_seconds":  7.437,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  62,
+                                     "historical_relations":  343
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "326_173",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.622,
+                      "counts":  {
+                                     "clinical_spans":  1,
+                                     "clinical_propositions":  1,
+                                     "external_propositions":  35,
+                                     "historical_relations":  198
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "296_17",
+                      "status":  "completed",
+                      "elapsed_seconds":  4.892,
+                      "counts":  {
+                                     "clinical_spans":  6,
+                                     "clinical_propositions":  6,
+                                     "external_propositions":  14,
+                                     "historical_relations":  27
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "266_138",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.649,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  47,
+                                     "historical_relations":  204
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "484_175",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.259,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  54,
+                                     "historical_relations":  338
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "185_66",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.622,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  92,
+                                     "historical_relations":  586
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "65_218",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.539,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  51,
+                                     "historical_relations":  201
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "466_91",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.993,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  48,
+                                     "historical_relations":  167
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "231_180",
+                      "status":  "completed",
+                      "elapsed_seconds":  7.098,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  37,
+                                     "historical_relations":  123
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "576_103",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.802,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  48,
+                                     "historical_relations":  197
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "433_118",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.765,
+                      "counts":  {
+                                     "clinical_spans":  6,
+                                     "clinical_propositions":  6,
+                                     "external_propositions":  44,
+                                     "historical_relations":  190
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "512_153",
+                      "status":  "completed",
+                      "elapsed_seconds":  7.029,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  92,
+                                     "historical_relations":  463
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "456_200",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.959,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  27,
+                                     "historical_relations":  87
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "390_188",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.976,
+                      "counts":  {
+                                     "clinical_spans":  17,
+                                     "clinical_propositions":  17,
+                                     "external_propositions":  17,
+                                     "historical_relations":  94
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "337_31",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.053,
+                      "counts":  {
+                                     "clinical_spans":  2,
+                                     "clinical_propositions":  2,
+                                     "external_propositions":  0,
+                                     "historical_relations":  0
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  false,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "146_231",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.394,
+                      "counts":  {
+                                     "clinical_spans":  6,
+                                     "clinical_propositions":  6,
+                                     "external_propositions":  21,
+                                     "historical_relations":  35
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "367_119",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.641,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  40,
+                                     "historical_relations":  158
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "93_31",
+                      "status":  "completed",
+                      "elapsed_seconds":  6.214,
+                      "counts":  {
+                                     "clinical_spans":  1,
+                                     "clinical_propositions":  1,
+                                     "external_propositions":  50,
+                                     "historical_relations":  195
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "159_111",
+                      "status":  "completed",
+                      "elapsed_seconds":  8.032,
+                      "counts":  {
+                                     "clinical_spans":  4,
+                                     "clinical_propositions":  4,
+                                     "external_propositions":  48,
+                                     "historical_relations":  300
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  },
+                  {
+                      "case_id":  "107_206",
+                      "status":  "completed",
+                      "elapsed_seconds":  5.77,
+                      "counts":  {
+                                     "clinical_spans":  3,
+                                     "clinical_propositions":  3,
+                                     "external_propositions":  19,
+                                     "historical_relations":  72
+                                 },
+                      "checks":  {
+                                     "clinical_propositions_present":  true,
+                                     "external_propositions_present":  true,
+                                     "historical_relation_file_byte_identical":  true,
+                                     "historical_graph_prefix_preserved":  true,
+                                     "clinical_evidence_ids_all_null":  true,
+                                     "gold_opened":  false,
+                                     "new_relations_generated":  0
+                                 },
+                      "calls_total":  {
+                                          "DSG":  1,
+                                          "SPG":  1,
+                                          "SARIM":  0,
+                                          "retrieval":  0,
+                                          "English_Debate":  0,
+                                          "DecisionAgent":  4
+                                      }
+                  }
+              ]
+}

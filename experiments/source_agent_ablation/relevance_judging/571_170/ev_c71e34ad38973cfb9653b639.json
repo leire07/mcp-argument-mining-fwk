@@ -1,0 +1,14 @@
+{
+  "case_id": "571_170",
+  "evidence_id": "ev_c71e34ad38973cfb9653b639",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 75-year-old woman on sertraline treatment who comes to the emergency department with confusional symptoms.\nThere is no evidence of edema and blood pressure is 130/70.\nThe blood test shows Na 126 mEq/l and K 4 mEq/l, natriuria is 45 mEq/l and diuretic intake has been ruled out.\n\nClinical question:\nWhich of the following is the most correct approach?\n\nEvidence passage:\nElderly people may be at increased risk for hyponatremia associated with SSRI use. Physicians caring for elderly patients should be aware of this potentially serious but reversible adverse effect. Further research is required to determine the incidence of this adverse effect, the relative risk of hyponatremia and SIADH in different age groups and the risk associated with different SSRI drugs.\n",
+  "prompt_sha256": "2dbbeb76e5ddad9b00663d401db5535e098640f42bb37552b74e092b3ad220dd",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPTlMCgmQe4ewW1iGDosC2Z8kYf",
+  "timestamp": "2026-10-07T19:16:07.901736+00:00",
+  "elapsed_seconds": 0.797,
+  "gold_opened": false
+}

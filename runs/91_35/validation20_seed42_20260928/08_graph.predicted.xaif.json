@@ -1,0 +1,181 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "Obstetrical care providers caring for women with OASIS have the option of repairing the anal sphincter using end-to-end or overlapping techniques.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 2,
+        "text": "Obstetrical care providers caring for women with OASIS have the option of repairing the anal sphincter using end-to-end or overlapping techniques.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "They may also be involved in counselling women with prior OASIS regarding the route of delivery for future pregnancies.",
+        "type": "L"
+      },
+      {
+        "nodeID": 4,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 5,
+        "text": "They may also be involved in counselling women with prior OASIS regarding the route of delivery for future pregnancies.",
+        "type": "I"
+      },
+      {
+        "nodeID": 6,
+        "text": "To review the evidence relating to obstetrical anal sphincter injuries (OASIS) with respect to diagnosis, repair techniques and outcomes.",
+        "type": "L"
+      },
+      {
+        "nodeID": 7,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 8,
+        "text": "To review the evidence relating to obstetrical anal sphincter injuries (OASIS) with respect to diagnosis, repair techniques and outcomes.",
+        "type": "I"
+      },
+      {
+        "nodeID": 9,
+        "text": "To formulate recommendations as to patient counselling regarding route of delivery for subsequent pregnancy after OASIS.",
+        "type": "L"
+      },
+      {
+        "nodeID": 10,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 11,
+        "text": "To formulate recommendations as to patient counselling regarding route of delivery for subsequent pregnancy after OASIS.",
+        "type": "I"
+      },
+      {
+        "nodeID": 12,
+        "text": "Default Inference",
+        "type": "RA"
+      },
+      {
+        "nodeID": 13,
+        "text": "Default Inference",
+        "type": "RA"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 1
+      },
+      {
+        "edgeID": 1,
+        "fromID": 1,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 3,
+        "toID": 4
+      },
+      {
+        "edgeID": 3,
+        "fromID": 4,
+        "toID": 5
+      },
+      {
+        "edgeID": 4,
+        "fromID": 6,
+        "toID": 7
+      },
+      {
+        "edgeID": 5,
+        "fromID": 7,
+        "toID": 8
+      },
+      {
+        "edgeID": 6,
+        "fromID": 9,
+        "toID": 10
+      },
+      {
+        "edgeID": 7,
+        "fromID": 10,
+        "toID": 11
+      },
+      {
+        "edgeID": 8,
+        "fromID": 2,
+        "toID": 12
+      },
+      {
+        "edgeID": 9,
+        "fromID": 12,
+        "toID": 5
+      },
+      {
+        "edgeID": 10,
+        "fromID": 8,
+        "toID": 13
+      },
+      {
+        "edgeID": 11,
+        "fromID": 13,
+        "toID": 11
+      }
+    ],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "Obstetrical care providers caring for women with OASIS have the option of repairing the anal sphincter using end-to-end or overlapping techniques.\nThey may also be involved in counselling women with prior OASIS regarding the route of delivery for future pregnancies.\nTo review the evidence relating to obstetrical anal sphincter injuries (OASIS) with respect to diagnosis, repair techniques and outcomes.\nTo formulate recommendations as to patient counselling regarding route of delivery for subsequent pregnancy after OASIS."
+  },
+  "oamfTrace": {
+    "schemaVersion": "1.0",
+    "experiment_id": "casimedicos-91_35-e2e-validation20_seed42_20260928",
+    "claim_mappings": [
+      {
+        "claim_id": "cl_cd6877b161a19176777fd707",
+        "evidence_id": "ev_580644be1c681f57fb93e876",
+        "span_id": "sp_3b2630e6d1a91549f390f4c2",
+        "l_node_id": 0,
+        "i_node_id": 2
+      },
+      {
+        "claim_id": "cl_efc1b7fd53366ef62e1c9260",
+        "evidence_id": "ev_580644be1c681f57fb93e876",
+        "span_id": "sp_89bbcf6d37a48e8afd041ef6",
+        "l_node_id": 3,
+        "i_node_id": 5
+      },
+      {
+        "claim_id": "cl_ef66aac7df19abd453db5aae",
+        "evidence_id": "ev_eae377fbdc1808796d5bbfd3",
+        "span_id": "sp_7b077d7f57bf9dc725d24400",
+        "l_node_id": 6,
+        "i_node_id": 8
+      },
+      {
+        "claim_id": "cl_cea80129386b44c55c4494f1",
+        "evidence_id": "ev_eae377fbdc1808796d5bbfd3",
+        "span_id": "sp_568c7c0b5081e6ba4b098784",
+        "l_node_id": 9,
+        "i_node_id": 11
+      }
+    ]
+  }
+}

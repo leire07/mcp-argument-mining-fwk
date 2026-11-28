@@ -1,0 +1,14 @@
+{
+  "case_id": "320_142",
+  "evidence_id": "ev_d884e4c5ba445ac911c58925",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 40-year-old man, with no history of interest, presents with acute arthritis of the right knee of 5 days of evolution as well as fever up to 37.7°C.\nHe has no history of trauma.\nHe presented with joint effusion, warmth on palpation and functional limitation due to pain.\nDiagnostic arthrocentesis was performed and showed 30000 cels/microliter with predominance of neutrophils.\nPolarized light examination revealed rhomboidal and cylindrical crystals with weakly positive birefringence.\nOn plain radiograph of the knee, radiodense deposits are found in the external meniscus of the knee.\n\nClinical question:\nMark the FALSE answer:\n\nEvidence passage:\nGout is a common arthritic condition that continues to increase in prevalence. Symptoms of gout include a rapid onset of pain, erythema, swelling, and warmth in the affected joint. These symptoms may mimic cellulitis, thrombophlebitis, and septic arthritis (); however, a definitive diagnosis can be obtained through joint aspiration and subsequent fluid analysis to assess for the presence of monosodium urate crystals. Gout can also be present after total joint replacement. Because of the similarity of symptoms to septic arthritis, the diagnosis may be missed. Gout may be present in a prosthetic knee or may coexist with septic arthritis. Therefore, analysis of knee aspirations should include cell count, gram stain, cultures, and an examination of the synovial fluid for crystals. The following case study discusses the complex issues involved in treating coexistent gout and infection in a prosthetic knee.\n",
+  "prompt_sha256": "2811799d0bd8f998474ec5e91691a69d838bd8aa35d0f72a46742314c33b09b3",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "NOT_RELEVANT",
+  "parsed_label": "NOT_RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQ6t5cSdgqG7vgadm6neivYR5Ia",
+  "timestamp": "2026-10-07T19:16:47.409145+00:00",
+  "elapsed_seconds": 0.704,
+  "gold_opened": false
+}

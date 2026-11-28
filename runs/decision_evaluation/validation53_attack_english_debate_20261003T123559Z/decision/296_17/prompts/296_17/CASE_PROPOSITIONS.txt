@@ -1,0 +1,35 @@
+CLINICAL CASE:
+A 47-year-old man, active smoker, with a history of drug abuse by parenteral route comes to the ED for a 2-hour evolution of acute onset pleuritic left costal pain and progressive dyspnea until becoming resting.
+In the previous 2 weeks he had presented febrile fever, general malaise and dry cough.
+On examination, the patient is tachypneic at 36 rpm, with supraclavicular pull, oxygen saturation by pulse oximetry of 81%, cyanosis, sweating, tachycardia at 135 beats per minute and BP of 75/47 mm Hg.
+The trachea is deviated to the right side and auscultation shows complete absence of vesicular murmur in the left hemithorax.
+HIV serology is positive and shows an ADC lymphocyte count of 176 cells/ml.
+
+QUESTION:
+What is the most likely diagnosis?
+
+OPTIONS:
+1- Subpleural emphysematous bulla rupture.
+2- Community-acquired necrotizing bacterial pneumonia.
+3- Pulmonary tuberculosis.
+4- Pneumocystis jiroveci pneumonia.
+
+CONDITION: CASE_PROPOSITIONS
+ADDITIONAL MATERIAL:
+PROPOSITIONS:
+[P001] proposition_id=cl_6b24944cea73623aae75c1cc; text=PJP occurs predominantly in patients with HIV infection with a CD4 count of less than 200.
+[P002] proposition_id=cl_193e8f17eea7fa5f588a436a; text=Although the incidence of PJP has been decreasing since the advent of HAART, PJP remains the most common opportunistic infection in HIV patients and accounts for the highest proportion of AIDS-related deaths [2].
+[P003] proposition_id=cl_550c41c268705e0894789cc1; text=Patients with PJP always present with subacute to chronic low-grade fever, cough, and progressive exertional shortness of breath [3].
+[P004] proposition_id=cl_7221c9966e2a508ac4dd2f25; text=Sudden onset of new or worsening respiratory symptoms in patients with PJP may indicate the development of PJP-related complications, including pneumothorax.
+[P005] proposition_id=cl_ade41b4003bf333d6563cc0b; text=Pneumocystis jirovecii pneumonia (PJP) is one of the most common causes of respiratory failure in patients with human immunodeficiency virus (HIV) infection, for which the mortality rate is approximately 10%.
+[P006] proposition_id=cl_a7946f6323de153f7860f257; text=Spontaneous pneumothorax as a presentation of PJP has been reported with rising frequency, but tension pneumothorax as a presentation of PJP is rare.
+[P007] proposition_id=cl_b92fb0f45f8c8c3f380c6c32; text=We reported a case of a middle-aged male with HIV infection who presented to our hospital with acute worsening shortness of breath and was later diagnosed with tension pneumothorax due to PJP.
+[P008] proposition_id=cl_961af35b7933df7b6f96dfea; text=Physicians should suspect pneumothorax in patients with a clinical presentation of PJP who show rapid progressive respiratory deterioration.
+[P009] proposition_id=cl_82220f71009bfe11c9a99009; text=HIV patients with active or previous Pneumocystis infection were found to have a higher risk of developing a pneumothorax [4].
+[P010] proposition_id=cl_e753ed8e6df9b8f43fec23fc; text=Spontaneous pneumothorax following PJP can be explained by three possible mechanisms.
+[P011] proposition_id=cl_b2c3d2ca0de91271c49c34e3; text=First, PJP leads to severe inflammation of lung tissue, resulting in necrotizing alveolitis and a replacement of the normal lung parenchymal tissue with cysts and pneumatoceles, which later rupture and release air into the pleural space leading to pneumothorax [1].
+[P012] proposition_id=cl_1b7a17089b6c30adcc7ba755; text=Second, PJP may cause local subpleural necrosis of lung tissue leading to cavitation and formation of bronchopleural fistula and subsequently a pneumothorax [5].
+[P013] proposition_id=cl_784c161f95f4d03a64c46089; text=Third, severe interstitial inflammation and later fibrosis from PJP can lead to a lung contracture with seepage of air from visceral pleura to the pleural space [6].
+[P014] proposition_id=cl_ce432d77c70f58d70f6f533c; text=Besides, pneumothorax in patients with PJP may arise from diagnostic and therapeutic complications, including iatrogenic pneumothorax from bronchoscopy, barotrauma from mechanical ventilation, and apical disease changes in aerosolized pentamidine [7].
+
+Select the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.

@@ -1,0 +1,14 @@
+{
+  "case_id": "74_63",
+  "evidence_id": "ev_8b3b0f09461a2a1e409f091e",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 67-year-old woman with a history of congestive heart failure (treated with ramipril and furosemide) and type 2 diabetes (treated with insulin) comes to the emergency room for dyspnea.\nBlood gas analysis performed while breathing room air shows pH 7.45, paO2 56, PaCO2 30 mm Hg, HCO3 26 mm Hg.\n\nClinical question:\nWhat gasometric alteration does the patient present?\n\nEvidence passage:\nMany clinical nurses find the concept of acid/base balance confusing. This article presents a step-by-step approach to arterial blood gas (ABG) analysis. In addition, the components of ABGs (pH, PCO2 and HCO3) are presented; metabolic and respiratory abnormalities (acidosis and alkalosis) are discussed in relation to cause and signs and symptoms; the concept of compensation is reviewed; the degrees of compensation are explained; the five steps of ABG analysis are outlined; and practice problems are provided and explained. By using this approach, the nurse can analyze the ABG values confidently and make a wise choice about appropriate nursing actions.\n",
+  "prompt_sha256": "ad6b512d9803f93b101ee3e3c1af8b625a8dd32298b35b234933d28a42691d4f",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRTWg8kQKJNdYTvKuhrsRfHn1BC",
+  "timestamp": "2026-10-07T19:18:12.379557+00:00",
+  "elapsed_seconds": 0.858,
+  "gold_opened": false
+}

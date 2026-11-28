@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "indices": {
+    "spans": {
+      "csp_75470b9afa5f3f50d35ab3af": "00_input.json#/clinical_case",
+      "csp_3a3374c803f0741aeeee36d4": "00_input.json#/clinical_case",
+      "csp_cd00a1357d9bbe1bf10ff8e1": "00_input.json#/clinical_case",
+      "csp_369ef2ebbe5bf359fa06b265": "00_input.json#/clinical_case"
+    }
+  },
+  "propositions": [
+    {
+      "proposition_id": "cp_571a3cde8a23c763ed041b9a",
+      "span_id": "csp_75470b9afa5f3f50d35ab3af",
+      "evidence_id": null,
+      "clinical_case_id": "254_89",
+      "origin_type": "clinical_case",
+      "xaif_node_id": 2,
+      "source_span": {
+        "start_char": 0,
+        "end_char": 118
+      },
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 0,
+        "end_char": 118
+      },
+      "original_source": null,
+      "retrieval": null
+    },
+    {
+      "proposition_id": "cp_958351a7c6a056bea8283101",
+      "span_id": "csp_3a3374c803f0741aeeee36d4",
+      "evidence_id": null,
+      "clinical_case_id": "254_89",
+      "origin_type": "clinical_case",
+      "xaif_node_id": 5,
+      "source_span": {
+        "start_char": 119,
+        "end_char": 160
+      },
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 119,
+        "end_char": 160
+      },
+      "original_source": null,
+      "retrieval": null
+    },
+    {
+      "proposition_id": "cp_c08b098078f583dfdf98c574",
+      "span_id": "csp_cd00a1357d9bbe1bf10ff8e1",
+      "evidence_id": null,
+      "clinical_case_id": "254_89",
+      "origin_type": "clinical_case",
+      "xaif_node_id": 8,
+      "source_span": {
+        "start_char": 161,
+        "end_char": 280
+      },
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 161,
+        "end_char": 280
+      },
+      "original_source": null,
+      "retrieval": null
+    },
+    {
+      "proposition_id": "cp_fb1cf9d472459b50b97bdcb6",
+      "span_id": "csp_369ef2ebbe5bf359fa06b265",
+      "evidence_id": null,
+      "clinical_case_id": "254_89",
+      "origin_type": "clinical_case",
+      "xaif_node_id": 11,
+      "source_span": {
+        "start_char": 281,
+        "end_char": 344
+      },
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 281,
+        "end_char": 344
+      },
+      "original_source": null,
+      "retrieval": null
+    }
+  ],
+  "relations": []
+}

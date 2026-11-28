@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\n55-year-old woman with type 1 diabetes diagnosed at age 15 years who refers nausea and abdominal distention, especially after meals.\nEvaluation is consistent with diabetic gastroparesis.\n\nQUESTION:\nWhich of the following medications would be the most appropriate treatment to improve her symptoms:\n\nOPTIONS:\n1- Lansoprazole.\n2- Ondansetron.\n3- Loperamide.\n4- Metoclopramide.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n[E001] evidence_id=ev_196a9db940c95cdcb2ea1b63\nTitle: Clinical guideline: management of gastroparesis.\nPassage: This guideline presents recommendations for the evaluation and management of patients with gastroparesis. Gastroparesis is identified in clinical practice through the recognition of the clinical symptoms and documentation of delayed gastric emptying. Symptoms from gastroparesis include nausea, vomiting, early satiety, postprandial fullness, bloating, and upper abdominal pain. Management of gastroparesis should include assessment and correction of nutritional state, relief of symptoms, improvement of gastric emptying and, in diabetics, glycemic control. Patient nutritional state should be managed by oral dietary modifications. If oral intake is not adequate, then enteral nutrition via jejunostomy tube needs to be considered. Parenteral nutrition is rarely required when hydration and nutritional state cannot be maintained. Medical treatment entails use of prokinetic and antiemetic therapies. Current approved treatment options, including metoclopramide and gastric electrical stimulation (GES, approved on a humanitarian device exemption), do not adequately address clinical need. Antiemetics have not been specifically tested in gastroparesis, but they may relieve nausea and vomiting. Other medications aimed at symptom relief include unapproved medications or off-label indications, and include domperidone, erythromycin (primarily over a short term), and centrally acting antidepressants used as symptom modulators. GES may relieve symptoms, including weekly vomiting frequency, and the need for nutritional supplementation, based on open-label studies. Second-line approaches include venting gastrostomy or feeding jejunostomy; intrapyloric botulinum toxin injection was not effective in randomized controlled trials. Most of these treatments are based on open-label treatment trials\nSource: pubmed; document_id=PMID:23147521; url=https://pubmed.ncbi.nlm.nih.gov/23147521/\n\n[E002] evidence_id=ev_4da39f6d8d7afa9819bac69a\nTitle: AGA Clinical Practice Guideline on Management of Gastroparesis.\nPassage: The diagnosis of gastroparesis requires the use of 4-hour gastric emptying tests. Metoclopramide or erythromycin is appropriate for initial pharmacologic treatment. Other treatment recommendations require shared patient-physician decision making. There are still considerable unmet needs in the treatment of gastroparesis.\nSource: pubmed; document_id=PMID:40976635; url=https://pubmed.ncbi.nlm.nih.gov/40976635/\n\n[E003] evidence_id=ev_55395460261c3bd4fa0e6c4c\nTitle: AGA Clinical Practice Guideline on Management of Gastroparesis.\nPassage: The Guideline Panel agreed on 12 recommendations. A conditional recommendation was issued against using 2-hour gastric emptying testing and in favor of 4-hour testing in patients with suspected gastroparesis. There are conditional recommendations for the use of metoclopramide and erythromycin in patients with gastroparesis. Conditional recommendations were issued against the use of domperidone, prucalopride, aprepitant, nortriptyline, buspirone, and cannabidiol as first-line therapies. In addition, conditional recommendations were issued against the routine initial use of gastric per-oral endoscopic pyloromyotomy or gastric electrical stimulation in patients with gastroparesis, reserving these treatments for select patients with symptoms refractory to medical therapies. No recommendation was given regarding the use of surgical pyloromyotomy and surgical pyloroplasty, which were identified as procedures with knowledge gaps in their use for treatment for gastroparesis.\nSource: pubmed; document_id=PMID:40976635; url=https://pubmed.ncbi.nlm.nih.gov/40976635/\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

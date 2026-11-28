@@ -1,0 +1,1478 @@
+{
+  "schema_version": "1.0",
+  "case_id": "146_231",
+  "source_run": "C:/Users/leire/Escritorio/AAMAS/2027/FWK-MAS/runs/146_231/validation55_frozen_20260928/_retrieval/146_231",
+  "tool_events_raw": [
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "measles clinical diagnosis Koplik spots conjunctivitis cough rash PUB_TYPE:guideline",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "measles[Title/Abstract] case definition cough conjunctivitis Koplik guideline[pt]",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.3600000000005821,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(measles[Title/Abstract] case definition cough conjunctivitis Koplik guideline[pt]) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/bd7a86702e7e466f95bb6bc83c4f2e6f.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 1.4220000000004802,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(measles clinical diagnosis Koplik spots conjunctivitis cough rash PUB_TYPE:guideline) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n  \"raw_files\": [\n    \"raw/8d7ac363baa4457686196d99152a53bd.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "WHO measles case definition children PUB_TYPE:guideline",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "febrile exanthem measles Kawasaki differential diagnosis guideline[pt]",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.23400000000037835,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(febrile exanthem measles Kawasaki differential diagnosis guideline[pt]) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/3303a24652f4427dbd0e65b2beb93301.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.25,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [\n    {\n      \"evidence_id\": \"ev_a873da162cf0a26ec035becf\",\n      \"document_id\": \"PMID:42350065\",\n      \"title\": \"Clinical practice guideline for the diagnosis of granulomatous-lymphocytic interstitial lung disease in patients with common variable immunodeficiency disorders: an ERS Clinical Research Collaboration.\",\n      \"passage_text\": \"Background Granulomatous-lymphocytic interstitial lung disease (GLILD) is a lung disease first described in people affected by common variable immunodeficiency disorders (CVID). Despite growing recognition of GLILD, there is no accepted diagnostic and management guideline, and current practice varies significantly across centres and countries. This clinical practice guideline provides evidence- and consensus-based recommendations on the screening and diagnosis of GLILD in patients with CVID. Methods A panel representing multiple interdisciplinary perspectives convened with methodologists to prioritise clinical questions, and review and assess the evidence using Grading of Recommendations Assessment, Development and Evaluation (GRADE) methodology. Evidence-to-decision frameworks were used to decide on the direction and strength of recommendations. Results Screening for GLILD is recommended in all adult patients with CVID, preferably using high-resolution computed tomography. Evaluation should be performed by a multidisciplinary team. Routine lung biopsies are not mandatory but necessary for atypical presentations. As part of the diagnostic process, pulmonary infections should be excluded and lymphocytic alveolitis sought for by means of bronchoalveolar lavage. The severity of lung function impairment should be evaluated using pulmonary function tests including gas transfer assessment. Most of the recommendations are graded as conditional because of low certainty in the evidence regarding health effects. Conclusions This guideline allows for international homogeneity in the diagnosis of GLILD, thereby paving the way for improved comparability between centres, improving equity in healthcare for those affected by GLILD and facilitating multicentre research collaborations\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"guideline\",\n      \"url\": \"https://europepmc.org/article/MED/42350065\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"Practice Guideline\",\n        \"review-article\",\n        \"Review\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1183/13993003.02224-2025\",\n      \"pmid\": \"42350065\",\n      \"pmcid\": \"PMC13612986\",\n      \"retrieval_query\": \"(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n      \"retrieved_at\": \"2026-09-28T13:15:03.096823+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/d2231533c5c644bd9e50bcef4712d7d3.json\"\n    },\n    {\n      \"evidence_id\": \"ev_9683cf1295cce1517d582e54\",\n      \"document_id\": \"PMID:42350065\",\n      \"title\": \"Clinical practice guideline for the diagnosis of granulomatous-lymphocytic interstitial lung disease in patients with common variable immunodeficiency disorders: an ERS Clinical Research Collaboration.\",\n      \"passage_text\": \"for future studies.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"guideline\",\n      \"url\": \"https://europepmc.org/article/MED/42350065\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"Practice Guideline\",\n        \"review-article\",\n        \"Review\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1183/13993003.02224-2025\",\n      \"pmid\": \"42350065\",\n      \"pmcid\": \"PMC13612986\",\n      \"retrieval_query\": \"(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n      \"retrieved_at\": \"2026-09-28T13:15:03.096823+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/d2231533c5c644bd9e50bcef4712d7d3.json\"\n    },\n    {\n      \"evidence_id\": \"ev_added7bb50adcc5623a4579c\",\n      \"document_id\": \"PMID:42115436\",\n      \"title\": \"Clinical practice guideline \\\"preconception care\\\".\",\n      \"passage_text\": \"The Swiss Society of Gynecology and Obstetrics recently issued a Clinical Practice Guideline \\\"Preconception Care\\\". In the German-speaking countries, this constitutes the first guideline of its kind and one of the few for Europe. The authors present the guideline, adapted for an international audience. Preconception care (PCC) is a dynamic, process-oriented approach aimed at improving maternal and neonatal health outcomes by reducing risks before conception occurs. Central to PCC is comprehensive counseling that enables women and couples to make informed decisions regarding their reproductive health. This involves the early identification of potential medical, lifestyle, or environmental risk factors, alongside the provision of targeted advice and timely interventions. Preconception care should not be regarded as a single consultation but rather as an ongoing component of routine gynecological care that is adapted to individual needs. By focusing on health optimization-such as managing chronic conditions, encouraging healthy nutrition and physical activity, and avoiding substance use-PCC lays the foundation for safer pregnancies and healthier offspring. Equally, the intentional planning of pregnancy is emphasized, given that planned pregnancies are associated with lower maternal and fetal morbidity compared to unplanned ones. Since many beneficial interventions require weeks or months to exert their effects, counseling should ideally begin well before the discontinuation of contraception. This clinical practice guideline of PCC provides a comprehensive and structured framework for anticipatory guidance, enabling risk minimization and improved health trajectories for both mother and child.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"guideline\",\n      \"url\": \"https://europepmc.org/article/MED/42115436\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"Practice Guideline\",\n        \"review-article\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1007/s00404-026-08461-9\",\n      \"pmid\": \"42115436\",\n      \"pmcid\": \"PMC13350156\",\n      \"retrieval_query\": \"(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n      \"retrieved_at\": \"2026-09-28T13:15:03.096823+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/d2231533c5c644bd9e50bcef4712d7d3.json\"\n    },\n    {\n      \"evidence_id\": \"ev_7aa0f6430845f2c908eb0b58\",\n      \"document_id\": \"PMID:41861044\",\n      \"title\": \"Management of Adult Bronchiectasis: Consensus-Based Guidelines of the German Respiratory Society.\",\n      \"passage_text\": \"Bronchiectasis is a chronic, often progressive respiratory disease characterized by irreversible dilation of the bronchi. It is etiologically heterogeneous and frequently associated with a significant symptom burden, multiple complications, and reduced quality of life. In recent years, the global prevalence of bronchiectasis has increased markedly, placing a substantial economic burden on healthcare systems. These consensus-based guidelines are the first German-language guidelines focused on the management of bronchiectasis in adults. They underscore the critical role of thoracic imaging - particularly computed tomography - in diagnosing and distinguishing bronchiectasis and highlight the importance of identifying the underlying etiology in guiding treatment decisions. The guidelines provide comprehensive recommendations for both pharmacological and non-pharmacological treatment strategies. Non-drug interventions include smoking cessation, physiotherapy, physical training, pulmonary rehabilitation, noninvasive ventilation, thoracic surgery, and lung transplantation. Pharmacological therapies emphasize the long-term use of mucolytics, bronchodilators, anti-inflammatory agents, and antibiotics. In addition, the guidelines address the management of upper airway involvement, common comorbidities, and acute exacerbations. They also cover sociomedical issues, disability rights, and the role of patient education and self-management in optimizing care. Special life stages - such as transition from pediatric to adult care, family planning, pregnancy, parenthood, and palliative care - are also considered. The overarching goal was to promote comprehensive, consensus-driven, and patient-centered care that accounts for individual risks and needs.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"guideline\",\n      \"url\": \"https://europepmc.org/article/MED/41861044\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"other\",\n        \"Practice Guideline\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1159/000551643\",\n      \"pmid\": \"41861044\",\n      \"pmcid\": \"PMC13278716\",\n      \"retrieval_query\": \"(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n      \"retrieved_at\": \"2026-09-28T13:15:03.096823+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/d2231533c5c644bd9e50bcef4712d7d3.json\"\n    },\n    {\n      \"evidence_id\": \"ev_292e5647a9690220ef30fe6a\",\n      \"document_id\": \"PMID:42336388\",\n      \"title\": \"The 2026 British Society for Rheumatology guideline for the management of children, young people and adults with systemic lupus erythematosus.\",\n      \"passage_text\": \"Systemic lupus erythematosus (SLE) is a lifelong autoimmune condition with multi-system involvement that is associated with morbidity, mortality, and poor quality of life. The key aim of management should be to empower individuals with SLE to manage their condition, suppressing systemic disease activity, and preventing organ damage. This guideline builds on and expands the recommendations developed for the first guideline published in 2017 for adults living with SLE. This comprehensive life-course guideline was developed according to the British Society for Rheumatology Guidelines Protocol by a Guideline Working Group (GWG) comprising healthcare professionals with expertise in paediatric and adult SLE, and people with lived experience. The GWG reviewed published guidelines, undertook a systematic literature review and utilised expertise from specialist lupus centres across the UK and patient representatives to formulate a list of 102 recommendations with corresponding strength of recommendations and agreement scores. These recommendations encompass advances in the assessment, diagnosis, monitoring, general approaches to management, non-pharmacological and pharmacological management of SLE, organ-specific treatment including lupus nephritis and cutaneous lupus erythematosus, as well as the delivery of care in the context of the UK healthcare system. Furthermore, we have provided research and audit recommendations to support equitable access to care and improve health outcomes in SLE.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"guideline\",\n      \"url\": \"https://europepmc.org/article/MED/42336388\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"Research Support, Non-U.S. Gov't\",\n        \"Practice Guideline\",\n        \"review-article\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1093/rheumatology/keag223\",\n      \"pmid\": \"42336388\",\n      \"pmcid\": \"PMC13290301\",\n      \"retrieval_query\": \"(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n      \"retrieved_at\": \"2026-09-28T13:15:03.096823+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/d2231533c5c644bd9e50bcef4712d7d3.json\"\n    },\n    {\n      \"evidence_id\": \"ev_d40a0f35ebf68876ce490d8d\",\n      \"document_id\": \"PMID:41177946\",\n      \"title\": \"Italian pediatric experts' consensus statement on diagnosis and management of primary atopic disorders.\",\n      \"passage_text\": \"Background Primary Atopic Disorders (PAD) represent a recently recognized subset of inborn errors of immunity (IEI), characterized by severe atopy driven by genetic mutations leading to dysregulated type 2 immune responses, excessive mast cell activation, and hyper production of IgE. In PAD patients, severe atopic manifestations, including eczema, asthma, food allergies, and eosinophilic gastrointestinal disorders, are often associated with other signs of immune dysfunction. Methods Recognizing the need for standardized diagnostic and management guidelines for PAD, a Delphi-based expert consensus was developed within the Immunology Committee of the Italian Society of Pediatric Allergy and Immunology (SIAIP). After a systematic review of the literature and the development of the clinical statements, 45 specialists from multiple pediatric subspecialties reached an agreement on key aspects of PAD classification, diagnosis, and treatment. Results The consensus focuses on some red flags that could aid clinicians in suspecting PAD. The document also proposes a diagnostic work-up to differentiate monogenic PAD from polygenic allergic conditions. It also emphasizes the importance of molecular pathway analysis to direct precision treatments, including biological drugs. Given the complexity of the field and the potential overlap between PAD and other IEI, the consensus recommends a multidisciplinary approach to diagnosis and treatment. The document establishes a framework for early recognition of PAD, integrating emerging genetic insights into clinical practice and promoting personalized therapeutic strategies. Conclusions The present work is the first structured consensus to standardize PAD diagnosis and management among pediatric subspecialists, aiming to improve patient\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"guideline\",\n      \"url\": \"https://europepmc.org/article/MED/41177946\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2025\",\n      \"publication_types\": [\n        \"research-article\",\n        \"Practice Guideline\",\n        \"Consensus Statement\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1111/pai.70225\",\n      \"pmid\": \"41177946\",\n      \"pmcid\": \"PMC12580494\",\n      \"retrieval_query\": \"(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n      \"retrieved_at\": \"2026-09-28T13:15:03.096823+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/d2231533c5c644bd9e50bcef4712d7d3.json\"\n    },\n    {\n      \"evidence_id\": \"ev_3aa5ed338330d92123627be7\",\n      \"document_id\": \"PMID:41177946\",\n      \"title\": \"Italian pediatric experts' consensus statement on diagnosis and management of primary atopic disorders.\",\n      \"passage_text\": \"outcomes through early intervention and tailored therapies.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"guideline\",\n      \"url\": \"https://europepmc.org/article/MED/41177946\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2025\",\n      \"publication_types\": [\n        \"research-article\",\n        \"Practice Guideline\",\n        \"Consensus Statement\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1111/pai.70225\",\n      \"pmid\": \"41177946\",\n      \"pmcid\": \"PMC12580494\",\n      \"retrieval_query\": \"(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n      \"retrieved_at\": \"2026-09-28T13:15:03.096823+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/d2231533c5c644bd9e50bcef4712d7d3.json\"\n    }\n  ],\n  \"hit_count\": 53,\n  \"query\": \"(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n  \"raw_files\": [\n    \"raw/d2231533c5c644bd9e50bcef4712d7d3.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "assess_evidence",
+      "args": {
+        "evidence_ids": [
+          "ev_a873da162cf0a26ec035becf",
+          "ev_added7bb50adcc5623a4579c",
+          "ev_d40a0f35ebf68876ce490d8d"
+        ],
+        "relevance_scores": [
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "Guía sobre enfermedad pulmonar intersticial en inmunodeficiencia; no aborda criterios diagnósticos de sarampión ni diagnóstico diferencial con Kawasaki. Recuperación espuria por el filtro de guías.",
+          "Guía de cuidados preconcepcionales; no contiene definición de caso ni hallazgos clínicos de sarampión o exantemas febriles pediátricos. No aplicable al caso.",
+          "Consenso sobre trastornos atópicos primarios; menciona diagnóstico diferencial inmunológico pero no criterios clínicos de sarampión, Kawasaki ni exantemas infecciosos pediátricos. Relevancia nula para la pregunta clínica."
+        ]
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "assess_evidence",
+      "seconds": 0.0,
+      "response": {
+        "recorded": 3
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "measles Koplik spots diagnostic value review",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "clinical features differentiating measles from Kawasaki disease children",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.2970000000004802,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"measles Koplik spots diagnostic value review\",\n  \"raw_files\": [\n    \"raw/ec6a5f8f649148f695493fdc41aaab11.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 1.2030000000013388,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [\n    {\n      \"evidence_id\": \"ev_1b91902cc0aeb71823a837a4\",\n      \"document_id\": \"PMID:29755710\",\n      \"title\": \"Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.\",\n      \"passage_text\": \"This retrospective study was conducted to analyze clinical and laboratoristic parameters to individuate specific differences and facilitate differential diagnosis between Measles and Kawasaki Disease (KD) at first evaluation in an emergency room. We found similar clinical features as duration of fever and number of KD criteria (p > 0.5) but significant differences in white blood cell count, neutrophils, CRP and LDH levels (p < 0.001). LDH value ≥ 800 mg/dl had sensibility of 89% and specificity of 90% for Measles while CRP ≥ 3 mg/dl had sensibility 89% and specificity of 85% for KD. The combined use of CRP, LDH and AST showed accuracy of 86.67%.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/29755710/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2018\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4084/MJHID.2018.033\",\n      \"pmid\": \"29755710\",\n      \"pmcid\": \"PMC5937975\",\n      \"retrieval_query\": \"clinical features differentiating measles from Kawasaki disease children\",\n      \"retrieved_at\": \"2026-09-28T13:15:27.663160+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/c414aa7659474dedafe0c4c08195c024.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_d4c9697f57dc03d0b15da2d9\",\n      \"document_id\": \"PMID:2019921\",\n      \"title\": \"Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.\",\n      \"passage_text\": \"(1) To determine those diseases that most often mimic Kawasaki disease (KD) in the United States. (2) To examine the physical findings and laboratory studies that influenced experienced clinicians to exclude the diagnosis of KD. (3) To compare epidemiologic features of patients with KD and patients referred for evaluation of possible KD in whom alternative diagnoses were established.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/2019921/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"STUDY OBJECTIVES\",\n      \"publication_year\": \"1991\",\n      \"publication_types\": [\n        \"Clinical Trial\",\n        \"Comparative Study\",\n        \"Journal Article\",\n        \"Multicenter Study\",\n        \"Research Support, U.S. Gov't, P.H.S.\"\n      ],\n      \"doi\": \"10.1016/s0022-3476(05)80026-5\",\n      \"pmid\": \"2019921\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"clinical features differentiating measles from Kawasaki disease children\",\n      \"retrieved_at\": \"2026-09-28T13:15:27.663160+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/c414aa7659474dedafe0c4c08195c024.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_4240e2cf4db2895a818ca4c3\",\n      \"document_id\": \"PMID:2019921\",\n      \"title\": \"Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.\",\n      \"passage_text\": \"Case comparison study.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/2019921/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"DESIGN\",\n      \"publication_year\": \"1991\",\n      \"publication_types\": [\n        \"Clinical Trial\",\n        \"Comparative Study\",\n        \"Journal Article\",\n        \"Multicenter Study\",\n        \"Research Support, U.S. Gov't, P.H.S.\"\n      ],\n      \"doi\": \"10.1016/s0022-3476(05)80026-5\",\n      \"pmid\": \"2019921\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"clinical features differentiating measles from Kawasaki disease children\",\n      \"retrieved_at\": \"2026-09-28T13:15:27.663160+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/c414aa7659474dedafe0c4c08195c024.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_bd45073131ecb56ee026865e\",\n      \"document_id\": \"PMID:2019921\",\n      \"title\": \"Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.\",\n      \"passage_text\": \"Seven pediatric tertiary care centers.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/2019921/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"SETTING\",\n      \"publication_year\": \"1991\",\n      \"publication_types\": [\n        \"Clinical Trial\",\n        \"Comparative Study\",\n        \"Journal Article\",\n        \"Multicenter Study\",\n        \"Research Support, U.S. Gov't, P.H.S.\"\n      ],\n      \"doi\": \"10.1016/s0022-3476(05)80026-5\",\n      \"pmid\": \"2019921\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"clinical features differentiating measles from Kawasaki disease children\",\n      \"retrieved_at\": \"2026-09-28T13:15:27.663160+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/c414aa7659474dedafe0c4c08195c024.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_cd187d595cbc29e916ebeb68\",\n      \"document_id\": \"PMID:2019921\",\n      \"title\": \"Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.\",\n      \"passage_text\": \"Consecutive sample of 280 patients with KD and 42 comparison patients examined within the first 14 days after onset of fever.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/2019921/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"PATIENTS\",\n      \"publication_year\": \"1991\",\n      \"publication_types\": [\n        \"Clinical Trial\",\n        \"Comparative Study\",\n        \"Journal Article\",\n        \"Multicenter Study\",\n        \"Research Support, U.S. Gov't, P.H.S.\"\n      ],\n      \"doi\": \"10.1016/s0022-3476(05)80026-5\",\n      \"pmid\": \"2019921\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"clinical features differentiating measles from Kawasaki disease children\",\n      \"retrieved_at\": \"2026-09-28T13:15:27.663160+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/c414aa7659474dedafe0c4c08195c024.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_08a15d547d9938ba3862571a\",\n      \"document_id\": \"PMID:2019921\",\n      \"title\": \"Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.\",\n      \"passage_text\": \"(1) Infectious diseases, particularly measles and group A beta-hemolytic streptococcal infection, most closely mimicked KD and accounted for 35 (83%) of 42 patients in the comparison group. (2) The standard diagnostic clinical criteria for KD were fulfilled in 18 (46%) of 39 patients in whom other diagnoses were established. (3) Patients with KD were significantly less likely to have exudative conjunctivitis or pharyngitis, generalized adenopathy, and discrete intraoral lesions, and more likely to have a perineal distribution of their rash. The patients with KD were also more likely to have anemia and elevated erythrocyte sedimentation rate; leukocyte count less than 10 X 10(3)/mm3 and platelet count less than 200 X 10(3)/mm3 were significantly less prevalent in patients with KD. (4) Residence within 200 yards of a body of water was more common among KD patients.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/2019921/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"MEASUREMENTS AND MAIN RESULTS\",\n      \"publication_year\": \"1991\",\n      \"publication_types\": [\n        \"Clinical Trial\",\n        \"Comparative Study\",\n        \"Journal Article\",\n        \"Multicenter Study\",\n        \"Research Support, U.S. Gov't, P.H.S.\"\n      ],\n      \"doi\": \"10.1016/s0022-3476(05)80026-5\",\n      \"pmid\": \"2019921\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"clinical features differentiating measles from Kawasaki disease children\",\n      \"retrieved_at\": \"2026-09-28T13:15:27.663160+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/c414aa7659474dedafe0c4c08195c024.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_99b9ed9c213fe6b8f02aa446\",\n      \"document_id\": \"PMID:2019921\",\n      \"title\": \"Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.\",\n      \"passage_text\": \"(1) Measles and streptococcal infection should be excluded in patients examined for possible KD. (2) Laboratory studies that may be useful in discriminating patients with KD from those with alternative diagnoses include hemoglobin concentration, erythrocyte sedimentation rate, and serum alanine aminotransferase activity. (3) Residence near a body of water may be a risk factor for the development of KD.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/2019921/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"CONCLUSIONS\",\n      \"publication_year\": \"1991\",\n      \"publication_types\": [\n        \"Clinical Trial\",\n        \"Comparative Study\",\n        \"Journal Article\",\n        \"Multicenter Study\",\n        \"Research Support, U.S. Gov't, P.H.S.\"\n      ],\n      \"doi\": \"10.1016/s0022-3476(05)80026-5\",\n      \"pmid\": \"2019921\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"clinical features differentiating measles from Kawasaki disease children\",\n      \"retrieved_at\": \"2026-09-28T13:15:27.663160+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/c414aa7659474dedafe0c4c08195c024.xml\"\n    }\n  ],\n  \"hit_count\": 2,\n  \"query\": \"clinical features differentiating measles from Kawasaki disease children\",\n  \"raw_files\": [\n    \"raw/2295016894024b1088264e0e106ea0f3.json\",\n    \"raw/c414aa7659474dedafe0c4c08195c024.xml\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "measles conjunctivitis cough cephalocaudal rash clinical presentation study",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "fetch_full_text",
+      "args": {
+        "document_id": "PMID:29755710",
+        "query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash"
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.25,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"measles conjunctivitis cough cephalocaudal rash clinical presentation study\",\n  \"raw_files\": [\n    \"raw/af92e008b6464fefa80c96e26d0a5366.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "fetch_full_text",
+      "seconds": 1.1560000000008586,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [\n    {\n      \"evidence_id\": \"ev_8f36d89317d418e74fca09c8\",\n      \"document_id\": \"PMID:29755710\",\n      \"title\": \"Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.\",\n      \"passage_text\": \"Confirmed measles: the World Health Organization (WHO) clinical case definition of measles is a viral disease presenting as fever, generalized maculopapular rash (nonvesicular),5 and cough, coryza, or conjunctivitis.6 Koplik spots (small white spots on the buccal mucosa)7 are pathognomonic, but may not always be present. The measles diagnosis was considered definite in case of an acute febrile rash illness with isolation of measles virus from a clinical specimen, or detection of measles-virus specific nucleic acid using polymerase chain reaction, or IgG seroconversion or a significant rise in measles immunoglobulin G antibody, or a positive serologic test for measles immunoglobulin M antibody, or direct epidemiologic linkage to a case confirmed by one of the methods above.8\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/articles/PMC5937975\",\n      \"content_type\": \"full_text\",\n      \"section\": \"Definitions\",\n      \"publication_year\": \"2018\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4084/MJHID.2018.033\",\n      \"pmid\": \"29755710\",\n      \"pmcid\": \"PMC5937975\",\n      \"retrieval_query\": \"measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash\",\n      \"retrieved_at\": \"2026-09-28T13:15:32.479458+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_a540930335aea34791dbfec3\",\n      \"document_id\": \"PMID:29755710\",\n      \"title\": \"Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.\",\n      \"passage_text\": \"Measles should always be considered in the approach to any child with fever and erythematous rash.3 Among these conditions, one of the most common differential diagnosis includes Kawasaki Disease (KD), mainly because of the similar clinical features of persistent fever, no purulent conjunctivitis, and rash. Clinical differential diagnosis may be sometimes difficult, particularly with incomplete KD cases. A further difficulty is represented by the relatively low incidence of measles in developed countries thanks to vaccine introduction, so it can frequently lead to misdiagnosis. The microbiological confirmation is not always available in all settings. When possible, it may require 24 to 72 hours for results, depending on different laboratories. Because of the difficulty of ever getting a definite differential diagnosis and the potential complication of delayed diagnosis and treatment of KD, most general practitioners and pediatricians admit doubtful cases to the emergency department (ED) of main hospitals. Similarly, primary care emergency settings often transfer suspected measles vs. KD cases to academic hospitals. This approach causes a significant increase in health costs and working impact on main emergency departments with many implications on routine activities.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/articles/PMC5937975\",\n      \"content_type\": \"full_text\",\n      \"section\": \"Introduction\",\n      \"publication_year\": \"2018\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4084/MJHID.2018.033\",\n      \"pmid\": \"29755710\",\n      \"pmcid\": \"PMC5937975\",\n      \"retrieval_query\": \"measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash\",\n      \"retrieved_at\": \"2026-09-28T13:15:32.479458+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_a2f7be1d2152a082c8fd472e\",\n      \"document_id\": \"PMID:29755710\",\n      \"title\": \"Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.\",\n      \"passage_text\": \"We described clinical and laboratory features of children admitted to a pediatric emergency department with fever and rash, having a possible diagnosis of measles or KD. As shown in the results table, clinical manifestations of these two diseases are often overlapping; the only significant difference was found in mucositis and changes of the extremities criteria, significantly associated with KD. Indeed, Koplik spots can be useful in defining a dubious diagnosis because pathognomonic of measles but they are not always present, also in our series they were described in about 5% of cases. Interestingly, 10% of measles cases underwent echocardiography for suspected KD and one measles child experienced intravenous immunoglobulin always doubting KD.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/articles/PMC5937975\",\n      \"content_type\": \"full_text\",\n      \"section\": \"Discussion\",\n      \"publication_year\": \"2018\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4084/MJHID.2018.033\",\n      \"pmid\": \"29755710\",\n      \"pmcid\": \"PMC5937975\",\n      \"retrieval_query\": \"measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash\",\n      \"retrieved_at\": \"2026-09-28T13:15:32.479458+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_b19059c768a523a216d0b9b4\",\n      \"document_id\": \"PMID:29755710\",\n      \"title\": \"Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.\",\n      \"passage_text\": \"Kawasaki disease: The final diagnosis of KD is based on the presence of ≥5 days of fever and ≥4 of the following main clinical features: bilateral non-exudative conjunctivitis, erythema of lips and oral mucosa, changes in the extremities, skin rash, and cervical lymphadenopathy.4\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/articles/PMC5937975\",\n      \"content_type\": \"full_text\",\n      \"section\": \"Definitions\",\n      \"publication_year\": \"2018\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4084/MJHID.2018.033\",\n      \"pmid\": \"29755710\",\n      \"pmcid\": \"PMC5937975\",\n      \"retrieval_query\": \"measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash\",\n      \"retrieved_at\": \"2026-09-28T13:15:32.479458+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_5ac359249e98a0a9405996e7\",\n      \"document_id\": \"PMID:29755710\",\n      \"title\": \"Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.\",\n      \"passage_text\": \"A retrospective single-center study was conducted. We evaluated data of all children aged between 1 month and 14 years admitted to the Emergency Department of Bambino Gesù Children between January 2016 and April 2017 because of fever lasting > 3 days and rash and having a final registered diagnosis of confirmed Measles or KD, according to international classifications.3,4 Data from these children were independently reviewed by three authors.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/articles/PMC5937975\",\n      \"content_type\": \"full_text\",\n      \"section\": \"Methods\",\n      \"publication_year\": \"2018\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4084/MJHID.2018.033\",\n      \"pmid\": \"29755710\",\n      \"pmcid\": \"PMC5937975\",\n      \"retrieval_query\": \"measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash\",\n      \"retrieved_at\": \"2026-09-28T13:15:32.479458+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_ba2d121294384a7bd274a284\",\n      \"document_id\": \"PMID:29755710\",\n      \"title\": \"Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.\",\n      \"passage_text\": \"We found a similar mean duration of fever (KD 5,64 ± 3,28 vs measles 4,76 ± 2,03; p ns) and a similar number of KD clinical criteria on admission to our Emergency Department in the two groups (KD median 3 (1–4) vs measles median 2 (2–2); p ns). Blood tests revealed statistically significant differences in white blood cells count, neutrophils and lymphocytes populations, hemoglobin concentration and platelet count (Table 1). Similarly, C-Reactive Protein (CRP) and lactic dehydrogenase (LDH) values showed significant differences: CRP was higher among the Kawasaki-group (KD mean 9,92 mg/dl; 5,8 – 14,11) than in the Measles-group (mean 0,76 mg/dl; 0,32 – 2), p < 0,001), while LDH presented a different trend showing higher values in the Measles-group (KD mean 626,04 ± 228,54 mg/dL vs measles mean 1202,81 ± 437,82 mg/dL, p < 0.001).\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/articles/PMC5937975\",\n      \"content_type\": \"full_text\",\n      \"section\": \"Results\",\n      \"publication_year\": \"2018\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4084/MJHID.2018.033\",\n      \"pmid\": \"29755710\",\n      \"pmcid\": \"PMC5937975\",\n      \"retrieval_query\": \"measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash\",\n      \"retrieved_at\": \"2026-09-28T13:15:32.479458+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_bff5c6bf63facac823b675df\",\n      \"document_id\": \"PMID:29755710\",\n      \"title\": \"Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.\",\n      \"passage_text\": \"Measles is a highly contagious systemic viral disease that remains one of the most important causes of worldwide morbidity and mortality in children despite the availability of a safe and efficacious vaccine.1 Ongoing measles outbreaking in Europe has caused thousands of cases among all age groups and 35 deaths in the last 12 months.2\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/articles/PMC5937975\",\n      \"content_type\": \"full_text\",\n      \"section\": \"Introduction\",\n      \"publication_year\": \"2018\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4084/MJHID.2018.033\",\n      \"pmid\": \"29755710\",\n      \"pmcid\": \"PMC5937975\",\n      \"retrieval_query\": \"measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash\",\n      \"retrieved_at\": \"2026-09-28T13:15:32.479458+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_46aace6c13deec22e1c0f87c\",\n      \"document_id\": \"PMID:29755710\",\n      \"title\": \"Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.\",\n      \"passage_text\": \"For these reasons, we performed this retrospective study to analyze clinical and laboratory features of measles in comparison with KD to make an easier differential diagnosis at the first evaluation in ED.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/articles/PMC5937975\",\n      \"content_type\": \"full_text\",\n      \"section\": \"Introduction\",\n      \"publication_year\": \"2018\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.4084/MJHID.2018.033\",\n      \"pmid\": \"29755710\",\n      \"pmcid\": \"PMC5937975\",\n      \"retrieval_query\": \"measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash\",\n      \"retrieved_at\": \"2026-09-28T13:15:32.479458+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml\"\n    }\n  ],\n  \"raw_files\": [\n    \"raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml\"\n  ],\n  \"total_passages\": 25,\n  \"selection\": \"lexical_overlap\",\n  \"query\": \"measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "args": {
+        "evidence_ids": [
+          "ev_1b91902cc0aeb71823a837a4",
+          "ev_08a15d547d9938ba3862571a",
+          "ev_8f36d89317d418e74fca09c8",
+          "ev_a2f7be1d2152a082c8fd472e",
+          "ev_b19059c768a523a216d0b9b4",
+          "ev_ba2d121294384a7bd274a284"
+        ],
+        "relevance_scores": [
+          3,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "reasons": [
+          "Estudio retrospectivo específicamente diseñado para diferenciar sarampión y enfermedad de Kawasaki en urgencias pediátricas; aporta diferencias clínicas y biomarcadores útiles. Limitación: monocéntrico y centrado también en laboratorio más que en semiología clásica.",
+          "Comparación multicéntrica de pacientes con sospecha de Kawasaki; identifica que sarampión y estreptococo son imitadores frecuentes y describe hallazgos diferenciales como conjuntivitis exudativa, faringitis y lesiones intraorales discretas. Limitación: estudio antiguo y no enfocado exclusivamente en sarampión.",
+          "Texto completo con definición clínica OMS del sarampión: fiebre, exantema maculopapular generalizado y tos/coriza/conjuntivitis; además señala que las manchas de Koplik son patognomónicas aunque no siempre presentes. Muy aplicable al caso clínico. Limitación: fragmento descriptivo, no estudio de exactitud diagnóstica.",
+          "Discusión del estudio comparativo measles vs Kawasaki: destaca superposición clínica y utilidad de manchas de Koplik como signo patognomónico, aunque presentes sólo en una minoría de casos de la serie. Limitación: tamaño muestral limitado y retrospectivo.",
+          "Fragmento con criterios diagnósticos clásicos de enfermedad de Kawasaki, útil para contraste con sarampión. Limitación: no evalúa rendimiento diagnóstico ni comparación directa.",
+          "Resultados de laboratorio comparativos entre sarampión y Kawasaki; útil para entender diferenciación en urgencias pediátricas. Limitación: datos de laboratorio menos aplicables a una pregunta centrada en clínica de fiebre y exantema."
+        ]
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "seconds": 0.014999999999417923,
+      "response": {
+        "recorded": 6
+      }
+    }
+  ],
+  "results_before_selection": [
+    {
+      "retrieval_result_id": "ev_a873da162cf0a26ec035becf",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+      "source": "europe_pmc",
+      "title": "Clinical practice guideline for the diagnosis of granulomatous-lymphocytic interstitial lung disease in patients with common variable immunodeficiency disorders: an ERS Clinical Research Collaboration.",
+      "passage": "Background Granulomatous-lymphocytic interstitial lung disease (GLILD) is a lung disease first described in people affected by common variable immunodeficiency disorders (CVID). Despite growing recognition of GLILD, there is no accepted diagnostic and management guideline, and current practice varies significantly across centres and countries. This clinical practice guideline provides evidence- and consensus-based recommendations on the screening and diagnosis of GLILD in patients with CVID. Methods A panel representing multiple interdisciplinary perspectives convened with methodologists to prioritise clinical questions, and review and assess the evidence using Grading of Recommendations Assessment, Development and Evaluation (GRADE) methodology. Evidence-to-decision frameworks were used to decide on the direction and strength of recommendations. Results Screening for GLILD is recommended in all adult patients with CVID, preferably using high-resolution computed tomography. Evaluation should be performed by a multidisciplinary team. Routine lung biopsies are not mandatory but necessary for atypical presentations. As part of the diagnostic process, pulmonary infections should be excluded and lymphocytic alveolitis sought for by means of bronchoalveolar lavage. The severity of lung function impairment should be evaluated using pulmonary function tests including gas transfer assessment. Most of the recommendations are graded as conditional because of low certainty in the evidence regarding health effects. Conclusions This guideline allows for international homogeneity in the diagnosis of GLILD, thereby paving the way for improved comparability between centres, improving equity in healthcare for those affected by GLILD and facilitating multicentre research collaborations",
+      "document_id": "PMID:42350065",
+      "url": "https://europepmc.org/article/MED/42350065",
+      "pmid": "42350065",
+      "rank": 1,
+      "score": 0,
+      "raw_source_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+      "raw_metadata": {
+        "evidence_id": "ev_a873da162cf0a26ec035becf",
+        "document_id": "PMID:42350065",
+        "title": "Clinical practice guideline for the diagnosis of granulomatous-lymphocytic interstitial lung disease in patients with common variable immunodeficiency disorders: an ERS Clinical Research Collaboration.",
+        "passage_text": "Background Granulomatous-lymphocytic interstitial lung disease (GLILD) is a lung disease first described in people affected by common variable immunodeficiency disorders (CVID). Despite growing recognition of GLILD, there is no accepted diagnostic and management guideline, and current practice varies significantly across centres and countries. This clinical practice guideline provides evidence- and consensus-based recommendations on the screening and diagnosis of GLILD in patients with CVID. Methods A panel representing multiple interdisciplinary perspectives convened with methodologists to prioritise clinical questions, and review and assess the evidence using Grading of Recommendations Assessment, Development and Evaluation (GRADE) methodology. Evidence-to-decision frameworks were used to decide on the direction and strength of recommendations. Results Screening for GLILD is recommended in all adult patients with CVID, preferably using high-resolution computed tomography. Evaluation should be performed by a multidisciplinary team. Routine lung biopsies are not mandatory but necessary for atypical presentations. As part of the diagnostic process, pulmonary infections should be excluded and lymphocytic alveolitis sought for by means of bronchoalveolar lavage. The severity of lung function impairment should be evaluated using pulmonary function tests including gas transfer assessment. Most of the recommendations are graded as conditional because of low certainty in the evidence regarding health effects. Conclusions This guideline allows for international homogeneity in the diagnosis of GLILD, thereby paving the way for improved comparability between centres, improving equity in healthcare for those affected by GLILD and facilitating multicentre research collaborations",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/article/MED/42350065",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "Practice Guideline",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "doi": "10.1183/13993003.02224-2025",
+        "pmid": "42350065",
+        "pmcid": "PMC13612986",
+        "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+        "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+        "provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42350065",
+            "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 0,
+            "reason": "Guía sobre enfermedad pulmonar intersticial en inmunodeficiencia; no aborda criterios diagnósticos de sarampión ni diagnóstico diferencial con Kawasaki. Recuperación espuria por el filtro de guías."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_9683cf1295cce1517d582e54",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+      "source": "europe_pmc",
+      "title": "Clinical practice guideline for the diagnosis of granulomatous-lymphocytic interstitial lung disease in patients with common variable immunodeficiency disorders: an ERS Clinical Research Collaboration.",
+      "passage": "for future studies.",
+      "document_id": "PMID:42350065",
+      "url": "https://europepmc.org/article/MED/42350065",
+      "pmid": "42350065",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+      "raw_metadata": {
+        "evidence_id": "ev_9683cf1295cce1517d582e54",
+        "document_id": "PMID:42350065",
+        "title": "Clinical practice guideline for the diagnosis of granulomatous-lymphocytic interstitial lung disease in patients with common variable immunodeficiency disorders: an ERS Clinical Research Collaboration.",
+        "passage_text": "for future studies.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/article/MED/42350065",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "Practice Guideline",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "doi": "10.1183/13993003.02224-2025",
+        "pmid": "42350065",
+        "pmcid": "PMC13612986",
+        "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+        "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+        "provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42350065",
+            "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_added7bb50adcc5623a4579c",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+      "source": "europe_pmc",
+      "title": "Clinical practice guideline \"preconception care\".",
+      "passage": "The Swiss Society of Gynecology and Obstetrics recently issued a Clinical Practice Guideline \"Preconception Care\". In the German-speaking countries, this constitutes the first guideline of its kind and one of the few for Europe. The authors present the guideline, adapted for an international audience. Preconception care (PCC) is a dynamic, process-oriented approach aimed at improving maternal and neonatal health outcomes by reducing risks before conception occurs. Central to PCC is comprehensive counseling that enables women and couples to make informed decisions regarding their reproductive health. This involves the early identification of potential medical, lifestyle, or environmental risk factors, alongside the provision of targeted advice and timely interventions. Preconception care should not be regarded as a single consultation but rather as an ongoing component of routine gynecological care that is adapted to individual needs. By focusing on health optimization-such as managing chronic conditions, encouraging healthy nutrition and physical activity, and avoiding substance use-PCC lays the foundation for safer pregnancies and healthier offspring. Equally, the intentional planning of pregnancy is emphasized, given that planned pregnancies are associated with lower maternal and fetal morbidity compared to unplanned ones. Since many beneficial interventions require weeks or months to exert their effects, counseling should ideally begin well before the discontinuation of contraception. This clinical practice guideline of PCC provides a comprehensive and structured framework for anticipatory guidance, enabling risk minimization and improved health trajectories for both mother and child.",
+      "document_id": "PMID:42115436",
+      "url": "https://europepmc.org/article/MED/42115436",
+      "pmid": "42115436",
+      "rank": 2,
+      "score": 0,
+      "raw_source_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+      "raw_metadata": {
+        "evidence_id": "ev_added7bb50adcc5623a4579c",
+        "document_id": "PMID:42115436",
+        "title": "Clinical practice guideline \"preconception care\".",
+        "passage_text": "The Swiss Society of Gynecology and Obstetrics recently issued a Clinical Practice Guideline \"Preconception Care\". In the German-speaking countries, this constitutes the first guideline of its kind and one of the few for Europe. The authors present the guideline, adapted for an international audience. Preconception care (PCC) is a dynamic, process-oriented approach aimed at improving maternal and neonatal health outcomes by reducing risks before conception occurs. Central to PCC is comprehensive counseling that enables women and couples to make informed decisions regarding their reproductive health. This involves the early identification of potential medical, lifestyle, or environmental risk factors, alongside the provision of targeted advice and timely interventions. Preconception care should not be regarded as a single consultation but rather as an ongoing component of routine gynecological care that is adapted to individual needs. By focusing on health optimization-such as managing chronic conditions, encouraging healthy nutrition and physical activity, and avoiding substance use-PCC lays the foundation for safer pregnancies and healthier offspring. Equally, the intentional planning of pregnancy is emphasized, given that planned pregnancies are associated with lower maternal and fetal morbidity compared to unplanned ones. Since many beneficial interventions require weeks or months to exert their effects, counseling should ideally begin well before the discontinuation of contraception. This clinical practice guideline of PCC provides a comprehensive and structured framework for anticipatory guidance, enabling risk minimization and improved health trajectories for both mother and child.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/article/MED/42115436",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "Practice Guideline",
+          "review-article",
+          "Journal Article"
+        ],
+        "doi": "10.1007/s00404-026-08461-9",
+        "pmid": "42115436",
+        "pmcid": "PMC13350156",
+        "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+        "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+        "provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42115436",
+            "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 0,
+            "reason": "Guía de cuidados preconcepcionales; no contiene definición de caso ni hallazgos clínicos de sarampión o exantemas febriles pediátricos. No aplicable al caso."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_7aa0f6430845f2c908eb0b58",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+      "source": "europe_pmc",
+      "title": "Management of Adult Bronchiectasis: Consensus-Based Guidelines of the German Respiratory Society.",
+      "passage": "Bronchiectasis is a chronic, often progressive respiratory disease characterized by irreversible dilation of the bronchi. It is etiologically heterogeneous and frequently associated with a significant symptom burden, multiple complications, and reduced quality of life. In recent years, the global prevalence of bronchiectasis has increased markedly, placing a substantial economic burden on healthcare systems. These consensus-based guidelines are the first German-language guidelines focused on the management of bronchiectasis in adults. They underscore the critical role of thoracic imaging - particularly computed tomography - in diagnosing and distinguishing bronchiectasis and highlight the importance of identifying the underlying etiology in guiding treatment decisions. The guidelines provide comprehensive recommendations for both pharmacological and non-pharmacological treatment strategies. Non-drug interventions include smoking cessation, physiotherapy, physical training, pulmonary rehabilitation, noninvasive ventilation, thoracic surgery, and lung transplantation. Pharmacological therapies emphasize the long-term use of mucolytics, bronchodilators, anti-inflammatory agents, and antibiotics. In addition, the guidelines address the management of upper airway involvement, common comorbidities, and acute exacerbations. They also cover sociomedical issues, disability rights, and the role of patient education and self-management in optimizing care. Special life stages - such as transition from pediatric to adult care, family planning, pregnancy, parenthood, and palliative care - are also considered. The overarching goal was to promote comprehensive, consensus-driven, and patient-centered care that accounts for individual risks and needs.",
+      "document_id": "PMID:41861044",
+      "url": "https://europepmc.org/article/MED/41861044",
+      "pmid": "41861044",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+      "raw_metadata": {
+        "evidence_id": "ev_7aa0f6430845f2c908eb0b58",
+        "document_id": "PMID:41861044",
+        "title": "Management of Adult Bronchiectasis: Consensus-Based Guidelines of the German Respiratory Society.",
+        "passage_text": "Bronchiectasis is a chronic, often progressive respiratory disease characterized by irreversible dilation of the bronchi. It is etiologically heterogeneous and frequently associated with a significant symptom burden, multiple complications, and reduced quality of life. In recent years, the global prevalence of bronchiectasis has increased markedly, placing a substantial economic burden on healthcare systems. These consensus-based guidelines are the first German-language guidelines focused on the management of bronchiectasis in adults. They underscore the critical role of thoracic imaging - particularly computed tomography - in diagnosing and distinguishing bronchiectasis and highlight the importance of identifying the underlying etiology in guiding treatment decisions. The guidelines provide comprehensive recommendations for both pharmacological and non-pharmacological treatment strategies. Non-drug interventions include smoking cessation, physiotherapy, physical training, pulmonary rehabilitation, noninvasive ventilation, thoracic surgery, and lung transplantation. Pharmacological therapies emphasize the long-term use of mucolytics, bronchodilators, anti-inflammatory agents, and antibiotics. In addition, the guidelines address the management of upper airway involvement, common comorbidities, and acute exacerbations. They also cover sociomedical issues, disability rights, and the role of patient education and self-management in optimizing care. Special life stages - such as transition from pediatric to adult care, family planning, pregnancy, parenthood, and palliative care - are also considered. The overarching goal was to promote comprehensive, consensus-driven, and patient-centered care that accounts for individual risks and needs.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/article/MED/41861044",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "other",
+          "Practice Guideline",
+          "Journal Article"
+        ],
+        "doi": "10.1159/000551643",
+        "pmid": "41861044",
+        "pmcid": "PMC13278716",
+        "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+        "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+        "provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/41861044",
+            "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_292e5647a9690220ef30fe6a",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+      "source": "europe_pmc",
+      "title": "The 2026 British Society for Rheumatology guideline for the management of children, young people and adults with systemic lupus erythematosus.",
+      "passage": "Systemic lupus erythematosus (SLE) is a lifelong autoimmune condition with multi-system involvement that is associated with morbidity, mortality, and poor quality of life. The key aim of management should be to empower individuals with SLE to manage their condition, suppressing systemic disease activity, and preventing organ damage. This guideline builds on and expands the recommendations developed for the first guideline published in 2017 for adults living with SLE. This comprehensive life-course guideline was developed according to the British Society for Rheumatology Guidelines Protocol by a Guideline Working Group (GWG) comprising healthcare professionals with expertise in paediatric and adult SLE, and people with lived experience. The GWG reviewed published guidelines, undertook a systematic literature review and utilised expertise from specialist lupus centres across the UK and patient representatives to formulate a list of 102 recommendations with corresponding strength of recommendations and agreement scores. These recommendations encompass advances in the assessment, diagnosis, monitoring, general approaches to management, non-pharmacological and pharmacological management of SLE, organ-specific treatment including lupus nephritis and cutaneous lupus erythematosus, as well as the delivery of care in the context of the UK healthcare system. Furthermore, we have provided research and audit recommendations to support equitable access to care and improve health outcomes in SLE.",
+      "document_id": "PMID:42336388",
+      "url": "https://europepmc.org/article/MED/42336388",
+      "pmid": "42336388",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+      "raw_metadata": {
+        "evidence_id": "ev_292e5647a9690220ef30fe6a",
+        "document_id": "PMID:42336388",
+        "title": "The 2026 British Society for Rheumatology guideline for the management of children, young people and adults with systemic lupus erythematosus.",
+        "passage_text": "Systemic lupus erythematosus (SLE) is a lifelong autoimmune condition with multi-system involvement that is associated with morbidity, mortality, and poor quality of life. The key aim of management should be to empower individuals with SLE to manage their condition, suppressing systemic disease activity, and preventing organ damage. This guideline builds on and expands the recommendations developed for the first guideline published in 2017 for adults living with SLE. This comprehensive life-course guideline was developed according to the British Society for Rheumatology Guidelines Protocol by a Guideline Working Group (GWG) comprising healthcare professionals with expertise in paediatric and adult SLE, and people with lived experience. The GWG reviewed published guidelines, undertook a systematic literature review and utilised expertise from specialist lupus centres across the UK and patient representatives to formulate a list of 102 recommendations with corresponding strength of recommendations and agreement scores. These recommendations encompass advances in the assessment, diagnosis, monitoring, general approaches to management, non-pharmacological and pharmacological management of SLE, organ-specific treatment including lupus nephritis and cutaneous lupus erythematosus, as well as the delivery of care in the context of the UK healthcare system. Furthermore, we have provided research and audit recommendations to support equitable access to care and improve health outcomes in SLE.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/article/MED/42336388",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "Research Support, Non-U.S. Gov't",
+          "Practice Guideline",
+          "review-article",
+          "Journal Article"
+        ],
+        "doi": "10.1093/rheumatology/keag223",
+        "pmid": "42336388",
+        "pmcid": "PMC13290301",
+        "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+        "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+        "provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42336388",
+            "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_d40a0f35ebf68876ce490d8d",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+      "source": "europe_pmc",
+      "title": "Italian pediatric experts' consensus statement on diagnosis and management of primary atopic disorders.",
+      "passage": "Background Primary Atopic Disorders (PAD) represent a recently recognized subset of inborn errors of immunity (IEI), characterized by severe atopy driven by genetic mutations leading to dysregulated type 2 immune responses, excessive mast cell activation, and hyper production of IgE. In PAD patients, severe atopic manifestations, including eczema, asthma, food allergies, and eosinophilic gastrointestinal disorders, are often associated with other signs of immune dysfunction. Methods Recognizing the need for standardized diagnostic and management guidelines for PAD, a Delphi-based expert consensus was developed within the Immunology Committee of the Italian Society of Pediatric Allergy and Immunology (SIAIP). After a systematic review of the literature and the development of the clinical statements, 45 specialists from multiple pediatric subspecialties reached an agreement on key aspects of PAD classification, diagnosis, and treatment. Results The consensus focuses on some red flags that could aid clinicians in suspecting PAD. The document also proposes a diagnostic work-up to differentiate monogenic PAD from polygenic allergic conditions. It also emphasizes the importance of molecular pathway analysis to direct precision treatments, including biological drugs. Given the complexity of the field and the potential overlap between PAD and other IEI, the consensus recommends a multidisciplinary approach to diagnosis and treatment. The document establishes a framework for early recognition of PAD, integrating emerging genetic insights into clinical practice and promoting personalized therapeutic strategies. Conclusions The present work is the first structured consensus to standardize PAD diagnosis and management among pediatric subspecialists, aiming to improve patient",
+      "document_id": "PMID:41177946",
+      "url": "https://europepmc.org/article/MED/41177946",
+      "pmid": "41177946",
+      "rank": 5,
+      "score": 0,
+      "raw_source_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+      "raw_metadata": {
+        "evidence_id": "ev_d40a0f35ebf68876ce490d8d",
+        "document_id": "PMID:41177946",
+        "title": "Italian pediatric experts' consensus statement on diagnosis and management of primary atopic disorders.",
+        "passage_text": "Background Primary Atopic Disorders (PAD) represent a recently recognized subset of inborn errors of immunity (IEI), characterized by severe atopy driven by genetic mutations leading to dysregulated type 2 immune responses, excessive mast cell activation, and hyper production of IgE. In PAD patients, severe atopic manifestations, including eczema, asthma, food allergies, and eosinophilic gastrointestinal disorders, are often associated with other signs of immune dysfunction. Methods Recognizing the need for standardized diagnostic and management guidelines for PAD, a Delphi-based expert consensus was developed within the Immunology Committee of the Italian Society of Pediatric Allergy and Immunology (SIAIP). After a systematic review of the literature and the development of the clinical statements, 45 specialists from multiple pediatric subspecialties reached an agreement on key aspects of PAD classification, diagnosis, and treatment. Results The consensus focuses on some red flags that could aid clinicians in suspecting PAD. The document also proposes a diagnostic work-up to differentiate monogenic PAD from polygenic allergic conditions. It also emphasizes the importance of molecular pathway analysis to direct precision treatments, including biological drugs. Given the complexity of the field and the potential overlap between PAD and other IEI, the consensus recommends a multidisciplinary approach to diagnosis and treatment. The document establishes a framework for early recognition of PAD, integrating emerging genetic insights into clinical practice and promoting personalized therapeutic strategies. Conclusions The present work is the first structured consensus to standardize PAD diagnosis and management among pediatric subspecialists, aiming to improve patient",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/article/MED/41177946",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2025",
+        "publication_types": [
+          "research-article",
+          "Practice Guideline",
+          "Consensus Statement",
+          "Journal Article"
+        ],
+        "doi": "10.1111/pai.70225",
+        "pmid": "41177946",
+        "pmcid": "PMC12580494",
+        "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+        "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+        "provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/41177946",
+            "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 0,
+            "reason": "Consenso sobre trastornos atópicos primarios; menciona diagnóstico diferencial inmunológico pero no criterios clínicos de sarampión, Kawasaki ni exantemas infecciosos pediátricos. Relevancia nula para la pregunta clínica."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_3aa5ed338330d92123627be7",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+      "source": "europe_pmc",
+      "title": "Italian pediatric experts' consensus statement on diagnosis and management of primary atopic disorders.",
+      "passage": "outcomes through early intervention and tailored therapies.",
+      "document_id": "PMID:41177946",
+      "url": "https://europepmc.org/article/MED/41177946",
+      "pmid": "41177946",
+      "rank": 5,
+      "score": null,
+      "raw_source_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+      "raw_metadata": {
+        "evidence_id": "ev_3aa5ed338330d92123627be7",
+        "document_id": "PMID:41177946",
+        "title": "Italian pediatric experts' consensus statement on diagnosis and management of primary atopic disorders.",
+        "passage_text": "outcomes through early intervention and tailored therapies.",
+        "source": "europe_pmc",
+        "source_type": "guideline",
+        "url": "https://europepmc.org/article/MED/41177946",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2025",
+        "publication_types": [
+          "research-article",
+          "Practice Guideline",
+          "Consensus Statement",
+          "Journal Article"
+        ],
+        "doi": "10.1111/pai.70225",
+        "pmid": "41177946",
+        "pmcid": "PMC12580494",
+        "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+        "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json",
+        "provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(WHO measles case definition children PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/41177946",
+            "retrieved_at": "2026-09-28T13:15:03.096823+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/guideline_agent/raw/d2231533c5c644bd9e50bcef4712d7d3.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_1b91902cc0aeb71823a837a4",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "clinical features differentiating measles from Kawasaki disease children",
+      "source": "pubmed",
+      "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+      "passage": "This retrospective study was conducted to analyze clinical and laboratoristic parameters to individuate specific differences and facilitate differential diagnosis between Measles and Kawasaki Disease (KD) at first evaluation in an emergency room. We found similar clinical features as duration of fever and number of KD criteria (p > 0.5) but significant differences in white blood cell count, neutrophils, CRP and LDH levels (p < 0.001). LDH value ≥ 800 mg/dl had sensibility of 89% and specificity of 90% for Measles while CRP ≥ 3 mg/dl had sensibility 89% and specificity of 85% for KD. The combined use of CRP, LDH and AST showed accuracy of 86.67%.",
+      "document_id": "PMID:29755710",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29755710/",
+      "pmid": "29755710",
+      "rank": 1,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_1b91902cc0aeb71823a837a4",
+        "document_id": "PMID:29755710",
+        "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+        "passage_text": "This retrospective study was conducted to analyze clinical and laboratoristic parameters to individuate specific differences and facilitate differential diagnosis between Measles and Kawasaki Disease (KD) at first evaluation in an emergency room. We found similar clinical features as duration of fever and number of KD criteria (p > 0.5) but significant differences in white blood cell count, neutrophils, CRP and LDH levels (p < 0.001). LDH value ≥ 800 mg/dl had sensibility of 89% and specificity of 90% for Measles while CRP ≥ 3 mg/dl had sensibility 89% and specificity of 85% for KD. The combined use of CRP, LDH and AST showed accuracy of 86.67%.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29755710/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2018",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4084/MJHID.2018.033",
+        "pmid": "29755710",
+        "pmcid": "PMC5937975",
+        "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+        "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29755710/",
+            "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio retrospectivo específicamente diseñado para diferenciar sarampión y enfermedad de Kawasaki en urgencias pediátricas; aporta diferencias clínicas y biomarcadores útiles. Limitación: monocéntrico y centrado también en laboratorio más que en semiología clásica."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_d4c9697f57dc03d0b15da2d9",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "clinical features differentiating measles from Kawasaki disease children",
+      "source": "pubmed",
+      "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+      "passage": "(1) To determine those diseases that most often mimic Kawasaki disease (KD) in the United States. (2) To examine the physical findings and laboratory studies that influenced experienced clinicians to exclude the diagnosis of KD. (3) To compare epidemiologic features of patients with KD and patients referred for evaluation of possible KD in whom alternative diagnoses were established.",
+      "document_id": "PMID:2019921",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+      "pmid": "2019921",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_d4c9697f57dc03d0b15da2d9",
+        "document_id": "PMID:2019921",
+        "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+        "passage_text": "(1) To determine those diseases that most often mimic Kawasaki disease (KD) in the United States. (2) To examine the physical findings and laboratory studies that influenced experienced clinicians to exclude the diagnosis of KD. (3) To compare epidemiologic features of patients with KD and patients referred for evaluation of possible KD in whom alternative diagnoses were established.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+        "content_type": "abstract",
+        "section": "STUDY OBJECTIVES",
+        "publication_year": "1991",
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "doi": "10.1016/s0022-3476(05)80026-5",
+        "pmid": "2019921",
+        "pmcid": "",
+        "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+        "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+            "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_4240e2cf4db2895a818ca4c3",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "clinical features differentiating measles from Kawasaki disease children",
+      "source": "pubmed",
+      "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+      "passage": "Case comparison study.",
+      "document_id": "PMID:2019921",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+      "pmid": "2019921",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_4240e2cf4db2895a818ca4c3",
+        "document_id": "PMID:2019921",
+        "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+        "passage_text": "Case comparison study.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+        "content_type": "abstract",
+        "section": "DESIGN",
+        "publication_year": "1991",
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "doi": "10.1016/s0022-3476(05)80026-5",
+        "pmid": "2019921",
+        "pmcid": "",
+        "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+        "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+            "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_bd45073131ecb56ee026865e",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "clinical features differentiating measles from Kawasaki disease children",
+      "source": "pubmed",
+      "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+      "passage": "Seven pediatric tertiary care centers.",
+      "document_id": "PMID:2019921",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+      "pmid": "2019921",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_bd45073131ecb56ee026865e",
+        "document_id": "PMID:2019921",
+        "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+        "passage_text": "Seven pediatric tertiary care centers.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+        "content_type": "abstract",
+        "section": "SETTING",
+        "publication_year": "1991",
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "doi": "10.1016/s0022-3476(05)80026-5",
+        "pmid": "2019921",
+        "pmcid": "",
+        "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+        "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+            "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_cd187d595cbc29e916ebeb68",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "clinical features differentiating measles from Kawasaki disease children",
+      "source": "pubmed",
+      "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+      "passage": "Consecutive sample of 280 patients with KD and 42 comparison patients examined within the first 14 days after onset of fever.",
+      "document_id": "PMID:2019921",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+      "pmid": "2019921",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_cd187d595cbc29e916ebeb68",
+        "document_id": "PMID:2019921",
+        "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+        "passage_text": "Consecutive sample of 280 patients with KD and 42 comparison patients examined within the first 14 days after onset of fever.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+        "content_type": "abstract",
+        "section": "PATIENTS",
+        "publication_year": "1991",
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "doi": "10.1016/s0022-3476(05)80026-5",
+        "pmid": "2019921",
+        "pmcid": "",
+        "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+        "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+            "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_08a15d547d9938ba3862571a",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "clinical features differentiating measles from Kawasaki disease children",
+      "source": "pubmed",
+      "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+      "passage": "(1) Infectious diseases, particularly measles and group A beta-hemolytic streptococcal infection, most closely mimicked KD and accounted for 35 (83%) of 42 patients in the comparison group. (2) The standard diagnostic clinical criteria for KD were fulfilled in 18 (46%) of 39 patients in whom other diagnoses were established. (3) Patients with KD were significantly less likely to have exudative conjunctivitis or pharyngitis, generalized adenopathy, and discrete intraoral lesions, and more likely to have a perineal distribution of their rash. The patients with KD were also more likely to have anemia and elevated erythrocyte sedimentation rate; leukocyte count less than 10 X 10(3)/mm3 and platelet count less than 200 X 10(3)/mm3 were significantly less prevalent in patients with KD. (4) Residence within 200 yards of a body of water was more common among KD patients.",
+      "document_id": "PMID:2019921",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+      "pmid": "2019921",
+      "rank": 2,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_08a15d547d9938ba3862571a",
+        "document_id": "PMID:2019921",
+        "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+        "passage_text": "(1) Infectious diseases, particularly measles and group A beta-hemolytic streptococcal infection, most closely mimicked KD and accounted for 35 (83%) of 42 patients in the comparison group. (2) The standard diagnostic clinical criteria for KD were fulfilled in 18 (46%) of 39 patients in whom other diagnoses were established. (3) Patients with KD were significantly less likely to have exudative conjunctivitis or pharyngitis, generalized adenopathy, and discrete intraoral lesions, and more likely to have a perineal distribution of their rash. The patients with KD were also more likely to have anemia and elevated erythrocyte sedimentation rate; leukocyte count less than 10 X 10(3)/mm3 and platelet count less than 200 X 10(3)/mm3 were significantly less prevalent in patients with KD. (4) Residence within 200 yards of a body of water was more common among KD patients.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+        "content_type": "abstract",
+        "section": "MEASUREMENTS AND MAIN RESULTS",
+        "publication_year": "1991",
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "doi": "10.1016/s0022-3476(05)80026-5",
+        "pmid": "2019921",
+        "pmcid": "",
+        "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+        "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+            "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Comparación multicéntrica de pacientes con sospecha de Kawasaki; identifica que sarampión y estreptococo son imitadores frecuentes y describe hallazgos diferenciales como conjuntivitis exudativa, faringitis y lesiones intraorales discretas. Limitación: estudio antiguo y no enfocado exclusivamente en sarampión."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_99b9ed9c213fe6b8f02aa446",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "clinical features differentiating measles from Kawasaki disease children",
+      "source": "pubmed",
+      "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+      "passage": "(1) Measles and streptococcal infection should be excluded in patients examined for possible KD. (2) Laboratory studies that may be useful in discriminating patients with KD from those with alternative diagnoses include hemoglobin concentration, erythrocyte sedimentation rate, and serum alanine aminotransferase activity. (3) Residence near a body of water may be a risk factor for the development of KD.",
+      "document_id": "PMID:2019921",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+      "pmid": "2019921",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_99b9ed9c213fe6b8f02aa446",
+        "document_id": "PMID:2019921",
+        "title": "Clinical and epidemiologic characteristics of patients referred for evaluation of possible Kawasaki disease. United States Multicenter Kawasaki Disease Study Group.",
+        "passage_text": "(1) Measles and streptococcal infection should be excluded in patients examined for possible KD. (2) Laboratory studies that may be useful in discriminating patients with KD from those with alternative diagnoses include hemoglobin concentration, erythrocyte sedimentation rate, and serum alanine aminotransferase activity. (3) Residence near a body of water may be a risk factor for the development of KD.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+        "content_type": "abstract",
+        "section": "CONCLUSIONS",
+        "publication_year": "1991",
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "doi": "10.1016/s0022-3476(05)80026-5",
+        "pmid": "2019921",
+        "pmcid": "",
+        "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+        "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "clinical features differentiating measles from Kawasaki disease children",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/2019921/",
+            "retrieved_at": "2026-09-28T13:15:27.663160+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/c414aa7659474dedafe0c4c08195c024.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_8f36d89317d418e74fca09c8",
+      "agent": "literature_agent",
+      "tool": "fetch_full_text",
+      "query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+      "source": "europe_pmc",
+      "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+      "passage": "Confirmed measles: the World Health Organization (WHO) clinical case definition of measles is a viral disease presenting as fever, generalized maculopapular rash (nonvesicular),5 and cough, coryza, or conjunctivitis.6 Koplik spots (small white spots on the buccal mucosa)7 are pathognomonic, but may not always be present. The measles diagnosis was considered definite in case of an acute febrile rash illness with isolation of measles virus from a clinical specimen, or detection of measles-virus specific nucleic acid using polymerase chain reaction, or IgG seroconversion or a significant rise in measles immunoglobulin G antibody, or a positive serologic test for measles immunoglobulin M antibody, or direct epidemiologic linkage to a case confirmed by one of the methods above.8",
+      "document_id": "PMID:29755710",
+      "url": "https://europepmc.org/articles/PMC5937975",
+      "pmid": "29755710",
+      "rank": 1,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_8f36d89317d418e74fca09c8",
+        "document_id": "PMID:29755710",
+        "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+        "passage_text": "Confirmed measles: the World Health Organization (WHO) clinical case definition of measles is a viral disease presenting as fever, generalized maculopapular rash (nonvesicular),5 and cough, coryza, or conjunctivitis.6 Koplik spots (small white spots on the buccal mucosa)7 are pathognomonic, but may not always be present. The measles diagnosis was considered definite in case of an acute febrile rash illness with isolation of measles virus from a clinical specimen, or detection of measles-virus specific nucleic acid using polymerase chain reaction, or IgG seroconversion or a significant rise in measles immunoglobulin G antibody, or a positive serologic test for measles immunoglobulin M antibody, or direct epidemiologic linkage to a case confirmed by one of the methods above.8",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/articles/PMC5937975",
+        "content_type": "full_text",
+        "section": "Definitions",
+        "publication_year": "2018",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4084/MJHID.2018.033",
+        "pmid": "29755710",
+        "pmcid": "PMC5937975",
+        "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+        "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC5937975",
+            "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Texto completo con definición clínica OMS del sarampión: fiebre, exantema maculopapular generalizado y tos/coriza/conjuntivitis; además señala que las manchas de Koplik son patognomónicas aunque no siempre presentes. Muy aplicable al caso clínico. Limitación: fragmento descriptivo, no estudio de exactitud diagnóstica."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_a540930335aea34791dbfec3",
+      "agent": "literature_agent",
+      "tool": "fetch_full_text",
+      "query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+      "source": "europe_pmc",
+      "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+      "passage": "Measles should always be considered in the approach to any child with fever and erythematous rash.3 Among these conditions, one of the most common differential diagnosis includes Kawasaki Disease (KD), mainly because of the similar clinical features of persistent fever, no purulent conjunctivitis, and rash. Clinical differential diagnosis may be sometimes difficult, particularly with incomplete KD cases. A further difficulty is represented by the relatively low incidence of measles in developed countries thanks to vaccine introduction, so it can frequently lead to misdiagnosis. The microbiological confirmation is not always available in all settings. When possible, it may require 24 to 72 hours for results, depending on different laboratories. Because of the difficulty of ever getting a definite differential diagnosis and the potential complication of delayed diagnosis and treatment of KD, most general practitioners and pediatricians admit doubtful cases to the emergency department (ED) of main hospitals. Similarly, primary care emergency settings often transfer suspected measles vs. KD cases to academic hospitals. This approach causes a significant increase in health costs and working impact on main emergency departments with many implications on routine activities.",
+      "document_id": "PMID:29755710",
+      "url": "https://europepmc.org/articles/PMC5937975",
+      "pmid": "29755710",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_a540930335aea34791dbfec3",
+        "document_id": "PMID:29755710",
+        "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+        "passage_text": "Measles should always be considered in the approach to any child with fever and erythematous rash.3 Among these conditions, one of the most common differential diagnosis includes Kawasaki Disease (KD), mainly because of the similar clinical features of persistent fever, no purulent conjunctivitis, and rash. Clinical differential diagnosis may be sometimes difficult, particularly with incomplete KD cases. A further difficulty is represented by the relatively low incidence of measles in developed countries thanks to vaccine introduction, so it can frequently lead to misdiagnosis. The microbiological confirmation is not always available in all settings. When possible, it may require 24 to 72 hours for results, depending on different laboratories. Because of the difficulty of ever getting a definite differential diagnosis and the potential complication of delayed diagnosis and treatment of KD, most general practitioners and pediatricians admit doubtful cases to the emergency department (ED) of main hospitals. Similarly, primary care emergency settings often transfer suspected measles vs. KD cases to academic hospitals. This approach causes a significant increase in health costs and working impact on main emergency departments with many implications on routine activities.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/articles/PMC5937975",
+        "content_type": "full_text",
+        "section": "Introduction",
+        "publication_year": "2018",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4084/MJHID.2018.033",
+        "pmid": "29755710",
+        "pmcid": "PMC5937975",
+        "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+        "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC5937975",
+            "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_a2f7be1d2152a082c8fd472e",
+      "agent": "literature_agent",
+      "tool": "fetch_full_text",
+      "query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+      "source": "europe_pmc",
+      "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+      "passage": "We described clinical and laboratory features of children admitted to a pediatric emergency department with fever and rash, having a possible diagnosis of measles or KD. As shown in the results table, clinical manifestations of these two diseases are often overlapping; the only significant difference was found in mucositis and changes of the extremities criteria, significantly associated with KD. Indeed, Koplik spots can be useful in defining a dubious diagnosis because pathognomonic of measles but they are not always present, also in our series they were described in about 5% of cases. Interestingly, 10% of measles cases underwent echocardiography for suspected KD and one measles child experienced intravenous immunoglobulin always doubting KD.",
+      "document_id": "PMID:29755710",
+      "url": "https://europepmc.org/articles/PMC5937975",
+      "pmid": "29755710",
+      "rank": 1,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_a2f7be1d2152a082c8fd472e",
+        "document_id": "PMID:29755710",
+        "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+        "passage_text": "We described clinical and laboratory features of children admitted to a pediatric emergency department with fever and rash, having a possible diagnosis of measles or KD. As shown in the results table, clinical manifestations of these two diseases are often overlapping; the only significant difference was found in mucositis and changes of the extremities criteria, significantly associated with KD. Indeed, Koplik spots can be useful in defining a dubious diagnosis because pathognomonic of measles but they are not always present, also in our series they were described in about 5% of cases. Interestingly, 10% of measles cases underwent echocardiography for suspected KD and one measles child experienced intravenous immunoglobulin always doubting KD.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/articles/PMC5937975",
+        "content_type": "full_text",
+        "section": "Discussion",
+        "publication_year": "2018",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4084/MJHID.2018.033",
+        "pmid": "29755710",
+        "pmcid": "PMC5937975",
+        "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+        "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC5937975",
+            "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Discusión del estudio comparativo measles vs Kawasaki: destaca superposición clínica y utilidad de manchas de Koplik como signo patognomónico, aunque presentes sólo en una minoría de casos de la serie. Limitación: tamaño muestral limitado y retrospectivo."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_b19059c768a523a216d0b9b4",
+      "agent": "literature_agent",
+      "tool": "fetch_full_text",
+      "query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+      "source": "europe_pmc",
+      "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+      "passage": "Kawasaki disease: The final diagnosis of KD is based on the presence of ≥5 days of fever and ≥4 of the following main clinical features: bilateral non-exudative conjunctivitis, erythema of lips and oral mucosa, changes in the extremities, skin rash, and cervical lymphadenopathy.4",
+      "document_id": "PMID:29755710",
+      "url": "https://europepmc.org/articles/PMC5937975",
+      "pmid": "29755710",
+      "rank": 1,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_b19059c768a523a216d0b9b4",
+        "document_id": "PMID:29755710",
+        "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+        "passage_text": "Kawasaki disease: The final diagnosis of KD is based on the presence of ≥5 days of fever and ≥4 of the following main clinical features: bilateral non-exudative conjunctivitis, erythema of lips and oral mucosa, changes in the extremities, skin rash, and cervical lymphadenopathy.4",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/articles/PMC5937975",
+        "content_type": "full_text",
+        "section": "Definitions",
+        "publication_year": "2018",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4084/MJHID.2018.033",
+        "pmid": "29755710",
+        "pmcid": "PMC5937975",
+        "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+        "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC5937975",
+            "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Fragmento con criterios diagnósticos clásicos de enfermedad de Kawasaki, útil para contraste con sarampión. Limitación: no evalúa rendimiento diagnóstico ni comparación directa."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_5ac359249e98a0a9405996e7",
+      "agent": "literature_agent",
+      "tool": "fetch_full_text",
+      "query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+      "source": "europe_pmc",
+      "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+      "passage": "A retrospective single-center study was conducted. We evaluated data of all children aged between 1 month and 14 years admitted to the Emergency Department of Bambino Gesù Children between January 2016 and April 2017 because of fever lasting > 3 days and rash and having a final registered diagnosis of confirmed Measles or KD, according to international classifications.3,4 Data from these children were independently reviewed by three authors.",
+      "document_id": "PMID:29755710",
+      "url": "https://europepmc.org/articles/PMC5937975",
+      "pmid": "29755710",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_5ac359249e98a0a9405996e7",
+        "document_id": "PMID:29755710",
+        "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+        "passage_text": "A retrospective single-center study was conducted. We evaluated data of all children aged between 1 month and 14 years admitted to the Emergency Department of Bambino Gesù Children between January 2016 and April 2017 because of fever lasting > 3 days and rash and having a final registered diagnosis of confirmed Measles or KD, according to international classifications.3,4 Data from these children were independently reviewed by three authors.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/articles/PMC5937975",
+        "content_type": "full_text",
+        "section": "Methods",
+        "publication_year": "2018",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4084/MJHID.2018.033",
+        "pmid": "29755710",
+        "pmcid": "PMC5937975",
+        "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+        "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC5937975",
+            "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_ba2d121294384a7bd274a284",
+      "agent": "literature_agent",
+      "tool": "fetch_full_text",
+      "query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+      "source": "europe_pmc",
+      "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+      "passage": "We found a similar mean duration of fever (KD 5,64 ± 3,28 vs measles 4,76 ± 2,03; p ns) and a similar number of KD clinical criteria on admission to our Emergency Department in the two groups (KD median 3 (1–4) vs measles median 2 (2–2); p ns). Blood tests revealed statistically significant differences in white blood cells count, neutrophils and lymphocytes populations, hemoglobin concentration and platelet count (Table 1). Similarly, C-Reactive Protein (CRP) and lactic dehydrogenase (LDH) values showed significant differences: CRP was higher among the Kawasaki-group (KD mean 9,92 mg/dl; 5,8 – 14,11) than in the Measles-group (mean 0,76 mg/dl; 0,32 – 2), p < 0,001), while LDH presented a different trend showing higher values in the Measles-group (KD mean 626,04 ± 228,54 mg/dL vs measles mean 1202,81 ± 437,82 mg/dL, p < 0.001).",
+      "document_id": "PMID:29755710",
+      "url": "https://europepmc.org/articles/PMC5937975",
+      "pmid": "29755710",
+      "rank": 1,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_ba2d121294384a7bd274a284",
+        "document_id": "PMID:29755710",
+        "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+        "passage_text": "We found a similar mean duration of fever (KD 5,64 ± 3,28 vs measles 4,76 ± 2,03; p ns) and a similar number of KD clinical criteria on admission to our Emergency Department in the two groups (KD median 3 (1–4) vs measles median 2 (2–2); p ns). Blood tests revealed statistically significant differences in white blood cells count, neutrophils and lymphocytes populations, hemoglobin concentration and platelet count (Table 1). Similarly, C-Reactive Protein (CRP) and lactic dehydrogenase (LDH) values showed significant differences: CRP was higher among the Kawasaki-group (KD mean 9,92 mg/dl; 5,8 – 14,11) than in the Measles-group (mean 0,76 mg/dl; 0,32 – 2), p < 0,001), while LDH presented a different trend showing higher values in the Measles-group (KD mean 626,04 ± 228,54 mg/dL vs measles mean 1202,81 ± 437,82 mg/dL, p < 0.001).",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/articles/PMC5937975",
+        "content_type": "full_text",
+        "section": "Results",
+        "publication_year": "2018",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4084/MJHID.2018.033",
+        "pmid": "29755710",
+        "pmcid": "PMC5937975",
+        "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+        "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC5937975",
+            "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Resultados de laboratorio comparativos entre sarampión y Kawasaki; útil para entender diferenciación en urgencias pediátricas. Limitación: datos de laboratorio menos aplicables a una pregunta centrada en clínica de fiebre y exantema."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_bff5c6bf63facac823b675df",
+      "agent": "literature_agent",
+      "tool": "fetch_full_text",
+      "query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+      "source": "europe_pmc",
+      "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+      "passage": "Measles is a highly contagious systemic viral disease that remains one of the most important causes of worldwide morbidity and mortality in children despite the availability of a safe and efficacious vaccine.1 Ongoing measles outbreaking in Europe has caused thousands of cases among all age groups and 35 deaths in the last 12 months.2",
+      "document_id": "PMID:29755710",
+      "url": "https://europepmc.org/articles/PMC5937975",
+      "pmid": "29755710",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_bff5c6bf63facac823b675df",
+        "document_id": "PMID:29755710",
+        "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+        "passage_text": "Measles is a highly contagious systemic viral disease that remains one of the most important causes of worldwide morbidity and mortality in children despite the availability of a safe and efficacious vaccine.1 Ongoing measles outbreaking in Europe has caused thousands of cases among all age groups and 35 deaths in the last 12 months.2",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/articles/PMC5937975",
+        "content_type": "full_text",
+        "section": "Introduction",
+        "publication_year": "2018",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4084/MJHID.2018.033",
+        "pmid": "29755710",
+        "pmcid": "PMC5937975",
+        "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+        "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC5937975",
+            "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_46aace6c13deec22e1c0f87c",
+      "agent": "literature_agent",
+      "tool": "fetch_full_text",
+      "query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+      "source": "europe_pmc",
+      "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+      "passage": "For these reasons, we performed this retrospective study to analyze clinical and laboratory features of measles in comparison with KD to make an easier differential diagnosis at the first evaluation in ED.",
+      "document_id": "PMID:29755710",
+      "url": "https://europepmc.org/articles/PMC5937975",
+      "pmid": "29755710",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_46aace6c13deec22e1c0f87c",
+        "document_id": "PMID:29755710",
+        "title": "Laboratory Biomarkers to Facilitate Differential Diagnosis between Measles and Kawasaki Disease in a Pediatric Emergency Room: A Retrospective Study.",
+        "passage_text": "For these reasons, we performed this retrospective study to analyze clinical and laboratory features of measles in comparison with KD to make an easier differential diagnosis at the first evaluation in ED.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/articles/PMC5937975",
+        "content_type": "full_text",
+        "section": "Introduction",
+        "publication_year": "2018",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.4084/MJHID.2018.033",
+        "pmid": "29755710",
+        "pmcid": "PMC5937975",
+        "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+        "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "fetch_full_text",
+            "retrieval_query": "measles Kawasaki conjunctivitis pharyngitis intraoral lesions Koplik spots rash",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/articles/PMC5937975",
+            "retrieved_at": "2026-09-28T13:15:32.479458+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/af953a4b8f5f4086bd9d0ab6627a37ee.xml"
+          }
+        ],
+        "assessments": []
+      }
+    }
+  ],
+  "result_count": 22,
+  "selection_rule": "max_agent_relevance_then_source_rank; uncalibrated LLM scores"
+}

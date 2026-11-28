@@ -1,0 +1,14 @@
+{
+  "case_id": "13_150",
+  "evidence_id": "ev_5937d7969c21aedeca6d7580",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA one-and-a-half-year-old boy presents to the emergency department with abdominal pain and jaundice.\nOn examination, an abdominal mass is palpated.\nAn ultrasound shows the presence of a common bile duct cyst.\n\nClinical question:\nWhat therapeutic approach should we adopt?\n\nEvidence passage:\nOf 16 patients (12 women and 4 men; median age 23 years), 8 had undergone previous upper gastrointestinal operations before referral, including 5 who had had previous cyst drainage procedures. All patients underwent elective complete cyst excision with Roux-en-Y hepaticojejunostomy. There were no operative deaths and there was a low early postoperative morbidity rate (25%). There was no evidence of biliary malignancy in any cyst. During a median postoperative follow-up of 44 months, five patients (31%) continued to experience cholangitis and two of these required additional revisional procedures, but are now symptom-free.\n",
+  "prompt_sha256": "81c9d11012022cd2fb2b108ea0390e4a5ebc84a7da8ceded5d1b0dddaa1d3dfa",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSjSxc4XF8kba09zIvoIvDRAPT0",
+  "timestamp": "2026-10-07T19:19:30.521790+00:00",
+  "elapsed_seconds": 0.971,
+  "gold_opened": false
+}

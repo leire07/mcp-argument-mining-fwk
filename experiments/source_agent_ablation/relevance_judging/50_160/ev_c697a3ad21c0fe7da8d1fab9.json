@@ -1,0 +1,14 @@
+{
+  "case_id": "50_160",
+  "evidence_id": "ev_c697a3ad21c0fe7da8d1fab9",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 5-year-old girl, completely asymptomatic, who comes to the pediatrician for a regular check-up.\nShe consults because her mother was operated on for a thyroid tumor and a grandmother died 10 years ago from a pheochromocytoma.\n\nClinical question:\nThe priority therapeutic attitude we will adopt will be:\n\nEvidence passage:\npatients, 5 families) and for codons 891 and 768 (2/2 patients in each of the 2 families with those codon mutations), followed by 67% for codon 609 (4/6 patients, 1 family), and 60% for codon 618 (3/5 patients in 4 families) RET mutation. In cases of ATA-RET levels B and C, waiting for an increase in bCT and/or sCT may not guarantee that prophylactic surgery is performed before MTC develops (which would assure patients a life free of diseases and a less-invasive surgical procedure, without any need for central lymph-node dissection).\n",
+  "prompt_sha256": "fa8da0aaf723e5c88c862b7862d3a1eff3bd01d38caf1e6a39da27d4f311a7db",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQxLWXxbo2a2XohvsbGxaOBpPT6",
+  "timestamp": "2026-10-07T19:17:39.943288+00:00",
+  "elapsed_seconds": 0.743,
+  "gold_opened": false
+}

@@ -1,0 +1,1942 @@
+{
+  "schema_version": "1.1",
+  "count": 53,
+  "external_count": 50,
+  "clinical_count": 3,
+  "spans": [
+    {
+      "span_id": "sp_b5b2f8a3eddd339279158bb3",
+      "text": "Selective serotonin reuptake inhibitors have gained widespread use in the treatment of depression.",
+      "evidence_id": "ev_5e61f56a6891bae167255e1b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e61f56a6891bae167255e1b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "28302a98c0c93f78e0c77f4edceae696caee9785c49d13ef4371f235d601111b",
+        "response_sha256": "e0bc3bd8dd2ab8c354243b8f44c9b2e0f382176a0d852d6fb4f4f59934dd19e8",
+        "started_at": "2026-09-28T10:36:54.445665+00:00",
+        "completed_at": "2026-09-28T10:36:55.208232+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 98
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e61f56a6891bae167255e1b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e61f56a6891bae167255e1b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d051647d81cb15ba0f7eb492",
+      "text": "A 78-year-old woman became hyponatremic 3 days after being treated with sertraline and was subsequently diagnosed with the syndrome of inappropriate antidiuretic hormone (SIADH).",
+      "evidence_id": "ev_5e61f56a6891bae167255e1b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e61f56a6891bae167255e1b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "28302a98c0c93f78e0c77f4edceae696caee9785c49d13ef4371f235d601111b",
+        "response_sha256": "e0bc3bd8dd2ab8c354243b8f44c9b2e0f382176a0d852d6fb4f4f59934dd19e8",
+        "started_at": "2026-09-28T10:36:54.445665+00:00",
+        "completed_at": "2026-09-28T10:36:55.208232+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 99,
+        "end_char": 277
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e61f56a6891bae167255e1b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e61f56a6891bae167255e1b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5ef2df93865edd6034a88561",
+      "text": "She became symptomatic, but experienced rapid resolution of the laboratory and clinical abnormalities associated with SIADH on discontinuing sertraline and receiving fluid restriction, hypertonic saline, and demeclocycline.",
+      "evidence_id": "ev_5e61f56a6891bae167255e1b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e61f56a6891bae167255e1b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "28302a98c0c93f78e0c77f4edceae696caee9785c49d13ef4371f235d601111b",
+        "response_sha256": "e0bc3bd8dd2ab8c354243b8f44c9b2e0f382176a0d852d6fb4f4f59934dd19e8",
+        "started_at": "2026-09-28T10:36:54.445665+00:00",
+        "completed_at": "2026-09-28T10:36:55.208232+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 278,
+        "end_char": 501
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e61f56a6891bae167255e1b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e61f56a6891bae167255e1b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_08c7910087d1350a1b455bce",
+      "text": "Several mechanisms may relate SIADH and vasopressin release to serotonin.",
+      "evidence_id": "ev_5e61f56a6891bae167255e1b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5e61f56a6891bae167255e1b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "28302a98c0c93f78e0c77f4edceae696caee9785c49d13ef4371f235d601111b",
+        "response_sha256": "e0bc3bd8dd2ab8c354243b8f44c9b2e0f382176a0d852d6fb4f4f59934dd19e8",
+        "started_at": "2026-09-28T10:36:54.445665+00:00",
+        "completed_at": "2026-09-28T10:36:55.208232+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 502,
+        "end_char": 575
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5e61f56a6891bae167255e1b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5e61f56a6891bae167255e1b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a9c0dae929ea6bc6788319f4",
+      "text": "Hyponatraemia, defined as a serum sodium concentration <135 mmol/l, is the most common disorder of body fluid and electrolyte balance encountered in clinical practice.",
+      "evidence_id": "ev_dd272fc570e0c2385a58a087",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd272fc570e0c2385a58a087"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "028f6cfe38808f053e831fa29604fdd3ea14cab5c7a96396bded9c42220a5a02",
+        "response_sha256": "8bc097755f5799057d338144d8cbe2e8df7ee6c94ecb529eb5cc56249c1d9372",
+        "started_at": "2026-09-28T10:36:55.215706+00:00",
+        "completed_at": "2026-09-28T10:36:55.801568+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 167
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd272fc570e0c2385a58a087.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd272fc570e0c2385a58a087.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b043bb0dbcbb660cb43844ff",
+      "text": "It can lead to a wide spectrum of clinical symptoms, from subtle to severe or even life threatening, and is associated with increased mortality, morbidity and length of hospital stay in patients presenting with a range of conditions.",
+      "evidence_id": "ev_dd272fc570e0c2385a58a087",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd272fc570e0c2385a58a087"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "028f6cfe38808f053e831fa29604fdd3ea14cab5c7a96396bded9c42220a5a02",
+        "response_sha256": "8bc097755f5799057d338144d8cbe2e8df7ee6c94ecb529eb5cc56249c1d9372",
+        "started_at": "2026-09-28T10:36:55.215706+00:00",
+        "completed_at": "2026-09-28T10:36:55.801568+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 168,
+        "end_char": 401
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd272fc570e0c2385a58a087.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd272fc570e0c2385a58a087.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0cd449e662a94d03e3d0a851",
+      "text": "Despite this, the management of patients remains problematic.",
+      "evidence_id": "ev_dd272fc570e0c2385a58a087",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd272fc570e0c2385a58a087"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "028f6cfe38808f053e831fa29604fdd3ea14cab5c7a96396bded9c42220a5a02",
+        "response_sha256": "8bc097755f5799057d338144d8cbe2e8df7ee6c94ecb529eb5cc56249c1d9372",
+        "started_at": "2026-09-28T10:36:55.215706+00:00",
+        "completed_at": "2026-09-28T10:36:55.801568+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 402,
+        "end_char": 463
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd272fc570e0c2385a58a087.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd272fc570e0c2385a58a087.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6c1e6d2da1adaebfe7c65e48",
+      "text": "The prevalence of hyponatraemia in widely different conditions and the fact that hyponatraemia is managed by clinicians with a broad variety of backgrounds have fostered diverse institution- and speciality-based approaches to diagnosis and treatment.",
+      "evidence_id": "ev_dd272fc570e0c2385a58a087",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd272fc570e0c2385a58a087"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "028f6cfe38808f053e831fa29604fdd3ea14cab5c7a96396bded9c42220a5a02",
+        "response_sha256": "8bc097755f5799057d338144d8cbe2e8df7ee6c94ecb529eb5cc56249c1d9372",
+        "started_at": "2026-09-28T10:36:55.215706+00:00",
+        "completed_at": "2026-09-28T10:36:55.801568+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 464,
+        "end_char": 714
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd272fc570e0c2385a58a087.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd272fc570e0c2385a58a087.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_23af9573b435f5b196bd9ddf",
+      "text": "To obtain a common and holistic view, the European Society of Intensive Care Medicine (ESICM), the European Society of Endocrinology (ESE) and the European Renal Association - European Dialysis and Transplant Association (ERA-EDTA), represented by European Renal Best Practice (ERBP), have developed the Clinical Practice Guideline on the diagnostic approach and treatment of hyponatraemia as a joint venture of three societies representing specialists with a natural interest in hyponatraemia.",
+      "evidence_id": "ev_dd272fc570e0c2385a58a087",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd272fc570e0c2385a58a087"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "028f6cfe38808f053e831fa29604fdd3ea14cab5c7a96396bded9c42220a5a02",
+        "response_sha256": "8bc097755f5799057d338144d8cbe2e8df7ee6c94ecb529eb5cc56249c1d9372",
+        "started_at": "2026-09-28T10:36:55.215706+00:00",
+        "completed_at": "2026-09-28T10:36:55.801568+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 715,
+        "end_char": 1209
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd272fc570e0c2385a58a087.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd272fc570e0c2385a58a087.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c54a23aa978a733cca58ce32",
+      "text": "In addition to a rigorous approach to methodology and evaluation, we were keen to ensure that the document focused on patient-important outcomes and included utility for clinicians involved in everyday practice.",
+      "evidence_id": "ev_dd272fc570e0c2385a58a087",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_dd272fc570e0c2385a58a087"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "028f6cfe38808f053e831fa29604fdd3ea14cab5c7a96396bded9c42220a5a02",
+        "response_sha256": "8bc097755f5799057d338144d8cbe2e8df7ee6c94ecb529eb5cc56249c1d9372",
+        "started_at": "2026-09-28T10:36:55.215706+00:00",
+        "completed_at": "2026-09-28T10:36:55.801568+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1210,
+        "end_char": 1421
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_dd272fc570e0c2385a58a087.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_dd272fc570e0c2385a58a087.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7d47f5ddf7fd2b93bbe6c2f7",
+      "text": "A total of 736 cases of hyponatremia [corrected] and SIADH associated with SSRI use were reported.",
+      "evidence_id": "ev_822bd998c25414010c0de989",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_822bd998c25414010c0de989"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "71985d4686795493bd004f7a8c51c59340edffd4a3a64db4126ac1d4e3dde525",
+        "response_sha256": "8487e2078b09cd211df7f2f11166a03f29f9ee42422a3800e318132d45bb09f8",
+        "started_at": "2026-09-28T10:36:55.811637+00:00",
+        "completed_at": "2026-09-28T10:36:56.392394+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 98
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_822bd998c25414010c0de989.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_822bd998c25414010c0de989.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1207e9667af24d537f272c50",
+      "text": "Fluoxetine was involved in 554 (75.3%) of the cases, paroxetine in 91 (12.4%), sertraline in 86 (11.7%) and fluvoxamine in 11 (1.5%).",
+      "evidence_id": "ev_822bd998c25414010c0de989",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_822bd998c25414010c0de989"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "71985d4686795493bd004f7a8c51c59340edffd4a3a64db4126ac1d4e3dde525",
+        "response_sha256": "8487e2078b09cd211df7f2f11166a03f29f9ee42422a3800e318132d45bb09f8",
+        "started_at": "2026-09-28T10:36:55.811637+00:00",
+        "completed_at": "2026-09-28T10:36:56.392394+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 99,
+        "end_char": 232
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_822bd998c25414010c0de989.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_822bd998c25414010c0de989.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d893db95aa799674a33cc91f",
+      "text": "Reports of 30 cases were published.",
+      "evidence_id": "ev_822bd998c25414010c0de989",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_822bd998c25414010c0de989"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "71985d4686795493bd004f7a8c51c59340edffd4a3a64db4126ac1d4e3dde525",
+        "response_sha256": "8487e2078b09cd211df7f2f11166a03f29f9ee42422a3800e318132d45bb09f8",
+        "started_at": "2026-09-28T10:36:55.811637+00:00",
+        "completed_at": "2026-09-28T10:36:56.392394+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 233,
+        "end_char": 268
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_822bd998c25414010c0de989.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_822bd998c25414010c0de989.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_95131cade567c72e9374f366",
+      "text": "The remaining 706 cases were reported to monitoring bodies and the pharmaceutical industry.",
+      "evidence_id": "ev_822bd998c25414010c0de989",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_822bd998c25414010c0de989"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "71985d4686795493bd004f7a8c51c59340edffd4a3a64db4126ac1d4e3dde525",
+        "response_sha256": "8487e2078b09cd211df7f2f11166a03f29f9ee42422a3800e318132d45bb09f8",
+        "started_at": "2026-09-28T10:36:55.811637+00:00",
+        "completed_at": "2026-09-28T10:36:56.392394+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 269,
+        "end_char": 360
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_822bd998c25414010c0de989.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_822bd998c25414010c0de989.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_75f0e02b6e98411d3af94d79",
+      "text": "According to information in the published reports, the median time to onset of hyponatremia was 13 days (range 3 to 120 days).",
+      "evidence_id": "ev_822bd998c25414010c0de989",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_822bd998c25414010c0de989"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "71985d4686795493bd004f7a8c51c59340edffd4a3a64db4126ac1d4e3dde525",
+        "response_sha256": "8487e2078b09cd211df7f2f11166a03f29f9ee42422a3800e318132d45bb09f8",
+        "started_at": "2026-09-28T10:36:55.811637+00:00",
+        "completed_at": "2026-09-28T10:36:56.392394+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 361,
+        "end_char": 487
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_822bd998c25414010c0de989.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_822bd998c25414010c0de989.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_07eaa6fe01d420f029e79aeb",
+      "text": "Most (83%) of the published cases involved patients 65 years of age or more, as compared with 74% of the unpublished cases.",
+      "evidence_id": "ev_822bd998c25414010c0de989",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_822bd998c25414010c0de989"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "71985d4686795493bd004f7a8c51c59340edffd4a3a64db4126ac1d4e3dde525",
+        "response_sha256": "8487e2078b09cd211df7f2f11166a03f29f9ee42422a3800e318132d45bb09f8",
+        "started_at": "2026-09-28T10:36:55.811637+00:00",
+        "completed_at": "2026-09-28T10:36:56.392394+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 488,
+        "end_char": 611
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_822bd998c25414010c0de989.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_822bd998c25414010c0de989.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c5e375aa351c3890df01209a",
+      "text": "Hyponatraemia, defined as a serum sodium concentration <135",
+      "evidence_id": "ev_ec941ad80d8afbad029c0dbd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ec941ad80d8afbad029c0dbd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "afb6fcc4f5b90b0a8409595df2a8ca5adab23854e7c01105abffc3416c601160",
+        "response_sha256": "706fff9b893606706c1957aae25b3c60adbc04166d23d7c1819dbcc3b88e4aad",
+        "started_at": "2026-09-28T10:36:56.403352+00:00",
+        "completed_at": "2026-09-28T10:36:56.968451+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 59
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ec941ad80d8afbad029c0dbd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ec941ad80d8afbad029c0dbd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7047e251ca252a2494450ac6",
+      "text": "mmol/l, is the most common disorder of body fluid and electrolyte balance encountered in clinical practice.",
+      "evidence_id": "ev_ec941ad80d8afbad029c0dbd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ec941ad80d8afbad029c0dbd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "afb6fcc4f5b90b0a8409595df2a8ca5adab23854e7c01105abffc3416c601160",
+        "response_sha256": "706fff9b893606706c1957aae25b3c60adbc04166d23d7c1819dbcc3b88e4aad",
+        "started_at": "2026-09-28T10:36:56.403352+00:00",
+        "completed_at": "2026-09-28T10:36:56.968451+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 60,
+        "end_char": 167
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ec941ad80d8afbad029c0dbd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ec941ad80d8afbad029c0dbd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5d6bc8b454f92a91353e518a",
+      "text": "It can lead to a wide spectrum of clinical symptoms, from subtle to severe or even life threatening, and is associated with increased mortality, morbidity and length of hospital stay in patients presenting with a range of conditions.",
+      "evidence_id": "ev_ec941ad80d8afbad029c0dbd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ec941ad80d8afbad029c0dbd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "afb6fcc4f5b90b0a8409595df2a8ca5adab23854e7c01105abffc3416c601160",
+        "response_sha256": "706fff9b893606706c1957aae25b3c60adbc04166d23d7c1819dbcc3b88e4aad",
+        "started_at": "2026-09-28T10:36:56.403352+00:00",
+        "completed_at": "2026-09-28T10:36:56.968451+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 168,
+        "end_char": 401
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ec941ad80d8afbad029c0dbd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ec941ad80d8afbad029c0dbd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d069c367301e8341412c84d9",
+      "text": "Despite this, the management of patients remains problematic.",
+      "evidence_id": "ev_ec941ad80d8afbad029c0dbd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ec941ad80d8afbad029c0dbd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "afb6fcc4f5b90b0a8409595df2a8ca5adab23854e7c01105abffc3416c601160",
+        "response_sha256": "706fff9b893606706c1957aae25b3c60adbc04166d23d7c1819dbcc3b88e4aad",
+        "started_at": "2026-09-28T10:36:56.403352+00:00",
+        "completed_at": "2026-09-28T10:36:56.968451+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 402,
+        "end_char": 463
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ec941ad80d8afbad029c0dbd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ec941ad80d8afbad029c0dbd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_633e6d195e08a34a5a80915b",
+      "text": "The prevalence of hyponatraemia in widely different conditions and the fact that hyponatraemia is managed by clinicians with a broad variety of backgrounds have fostered diverse institution- and speciality-based approaches to diagnosis and treatment.",
+      "evidence_id": "ev_ec941ad80d8afbad029c0dbd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ec941ad80d8afbad029c0dbd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "afb6fcc4f5b90b0a8409595df2a8ca5adab23854e7c01105abffc3416c601160",
+        "response_sha256": "706fff9b893606706c1957aae25b3c60adbc04166d23d7c1819dbcc3b88e4aad",
+        "started_at": "2026-09-28T10:36:56.403352+00:00",
+        "completed_at": "2026-09-28T10:36:56.968451+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 464,
+        "end_char": 714
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ec941ad80d8afbad029c0dbd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ec941ad80d8afbad029c0dbd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_57fd1150cb886d347bc6ee85",
+      "text": "To obtain a common and holistic view, the European Society of Intensive Care Medicine (ESICM), the European Society of Endocrinology (ESE) and the European Renal Association - European Dialysis and Transplant Association (ERA-EDTA), represented by European Renal Best Practice (ERBP), have developed the Clinical Practice Guideline on the diagnostic approach and treatment of hyponatraemia as a joint venture of three societies representing specialists with a natural interest in hyponatraemia.",
+      "evidence_id": "ev_ec941ad80d8afbad029c0dbd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ec941ad80d8afbad029c0dbd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "afb6fcc4f5b90b0a8409595df2a8ca5adab23854e7c01105abffc3416c601160",
+        "response_sha256": "706fff9b893606706c1957aae25b3c60adbc04166d23d7c1819dbcc3b88e4aad",
+        "started_at": "2026-09-28T10:36:56.403352+00:00",
+        "completed_at": "2026-09-28T10:36:56.968451+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 715,
+        "end_char": 1209
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ec941ad80d8afbad029c0dbd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ec941ad80d8afbad029c0dbd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7d1a9a598bfee84cf0355f97",
+      "text": "In addition to a rigorous approach to methodology and evaluation, we were keen to ensure that the document focused on patient-important outcomes and included utility for clinicians involved in everyday practice.",
+      "evidence_id": "ev_ec941ad80d8afbad029c0dbd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_ec941ad80d8afbad029c0dbd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "afb6fcc4f5b90b0a8409595df2a8ca5adab23854e7c01105abffc3416c601160",
+        "response_sha256": "706fff9b893606706c1957aae25b3c60adbc04166d23d7c1819dbcc3b88e4aad",
+        "started_at": "2026-09-28T10:36:56.403352+00:00",
+        "completed_at": "2026-09-28T10:36:56.968451+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1210,
+        "end_char": 1421
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_ec941ad80d8afbad029c0dbd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_ec941ad80d8afbad029c0dbd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b15b8f63f769a23f836bb041",
+      "text": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%.",
+      "evidence_id": "ev_e1f9ec5eb8c7d8de6f9d32e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e1f9ec5eb8c7d8de6f9d32e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "abd994d4c87a04b8e0832a6080b443cd39cd7d3ed557e8bafd6d299e27738df3",
+        "response_sha256": "55677db876869d1154b8d3244ef8cac41d8cf85a3ec33d1ff7b0d39ceab0cbee",
+        "started_at": "2026-09-28T10:36:56.972690+00:00",
+        "completed_at": "2026-09-28T10:36:57.664591+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 215
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f426a7d7de203a2359d5f2fc",
+      "text": "Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration.",
+      "evidence_id": "ev_e1f9ec5eb8c7d8de6f9d32e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e1f9ec5eb8c7d8de6f9d32e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "abd994d4c87a04b8e0832a6080b443cd39cd7d3ed557e8bafd6d299e27738df3",
+        "response_sha256": "55677db876869d1154b8d3244ef8cac41d8cf85a3ec33d1ff7b0d39ceab0cbee",
+        "started_at": "2026-09-28T10:36:56.972690+00:00",
+        "completed_at": "2026-09-28T10:36:57.664591+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 216,
+        "end_char": 403
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1283dc115c0d93946aac65e2",
+      "text": "In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued.",
+      "evidence_id": "ev_e1f9ec5eb8c7d8de6f9d32e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e1f9ec5eb8c7d8de6f9d32e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "abd994d4c87a04b8e0832a6080b443cd39cd7d3ed557e8bafd6d299e27738df3",
+        "response_sha256": "55677db876869d1154b8d3244ef8cac41d8cf85a3ec33d1ff7b0d39ceab0cbee",
+        "started_at": "2026-09-28T10:36:56.972690+00:00",
+        "completed_at": "2026-09-28T10:36:57.664591+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 404,
+        "end_char": 548
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_327cbfcb6902775874959e14",
+      "text": "The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH.",
+      "evidence_id": "ev_e1f9ec5eb8c7d8de6f9d32e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e1f9ec5eb8c7d8de6f9d32e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "abd994d4c87a04b8e0832a6080b443cd39cd7d3ed557e8bafd6d299e27738df3",
+        "response_sha256": "55677db876869d1154b8d3244ef8cac41d8cf85a3ec33d1ff7b0d39ceab0cbee",
+        "started_at": "2026-09-28T10:36:56.972690+00:00",
+        "completed_at": "2026-09-28T10:36:57.664591+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 549,
+        "end_char": 648
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_51c40bc813e26c64695f9c4a",
+      "text": "Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic.",
+      "evidence_id": "ev_e1f9ec5eb8c7d8de6f9d32e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e1f9ec5eb8c7d8de6f9d32e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "abd994d4c87a04b8e0832a6080b443cd39cd7d3ed557e8bafd6d299e27738df3",
+        "response_sha256": "55677db876869d1154b8d3244ef8cac41d8cf85a3ec33d1ff7b0d39ceab0cbee",
+        "started_at": "2026-09-28T10:36:56.972690+00:00",
+        "completed_at": "2026-09-28T10:36:57.664591+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 649,
+        "end_char": 787
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_bc3605ea5deea01b489934f8",
+      "text": "More severe cases may be treated with higher doses of loop diuretics and hypertonic saline.",
+      "evidence_id": "ev_e1f9ec5eb8c7d8de6f9d32e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e1f9ec5eb8c7d8de6f9d32e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "abd994d4c87a04b8e0832a6080b443cd39cd7d3ed557e8bafd6d299e27738df3",
+        "response_sha256": "55677db876869d1154b8d3244ef8cac41d8cf85a3ec33d1ff7b0d39ceab0cbee",
+        "started_at": "2026-09-28T10:36:56.972690+00:00",
+        "completed_at": "2026-09-28T10:36:57.664591+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 788,
+        "end_char": 879
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fef60abdfa3c706ae7ef8788",
+      "text": "There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class.",
+      "evidence_id": "ev_e1f9ec5eb8c7d8de6f9d32e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e1f9ec5eb8c7d8de6f9d32e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "abd994d4c87a04b8e0832a6080b443cd39cd7d3ed557e8bafd6d299e27738df3",
+        "response_sha256": "55677db876869d1154b8d3244ef8cac41d8cf85a3ec33d1ff7b0d39ceab0cbee",
+        "started_at": "2026-09-28T10:36:56.972690+00:00",
+        "completed_at": "2026-09-28T10:36:57.664591+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 880,
+        "end_char": 1021
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6b475216544885ac75a6594e",
+      "text": "In some, but not all, cases hyponatremia recurred.",
+      "evidence_id": "ev_e1f9ec5eb8c7d8de6f9d32e8",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_e1f9ec5eb8c7d8de6f9d32e8"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "abd994d4c87a04b8e0832a6080b443cd39cd7d3ed557e8bafd6d299e27738df3",
+        "response_sha256": "55677db876869d1154b8d3244ef8cac41d8cf85a3ec33d1ff7b0d39ceab0cbee",
+        "started_at": "2026-09-28T10:36:56.972690+00:00",
+        "completed_at": "2026-09-28T10:36:57.664591+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1022,
+        "end_char": 1072
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_e1f9ec5eb8c7d8de6f9d32e8.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_360167ebe8fe1311cdf12bd7",
+      "text": "Elderly people may be at increased risk for hyponatremia associated with SSRI use.",
+      "evidence_id": "ev_c71e34ad38973cfb9653b639",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c71e34ad38973cfb9653b639"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "430c2fb0439ed6bb0073cf51b04c113a6411c67975a7e2a03d42ba444c400ffd",
+        "response_sha256": "d877cb184bf2335f83ef9f587cd9280f99a07073b69b16f6e253d6d92fe5d892",
+        "started_at": "2026-09-28T10:36:57.673494+00:00",
+        "completed_at": "2026-09-28T10:36:58.303690+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 82
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c71e34ad38973cfb9653b639.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c71e34ad38973cfb9653b639.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_98ad001b65ee9886abc7207f",
+      "text": "Physicians caring for elderly patients should be aware of this potentially serious but reversible adverse effect.",
+      "evidence_id": "ev_c71e34ad38973cfb9653b639",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c71e34ad38973cfb9653b639"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "430c2fb0439ed6bb0073cf51b04c113a6411c67975a7e2a03d42ba444c400ffd",
+        "response_sha256": "d877cb184bf2335f83ef9f587cd9280f99a07073b69b16f6e253d6d92fe5d892",
+        "started_at": "2026-09-28T10:36:57.673494+00:00",
+        "completed_at": "2026-09-28T10:36:58.303690+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 83,
+        "end_char": 196
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c71e34ad38973cfb9653b639.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c71e34ad38973cfb9653b639.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0cc057c42037d04721cfbf61",
+      "text": "Further research is required to determine the incidence of this adverse effect, the relative risk of hyponatremia and SIADH in different age groups and the risk associated with different SSRI drugs.",
+      "evidence_id": "ev_c71e34ad38973cfb9653b639",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_c71e34ad38973cfb9653b639"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "430c2fb0439ed6bb0073cf51b04c113a6411c67975a7e2a03d42ba444c400ffd",
+        "response_sha256": "d877cb184bf2335f83ef9f587cd9280f99a07073b69b16f6e253d6d92fe5d892",
+        "started_at": "2026-09-28T10:36:57.673494+00:00",
+        "completed_at": "2026-09-28T10:36:58.303690+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 197,
+        "end_char": 395
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_c71e34ad38973cfb9653b639.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_c71e34ad38973cfb9653b639.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9a836d7f8705edbc49fc892b",
+      "text": "The syndrome of inappropriate antidiuretic hormone secretion (SIADH) is the most frequent cause of hyponatremia in a hospital setting.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 134
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0420c5327878950dd7d2bb17",
+      "text": "However, detailed protocols and algorithms for its management are lacking.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 135,
+        "end_char": 209
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c37d858c79cc2b3db5794d39",
+      "text": "Our objective was to develop 2 consensus algorithms for the therapy of hyponatremia due to SIADH in hospitalized patients.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 210,
+        "end_char": 332
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2f6afadafc19420f0181f30d",
+      "text": "A multidisciplinary group made up of 2 endocrinologists, 2 nephrologists, 2 internists, and one hospital pharmacist held meetings over the period of a year.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 333,
+        "end_char": 489
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3082cb39ab209b9f3bcae07d",
+      "text": "The group worked under the auspices of the European Hyponatremia Network and the corresponding Spanish medical societies.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 490,
+        "end_char": 611
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_539a15ef401b1c970f1e3f00",
+      "text": "Therapeutic proposals were based on widely-accepted recommendations, expert opinion and consensus guidelines, as well as on the authors' personal experience.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 612,
+        "end_char": 769
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2dca5a39e82b7468d9274d88",
+      "text": "Two algorithms were developed.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 770,
+        "end_char": 800
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0a37aa1d62a1c5e220e2c447",
+      "text": "Algorithm 1 addresses acute correction of hyponatremia posing as a medical emergency, and is applicable to both severe euvolemic and hypovolemic hyponatremia.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 801,
+        "end_char": 959
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_979ccf387012ee5d560db3f0",
+      "text": "The mainstay of this algorithm is the iv use of 3% hypertonic saline solution.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 960,
+        "end_char": 1038
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f8af9dfed800205516178a4d",
+      "text": "Specific infusion rates are proposed, as are steps to avoid or reverse overcorrection of serum sodium levels.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1039,
+        "end_char": 1148
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0d40aecbde9b3b76bf9f5633",
+      "text": "Algorithm 2 is directed to the therapy of SIADH-induced mild or moderate, non-acute hyponatremia.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1149,
+        "end_char": 1246
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ed331d5cba9701fbdc251bf9",
+      "text": "It addresses when and how to use fluid restriction, solute, furosemide, and tolvaptan to achieve eunatremia in patients with SIADH.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1247,
+        "end_char": 1378
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_50a55125f99bace1d05db059",
+      "text": "Two complementary strategies were elaborated to treat SIADH-induced hyponatremia in an attempt to increase awareness of its importance, simplify its therapy, and improve prognosis.",
+      "evidence_id": "ev_bae29fe01aaebdaf48e52de2",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bae29fe01aaebdaf48e52de2"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b2981ba7c5af9c87bd917122bab8bb41fdbe254fa8a87c2328a6c5e94631d6a3",
+        "response_sha256": "96d003a3d42bd2270815bee9b2b6ca01f10010f37189b08f0827351708891ef9",
+        "started_at": "2026-09-28T10:36:58.313529+00:00",
+        "completed_at": "2026-09-28T10:36:58.976808+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1379,
+        "end_char": 1559
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bae29fe01aaebdaf48e52de2.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bae29fe01aaebdaf48e52de2.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b46613b20fd2b0fa5b8d5a16",
+      "text": "Hyponatremia developed in 9 (12%) of the 75 patients after initiation of paroxetine treatment.",
+      "evidence_id": "ev_a69f02c36dcc0bdc8bf5f006",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a69f02c36dcc0bdc8bf5f006"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "7de5779f78926b443222b622e96c21e8fefd72f690a5e06e9ba7e2286a021354",
+        "response_sha256": "85440fb5d86b1f4018d685cbd30880ae690bef70179ef112516814e5fbab543b",
+        "started_at": "2026-09-28T10:36:58.980965+00:00",
+        "completed_at": "2026-09-28T10:36:59.590975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 94
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a69f02c36dcc0bdc8bf5f006.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a69f02c36dcc0bdc8bf5f006.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_39e2a802e66d020ec6276054",
+      "text": "Mean +/- SD time to development of hyponatremia was 9.3 +/- 4.7 days (median, 9 days; range, 1-14 days; n = 8).",
+      "evidence_id": "ev_a69f02c36dcc0bdc8bf5f006",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a69f02c36dcc0bdc8bf5f006"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "7de5779f78926b443222b622e96c21e8fefd72f690a5e06e9ba7e2286a021354",
+        "response_sha256": "85440fb5d86b1f4018d685cbd30880ae690bef70179ef112516814e5fbab543b",
+        "started_at": "2026-09-28T10:36:58.980965+00:00",
+        "completed_at": "2026-09-28T10:36:59.590975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 95,
+        "end_char": 206
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a69f02c36dcc0bdc8bf5f006.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a69f02c36dcc0bdc8bf5f006.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2f278ae607127aee04a9ab28",
+      "text": "In the multivariate regression, lower body mass index and lower baseline plasma sodium level (<138 mEq/L) were significant risk factors for the development of hyponatremia in these patients.",
+      "evidence_id": "ev_a69f02c36dcc0bdc8bf5f006",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a69f02c36dcc0bdc8bf5f006"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-571_170-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "7de5779f78926b443222b622e96c21e8fefd72f690a5e06e9ba7e2286a021354",
+        "response_sha256": "85440fb5d86b1f4018d685cbd30880ae690bef70179ef112516814e5fbab543b",
+        "started_at": "2026-09-28T10:36:58.980965+00:00",
+        "completed_at": "2026-09-28T10:36:59.590975+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 207,
+        "end_char": 397
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a69f02c36dcc0bdc8bf5f006.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a69f02c36dcc0bdc8bf5f006.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_eaaea71dc89265461c9d6588",
+      "text": "A 75-year-old woman on sertraline treatment who comes to the emergency department with confusional symptoms.",
+      "evidence_id": null,
+      "clinical_case_id": "571_170",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:24:37.715410+00:00",
+        "completed_at": "2026-10-03T19:24:38.522803+00:00",
+        "elapsed_seconds": 0.807,
+        "input_sha256": "234f7836d90d56ab4dae35393121bc5a7694443a826e66380e18382aeb612b9a",
+        "response_sha256": "21c035a2c9450dcfa13c7fab34357a72684a689e4df70ae2714994fdb75a483f",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 108
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_27111cf2164b34388e0388b7",
+      "text": "There is no evidence of edema and blood pressure is 130/70.",
+      "evidence_id": null,
+      "clinical_case_id": "571_170",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:24:37.715410+00:00",
+        "completed_at": "2026-10-03T19:24:38.522803+00:00",
+        "elapsed_seconds": 0.807,
+        "input_sha256": "234f7836d90d56ab4dae35393121bc5a7694443a826e66380e18382aeb612b9a",
+        "response_sha256": "21c035a2c9450dcfa13c7fab34357a72684a689e4df70ae2714994fdb75a483f",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 109,
+        "end_char": 168
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_36c5082af0f84b43ab40ba85",
+      "text": "The blood test shows Na 126 mEq/l and K 4 mEq/l, natriuria is 45 mEq/l and diuretic intake has been ruled out.",
+      "evidence_id": null,
+      "clinical_case_id": "571_170",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:24:37.715410+00:00",
+        "completed_at": "2026-10-03T19:24:38.522803+00:00",
+        "elapsed_seconds": 0.807,
+        "input_sha256": "234f7836d90d56ab4dae35393121bc5a7694443a826e66380e18382aeb612b9a",
+        "response_sha256": "21c035a2c9450dcfa13c7fab34357a72684a689e4df70ae2714994fdb75a483f",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 169,
+        "end_char": 279
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

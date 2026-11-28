@@ -1,0 +1,14 @@
+{
+  "case_id": "50_160",
+  "evidence_id": "ev_a1232d3af30af025bed4d44e",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 5-year-old girl, completely asymptomatic, who comes to the pediatrician for a regular check-up.\nShe consults because her mother was operated on for a thyroid tumor and a grandmother died 10 years ago from a pheochromocytoma.\n\nClinical question:\nThe priority therapeutic attitude we will adopt will be:\n\nEvidence passage:\nObjective Genetic diagnosis available since 1993 established germinal mutations of the RET proto-oncogene at codon 634 as the main cause of inherited medullary thyroid carcinoma (MTC). International guidelines established in 1999 recommend that children with such mutations undergo a total thyroidectomy before age 5, with unspecified cervical neck dissection. Since 1993, only 41 of 275 thyroidectomies reported in RET 634 children were performed before age 5 (15%). The aim of this study was to evaluate the implementation of these guidelines in a single centre. Design and patients Genetic diagnosis was proposed to the parents of all eight children born after 1992 from two RET 634 families. Total thyroidectomy was proposed before age 5 if the child carried a mutation. Results Genetic diagnosis was performed in all the children (aged 1-3) and thyroidectomy in the five who carried a mutation (aged 2-5). Cervical lymph node dissection varied from lymphadenectomy of central and lateral compartments in the eldest child to pickings in the youngest. There was no permanent hypoparathyroidism or recurrent nerve paralysis. C-cell hyperplasia, medullary thyroid carcinoma and lymph node metastasis were present in 5/5, 3/5 and 0/5, respectively. Undetectable pentagastrin-stimulated CT levels were achieved and maintained postoperatively in all five children (average follow-up 3.6 years). Conclusions MEN 2 guidelines on thyroidectomy can be efficiently and safely implemented by a multidisciplinary team operating in a single centre. The lack of guidelines on cervical neck dissection remains a problem; this could be solved by determining an age under which this procedure would be deemed unnecessary.\n",
+  "prompt_sha256": "bb7f4ac434e0f86c43dff2899db627040c93ec1e2dbc8d244b0c083cbe380adc",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQyVeyv0mZk3j4WNhOuAFykPqhc",
+  "timestamp": "2026-10-07T19:17:40.852317+00:00",
+  "elapsed_seconds": 0.902,
+  "gold_opened": false
+}

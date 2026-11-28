@@ -1,0 +1,681 @@
+{
+  "schema_version": "1.0",
+  "claims": [
+    {
+      "claim_id": "cl_1889382b301712ef8ac983b3",
+      "evidence_id": "ev_539283692185227f2b7e8651",
+      "span_id": "sp_baffbfc5f7e4afc478901039",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 116,
+        "text": "A 47-year-old Middle Eastern female presented with symptoms including shortness of breath, chest pain, and weakness."
+      },
+      "passage_text": "A 47-year-old Middle Eastern female presented with symptoms including shortness of breath, chest pain, and weakness. Physical examination revealed pallor, pale conjunctiva, icteric sclera, tachycardia, and tachypnea. She was diagnosed with Evans syndrome owing to hemolytic anemia, thrombocytopenia, and a positive Coombs test, where initial resistance to treatment prompted intensive therapy with methylprednisolone, intravenous immunoglobulin, and rituximab. Subsequent identification of systemic lupus erythematosus on the basis of positive anti-nuclear antibodies and anti-double-stranded deoxyribonucleic acid antibodies led to treatment with mycophenolate mofetil and hydroxychloroquine. Further evaluations uncovered Hashimoto's thyroiditis and pernicious anemia, necessitating thyroxine supplementation and vitamin B12 injections.",
+      "document": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "content_type": "abstract",
+        "section": "CASE PRESENTATION",
+        "publication_year": "2024",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "doi": "10.1186/s13256-024-05002-3",
+        "pmid": "39732732",
+        "pmcid": "PMC11682623"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+          "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Caso clínico de LES con anemia hemolítica autoinmune Coombs positiva y coexistencia de anemia perniciosa tratada con vitamina B12; relevante para diferenciar hemólisis autoinmune versus deficiencia de B12 en LES, aunque la evidencia es anecdótica."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-597_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5c57967843054dc6409a9d739523069a7166e05146a204f852c3d0798c215674",
+        "response_sha256": "b959050e601237ecdefb206535ba85103ccf1031b073b3db6f166e73eef446e8",
+        "started_at": "2026-09-28T12:22:28.325215+00:00",
+        "completed_at": "2026-09-28T12:22:28.920341+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_74692c6aafb70ec88be4c35c",
+      "evidence_id": "ev_539283692185227f2b7e8651",
+      "span_id": "sp_58f3f5c7a70dabce4186c316",
+      "source_span": {
+        "start_char": 117,
+        "end_char": 216,
+        "text": "Physical examination revealed pallor, pale conjunctiva, icteric sclera, tachycardia, and tachypnea."
+      },
+      "passage_text": "A 47-year-old Middle Eastern female presented with symptoms including shortness of breath, chest pain, and weakness. Physical examination revealed pallor, pale conjunctiva, icteric sclera, tachycardia, and tachypnea. She was diagnosed with Evans syndrome owing to hemolytic anemia, thrombocytopenia, and a positive Coombs test, where initial resistance to treatment prompted intensive therapy with methylprednisolone, intravenous immunoglobulin, and rituximab. Subsequent identification of systemic lupus erythematosus on the basis of positive anti-nuclear antibodies and anti-double-stranded deoxyribonucleic acid antibodies led to treatment with mycophenolate mofetil and hydroxychloroquine. Further evaluations uncovered Hashimoto's thyroiditis and pernicious anemia, necessitating thyroxine supplementation and vitamin B12 injections.",
+      "document": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "content_type": "abstract",
+        "section": "CASE PRESENTATION",
+        "publication_year": "2024",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "doi": "10.1186/s13256-024-05002-3",
+        "pmid": "39732732",
+        "pmcid": "PMC11682623"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+          "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Caso clínico de LES con anemia hemolítica autoinmune Coombs positiva y coexistencia de anemia perniciosa tratada con vitamina B12; relevante para diferenciar hemólisis autoinmune versus deficiencia de B12 en LES, aunque la evidencia es anecdótica."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-597_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5c57967843054dc6409a9d739523069a7166e05146a204f852c3d0798c215674",
+        "response_sha256": "b959050e601237ecdefb206535ba85103ccf1031b073b3db6f166e73eef446e8",
+        "started_at": "2026-09-28T12:22:28.325215+00:00",
+        "completed_at": "2026-09-28T12:22:28.920341+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_cbfd5a7edd021669894efa13",
+      "evidence_id": "ev_539283692185227f2b7e8651",
+      "span_id": "sp_69db982d2f218b8756d12821",
+      "source_span": {
+        "start_char": 217,
+        "end_char": 460,
+        "text": "She was diagnosed with Evans syndrome owing to hemolytic anemia, thrombocytopenia, and a positive Coombs test, where initial resistance to treatment prompted intensive therapy with methylprednisolone, intravenous immunoglobulin, and rituximab."
+      },
+      "passage_text": "A 47-year-old Middle Eastern female presented with symptoms including shortness of breath, chest pain, and weakness. Physical examination revealed pallor, pale conjunctiva, icteric sclera, tachycardia, and tachypnea. She was diagnosed with Evans syndrome owing to hemolytic anemia, thrombocytopenia, and a positive Coombs test, where initial resistance to treatment prompted intensive therapy with methylprednisolone, intravenous immunoglobulin, and rituximab. Subsequent identification of systemic lupus erythematosus on the basis of positive anti-nuclear antibodies and anti-double-stranded deoxyribonucleic acid antibodies led to treatment with mycophenolate mofetil and hydroxychloroquine. Further evaluations uncovered Hashimoto's thyroiditis and pernicious anemia, necessitating thyroxine supplementation and vitamin B12 injections.",
+      "document": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "content_type": "abstract",
+        "section": "CASE PRESENTATION",
+        "publication_year": "2024",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "doi": "10.1186/s13256-024-05002-3",
+        "pmid": "39732732",
+        "pmcid": "PMC11682623"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+          "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Caso clínico de LES con anemia hemolítica autoinmune Coombs positiva y coexistencia de anemia perniciosa tratada con vitamina B12; relevante para diferenciar hemólisis autoinmune versus deficiencia de B12 en LES, aunque la evidencia es anecdótica."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-597_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5c57967843054dc6409a9d739523069a7166e05146a204f852c3d0798c215674",
+        "response_sha256": "b959050e601237ecdefb206535ba85103ccf1031b073b3db6f166e73eef446e8",
+        "started_at": "2026-09-28T12:22:28.325215+00:00",
+        "completed_at": "2026-09-28T12:22:28.920341+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_cdfd0f63d313de155a1edfee",
+      "evidence_id": "ev_539283692185227f2b7e8651",
+      "span_id": "sp_203f2fca4f007fbbd5e02615",
+      "source_span": {
+        "start_char": 461,
+        "end_char": 693,
+        "text": "Subsequent identification of systemic lupus erythematosus on the basis of positive anti-nuclear antibodies and anti-double-stranded deoxyribonucleic acid antibodies led to treatment with mycophenolate mofetil and hydroxychloroquine."
+      },
+      "passage_text": "A 47-year-old Middle Eastern female presented with symptoms including shortness of breath, chest pain, and weakness. Physical examination revealed pallor, pale conjunctiva, icteric sclera, tachycardia, and tachypnea. She was diagnosed with Evans syndrome owing to hemolytic anemia, thrombocytopenia, and a positive Coombs test, where initial resistance to treatment prompted intensive therapy with methylprednisolone, intravenous immunoglobulin, and rituximab. Subsequent identification of systemic lupus erythematosus on the basis of positive anti-nuclear antibodies and anti-double-stranded deoxyribonucleic acid antibodies led to treatment with mycophenolate mofetil and hydroxychloroquine. Further evaluations uncovered Hashimoto's thyroiditis and pernicious anemia, necessitating thyroxine supplementation and vitamin B12 injections.",
+      "document": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "content_type": "abstract",
+        "section": "CASE PRESENTATION",
+        "publication_year": "2024",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "doi": "10.1186/s13256-024-05002-3",
+        "pmid": "39732732",
+        "pmcid": "PMC11682623"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+          "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Caso clínico de LES con anemia hemolítica autoinmune Coombs positiva y coexistencia de anemia perniciosa tratada con vitamina B12; relevante para diferenciar hemólisis autoinmune versus deficiencia de B12 en LES, aunque la evidencia es anecdótica."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-597_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5c57967843054dc6409a9d739523069a7166e05146a204f852c3d0798c215674",
+        "response_sha256": "b959050e601237ecdefb206535ba85103ccf1031b073b3db6f166e73eef446e8",
+        "started_at": "2026-09-28T12:22:28.325215+00:00",
+        "completed_at": "2026-09-28T12:22:28.920341+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_f0c70c53c620d91b8e08c6fc",
+      "evidence_id": "ev_539283692185227f2b7e8651",
+      "span_id": "sp_3c1e1dcc6292503f60d52d95",
+      "source_span": {
+        "start_char": 694,
+        "end_char": 838,
+        "text": "Further evaluations uncovered Hashimoto's thyroiditis and pernicious anemia, necessitating thyroxine supplementation and vitamin B12 injections."
+      },
+      "passage_text": "A 47-year-old Middle Eastern female presented with symptoms including shortness of breath, chest pain, and weakness. Physical examination revealed pallor, pale conjunctiva, icteric sclera, tachycardia, and tachypnea. She was diagnosed with Evans syndrome owing to hemolytic anemia, thrombocytopenia, and a positive Coombs test, where initial resistance to treatment prompted intensive therapy with methylprednisolone, intravenous immunoglobulin, and rituximab. Subsequent identification of systemic lupus erythematosus on the basis of positive anti-nuclear antibodies and anti-double-stranded deoxyribonucleic acid antibodies led to treatment with mycophenolate mofetil and hydroxychloroquine. Further evaluations uncovered Hashimoto's thyroiditis and pernicious anemia, necessitating thyroxine supplementation and vitamin B12 injections.",
+      "document": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "content_type": "abstract",
+        "section": "CASE PRESENTATION",
+        "publication_year": "2024",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "doi": "10.1186/s13256-024-05002-3",
+        "pmid": "39732732",
+        "pmcid": "PMC11682623"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+          "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 3,
+          "reason": "Caso clínico de LES con anemia hemolítica autoinmune Coombs positiva y coexistencia de anemia perniciosa tratada con vitamina B12; relevante para diferenciar hemólisis autoinmune versus deficiencia de B12 en LES, aunque la evidencia es anecdótica."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-597_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5c57967843054dc6409a9d739523069a7166e05146a204f852c3d0798c215674",
+        "response_sha256": "b959050e601237ecdefb206535ba85103ccf1031b073b3db6f166e73eef446e8",
+        "started_at": "2026-09-28T12:22:28.325215+00:00",
+        "completed_at": "2026-09-28T12:22:28.920341+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_9d87ebbe12eb10c1d8be42d2",
+      "evidence_id": "ev_b271a6268d075b4acb594f08",
+      "span_id": "sp_d526c4feb979f3c8d7f1f549",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 106,
+        "text": "Hematologic abnormalities play a crucial role in the diagnostic framework of systemic lupus erythematosus."
+      },
+      "passage_text": "Hematologic abnormalities play a crucial role in the diagnostic framework of systemic lupus erythematosus. This case highlights a patient initially diagnosed with Evans syndrome, revealing an underlying systemic lupus erythematosus. The presentation underscores the significance of hematologic manifestations as integral components of the diagnostic framework for autoimmune diseases, emphasizing the intricate relationship between Evans syndrome and systemic lupus erythematosus.",
+      "document": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "content_type": "abstract",
+        "section": "CONCLUSION",
+        "publication_year": "2024",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "doi": "10.1186/s13256-024-05002-3",
+        "pmid": "39732732",
+        "pmcid": "PMC11682623"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+          "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Resumen enfatiza manifestaciones hematológicas en LES y relación con Evans; aporta contexto sobre anemia hemolítica autoinmune, sin comparación sistemática con déficit de B12 ni enfoque diagnóstico detallado."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-597_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "61bf12d5295bdd4199b0c48d197b98991cb88ab6fb53a8200599ab5a881f767f",
+        "response_sha256": "c9a9188486a1381823e87c8de813bc640c8a603fd17c38afaf63bd575957d444",
+        "started_at": "2026-09-28T12:22:28.926168+00:00",
+        "completed_at": "2026-09-28T12:22:29.447505+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_1da9f155494b92290f134703",
+      "evidence_id": "ev_b271a6268d075b4acb594f08",
+      "span_id": "sp_5b0f844183a58c156102dfba",
+      "source_span": {
+        "start_char": 107,
+        "end_char": 232,
+        "text": "This case highlights a patient initially diagnosed with Evans syndrome, revealing an underlying systemic lupus erythematosus."
+      },
+      "passage_text": "Hematologic abnormalities play a crucial role in the diagnostic framework of systemic lupus erythematosus. This case highlights a patient initially diagnosed with Evans syndrome, revealing an underlying systemic lupus erythematosus. The presentation underscores the significance of hematologic manifestations as integral components of the diagnostic framework for autoimmune diseases, emphasizing the intricate relationship between Evans syndrome and systemic lupus erythematosus.",
+      "document": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "content_type": "abstract",
+        "section": "CONCLUSION",
+        "publication_year": "2024",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "doi": "10.1186/s13256-024-05002-3",
+        "pmid": "39732732",
+        "pmcid": "PMC11682623"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+          "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Resumen enfatiza manifestaciones hematológicas en LES y relación con Evans; aporta contexto sobre anemia hemolítica autoinmune, sin comparación sistemática con déficit de B12 ni enfoque diagnóstico detallado."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-597_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "61bf12d5295bdd4199b0c48d197b98991cb88ab6fb53a8200599ab5a881f767f",
+        "response_sha256": "c9a9188486a1381823e87c8de813bc640c8a603fd17c38afaf63bd575957d444",
+        "started_at": "2026-09-28T12:22:28.926168+00:00",
+        "completed_at": "2026-09-28T12:22:29.447505+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_cb0ab9d993e74668b020acc2",
+      "evidence_id": "ev_b271a6268d075b4acb594f08",
+      "span_id": "sp_989f7fa221d7e96b48b4d71a",
+      "source_span": {
+        "start_char": 233,
+        "end_char": 480,
+        "text": "The presentation underscores the significance of hematologic manifestations as integral components of the diagnostic framework for autoimmune diseases, emphasizing the intricate relationship between Evans syndrome and systemic lupus erythematosus."
+      },
+      "passage_text": "Hematologic abnormalities play a crucial role in the diagnostic framework of systemic lupus erythematosus. This case highlights a patient initially diagnosed with Evans syndrome, revealing an underlying systemic lupus erythematosus. The presentation underscores the significance of hematologic manifestations as integral components of the diagnostic framework for autoimmune diseases, emphasizing the intricate relationship between Evans syndrome and systemic lupus erythematosus.",
+      "document": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "content_type": "abstract",
+        "section": "CONCLUSION",
+        "publication_year": "2024",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "doi": "10.1186/s13256-024-05002-3",
+        "pmid": "39732732",
+        "pmcid": "PMC11682623"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+          "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Resumen enfatiza manifestaciones hematológicas en LES y relación con Evans; aporta contexto sobre anemia hemolítica autoinmune, sin comparación sistemática con déficit de B12 ni enfoque diagnóstico detallado."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-597_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "61bf12d5295bdd4199b0c48d197b98991cb88ab6fb53a8200599ab5a881f767f",
+        "response_sha256": "c9a9188486a1381823e87c8de813bc640c8a603fd17c38afaf63bd575957d444",
+        "started_at": "2026-09-28T12:22:28.926168+00:00",
+        "completed_at": "2026-09-28T12:22:29.447505+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_0e57cf1b049eeb56b81850ab",
+      "evidence_id": "ev_edab4e61e962236731be0bd4",
+      "span_id": "sp_e12d52cdeb4b7abbd8f7c0b4",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 211,
+        "text": "Evans syndrome is a rare disorder characterized by the simultaneous or sequential combination of autoimmune hemolytic anemia and immunological thrombocytopenia, together with a positive direct antiglobulin test."
+      },
+      "passage_text": "Evans syndrome is a rare disorder characterized by the simultaneous or sequential combination of autoimmune hemolytic anemia and immunological thrombocytopenia, together with a positive direct antiglobulin test. This syndrome, which can be primary or secondary, is a rare initial manifestation of autoimmune diseases, notably systemic lupus erythematosus, with 1.7-2.7% of patients with systemic lupus erythematosus developing secondary Evans syndrome, sometimes preceding the onset of systemic lupus erythematosus symptoms.",
+      "document": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "content_type": "abstract",
+        "section": "BACKGROUND",
+        "publication_year": "2024",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "doi": "10.1186/s13256-024-05002-3",
+        "pmid": "39732732",
+        "pmcid": "PMC11682623"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+          "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Describe Evans syndrome asociado a LES con prueba de Coombs directa positiva y anemia hemolítica autoinmune; útil para contextualizar el papel del Coombs en LES, pero es un reporte de caso y no aborda específicamente anemia macrocítica diferencial."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-597_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "b5186377ff6043d54afb4370954aa32967228652cc0a6f0199d54d3ceb641525",
+        "response_sha256": "d5e0b45fc7e0907b5c3db51c3b06e6242090bb726a9df7d5fdfcb7121f94eb4c",
+        "started_at": "2026-09-28T12:22:29.453172+00:00",
+        "completed_at": "2026-09-28T12:22:30.029690+00:00",
+        "attempts": 1
+      }
+    },
+    {
+      "claim_id": "cl_7482c300ec88273f3fa6123a",
+      "evidence_id": "ev_edab4e61e962236731be0bd4",
+      "span_id": "sp_cb117a66bad139e856e3b4f5",
+      "source_span": {
+        "start_char": 212,
+        "end_char": 524,
+        "text": "This syndrome, which can be primary or secondary, is a rare initial manifestation of autoimmune diseases, notably systemic lupus erythematosus, with 1.7-2.7% of patients with systemic lupus erythematosus developing secondary Evans syndrome, sometimes preceding the onset of systemic lupus erythematosus symptoms."
+      },
+      "passage_text": "Evans syndrome is a rare disorder characterized by the simultaneous or sequential combination of autoimmune hemolytic anemia and immunological thrombocytopenia, together with a positive direct antiglobulin test. This syndrome, which can be primary or secondary, is a rare initial manifestation of autoimmune diseases, notably systemic lupus erythematosus, with 1.7-2.7% of patients with systemic lupus erythematosus developing secondary Evans syndrome, sometimes preceding the onset of systemic lupus erythematosus symptoms.",
+      "document": {
+        "document_id": "PMID:39732732",
+        "title": "Evans syndrome as a presentation in systemic lupus erythematous, coexisting with Hashimoto's thyroiditis and pernicious anemia: a case report.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+        "content_type": "abstract",
+        "section": "BACKGROUND",
+        "publication_year": "2024",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "doi": "10.1186/s13256-024-05002-3",
+        "pmid": "39732732",
+        "pmcid": "PMC11682623"
+      },
+      "retrieval_provenance": [
+        {
+          "retrieved_by": "literature_agent",
+          "tool": "search_literature",
+          "retrieval_query": "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+          "source": "pubmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39732732/",
+          "retrieved_at": "2026-09-28T12:22:02.025490+00:00",
+          "source_rank": 2,
+          "raw_file": "agents/literature_agent/raw/3873e052d6aa4824952de6d9f873edbb.xml"
+        }
+      ],
+      "upstream_assessments": [
+        {
+          "agent": "literature_agent",
+          "relevance_score": 2,
+          "reason": "Describe Evans syndrome asociado a LES con prueba de Coombs directa positiva y anemia hemolítica autoinmune; útil para contextualizar el papel del Coombs en LES, pero es un reporte de caso y no aborda específicamente anemia macrocítica diferencial."
+        }
+      ],
+      "argument_mining_module": {
+        "experiment_id": "casimedicos-597_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "b5186377ff6043d54afb4370954aa32967228652cc0a6f0199d54d3ceb641525",
+        "response_sha256": "d5e0b45fc7e0907b5c3db51c3b06e6242090bb726a9df7d5fdfcb7121f94eb4c",
+        "started_at": "2026-09-28T12:22:29.453172+00:00",
+        "completed_at": "2026-09-28T12:22:30.029690+00:00",
+        "attempts": 1
+      }
+    }
+  ],
+  "relations": [],
+  "evidence_ids": [
+    "ev_539283692185227f2b7e8651",
+    "ev_b271a6268d075b4acb594f08",
+    "ev_edab4e61e962236731be0bd4"
+  ]
+}

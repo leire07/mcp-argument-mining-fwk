@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "146_231",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "5- Measles.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-146_231",
+    "timestamp": "2026-09-28T13:30:41.500031+00:00",
+    "prompt_sha256": "28187274fd355c67e54a1822796e11a33ae3e1ae9cda718cf905e3090b602a25",
+    "input_hashes": {
+      "case": "0fd8f4d24323bf510ecbe033ec2afba93d0293963f1511e3ea93f256053248d3"
+    },
+    "provider_response_id": "chatcmpl-ET5jFUSykdjNpZ8y4zDcqLuX7uKX5"
+  },
+  {
+    "case_id": "146_231",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "5- Measles.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-146_231",
+    "timestamp": "2026-09-28T13:30:42.820053+00:00",
+    "prompt_sha256": "dd80e0145f3e4953868302f0d2d7e8315a002e08034bb7369fdbb05039722116",
+    "input_hashes": {
+      "case": "0fd8f4d24323bf510ecbe033ec2afba93d0293963f1511e3ea93f256053248d3",
+      "evidence": "109e2109839b9b226f8493b07a645124c1baf423d2fb5900f7e2036cda0ed9d3"
+    },
+    "provider_response_id": "chatcmpl-ET5jHyHk9PXXqZ2Y0kynInp1fg5jz"
+  },
+  {
+    "case_id": "146_231",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "5- Measles.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-146_231",
+    "timestamp": "2026-09-28T13:30:44.349551+00:00",
+    "prompt_sha256": "9fb64303b2357ae4245c670fbfbf8847700ffd8cbb0f1c7c7a015114051fa73f",
+    "input_hashes": {
+      "case": "0fd8f4d24323bf510ecbe033ec2afba93d0293963f1511e3ea93f256053248d3",
+      "propositions": "4b34a38e41615c60832b067487683e2274dacd189d4ab2254baa7076788c2bce"
+    },
+    "provider_response_id": "chatcmpl-ET5jIXiPYCDsbZx8TerzhhPh4LylV"
+  },
+  {
+    "case_id": "146_231",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "5- Measles.",
+    "predicted_option": "5",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-validation55-146_231",
+    "timestamp": "2026-09-28T13:30:46.179448+00:00",
+    "prompt_sha256": "f033cd0094ced02f2a48703062f72505b10384471b72e975bb446e8de3562a7c",
+    "input_hashes": {
+      "case": "0fd8f4d24323bf510ecbe033ec2afba93d0293963f1511e3ea93f256053248d3",
+      "xaif": "11c4ff7513d514d04f8f337303b6b88fadc404b4a887bf937481d46c6cfca312",
+      "provenance": "a3178efc251323bcbd4a260fb802494000130b5488d1ef46668a29fb5a8de6cf"
+    },
+    "provider_response_id": "chatcmpl-ET5jKOHYPB72Jjk4l11DaYn3fY2fH"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Obstructive hypertrophic cardiomyopathy in a young competitive athlete",
+    "Management of symptoms with beta-blockers in hypertrophic cardiomyopathy",
+    "Contraindicated or potentially harmful drugs in obstructive hypertrophic cardiomyopathy, especially digoxin and diuretics",
+    "Recommendations regarding competitive sports participation in hypertrophic cardiomyopathy",
+    "Family screening and genetic evaluation after sudden cardiac death in relatives"
+  ],
+  "rationale": "The question asks to identify a false statement about obstructive hypertrophic cardiomyopathy. Current clinical guidelines are the highest-yield source because they summarize standard management, exercise recommendations, medication cautions, and family screening. Complementary literature searches can help confirm evidence regarding digoxin, preload reduction, and sports participation if guideline wording is unclear.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Retrieve contemporary guideline recommendations on diagnosis, treatment, exercise restriction, medication use, and family screening in obstructive hypertrophic cardiomyopathy.",
+      "queries": [
+        "hypertrophic cardiomyopathy guideline beta blockers digoxin diuretics sports participation family screening",
+        "2024 AHA ACC hypertrophic cardiomyopathy guideline obstructive management",
+        "ESC hypertrophic cardiomyopathy guidelines competitive sports digoxin",
+        "hypertrophic obstructive cardiomyopathy recommendations first degree relatives screening"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Identify review articles or key studies discussing the hemodynamic effects and clinical role of digoxin and diuretics in obstructive hypertrophic cardiomyopathy, and evidence regarding sports participation risk.",
+      "queries": [
+        "obstructive hypertrophic cardiomyopathy digoxin contraindicated review",
+        "hypertrophic cardiomyopathy diuretics preload obstruction review",
+        "competitive athletes hypertrophic cardiomyopathy sudden death sports restriction",
+        "hypertrophic cardiomyopathy pharmacologic management beta blockers digoxin review"
+      ]
+    }
+  ]
+}

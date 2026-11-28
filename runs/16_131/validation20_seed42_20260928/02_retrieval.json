@@ -1,0 +1,690 @@
+{
+  "schema_version": "1.0",
+  "case_id": "16_131",
+  "source_run": "C:/Users/leire/Escritorio/AAMAS/2027/FWK-MAS/runs/16_131/validation20_seed42_20260928/_retrieval/16_131",
+  "tool_events_raw": [
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "porphyria cutanea tarda clinical features diagnosis guideline[Title/Abstract]",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "TITLE_ABS:\"cutaneous porphyria photosensitive blistering disorders\" AND PUB_TYPE:guideline",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.2970000000004802,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(porphyria cutanea tarda clinical features diagnosis guideline[Title/Abstract]) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/14a4430f3fa547db8a74615c75db80e9.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 3.79700000000048,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"error\": \"Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22cutaneous+porphyria+photosensitive+blistering+disorders%22+AND+PUB_TYPE%3Aguideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503\",\n  \"source\": \"europe_pmc\",\n  \"query\": \"TITLE_ABS:\\\"cutaneous porphyria photosensitive blistering disorders\\\" AND PUB_TYPE:guideline\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "porphyria cutanea tarda hepatitis C alcohol risk factors[Title/Abstract]",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "TITLE_ABS:\"porphyria cutanea tarda\" AND TITLE_ABS:(diagnosis OR clinical features OR hepatitis C OR alcohol) AND PUB_TYPE:guideline",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.4530000000004293,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(porphyria cutanea tarda hepatitis C alcohol risk factors[Title/Abstract]) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/a50347f278874e3d907ba111cc366f4d.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 3.7030000000004293,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"error\": \"Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22porphyria+cutanea+tarda%22+AND+TITLE_ABS%3A%28diagnosis+OR+clinical+features+OR+hepatitis+C+OR+alcohol%29+AND+PUB_TYPE%3Aguideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503\",\n  \"source\": \"europe_pmc\",\n  \"query\": \"TITLE_ABS:\\\"porphyria cutanea tarda\\\" AND TITLE_ABS:(diagnosis OR clinical features OR hepatitis C OR alcohol) AND PUB_TYPE:guideline\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "porphyria cutanea tarda hypertrichosis dorsal hand blisters review",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "porphyria cutanea tarda versus epidermolysis bullosa acquisita clinical features",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.2970000000004802,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"porphyria cutanea tarda hypertrichosis dorsal hand blisters review\",\n  \"raw_files\": [\n    \"raw/60be021edd8c4bea9a010ece003b93d7.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 0.5780000000004293,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"porphyria cutanea tarda versus epidermolysis bullosa acquisita clinical features\",\n  \"raw_files\": [\n    \"raw/c9b6ed464053470cb935ee059ee63deb.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "TITLE_ABS:(photosensitive blistering disorders differential diagnosis porphyria cutanea tarda epidermolysis bullosa acquisita review)",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 2.7969999999995707,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"TITLE_ABS:(photosensitive blistering disorders differential diagnosis porphyria cutanea tarda epidermolysis bullosa acquisita review)\",\n  \"raw_files\": [\n    \"raw/b43eff16c7f742f590eb06c749e2ee7c.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 6.219000000000051,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [\n    {\n      \"evidence_id\": \"ev_e0ab9fa47140701a3e4d2e37\",\n      \"document_id\": \"PMID:23741761\",\n      \"title\": \"Familial Porphyria Cutanea Tarda\",\n      \"passage_text\": \"Clinical characteristics Familial porphyria cutanea tarda (F-PCT) is characterized by: skin findings including blistering over the dorsal aspects of the hands and other sun-exposed areas of skin, skin friability after minor trauma, facial hypertrichosis and hyperpigmentation, and severe thickening of affected skin areas (pseudoscleroderma); and an increased risk for hepatocellular carcinoma (HCC). Diagnosis/testing The diagnosis of F-PCT is established in a proband with elevated porphyrins in the urine (predominantly uroporphyrin and heptacarboxylporphyrin) and a heterozygous pathogenic variant in UROD identified by molecular genetic testing. Management Treatment of manifestations: No treatment regimens can restore UROD enzyme levels in individuals with F-PCT. The mainstays of therapy are reduction of body iron stores and liver iron content, and use of low-dose antimalarial agents (hydroxychloroquine). In addition, modifiable risk factors can be addressed by ceasing alcohol/tobacco use, modifying estrogen use, and treating hepatitis C infection (if present). Surveillance: Monitor urinary porphyrin levels annually. For those who have been treated by phlebotomy, resume iron reduction by therapeutic phlebotomies if and when urinary uroporphyrins and heptacarboxylporphyrins increase to greater than 400 µg/g creatinine. Monitor for diabetes mellitus annually with fasting glucose, particularly in individuals with hypertension. Monitor for HCC annually with serum AFP concentration and hepatic ultrasonography; monitor every six months in those with cirrhosis. Agents/circumstances to avoid: Susceptibility factors (e.g., iron supplements, alcohol consumption, smoking, estrogen use, and hepatotoxins); exposure to sunlight in the symptomatic phase. Evaluation of relatives at risk:\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/23741761\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"1993\",\n      \"publication_types\": [\n        \"Review\"\n      ],\n      \"doi\": \"\",\n      \"pmid\": \"23741761\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)\",\n      \"retrieved_at\": \"2026-09-28T10:50:07.529275+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/d543c6cfc3b846aa8dac3e65f4e080ce.json\"\n    },\n    {\n      \"evidence_id\": \"ev_a5ddba24d4180658c6e08f5e\",\n      \"document_id\": \"PMID:23741761\",\n      \"title\": \"Familial Porphyria Cutanea Tarda\",\n      \"passage_text\": \"If the family-specific UROD pathogenic variant is known, it is reasonable to clarify the genetic status of at-risk relatives so that those with a UROD pathogenic variant can avoid known susceptibility factors. Genetic counseling F-PCT is inherited in an autosomal dominant manner with reduced penetrance. Most individuals diagnosed with F-PCT inherited a UROD pathogenic variant from a heterozygous, asymptomatic parent. Each child of an individual with F-PCT has a 50% chance of inheriting the UROD pathogenic variant; because the penetrance of F-PCT is low, the likelihood of offspring developing signs and symptoms of PCT is small. Once the UROD pathogenic variant has been identified in an affected family member, prenatal testing for a pregnancy at increased risk and preimplantation genetic testing are possible. However, because of the low penetrance of F-PCT, the results of prenatal testing are not useful in accurately predicting whether an individual with one UROD pathogenic variant will develop clinical manifestations of PCT.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/23741761\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"1993\",\n      \"publication_types\": [\n        \"Review\"\n      ],\n      \"doi\": \"\",\n      \"pmid\": \"23741761\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)\",\n      \"retrieved_at\": \"2026-09-28T10:50:07.529275+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/d543c6cfc3b846aa8dac3e65f4e080ce.json\"\n    },\n    {\n      \"evidence_id\": \"ev_e7d7aa5b59ff74f9e636bbaa\",\n      \"document_id\": \"PMID:20517178\",\n      \"title\": \"Familial and sporadic porphyria cutanea tarda: clinical and biochemical features and risk factors in 152 patients.\",\n      \"passage_text\": \"Porphyria cutanea tarda is the most frequent porphyria and occurs in both sporadic and familial forms. We conducted the current study in a series of 152 consecutive patients with porphyria cutanea tarda attending the Porphyria Unit of the Hospital Clinic of Barcelona, Spain, to update the clinical manifestations of the disease and to study the sex differences, the proportion of familial forms, and the role of different risk factors in this population. Patients were classified as familial and sporadic cases according to erythrocyte uroporphyrinogen-decarboxylase activity and uroporphyrinogen-decarboxylase genotyping. In our cohort, skin fragility and blisters on the hands were the most frequent clinical manifestations. Women more frequently had facial hypertrichosis (84.8%; p = 0.004), affected areas other than the hands and face (33.3%; p = 0.008), and pruritus (27.3%; p = 0.041) compared with men. Of our patients, 11.8% did not present the typical clinical onset of the disease, with facial hypertrichosis and hyperpigmentation the more frequent complaints in these cases. Analysis of risk factors showed a high prevalence of hepatitis C virus infection (65.8%) and alcohol abuse (59.9%), both being more frequent in men (p < 0.001). Hepatitis C virus infection was the only risk factor that showed differences between the sporadic and familial forms in the logistic regression model (odds ratio, 0.05; 95% confidence interval, 0.006-0.46). In conclusion, atypical forms of presentation of porphyria cutanea tarda should be considered in order to prevent delayed diagnosis. We note the sustained role of hepatitis C virus infection in the precipitation of sporadic porphyria cutanea tarda. Therefore, in countries with a high prevalence of hepatitis C virus infection, the absence of\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/20517178\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2010\",\n      \"publication_types\": [\n        \"Comparative Study\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1097/md.0b013e3181d50928\",\n      \"pmid\": \"20517178\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)\",\n      \"retrieved_at\": \"2026-09-28T10:50:07.529275+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/d543c6cfc3b846aa8dac3e65f4e080ce.json\"\n    },\n    {\n      \"evidence_id\": \"ev_c087c68ae9ce88608b181fa7\",\n      \"document_id\": \"PMID:20517178\",\n      \"title\": \"Familial and sporadic porphyria cutanea tarda: clinical and biochemical features and risk factors in 152 patients.\",\n      \"passage_text\": \"such infection in a patient with porphyria cutanea tarda may suggest a possible familial case.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/20517178\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2010\",\n      \"publication_types\": [\n        \"Comparative Study\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1097/md.0b013e3181d50928\",\n      \"pmid\": \"20517178\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)\",\n      \"retrieved_at\": \"2026-09-28T10:50:07.529275+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/d543c6cfc3b846aa8dac3e65f4e080ce.json\"\n    },\n    {\n      \"evidence_id\": \"ev_426e92da3ae06f180d751fbc\",\n      \"document_id\": \"PMID:20955974\",\n      \"title\": \"Porphyria cutanea tarda--when skin meets liver.\",\n      \"passage_text\": \"Porphyria cutanea tarda (PCT) is the most frequent type of porphyria worldwide and results from a catalytic deficiency of uroporphyrinogen decarboxylase (UROD), the fifth enzyme in heme biosynthesis. At least two different types of PCT are currently distinguished: an acquired variant, also referred to as sporadic or type I PCT, in which the enzymatic deficiency is limited to the liver; and an autosomal dominantly inherited form, also known as familial or type II PCT, in which there is a decrease of enzymatic activity in all tissues. The cutaneous findings include increased photosensitivity, skin fragility, blistering, erosions, crusts, and miliae on the sun-exposed areas of the body. Additionally, hyperpigmentation, hypertrichosis, sclerodermoid plaques, and scarring alopecia might be observed. In patients with type I PCT, there is a significant association with liver disease that can be triggered by genetic and environmental factors, such as alcohol abuse, iron overload, haemochromatosis, polychlorinated hydrocarbons, and hepatitis C virus infection. The diagnosis of PCT can be made based on the skin symptoms, a characteristic urinary porphyrin excretion profile, and the detection of isocoproporphyrin in the feces. In red blood cells of individuals with type II PCT, UROD activity is decreased by approximately 50% due to heterozygous mutations in the UROD gene. Here we provide an update on clinical, diagnostic and therapeutic aspects of PCT, a disorder that affects both skin and liver.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/20955974\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2010\",\n      \"publication_types\": [\n        \"Research Support, Non-U.S. Gov't\",\n        \"Review\",\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.1016/j.bpg.2010.07.002\",\n      \"pmid\": \"20955974\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)\",\n      \"retrieved_at\": \"2026-09-28T10:50:07.529275+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/d543c6cfc3b846aa8dac3e65f4e080ce.json\"\n    },\n    {\n      \"evidence_id\": \"ev_0f9d43af9925e52ad2473317\",\n      \"document_id\": \"PMID:24090888\",\n      \"title\": \"[Sclerodermatous changes in porphyria cutanea tarda: six cases].\",\n      \"passage_text\": \"Background The clinical features of porphyria cutanea tarda (PCT) are usually distinctive and include blistering on sun-exposed areas, fragile skin, hypertrichosis and hyperpigmentation. Sclerodermatous changes are much less common, and may either reveal PCT or else appear later. We carried out a retrospective study of the files of six female patients presenting such lesions. Patients and methods Six women (age: 45 to 72 years) were referred for sclerodermatous lesions on sun-exposed areas of the upper body. In four patients, these lesions revealed PCT and in the remaining two patients they were indicative of previously treated but relapsing PCT. Four had sclerodermatous skin changes mimicking morphea of the neck and neckline, the top of the back and the face, while one presented more diffuse facial and cervical sclerosis. Associated alopecia was seen in three patients. The last patient presented isolated sclerodermiform alopecia. Associated malar hypertrichosis was seen in five cases and facial hyperpigmentation was noted in three cases. Four exhibited no blisters, cutaneous fragility, milia or photosensitivity. Histological findings were consistent with morphea or scleroderma in all cases. All patients presented abnormal liver tests: cirrhosis was present in four cases (primitive biliary cirrhosis, alcoholic cirrhosis and hepatitis C) and fatty liver in two cases. In four cases, there was excessive alcohol intake. Uroporphyrin levels were above the normal range in all cases. Local corticosteroid therapy associated with phlebotomy and/or low-dose hydroxychloroquine resulted in complete normalisation of porphyrin levels in four patients, with complete resolution of the cutaneous lesions in two patients and partial improvement in the other two. Discussion\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/24090888\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2013\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"English Abstract\",\n        \"Case Reports\"\n      ],\n      \"doi\": \"10.1016/j.annder.2013.04.092\",\n      \"pmid\": \"24090888\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)\",\n      \"retrieved_at\": \"2026-09-28T10:50:07.529275+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/d543c6cfc3b846aa8dac3e65f4e080ce.json\"\n    },\n    {\n      \"evidence_id\": \"ev_6ee5ebc0a8247dbec89c16f0\",\n      \"document_id\": \"PMID:24090888\",\n      \"title\": \"[Sclerodermatous changes in porphyria cutanea tarda: six cases].\",\n      \"passage_text\": \"Sclerodermatous changes are uncommon in PCT. They are not always late and secondary to the process of healing of blisters but can in fact constitute the first cutaneous symptom of the disease while revealing the underlying liver disease. Even in the absence of blisters, photosensitivity or cutaneous fragility, a diagnosis of PCT must be suspected in a setting of sclerodermatous changes distributed on the neck and face, or the neckline, or scarring alopecia, if associated with abnormal liver tests. Skin biopsy to confirm the diagnosis of scleroderma may delay the diagnosis, which is in fact based on porphyrin level. Normalization of the latter parameter under treatment allows regression of lesions.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/24090888\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2013\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"English Abstract\",\n        \"Case Reports\"\n      ],\n      \"doi\": \"10.1016/j.annder.2013.04.092\",\n      \"pmid\": \"24090888\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)\",\n      \"retrieved_at\": \"2026-09-28T10:50:07.529275+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/d543c6cfc3b846aa8dac3e65f4e080ce.json\"\n    },\n    {\n      \"evidence_id\": \"ev_a580c972b744615d45d9d0b0\",\n      \"document_id\": \"PMID:10223097\",\n      \"title\": \"Porphyria cutanea tarda. Don't forget to look at the urine.\",\n      \"passage_text\": \"Diagnosis of porphyria cutanea tarda is usually fairly straightforward because of the characteristic clinical findings. Blisters and erosions develop acutely on sun-exposed skin, sometimes accompanied by hypertrichosis, abnormal pigmentation, and milia formation. Iron stores are usually elevated, and liver transaminases and blood glucose levels are often above normal as well. Gross examination of the urine can provide a valuable clue, since urine of porphyria cutanea tarda patients is red to brown in natural light and pink to red in fluorescent light. Biopsy of a bullous lesion is useful to rule out other diseases. Confirmation of porphyria cutanea tarda requires measurement of porphyrin levels in a 24-hour urine collection. Once the diagnosis is confirmed, it appears reasonable to screen all patients with porphyria cutanea tarda for hepatitis C and possibly B, but especially those less than 30 years old who have extremely high liver transaminase levels. Therapeutic measures for porphyria cutanea tarda include avoidance of exacerbating factors, especially ultraviolet light, ethanol, and certain medications. Phlebotomy or chloroquine therapy is reserved for patients in whom conservative measures fail.\",\n      \"source\": \"europe_pmc\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://europepmc.org/article/MED/10223097\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"1999\",\n      \"publication_types\": [\n        \"Review\",\n        \"Journal Article\",\n        \"Case Reports\"\n      ],\n      \"doi\": \"10.3810/pgm.1999.04.691\",\n      \"pmid\": \"10223097\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)\",\n      \"retrieved_at\": \"2026-09-28T10:50:07.529275+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/d543c6cfc3b846aa8dac3e65f4e080ce.json\"\n    }\n  ],\n  \"hit_count\": 5,\n  \"query\": \"TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)\",\n  \"raw_files\": [\n    \"raw/d543c6cfc3b846aa8dac3e65f4e080ce.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "args": {
+        "evidence_ids": [
+          "ev_e0ab9fa47140701a3e4d2e37",
+          "ev_e7d7aa5b59ff74f9e636bbaa",
+          "ev_426e92da3ae06f180d751fbc",
+          "ev_0f9d43af9925e52ad2473317",
+          "ev_a580c972b744615d45d9d0b0"
+        ],
+        "relevance_scores": [
+          3,
+          3,
+          3,
+          2,
+          3
+        ],
+        "reasons": [
+          "Revisión sobre porfiria cutánea tarda familiar con descripción clásica: ampollas tensas en dorso de manos y áreas fotoexpuestas, fragilidad cutánea e hipertricosis facial; además menciona asociación con alcohol y hepatitis C. Muy aplicable al diagnóstico diferencial del caso, aunque no compara directamente con epidermólisis ampollosa adquirida ni dermatitis de contacto.",
+          "Estudio clínico en 152 pacientes con PCT que identifica como hallazgos más frecuentes las ampollas y fragilidad en manos, hipertricosis facial y fuerte asociación con hepatitis C y alcohol. Relevante porque reproduce casi exactamente el patrón clínico del caso. Limitación: no evalúa formalmente diagnósticos diferenciales.",
+          "Revisión clínica de PCT con fotosensibilidad, fragilidad, ampollas en zonas fotoexpuestas, hipertricosis e implicación de hepatitis C y alcohol. Útil para distinguir PCT de reacciones fototóxicas o dermatitis de contacto por la combinación de hallazgos cutáneos y hepáticos. Limitación: revisión narrativa sin comparación sistemática con EBA.",
+          "Serie de casos centrada en variantes esclerodermiformes de PCT. Incluye hipertricosis malar y asociación con hepatitis C/alcohol. Parcialmente relevante porque muestra variabilidad clínica y fotosensibilidad, pero el fenotipo principal no coincide completamente con el caso presentado.",
+          "Revisión clínica breve que resume hallazgos diagnósticos clásicos de PCT: ampollas y erosiones en piel fotoexpuesta, hipertricosis, alteraciones pigmentarias y recomendación de evaluar hepatitis C. Relevante para apoyar el diagnóstico más probable frente a otras dermatosis ampollosas, aunque sin comparación directa con epidermólisis bullosa adquirida."
+        ]
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "seconds": 0.0,
+      "response": {
+        "recorded": 5
+      }
+    }
+  ],
+  "results_before_selection": [
+    {
+      "retrieval_result_id": "ev_e0ab9fa47140701a3e4d2e37",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+      "source": "europe_pmc",
+      "title": "Familial Porphyria Cutanea Tarda",
+      "passage": "Clinical characteristics Familial porphyria cutanea tarda (F-PCT) is characterized by: skin findings including blistering over the dorsal aspects of the hands and other sun-exposed areas of skin, skin friability after minor trauma, facial hypertrichosis and hyperpigmentation, and severe thickening of affected skin areas (pseudoscleroderma); and an increased risk for hepatocellular carcinoma (HCC). Diagnosis/testing The diagnosis of F-PCT is established in a proband with elevated porphyrins in the urine (predominantly uroporphyrin and heptacarboxylporphyrin) and a heterozygous pathogenic variant in UROD identified by molecular genetic testing. Management Treatment of manifestations: No treatment regimens can restore UROD enzyme levels in individuals with F-PCT. The mainstays of therapy are reduction of body iron stores and liver iron content, and use of low-dose antimalarial agents (hydroxychloroquine). In addition, modifiable risk factors can be addressed by ceasing alcohol/tobacco use, modifying estrogen use, and treating hepatitis C infection (if present). Surveillance: Monitor urinary porphyrin levels annually. For those who have been treated by phlebotomy, resume iron reduction by therapeutic phlebotomies if and when urinary uroporphyrins and heptacarboxylporphyrins increase to greater than 400 µg/g creatinine. Monitor for diabetes mellitus annually with fasting glucose, particularly in individuals with hypertension. Monitor for HCC annually with serum AFP concentration and hepatic ultrasonography; monitor every six months in those with cirrhosis. Agents/circumstances to avoid: Susceptibility factors (e.g., iron supplements, alcohol consumption, smoking, estrogen use, and hepatotoxins); exposure to sunlight in the symptomatic phase. Evaluation of relatives at risk:",
+      "document_id": "PMID:23741761",
+      "url": "https://europepmc.org/article/MED/23741761",
+      "pmid": "23741761",
+      "rank": 1,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+      "raw_metadata": {
+        "evidence_id": "ev_e0ab9fa47140701a3e4d2e37",
+        "document_id": "PMID:23741761",
+        "title": "Familial Porphyria Cutanea Tarda",
+        "passage_text": "Clinical characteristics Familial porphyria cutanea tarda (F-PCT) is characterized by: skin findings including blistering over the dorsal aspects of the hands and other sun-exposed areas of skin, skin friability after minor trauma, facial hypertrichosis and hyperpigmentation, and severe thickening of affected skin areas (pseudoscleroderma); and an increased risk for hepatocellular carcinoma (HCC). Diagnosis/testing The diagnosis of F-PCT is established in a proband with elevated porphyrins in the urine (predominantly uroporphyrin and heptacarboxylporphyrin) and a heterozygous pathogenic variant in UROD identified by molecular genetic testing. Management Treatment of manifestations: No treatment regimens can restore UROD enzyme levels in individuals with F-PCT. The mainstays of therapy are reduction of body iron stores and liver iron content, and use of low-dose antimalarial agents (hydroxychloroquine). In addition, modifiable risk factors can be addressed by ceasing alcohol/tobacco use, modifying estrogen use, and treating hepatitis C infection (if present). Surveillance: Monitor urinary porphyrin levels annually. For those who have been treated by phlebotomy, resume iron reduction by therapeutic phlebotomies if and when urinary uroporphyrins and heptacarboxylporphyrins increase to greater than 400 µg/g creatinine. Monitor for diabetes mellitus annually with fasting glucose, particularly in individuals with hypertension. Monitor for HCC annually with serum AFP concentration and hepatic ultrasonography; monitor every six months in those with cirrhosis. Agents/circumstances to avoid: Susceptibility factors (e.g., iron supplements, alcohol consumption, smoking, estrogen use, and hepatotoxins); exposure to sunlight in the symptomatic phase. Evaluation of relatives at risk:",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/23741761",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1993",
+        "publication_types": [
+          "Review"
+        ],
+        "doi": "",
+        "pmid": "23741761",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+        "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/23741761",
+            "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión sobre porfiria cutánea tarda familiar con descripción clásica: ampollas tensas en dorso de manos y áreas fotoexpuestas, fragilidad cutánea e hipertricosis facial; además menciona asociación con alcohol y hepatitis C. Muy aplicable al diagnóstico diferencial del caso, aunque no compara directamente con epidermólisis ampollosa adquirida ni dermatitis de contacto."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_a5ddba24d4180658c6e08f5e",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+      "source": "europe_pmc",
+      "title": "Familial Porphyria Cutanea Tarda",
+      "passage": "If the family-specific UROD pathogenic variant is known, it is reasonable to clarify the genetic status of at-risk relatives so that those with a UROD pathogenic variant can avoid known susceptibility factors. Genetic counseling F-PCT is inherited in an autosomal dominant manner with reduced penetrance. Most individuals diagnosed with F-PCT inherited a UROD pathogenic variant from a heterozygous, asymptomatic parent. Each child of an individual with F-PCT has a 50% chance of inheriting the UROD pathogenic variant; because the penetrance of F-PCT is low, the likelihood of offspring developing signs and symptoms of PCT is small. Once the UROD pathogenic variant has been identified in an affected family member, prenatal testing for a pregnancy at increased risk and preimplantation genetic testing are possible. However, because of the low penetrance of F-PCT, the results of prenatal testing are not useful in accurately predicting whether an individual with one UROD pathogenic variant will develop clinical manifestations of PCT.",
+      "document_id": "PMID:23741761",
+      "url": "https://europepmc.org/article/MED/23741761",
+      "pmid": "23741761",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+      "raw_metadata": {
+        "evidence_id": "ev_a5ddba24d4180658c6e08f5e",
+        "document_id": "PMID:23741761",
+        "title": "Familial Porphyria Cutanea Tarda",
+        "passage_text": "If the family-specific UROD pathogenic variant is known, it is reasonable to clarify the genetic status of at-risk relatives so that those with a UROD pathogenic variant can avoid known susceptibility factors. Genetic counseling F-PCT is inherited in an autosomal dominant manner with reduced penetrance. Most individuals diagnosed with F-PCT inherited a UROD pathogenic variant from a heterozygous, asymptomatic parent. Each child of an individual with F-PCT has a 50% chance of inheriting the UROD pathogenic variant; because the penetrance of F-PCT is low, the likelihood of offspring developing signs and symptoms of PCT is small. Once the UROD pathogenic variant has been identified in an affected family member, prenatal testing for a pregnancy at increased risk and preimplantation genetic testing are possible. However, because of the low penetrance of F-PCT, the results of prenatal testing are not useful in accurately predicting whether an individual with one UROD pathogenic variant will develop clinical manifestations of PCT.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/23741761",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1993",
+        "publication_types": [
+          "Review"
+        ],
+        "doi": "",
+        "pmid": "23741761",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+        "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/23741761",
+            "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_e7d7aa5b59ff74f9e636bbaa",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+      "source": "europe_pmc",
+      "title": "Familial and sporadic porphyria cutanea tarda: clinical and biochemical features and risk factors in 152 patients.",
+      "passage": "Porphyria cutanea tarda is the most frequent porphyria and occurs in both sporadic and familial forms. We conducted the current study in a series of 152 consecutive patients with porphyria cutanea tarda attending the Porphyria Unit of the Hospital Clinic of Barcelona, Spain, to update the clinical manifestations of the disease and to study the sex differences, the proportion of familial forms, and the role of different risk factors in this population. Patients were classified as familial and sporadic cases according to erythrocyte uroporphyrinogen-decarboxylase activity and uroporphyrinogen-decarboxylase genotyping. In our cohort, skin fragility and blisters on the hands were the most frequent clinical manifestations. Women more frequently had facial hypertrichosis (84.8%; p = 0.004), affected areas other than the hands and face (33.3%; p = 0.008), and pruritus (27.3%; p = 0.041) compared with men. Of our patients, 11.8% did not present the typical clinical onset of the disease, with facial hypertrichosis and hyperpigmentation the more frequent complaints in these cases. Analysis of risk factors showed a high prevalence of hepatitis C virus infection (65.8%) and alcohol abuse (59.9%), both being more frequent in men (p < 0.001). Hepatitis C virus infection was the only risk factor that showed differences between the sporadic and familial forms in the logistic regression model (odds ratio, 0.05; 95% confidence interval, 0.006-0.46). In conclusion, atypical forms of presentation of porphyria cutanea tarda should be considered in order to prevent delayed diagnosis. We note the sustained role of hepatitis C virus infection in the precipitation of sporadic porphyria cutanea tarda. Therefore, in countries with a high prevalence of hepatitis C virus infection, the absence of",
+      "document_id": "PMID:20517178",
+      "url": "https://europepmc.org/article/MED/20517178",
+      "pmid": "20517178",
+      "rank": 2,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+      "raw_metadata": {
+        "evidence_id": "ev_e7d7aa5b59ff74f9e636bbaa",
+        "document_id": "PMID:20517178",
+        "title": "Familial and sporadic porphyria cutanea tarda: clinical and biochemical features and risk factors in 152 patients.",
+        "passage_text": "Porphyria cutanea tarda is the most frequent porphyria and occurs in both sporadic and familial forms. We conducted the current study in a series of 152 consecutive patients with porphyria cutanea tarda attending the Porphyria Unit of the Hospital Clinic of Barcelona, Spain, to update the clinical manifestations of the disease and to study the sex differences, the proportion of familial forms, and the role of different risk factors in this population. Patients were classified as familial and sporadic cases according to erythrocyte uroporphyrinogen-decarboxylase activity and uroporphyrinogen-decarboxylase genotyping. In our cohort, skin fragility and blisters on the hands were the most frequent clinical manifestations. Women more frequently had facial hypertrichosis (84.8%; p = 0.004), affected areas other than the hands and face (33.3%; p = 0.008), and pruritus (27.3%; p = 0.041) compared with men. Of our patients, 11.8% did not present the typical clinical onset of the disease, with facial hypertrichosis and hyperpigmentation the more frequent complaints in these cases. Analysis of risk factors showed a high prevalence of hepatitis C virus infection (65.8%) and alcohol abuse (59.9%), both being more frequent in men (p < 0.001). Hepatitis C virus infection was the only risk factor that showed differences between the sporadic and familial forms in the logistic regression model (odds ratio, 0.05; 95% confidence interval, 0.006-0.46). In conclusion, atypical forms of presentation of porphyria cutanea tarda should be considered in order to prevent delayed diagnosis. We note the sustained role of hepatitis C virus infection in the precipitation of sporadic porphyria cutanea tarda. Therefore, in countries with a high prevalence of hepatitis C virus infection, the absence of",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/20517178",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2010",
+        "publication_types": [
+          "Comparative Study",
+          "Research Support, Non-U.S. Gov't",
+          "Journal Article"
+        ],
+        "doi": "10.1097/md.0b013e3181d50928",
+        "pmid": "20517178",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+        "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/20517178",
+            "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio clínico en 152 pacientes con PCT que identifica como hallazgos más frecuentes las ampollas y fragilidad en manos, hipertricosis facial y fuerte asociación con hepatitis C y alcohol. Relevante porque reproduce casi exactamente el patrón clínico del caso. Limitación: no evalúa formalmente diagnósticos diferenciales."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_c087c68ae9ce88608b181fa7",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+      "source": "europe_pmc",
+      "title": "Familial and sporadic porphyria cutanea tarda: clinical and biochemical features and risk factors in 152 patients.",
+      "passage": "such infection in a patient with porphyria cutanea tarda may suggest a possible familial case.",
+      "document_id": "PMID:20517178",
+      "url": "https://europepmc.org/article/MED/20517178",
+      "pmid": "20517178",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+      "raw_metadata": {
+        "evidence_id": "ev_c087c68ae9ce88608b181fa7",
+        "document_id": "PMID:20517178",
+        "title": "Familial and sporadic porphyria cutanea tarda: clinical and biochemical features and risk factors in 152 patients.",
+        "passage_text": "such infection in a patient with porphyria cutanea tarda may suggest a possible familial case.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/20517178",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2010",
+        "publication_types": [
+          "Comparative Study",
+          "Research Support, Non-U.S. Gov't",
+          "Journal Article"
+        ],
+        "doi": "10.1097/md.0b013e3181d50928",
+        "pmid": "20517178",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+        "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/20517178",
+            "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_426e92da3ae06f180d751fbc",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+      "source": "europe_pmc",
+      "title": "Porphyria cutanea tarda--when skin meets liver.",
+      "passage": "Porphyria cutanea tarda (PCT) is the most frequent type of porphyria worldwide and results from a catalytic deficiency of uroporphyrinogen decarboxylase (UROD), the fifth enzyme in heme biosynthesis. At least two different types of PCT are currently distinguished: an acquired variant, also referred to as sporadic or type I PCT, in which the enzymatic deficiency is limited to the liver; and an autosomal dominantly inherited form, also known as familial or type II PCT, in which there is a decrease of enzymatic activity in all tissues. The cutaneous findings include increased photosensitivity, skin fragility, blistering, erosions, crusts, and miliae on the sun-exposed areas of the body. Additionally, hyperpigmentation, hypertrichosis, sclerodermoid plaques, and scarring alopecia might be observed. In patients with type I PCT, there is a significant association with liver disease that can be triggered by genetic and environmental factors, such as alcohol abuse, iron overload, haemochromatosis, polychlorinated hydrocarbons, and hepatitis C virus infection. The diagnosis of PCT can be made based on the skin symptoms, a characteristic urinary porphyrin excretion profile, and the detection of isocoproporphyrin in the feces. In red blood cells of individuals with type II PCT, UROD activity is decreased by approximately 50% due to heterozygous mutations in the UROD gene. Here we provide an update on clinical, diagnostic and therapeutic aspects of PCT, a disorder that affects both skin and liver.",
+      "document_id": "PMID:20955974",
+      "url": "https://europepmc.org/article/MED/20955974",
+      "pmid": "20955974",
+      "rank": 3,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+      "raw_metadata": {
+        "evidence_id": "ev_426e92da3ae06f180d751fbc",
+        "document_id": "PMID:20955974",
+        "title": "Porphyria cutanea tarda--when skin meets liver.",
+        "passage_text": "Porphyria cutanea tarda (PCT) is the most frequent type of porphyria worldwide and results from a catalytic deficiency of uroporphyrinogen decarboxylase (UROD), the fifth enzyme in heme biosynthesis. At least two different types of PCT are currently distinguished: an acquired variant, also referred to as sporadic or type I PCT, in which the enzymatic deficiency is limited to the liver; and an autosomal dominantly inherited form, also known as familial or type II PCT, in which there is a decrease of enzymatic activity in all tissues. The cutaneous findings include increased photosensitivity, skin fragility, blistering, erosions, crusts, and miliae on the sun-exposed areas of the body. Additionally, hyperpigmentation, hypertrichosis, sclerodermoid plaques, and scarring alopecia might be observed. In patients with type I PCT, there is a significant association with liver disease that can be triggered by genetic and environmental factors, such as alcohol abuse, iron overload, haemochromatosis, polychlorinated hydrocarbons, and hepatitis C virus infection. The diagnosis of PCT can be made based on the skin symptoms, a characteristic urinary porphyrin excretion profile, and the detection of isocoproporphyrin in the feces. In red blood cells of individuals with type II PCT, UROD activity is decreased by approximately 50% due to heterozygous mutations in the UROD gene. Here we provide an update on clinical, diagnostic and therapeutic aspects of PCT, a disorder that affects both skin and liver.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/20955974",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2010",
+        "publication_types": [
+          "Research Support, Non-U.S. Gov't",
+          "Review",
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.bpg.2010.07.002",
+        "pmid": "20955974",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+        "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/20955974",
+            "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión clínica de PCT con fotosensibilidad, fragilidad, ampollas en zonas fotoexpuestas, hipertricosis e implicación de hepatitis C y alcohol. Útil para distinguir PCT de reacciones fototóxicas o dermatitis de contacto por la combinación de hallazgos cutáneos y hepáticos. Limitación: revisión narrativa sin comparación sistemática con EBA."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_0f9d43af9925e52ad2473317",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+      "source": "europe_pmc",
+      "title": "[Sclerodermatous changes in porphyria cutanea tarda: six cases].",
+      "passage": "Background The clinical features of porphyria cutanea tarda (PCT) are usually distinctive and include blistering on sun-exposed areas, fragile skin, hypertrichosis and hyperpigmentation. Sclerodermatous changes are much less common, and may either reveal PCT or else appear later. We carried out a retrospective study of the files of six female patients presenting such lesions. Patients and methods Six women (age: 45 to 72 years) were referred for sclerodermatous lesions on sun-exposed areas of the upper body. In four patients, these lesions revealed PCT and in the remaining two patients they were indicative of previously treated but relapsing PCT. Four had sclerodermatous skin changes mimicking morphea of the neck and neckline, the top of the back and the face, while one presented more diffuse facial and cervical sclerosis. Associated alopecia was seen in three patients. The last patient presented isolated sclerodermiform alopecia. Associated malar hypertrichosis was seen in five cases and facial hyperpigmentation was noted in three cases. Four exhibited no blisters, cutaneous fragility, milia or photosensitivity. Histological findings were consistent with morphea or scleroderma in all cases. All patients presented abnormal liver tests: cirrhosis was present in four cases (primitive biliary cirrhosis, alcoholic cirrhosis and hepatitis C) and fatty liver in two cases. In four cases, there was excessive alcohol intake. Uroporphyrin levels were above the normal range in all cases. Local corticosteroid therapy associated with phlebotomy and/or low-dose hydroxychloroquine resulted in complete normalisation of porphyrin levels in four patients, with complete resolution of the cutaneous lesions in two patients and partial improvement in the other two. Discussion",
+      "document_id": "PMID:24090888",
+      "url": "https://europepmc.org/article/MED/24090888",
+      "pmid": "24090888",
+      "rank": 4,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+      "raw_metadata": {
+        "evidence_id": "ev_0f9d43af9925e52ad2473317",
+        "document_id": "PMID:24090888",
+        "title": "[Sclerodermatous changes in porphyria cutanea tarda: six cases].",
+        "passage_text": "Background The clinical features of porphyria cutanea tarda (PCT) are usually distinctive and include blistering on sun-exposed areas, fragile skin, hypertrichosis and hyperpigmentation. Sclerodermatous changes are much less common, and may either reveal PCT or else appear later. We carried out a retrospective study of the files of six female patients presenting such lesions. Patients and methods Six women (age: 45 to 72 years) were referred for sclerodermatous lesions on sun-exposed areas of the upper body. In four patients, these lesions revealed PCT and in the remaining two patients they were indicative of previously treated but relapsing PCT. Four had sclerodermatous skin changes mimicking morphea of the neck and neckline, the top of the back and the face, while one presented more diffuse facial and cervical sclerosis. Associated alopecia was seen in three patients. The last patient presented isolated sclerodermiform alopecia. Associated malar hypertrichosis was seen in five cases and facial hyperpigmentation was noted in three cases. Four exhibited no blisters, cutaneous fragility, milia or photosensitivity. Histological findings were consistent with morphea or scleroderma in all cases. All patients presented abnormal liver tests: cirrhosis was present in four cases (primitive biliary cirrhosis, alcoholic cirrhosis and hepatitis C) and fatty liver in two cases. In four cases, there was excessive alcohol intake. Uroporphyrin levels were above the normal range in all cases. Local corticosteroid therapy associated with phlebotomy and/or low-dose hydroxychloroquine resulted in complete normalisation of porphyrin levels in four patients, with complete resolution of the cutaneous lesions in two patients and partial improvement in the other two. Discussion",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/24090888",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2013",
+        "publication_types": [
+          "Journal Article",
+          "English Abstract",
+          "Case Reports"
+        ],
+        "doi": "10.1016/j.annder.2013.04.092",
+        "pmid": "24090888",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+        "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/24090888",
+            "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Serie de casos centrada en variantes esclerodermiformes de PCT. Incluye hipertricosis malar y asociación con hepatitis C/alcohol. Parcialmente relevante porque muestra variabilidad clínica y fotosensibilidad, pero el fenotipo principal no coincide completamente con el caso presentado."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_6ee5ebc0a8247dbec89c16f0",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+      "source": "europe_pmc",
+      "title": "[Sclerodermatous changes in porphyria cutanea tarda: six cases].",
+      "passage": "Sclerodermatous changes are uncommon in PCT. They are not always late and secondary to the process of healing of blisters but can in fact constitute the first cutaneous symptom of the disease while revealing the underlying liver disease. Even in the absence of blisters, photosensitivity or cutaneous fragility, a diagnosis of PCT must be suspected in a setting of sclerodermatous changes distributed on the neck and face, or the neckline, or scarring alopecia, if associated with abnormal liver tests. Skin biopsy to confirm the diagnosis of scleroderma may delay the diagnosis, which is in fact based on porphyrin level. Normalization of the latter parameter under treatment allows regression of lesions.",
+      "document_id": "PMID:24090888",
+      "url": "https://europepmc.org/article/MED/24090888",
+      "pmid": "24090888",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+      "raw_metadata": {
+        "evidence_id": "ev_6ee5ebc0a8247dbec89c16f0",
+        "document_id": "PMID:24090888",
+        "title": "[Sclerodermatous changes in porphyria cutanea tarda: six cases].",
+        "passage_text": "Sclerodermatous changes are uncommon in PCT. They are not always late and secondary to the process of healing of blisters but can in fact constitute the first cutaneous symptom of the disease while revealing the underlying liver disease. Even in the absence of blisters, photosensitivity or cutaneous fragility, a diagnosis of PCT must be suspected in a setting of sclerodermatous changes distributed on the neck and face, or the neckline, or scarring alopecia, if associated with abnormal liver tests. Skin biopsy to confirm the diagnosis of scleroderma may delay the diagnosis, which is in fact based on porphyrin level. Normalization of the latter parameter under treatment allows regression of lesions.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/24090888",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2013",
+        "publication_types": [
+          "Journal Article",
+          "English Abstract",
+          "Case Reports"
+        ],
+        "doi": "10.1016/j.annder.2013.04.092",
+        "pmid": "24090888",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+        "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/24090888",
+            "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_a580c972b744615d45d9d0b0",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+      "source": "europe_pmc",
+      "title": "Porphyria cutanea tarda. Don't forget to look at the urine.",
+      "passage": "Diagnosis of porphyria cutanea tarda is usually fairly straightforward because of the characteristic clinical findings. Blisters and erosions develop acutely on sun-exposed skin, sometimes accompanied by hypertrichosis, abnormal pigmentation, and milia formation. Iron stores are usually elevated, and liver transaminases and blood glucose levels are often above normal as well. Gross examination of the urine can provide a valuable clue, since urine of porphyria cutanea tarda patients is red to brown in natural light and pink to red in fluorescent light. Biopsy of a bullous lesion is useful to rule out other diseases. Confirmation of porphyria cutanea tarda requires measurement of porphyrin levels in a 24-hour urine collection. Once the diagnosis is confirmed, it appears reasonable to screen all patients with porphyria cutanea tarda for hepatitis C and possibly B, but especially those less than 30 years old who have extremely high liver transaminase levels. Therapeutic measures for porphyria cutanea tarda include avoidance of exacerbating factors, especially ultraviolet light, ethanol, and certain medications. Phlebotomy or chloroquine therapy is reserved for patients in whom conservative measures fail.",
+      "document_id": "PMID:10223097",
+      "url": "https://europepmc.org/article/MED/10223097",
+      "pmid": "10223097",
+      "rank": 5,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+      "raw_metadata": {
+        "evidence_id": "ev_a580c972b744615d45d9d0b0",
+        "document_id": "PMID:10223097",
+        "title": "Porphyria cutanea tarda. Don't forget to look at the urine.",
+        "passage_text": "Diagnosis of porphyria cutanea tarda is usually fairly straightforward because of the characteristic clinical findings. Blisters and erosions develop acutely on sun-exposed skin, sometimes accompanied by hypertrichosis, abnormal pigmentation, and milia formation. Iron stores are usually elevated, and liver transaminases and blood glucose levels are often above normal as well. Gross examination of the urine can provide a valuable clue, since urine of porphyria cutanea tarda patients is red to brown in natural light and pink to red in fluorescent light. Biopsy of a bullous lesion is useful to rule out other diseases. Confirmation of porphyria cutanea tarda requires measurement of porphyrin levels in a 24-hour urine collection. Once the diagnosis is confirmed, it appears reasonable to screen all patients with porphyria cutanea tarda for hepatitis C and possibly B, but especially those less than 30 years old who have extremely high liver transaminase levels. Therapeutic measures for porphyria cutanea tarda include avoidance of exacerbating factors, especially ultraviolet light, ethanol, and certain medications. Phlebotomy or chloroquine therapy is reserved for patients in whom conservative measures fail.",
+        "source": "europe_pmc",
+        "source_type": "literature",
+        "url": "https://europepmc.org/article/MED/10223097",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "1999",
+        "publication_types": [
+          "Review",
+          "Journal Article",
+          "Case Reports"
+        ],
+        "doi": "10.3810/pgm.1999.04.691",
+        "pmid": "10223097",
+        "pmcid": "",
+        "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+        "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(porphyria cutanea tarda AND hepatitis C AND blister* AND hypertrichosis)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/10223097",
+            "retrieved_at": "2026-09-28T10:50:07.529275+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/d543c6cfc3b846aa8dac3e65f4e080ce.json"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión clínica breve que resume hallazgos diagnósticos clásicos de PCT: ampollas y erosiones en piel fotoexpuesta, hipertricosis, alteraciones pigmentarias y recomendación de evaluar hepatitis C. Relevante para apoyar el diagnóstico más probable frente a otras dermatosis ampollosas, aunque sin comparación directa con epidermólisis bullosa adquirida."
+          }
+        ]
+      }
+    }
+  ],
+  "result_count": 8,
+  "selection_rule": "max_agent_relevance_then_source_rank; uncalibrated LLM scores"
+}

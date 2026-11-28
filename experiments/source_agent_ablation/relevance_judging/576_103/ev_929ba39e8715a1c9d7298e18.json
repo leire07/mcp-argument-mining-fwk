@@ -1,0 +1,14 @@
+{
+  "case_id": "576_103",
+  "evidence_id": "ev_929ba39e8715a1c9d7298e18",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 30-year-old male who consults for unilateral periocular headaches that rapidly progress to become very intense.\nThe pain attacks last 30-60 minutes, occur 2-3 times a day, and are accompanied by tearing in the painful eye and unilateral rhinorrhea.\n\nClinical question:\nWhat is the most appropriate preventive treatment?\n\nEvidence passage:\nParoxysmal hemicrania is experienced as headache attacks with pain and accompanying symptoms similar to those of cluster headaches. Attacks are, however of shorter duration, occur more frequently, affect predominantly women and respond reliably to indomethacin. Paroxysmal hemicrania can also occur secondary to an identifiable cause. To exclude symptomatic, paroxysmal hemicrania, especially with an atypical clinical picture and poor response to indomethacin, a careful diagnostic approach is necessary. The SUNCT syndrome (short-lasting unilateral neuralgiform headache attacks with conjunctival injection and tearing) is characterized by one-sided pain attacks of short duration, much shorter than other trigeminal autonomic cephalgias. Classically, the pain is accompanied by ipsilateral lacrimation and conjunctival injection. Some patients have been described with both cluster headache and trigeminal neuralgia. These patients should receive both diagnoses. It is important to differentiate these headache entities as specific therapy is needed for each to achieve optimal pain relief.\n",
+  "prompt_sha256": "8b5eb20153246e4cdb0f098cc0ee38d922580dfd11a05603af51072b48526749",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTfK2QzH6spJHDdlmNoaa1yHPhd",
+  "timestamp": "2026-10-07T19:20:28.243335+00:00",
+  "elapsed_seconds": 0.944,
+  "gold_opened": false
+}

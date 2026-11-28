@@ -1,0 +1,14 @@
+{
+  "case_id": "231_180",
+  "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 1-month-old infant comes to the hospital emergency department referred by his pediatrician for jaundice.\nHe reports jaundice for 10 days and it has been increasing.\nThe blood test showed a total bilirubin of 7mg/dl with an indirect bilirubin of 1.5mg/dl.\n\nClinical question:\nThe most probable cause, among the following, of this jaundice is:\n\nEvidence passage:\nThe presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis. The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance. The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis. There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome. In this chapter we will discuss the familial hyperbilirubinaemia syndromes. This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury. The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome. The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes. The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome. These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.\n",
+  "prompt_sha256": "997003232d7d8847214a807883a1b7a472362ecd25b243dfc087b9d0f29af1e9",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTa6pTiiF8rsR07Xs883ynDcjeV",
+  "timestamp": "2026-10-07T19:20:22.804767+00:00",
+  "elapsed_seconds": 0.801,
+  "gold_opened": false
+}

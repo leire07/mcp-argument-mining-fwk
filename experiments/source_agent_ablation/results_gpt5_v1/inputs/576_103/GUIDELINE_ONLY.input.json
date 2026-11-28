@@ -1,0 +1,27 @@
+{
+  "ablation_condition": "GUIDELINE_ONLY",
+  "decision_input": {
+    "case_id": "576_103",
+    "clinical_case": "A 30-year-old male who consults for unilateral periocular headaches that rapidly progress to become very intense.\nThe pain attacks last 30-60 minutes, occur 2-3 times a day, and are accompanied by tearing in the painful eye and unilateral rhinorrhea.",
+    "question": "What is the most appropriate preventive treatment?",
+    "options": [
+      "1- Oral prednisone with withdrawal in 2-3 months.",
+      "2- Oral prednisone with withdrawal in one month, associated with oral verapamil at a dose of 80-180 mg every 8 hours.",
+      "3- Carbamazepine at doses of 600-1200 mg per day.",
+      "4- Indomethacin at a dose of 50 mg every 8 hours for one month."
+    ],
+    "condition": "CASE_EVIDENCE",
+    "condition_context": "EXTERNAL EVIDENCE:\n[E001] evidence_id=ev_1e0a3a65a221db7f4edf34ed\nTitle: European Academy of Neurology guidelines on the treatment of cluster headache.\nPassage: For the acute treatment of cluster headache attacks, there is a strong recommendation for oxygen (100%) with a flow of at least 12 L/min over 15 min and 6 mg subcutaneous sumatriptan. Prophylaxis of cluster headache attacks with verapamil at a daily dose of at least 240 mg (maximum dose depends on efficacy and tolerability) is recommended. Corticosteroids are efficacious in cluster headache. To reach an effect, the use of at least 100 mg prednisone (or equivalent corticosteroid) given orally or at up to 500 mg iv per day over 5 days is recommended. Lithium, topiramate, and galcanezumab (only for episodic cluster headache) are recommended as alternative treatments. Noninvasive vagus nerve stimulation is efficacious in episodic but not chronic cluster headache. Greater occipital nerve block is recommended, but electrical stimulation of the greater occipital nerve is not recommended due to the side effect profile.\nSource: pubmed; document_id=PMID:37515405; url=https://pubmed.ncbi.nlm.nih.gov/37515405/\n\n[E002] evidence_id=ev_d5fac740fc3a77d4397ec28f\nTitle: European Academy of Neurology guidelines on the treatment of cluster headache.\nPassage: Cluster headache is a relatively rare, disabling primary headache disorder with a major impact on patients' quality of life. This work presents evidence-based recommendations for the treatment of cluster headache derived from a systematic review of the literature and consensus among a panel of experts.\nSource: pubmed; document_id=PMID:37515405; url=https://pubmed.ncbi.nlm.nih.gov/37515405/",
+    "input_artifacts": {
+      "case": "459f773322f817c765a7051399acbbc0b4aebecd2a4f296875ca66923c5ef396",
+      "frozen_evidence_file": "8402ff936df238539d9144ccc47fe67f3a6ab7b619a7ce0cb5009390801af82c",
+      "evidence_subset": "0770fa4a4e6163e3f2e84a1efaface179e223512f593eeea1db091bbbd189ae0"
+    }
+  },
+  "num_evidence_records": 2,
+  "included_evidence_ids": [
+    "ev_1e0a3a65a221db7f4edf34ed",
+    "ev_d5fac740fc3a77d4397ec28f"
+  ],
+  "frozen_evidence_path": "runs/576_103/case_centred_final_v1/03_evidence_records.json"
+}

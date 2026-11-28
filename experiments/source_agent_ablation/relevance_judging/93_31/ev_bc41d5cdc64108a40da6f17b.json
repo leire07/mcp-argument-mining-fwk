@@ -1,0 +1,14 @@
+{
+  "case_id": "93_31",
+  "evidence_id": "ev_bc41d5cdc64108a40da6f17b",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 17-year-old boy with Crohn's disease with colonic involvement of 2 years of evolution, in maintenance treatment with azathioprine, consults for the appearance for 5 days of subcutaneous purplish red, hot, painful, bilateral, pretibial localization nodules, associated with an increase in the number of stools and abdominal pain.\n\nClinical question:\nThe most appropriate approach in this case is:\n\nEvidence passage:\nInflammatory bowel disease (IBD) is a chronic inflammatory disease typically involving the gastrointestinal tract but not limited to it. IBD can be subdivided into Crohn's disease (CD) and ulcerative colitis (UC). Extraintestinal manifestations (EIMs) are observed in up to 47% of patients with IBD, with the most frequent reports of cutaneous manifestations. Among these, pyoderma gangrenosum (PG) and erythema nodosum (EN) are the two most common skin manifestations in IBD, and both are immune-related inflammatory skin diseases. The presence of cutaneous EIMs may either be concordant with intestinal disease activity or have an independent course. Despite some progress in research on EIMs, for instance, ectopic expression of gut-specific mucosal address cell adhesion molecule-1 (MAdCAM-1) and chemokine CCL25 on the vascular endothelium of the portal tract have been demonstrated in IBD-related primary sclerosing cholangitis (PSC), little is understood about the potential pathophysiological associations between IBD and cutaneous EIMs. Whether cutaneous EIMs are inflammatory events with a commonly shared genetic background or environmental risk factors with IBD but independent of IBD or are the result of an extraintestinal extension of intestinal inflammation, remains unclear. The review aims to provide an overview of the two most representative cutaneous manifestations of IBD, describe IBD's epidemiology, clinical characteristics, and histology, and discuss the immunopathophysiology and existing treatment strategies with biologic agents, with a focus on the potential pathophysiological associations between IBD and cutaneous EIMs.\n",
+  "prompt_sha256": "eb6f171cd1e4b1a46a8a4e02e5b439362ff31cf6a7f7b9a49e1ae5801a4fc2d5",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRUNxr9cSgKvmHN3siZEygKxhbXr",
+  "timestamp": "2026-10-07T19:21:11.754089+00:00",
+  "elapsed_seconds": 0.916,
+  "gold_opened": false
+}

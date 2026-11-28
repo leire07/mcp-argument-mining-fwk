@@ -1,0 +1,31 @@
+{
+  "clinical_aspects": [
+    "Young obese woman with signs and symptoms suggestive of idiopathic intracranial hypertension",
+    "Headache with papilledema, transient visual obscurations/amaurosis, and diplopia",
+    "Diagnostic confirmation workup for intracranial hypertension",
+    "Role of lumbar puncture versus neuroimaging and other ancillary tests in confirming diagnosis"
+  ],
+  "rationale": "The question asks which test fully confirms the diagnosis in a classic presentation compatible with idiopathic intracranial hypertension. Evidence is needed on diagnostic criteria and the confirmatory role of lumbar puncture after exclusion of secondary causes by imaging. Guidelines can clarify recommended diagnostic pathways, while literature can provide supporting diagnostic criteria and accuracy discussions.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify current diagnostic guidelines and consensus criteria for idiopathic intracranial hypertension, focusing on the confirmatory role of lumbar puncture and required neuroimaging.",
+      "queries": [
+        "Idiopathic intracranial hypertension diagnostic guidelines lumbar puncture papilledema",
+        "Consensus guidelines diagnosis of idiopathic intracranial hypertension MRI lumbar puncture",
+        "Modified Dandy criteria idiopathic intracranial hypertension diagnosis",
+        "European Headache Federation guideline idiopathic intracranial hypertension diagnosis"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve key reviews and primary literature on diagnostic criteria and evaluation of suspected idiopathic intracranial hypertension, including the necessity of lumbar puncture and differential diagnostic testing.",
+      "queries": [
+        "Idiopathic intracranial hypertension diagnostic criteria review lumbar puncture opening pressure",
+        "Papilledema headache diplopia transient visual obscurations idiopathic intracranial hypertension evaluation",
+        "Role of lumbar puncture in confirming idiopathic intracranial hypertension",
+        "Idiopathic intracranial hypertension neuroimaging versus lumbar puncture diagnosis"
+      ]
+    }
+  ]
+}

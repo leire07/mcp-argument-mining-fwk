@@ -1,0 +1,2460 @@
+{
+  "source_file": "data\\external\\casimedicos_arg\\train_en_all.csv",
+  "columns": [
+    "id",
+    "text",
+    "labels",
+    "relations"
+  ],
+  "cases": 434,
+  "unique_case_ids": 434,
+  "duplicate_case_ids": [],
+  "empty_case_count": 53,
+  "empty_case_ids": [
+    "620_121",
+    "396_136",
+    "588_63",
+    "49_159",
+    "45_154",
+    "389_235",
+    "481_171",
+    "261_100",
+    "610_116",
+    "619_121",
+    "269_141",
+    "539_3",
+    "284_57",
+    "104_91",
+    "28_58",
+    "587_76",
+    "362_96",
+    "550_129",
+    "532_67",
+    "589_63",
+    "103_89",
+    "286_60",
+    "519_176",
+    "565_148",
+    "440_97",
+    "593_146",
+    "395_136",
+    "537_1",
+    "595_88",
+    "388_233",
+    "549_128",
+    "436_223",
+    "220_126",
+    "607_115",
+    "332_88",
+    "200_75",
+    "581_205",
+    "219_124",
+    "441_98",
+    "414_71",
+    "546_124",
+    "105_233",
+    "538_2",
+    "551_130",
+    "499_182",
+    "371_126",
+    "283_56",
+    "81_44",
+    "525_53",
+    "287_64",
+    "480_171",
+    "329_84",
+    "498_129"
+  ],
+  "components": {
+    "total": 4979,
+    "Claim": 3370,
+    "Premise": 1609
+  },
+  "relations": {
+    "ATTACK": 758,
+    "SUPPORT": 1626
+  },
+  "source_target_distribution": {
+    "SUPPORT": {
+      "Claim→Claim": 999,
+      "Premise→Claim": 557,
+      "Claim→Premise": 0,
+      "Premise→Premise": 39
+    },
+    "ATTACK": {
+      "Claim→Claim": 598,
+      "Premise→Claim": 148,
+      "Claim→Premise": 1,
+      "Premise→Premise": 2
+    }
+  },
+  "endpoint_mapping_statuses": {
+    "source:exact_unique": 298,
+    "source:fuzzy_multiple_same_type": 14,
+    "source:fuzzy_unique": 2048,
+    "source:unmapped": 24,
+    "target:exact_unique": 201,
+    "target:fuzzy_multiple_same_type": 46,
+    "target:fuzzy_unique": 2120,
+    "target:unmapped": 17
+  },
+  "relation_mapping_summary": {
+    "fully_exact_unique": 17,
+    "type_resolved_with_mapping_warning": 2327,
+    "unresolved_type": 40
+  },
+  "unresolved_mapping_patterns": {
+    "source:exact_unique|target:unmapped": 4,
+    "source:fuzzy_unique|target:unmapped": 12,
+    "source:unmapped|target:exact_unique": 2,
+    "source:unmapped|target:fuzzy_unique": 21,
+    "source:unmapped|target:unmapped": 1
+  },
+  "integrity_problems": [
+    {
+      "case_id": "620_121",
+      "row": 4,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "396_136",
+      "row": 5,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "588_63",
+      "row": 9,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "49_159",
+      "row": 18,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "45_154",
+      "row": 27,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "389_235",
+      "row": 30,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "481_171",
+      "row": 34,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "261_100",
+      "row": 40,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "610_116",
+      "row": 58,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "619_121",
+      "row": 66,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "269_141",
+      "row": 68,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "539_3",
+      "row": 76,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "284_57",
+      "row": 80,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "104_91",
+      "row": 85,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "28_58",
+      "row": 93,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "587_76",
+      "row": 94,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "362_96",
+      "row": 101,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "550_129",
+      "row": 108,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "532_67",
+      "row": 112,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "589_63",
+      "row": 120,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "103_89",
+      "row": 123,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "286_60",
+      "row": 169,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "519_176",
+      "row": 178,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "565_148",
+      "row": 182,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "440_97",
+      "row": 236,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "593_146",
+      "row": 240,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "395_136",
+      "row": 241,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "537_1",
+      "row": 245,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "595_88",
+      "row": 256,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "388_233",
+      "row": 259,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "549_128",
+      "row": 270,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "436_223",
+      "row": 273,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "220_126",
+      "row": 274,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "607_115",
+      "row": 284,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "332_88",
+      "row": 294,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "200_75",
+      "row": 299,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "581_205",
+      "row": 314,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "219_124",
+      "row": 337,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "441_98",
+      "row": 342,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "414_71",
+      "row": 351,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "546_124",
+      "row": 356,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "105_233",
+      "row": 359,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "538_2",
+      "row": 361,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "551_130",
+      "row": 364,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "499_182",
+      "row": 367,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "371_126",
+      "row": 380,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "283_56",
+      "row": 381,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "81_44",
+      "row": 388,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "525_53",
+      "row": 391,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "287_64",
+      "row": 392,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "480_171",
+      "row": 395,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "329_84",
+      "row": 404,
+      "reason": "empty_text_or_labels"
+    },
+    {
+      "case_id": "498_129",
+      "row": 433,
+      "reason": "empty_text_or_labels"
+    }
+  ],
+  "mapping_problem_samples": [
+    {
+      "case_id": "402_183",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "There is no doubt that the doctor-patient relationship today transcends the physical environment of the consultation room\n",
+      "target_text": "Answer that it is important to maintain certain professional boundaries between patients and physicians and that, unfortunately, if you make the request you will not be able to accept it, so it is better not to do so\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_402_183_015",
+        "candidate_ids": [
+          "gold_402_183_015"
+        ],
+        "score": 0.9958847736625515
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_402_183_013",
+        "candidate_ids": [
+          "gold_402_183_013"
+        ],
+        "score": 0.9976905311778291
+      }
+    },
+    {
+      "case_id": "402_183",
+      "relation_index": 1,
+      "label": "SUPPORT",
+      "source_text": "But we must not forget that we must maintain the same ethical and professional codes as in the real environment\n",
+      "target_text": "Answer that it is important to maintain certain professional boundaries between patients and physicians and that, unfortunately, if you make the request you will not be able to accept it, so it is better not to do so\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_402_183_016",
+        "candidate_ids": [
+          "gold_402_183_016"
+        ],
+        "score": 0.9955156950672646
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_402_183_013",
+        "candidate_ids": [
+          "gold_402_183_013"
+        ],
+        "score": 0.9976905311778291
+      }
+    },
+    {
+      "case_id": "402_183",
+      "relation_index": 2,
+      "label": "SUPPORT",
+      "source_text": "The clinical practice of medicine by means of consultations exclusively by letter, telephone, radio, press or internet, is contrary to the deontological norms\n",
+      "target_text": "Answer that it is important to maintain certain professional boundaries between patients and physicians and that, unfortunately, if you make the request you will not be able to accept it, so it is better not to do so\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_402_183_017",
+        "candidate_ids": [
+          "gold_402_183_017"
+        ],
+        "score": 0.9968454258675079
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_402_183_013",
+        "candidate_ids": [
+          "gold_402_183_013"
+        ],
+        "score": 0.9976905311778291
+      }
+    },
+    {
+      "case_id": "402_183",
+      "relation_index": 3,
+      "label": "SUPPORT",
+      "source_text": "The correct action implies inescapably the personal and direct contact between the doctor and the patient\n",
+      "target_text": "Answer that it is important to maintain certain professional boundaries between patients and physicians and that, unfortunately, if you make the request you will not be able to accept it, so it is better not to do so\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_402_183_018",
+        "candidate_ids": [
+          "gold_402_183_018"
+        ],
+        "score": 0.995260663507109
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_402_183_013",
+        "candidate_ids": [
+          "gold_402_183_013"
+        ],
+        "score": 0.9976905311778291
+      }
+    },
+    {
+      "case_id": "237_144",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "Diffuse axonal injury produces an early and sustained deterioration of the level of consciousness (as mentioned in the case statement) without a lesion on CT scan to justify the picture\n",
+      "target_text": "Severe diffuse axonal injury\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_237_144_008",
+        "candidate_ids": [
+          "gold_237_144_008"
+        ],
+        "score": 0.9973045822102425
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_237_144_006",
+        "candidate_ids": [
+          "gold_237_144_006"
+        ],
+        "score": 0.9824561403508771
+      }
+    },
+    {
+      "case_id": "237_144",
+      "relation_index": 1,
+      "label": "SUPPORT",
+      "source_text": "After a traffic accident a 38-year-old patient is admitted to the ICU in coma\n",
+      "target_text": "Diffuse axonal injury produces an early and sustained deterioration of the level of consciousness (as mentioned in the case statement) without a lesion on CT scan to justify the picture\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_237_144_001",
+        "candidate_ids": [
+          "gold_237_144_001"
+        ],
+        "score": 0.9935483870967742
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_237_144_008",
+        "candidate_ids": [
+          "gold_237_144_008"
+        ],
+        "score": 0.9973045822102425
+      }
+    },
+    {
+      "case_id": "237_144",
+      "relation_index": 2,
+      "label": "SUPPORT",
+      "source_text": "After several days the patient does not improve neurologically and a CT scan shows hemorrhagic punctate lesions in the corpus callosum and cortico-subcortical junction\n",
+      "target_text": "Sometimes, punctate hemorrhages at the level of the corpus callosum, corticosubcortical junction and dorsolateral portion of the brainstem are evidenced in this imaging test\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_237_144_002",
+        "candidate_ids": [
+          "gold_237_144_002"
+        ],
+        "score": 0.9970149253731343
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_237_144_009",
+        "candidate_ids": [
+          "gold_237_144_009"
+        ],
+        "score": 0.9971181556195965
+      }
+    },
+    {
+      "case_id": "237_144",
+      "relation_index": 3,
+      "label": "SUPPORT",
+      "source_text": "Sometimes, punctate hemorrhages at the level of the corpus callosum, corticosubcortical junction and dorsolateral portion of the brainstem are evidenced in this imaging test\n",
+      "target_text": "Severe diffuse axonal injury\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_237_144_009",
+        "candidate_ids": [
+          "gold_237_144_009"
+        ],
+        "score": 0.9971181556195965
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_237_144_006",
+        "candidate_ids": [
+          "gold_237_144_006"
+        ],
+        "score": 0.9824561403508771
+      }
+    },
+    {
+      "case_id": "253_86",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab\n",
+      "target_text": "Intravenous cyclosporine 2mg/kg\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_253_86_008",
+        "candidate_ids": [
+          "gold_253_86_008"
+        ],
+        "score": 0.9968253968253968
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_253_86_006",
+        "candidate_ids": [
+          "gold_253_86_006"
+        ],
+        "score": 0.9841269841269841
+      }
+    },
+    {
+      "case_id": "253_86",
+      "relation_index": 1,
+      "label": "ATTACK",
+      "source_text": "Etanercept is not approved in Europe for inflammatory bowel disease (for the time being)\n",
+      "target_text": "Treatment with etanercept (an anti-TNFa antibody) should be considered\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_253_86_009",
+        "candidate_ids": [
+          "gold_253_86_009"
+        ],
+        "score": 0.9943502824858758
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_253_86_007",
+        "candidate_ids": [
+          "gold_253_86_007"
+        ],
+        "score": 0.9929078014184397
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "Something aortic\n",
+      "target_text": "this is going to be aortic stenosis...\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_224_63_010",
+        "candidate_ids": [
+          "gold_224_63_010"
+        ],
+        "score": 0.9696969696969697
+      },
+      "target_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_012",
+        "score": 1.0
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 1,
+      "label": "SUPPORT",
+      "source_text": "They give me a gradient, which without knowing the values seems somewhat high (55 mmHg!) and the area, which looks tiny to the naked eye\n",
+      "target_text": "this is going to be aortic stenosis...\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_224_63_011",
+        "candidate_ids": [
+          "gold_224_63_011"
+        ],
+        "score": 0.9963369963369964
+      },
+      "target_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_012",
+        "score": 1.0
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 2,
+      "label": "SUPPORT",
+      "source_text": "With the guidelines in hand, that's right: this is a severe stenosis both in terms of area (<1 cm²) and mean gradient (>40 mmHg), with a preserved ejection fraction, and symptomatic\n",
+      "target_text": "Surgical indication\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_224_63_014",
+        "candidate_ids": [
+          "gold_224_63_014"
+        ],
+        "score": 0.9972451790633609
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_015",
+        "candidate_ids": [
+          "gold_224_63_015"
+        ],
+        "score": 0.9743589743589743
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 3,
+      "label": "SUPPORT",
+      "source_text": "we allow the ventricle to claudicate\n",
+      "target_text": "If we do 1 we take away life expectancy\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_224_63_017",
+        "candidate_ids": [
+          "gold_224_63_017"
+        ],
+        "score": 0.9863013698630136
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_016",
+        "candidate_ids": [
+          "gold_224_63_016"
+        ],
+        "score": 0.9873417721518988
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 4,
+      "label": "ATTACK",
+      "source_text": "If we do 1 we take away life expectancy\n",
+      "target_text": "Diuretics and more frequent check-ups by a specialist\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_016",
+        "candidate_ids": [
+          "gold_224_63_016"
+        ],
+        "score": 0.9873417721518988
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_005",
+        "candidate_ids": [
+          "gold_224_63_005"
+        ],
+        "score": 0.9906542056074766
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 5,
+      "label": "ATTACK",
+      "source_text": "2 is outdated: balloon valvuloplasty?\n",
+      "target_text": "In case of increasing dyspnea on exertion, percutaneous dilatation of the aortic valve with a balloon catheter should be performed\n",
+      "source_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_018",
+        "score": 1.0
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_006",
+        "candidate_ids": [
+          "gold_224_63_006"
+        ],
+        "score": 0.9961685823754789
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 6,
+      "label": "SUPPORT",
+      "source_text": "Only if the surgical risk is unaffordable, and in that case we would do 5, TAVI implantation\n",
+      "target_text": "Implantation of a percutaneous valve\n",
+      "source_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_019",
+        "score": 1.0
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_009",
+        "candidate_ids": [
+          "gold_224_63_009"
+        ],
+        "score": 0.9863013698630136
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 7,
+      "label": "ATTACK",
+      "source_text": "But this is a 52-year-old man, who we assume has good bodywork because he walks to have dyspnea\n",
+      "target_text": "Only if the surgical risk is unaffordable, and in that case we would do 5, TAVI implantation\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_224_63_020",
+        "candidate_ids": [
+          "gold_224_63_020"
+        ],
+        "score": 0.9947643979057592
+      },
+      "target_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_019",
+        "score": 1.0
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 8,
+      "label": "SUPPORT",
+      "source_text": "But this is a 52-year-old man, who we assume has good bodywork because he walks to have dyspnea\n",
+      "target_text": "so to the operating room\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_224_63_020",
+        "candidate_ids": [
+          "gold_224_63_020"
+        ],
+        "score": 0.9947643979057592
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_021",
+        "candidate_ids": [
+          "gold_224_63_021"
+        ],
+        "score": 0.9795918367346939
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 9,
+      "label": "ATTACK",
+      "source_text": "so to the operating room\n",
+      "target_text": "Implantation of a percutaneous valve\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_021",
+        "candidate_ids": [
+          "gold_224_63_021"
+        ],
+        "score": 0.9795918367346939
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_009",
+        "candidate_ids": [
+          "gold_224_63_009"
+        ],
+        "score": 0.9863013698630136
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 10,
+      "label": "SUPPORT",
+      "source_text": "The correct thing to do is 3, without a doubt: replace with a prosthesis, preferably mechanical unless the patient has a contraindication for anticoagulation\n",
+      "target_text": "Replacement of the aortic valve with a prosthesis/bioprosthesis\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_024",
+        "candidate_ids": [
+          "gold_224_63_024"
+        ],
+        "score": 0.9968253968253968
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_007",
+        "candidate_ids": [
+          "gold_224_63_007"
+        ],
+        "score": 0.9921259842519685
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 11,
+      "label": "ATTACK",
+      "source_text": "But it's rare, complex and only done in pediatrics\n",
+      "target_text": "A homograft? That's the Ross technique, I take the pulmonary and put it where the aortic\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_023",
+        "candidate_ids": [
+          "gold_224_63_023"
+        ],
+        "score": 0.9900990099009901
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_022",
+        "candidate_ids": [
+          "gold_224_63_022"
+        ],
+        "score": 0.9943502824858758
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 12,
+      "label": "ATTACK",
+      "source_text": "But it's rare, complex and only done in pediatrics\n",
+      "target_text": "Replacement of the aortic valve with a homograft\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_023",
+        "candidate_ids": [
+          "gold_224_63_023"
+        ],
+        "score": 0.9900990099009901
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_008",
+        "candidate_ids": [
+          "gold_224_63_008"
+        ],
+        "score": 0.9896907216494846
+      }
+    },
+    {
+      "case_id": "224_63",
+      "relation_index": 13,
+      "label": "ATTACK",
+      "source_text": "But this is a 52-year-old man, who we assume has good bodywork because he walks to have dyspnea\n",
+      "target_text": "Implantation of a percutaneous valve\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_224_63_020",
+        "candidate_ids": [
+          "gold_224_63_020"
+        ],
+        "score": 0.9947643979057592
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_224_63_009",
+        "candidate_ids": [
+          "gold_224_63_009"
+        ],
+        "score": 0.9863013698630136
+      }
+    },
+    {
+      "case_id": "430_115",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "Patient on her 30th post-transplant day of hematopoietic precursor transplantation, in severe neutropenia who presents with cough with hemoptotic expectoration\n",
+      "target_text": "This picture is usually seen in infection by Aspergillus spp\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_430_115_008",
+        "candidate_ids": [
+          "gold_430_115_008"
+        ],
+        "score": 0.9968652037617555
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_430_115_009",
+        "candidate_ids": [
+          "gold_430_115_009"
+        ],
+        "score": 0.9917355371900827
+      }
+    },
+    {
+      "case_id": "430_115",
+      "relation_index": 1,
+      "label": "SUPPORT",
+      "source_text": "This picture is usually seen in infection by Aspergillus spp\n",
+      "target_text": "Invasive pulmonary aspergillosis\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_430_115_009",
+        "candidate_ids": [
+          "gold_430_115_009"
+        ],
+        "score": 0.9917355371900827
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_430_115_005",
+        "candidate_ids": [
+          "gold_430_115_005"
+        ],
+        "score": 0.9846153846153847
+      }
+    },
+    {
+      "case_id": "430_115",
+      "relation_index": 2,
+      "label": "ATTACK",
+      "source_text": "We can rule out infection by Staphylococcus aureus because of previous treatment\n",
+      "target_text": "Pneumonia due to Staphylococcus aureus\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_430_115_010",
+        "candidate_ids": [
+          "gold_430_115_010"
+        ],
+        "score": 0.9937888198757764
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_430_115_006",
+        "candidate_ids": [
+          "gold_430_115_006"
+        ],
+        "score": 0.987012987012987
+      }
+    },
+    {
+      "case_id": "430_115",
+      "relation_index": 3,
+      "label": "SUPPORT",
+      "source_text": "She starts with cough and hemoptotic expectoration in addition to fever and moderate exertional dyspnea that does not improve despite five days of treatment with amoxicillin-clavulanic acid (875/125 mg/8 h) and levofloxacin (500 mg/12 h)\n",
+      "target_text": "We can rule out infection by Staphylococcus aureus because of previous treatment\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_430_115_002",
+        "candidate_ids": [
+          "gold_430_115_002"
+        ],
+        "score": 0.9978947368421053
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_430_115_010",
+        "candidate_ids": [
+          "gold_430_115_010"
+        ],
+        "score": 0.9937888198757764
+      }
+    },
+    {
+      "case_id": "11_74",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "But if there are data of poor prognosis and the possibility of metastases - as in this case\n",
+      "target_text": "it is best to complete the thyroidectomy and perform a radioactive iodine scan to rule out metastases or treat them if they are present\n",
+      "source_resolution": {
+        "status": "exact_unique",
+        "component_type": "premise",
+        "component_id": "gold_11_74_012",
+        "score": 1.0
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_013",
+        "candidate_ids": [
+          "gold_11_74_013"
+        ],
+        "score": 0.996309963099631
+      }
+    },
+    {
+      "case_id": "11_74",
+      "relation_index": 1,
+      "label": "SUPPORT",
+      "source_text": "it is best to complete the thyroidectomy and perform a radioactive iodine scan to rule out metastases or treat them if they are present\n",
+      "target_text": "I think the correct answer is 3\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_013",
+        "candidate_ids": [
+          "gold_11_74_013"
+        ],
+        "score": 0.996309963099631
+      },
+      "target_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_008",
+        "score": 1.0
+      }
+    },
+    {
+      "case_id": "11_74",
+      "relation_index": 2,
+      "label": "SUPPORT",
+      "source_text": "I think the correct answer is 3\n",
+      "target_text": "This is a follicular carcinoma and requires completion of thyroidectomy\n",
+      "source_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_008",
+        "score": 1.0
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_005",
+        "candidate_ids": [
+          "gold_11_74_005"
+        ],
+        "score": 0.993006993006993
+      }
+    },
+    {
+      "case_id": "11_74",
+      "relation_index": 3,
+      "label": "SUPPORT",
+      "source_text": "But if there are data of poor prognosis and the possibility of metastases - as in this case\n",
+      "target_text": "This is a follicular carcinoma and requires completion of thyroidectomy\n",
+      "source_resolution": {
+        "status": "exact_unique",
+        "component_type": "premise",
+        "component_id": "gold_11_74_012",
+        "score": 1.0
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_005",
+        "candidate_ids": [
+          "gold_11_74_005"
+        ],
+        "score": 0.993006993006993
+      }
+    },
+    {
+      "case_id": "11_74",
+      "relation_index": 4,
+      "label": "SUPPORT",
+      "source_text": "it is best to complete the thyroidectomy and perform a radioactive iodine scan to rule out metastases or treat them if they are present\n",
+      "target_text": "This is a follicular carcinoma and requires completion of thyroidectomy\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_013",
+        "candidate_ids": [
+          "gold_11_74_013"
+        ],
+        "score": 0.996309963099631
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_005",
+        "candidate_ids": [
+          "gold_11_74_005"
+        ],
+        "score": 0.993006993006993
+      }
+    },
+    {
+      "case_id": "11_74",
+      "relation_index": 5,
+      "label": "ATTACK",
+      "source_text": "answers 2,4 and 5 are clearly false\n",
+      "target_text": "Follicular pattern is an indication for prophylactic cervical lymph node emptying\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_009",
+        "candidate_ids": [
+          "gold_11_74_009"
+        ],
+        "score": 0.9859154929577465
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_004",
+        "candidate_ids": [
+          "gold_11_74_004"
+        ],
+        "score": 0.9938650306748467
+      }
+    },
+    {
+      "case_id": "11_74",
+      "relation_index": 6,
+      "label": "ATTACK",
+      "source_text": "answers 2,4 and 5 are clearly false\n",
+      "target_text": "The report allows us to rule out with total certainty a papillary carcinoma in the remaining thyroid\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_009",
+        "candidate_ids": [
+          "gold_11_74_009"
+        ],
+        "score": 0.9859154929577465
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_006",
+        "candidate_ids": [
+          "gold_11_74_006"
+        ],
+        "score": 0.9950248756218906
+      }
+    },
+    {
+      "case_id": "11_74",
+      "relation_index": 7,
+      "label": "ATTACK",
+      "source_text": "answers 2,4 and 5 are clearly false\n",
+      "target_text": "Measurement of plasma calcitonin will allow us to distinguish between papillary and follicular carcinoma\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_009",
+        "candidate_ids": [
+          "gold_11_74_009"
+        ],
+        "score": 0.9859154929577465
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_007",
+        "candidate_ids": [
+          "gold_11_74_007"
+        ],
+        "score": 0.9952153110047847
+      }
+    },
+    {
+      "case_id": "11_74",
+      "relation_index": 8,
+      "label": "SUPPORT",
+      "source_text": "The statement of 1 is correct in cases of follicular carcinoma without capsular invasion a total thyroidectomy can be performed\n",
+      "target_text": "As there is no capsular invasion, no further surgery is necessary\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_011",
+        "candidate_ids": [
+          "gold_11_74_011"
+        ],
+        "score": 0.996078431372549
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_003",
+        "candidate_ids": [
+          "gold_11_74_003"
+        ],
+        "score": 0.9923664122137404
+      }
+    },
+    {
+      "case_id": "11_74",
+      "relation_index": 9,
+      "label": "ATTACK",
+      "source_text": "But if there are data of poor prognosis and the possibility of metastases - as in this case\n",
+      "target_text": "The statement of 1 is correct in cases of follicular carcinoma without capsular invasion a total thyroidectomy can be performed\n",
+      "source_resolution": {
+        "status": "exact_unique",
+        "component_type": "premise",
+        "component_id": "gold_11_74_012",
+        "score": 1.0
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_11_74_011",
+        "candidate_ids": [
+          "gold_11_74_011"
+        ],
+        "score": 0.996078431372549
+      }
+    },
+    {
+      "case_id": "535_121",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "Clinical case of SLE with renal involvement, in which positive double-stranded anti-DNA increases the risk of nephritis\n",
+      "target_text": "Anti-two-stranded or native anti-DNA correlates with the risk of nephritis\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_535_121_007",
+        "candidate_ids": [
+          "gold_535_121_007"
+        ],
+        "score": 0.99581589958159
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_535_121_006",
+        "candidate_ids": [
+          "gold_535_121_006"
+        ],
+        "score": 0.9932885906040269
+      }
+    },
+    {
+      "case_id": "535_121",
+      "relation_index": 1,
+      "label": "ATTACK",
+      "source_text": "As for the rest, anti-Sm are specific to SLE\n",
+      "target_text": "The anti-Sm antibodies are not specific for this pathology\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_535_121_008",
+        "candidate_ids": [
+          "gold_535_121_008"
+        ],
+        "score": 0.9887640449438202
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_535_121_003",
+        "candidate_ids": [
+          "gold_535_121_003"
+        ],
+        "score": 0.9914529914529915
+      }
+    },
+    {
+      "case_id": "535_121",
+      "relation_index": 2,
+      "label": "ATTACK",
+      "source_text": "ANA are detected in more than 90% of cases\n",
+      "target_text": "ANA (antinuclear antibodies) are detected in 50% of cases\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_535_121_009",
+        "candidate_ids": [
+          "gold_535_121_009"
+        ],
+        "score": 0.9882352941176471
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_535_121_005",
+        "candidate_ids": [
+          "gold_535_121_005"
+        ],
+        "score": 0.991304347826087
+      }
+    },
+    {
+      "case_id": "535_121",
+      "relation_index": 3,
+      "label": "ATTACK",
+      "source_text": "anti-centromere are typical of scleroderma\n",
+      "target_text": "Anti-centromere antibodies are detected in 90% of cases\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_535_121_010",
+        "candidate_ids": [
+          "gold_535_121_010"
+        ],
+        "score": 0.9882352941176471
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_535_121_004",
+        "candidate_ids": [
+          "gold_535_121_004"
+        ],
+        "score": 0.990990990990991
+      }
+    },
+    {
+      "case_id": "452_149",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "Clearly the answer is 4, with a very characteristic clinic of temporary seizures\n",
+      "target_text": "Complex partial temporal lobe seizure\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_452_149_006",
+        "candidate_ids": [
+          "gold_452_149_006"
+        ],
+        "score": 0.9937888198757764
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_452_149_005",
+        "candidate_ids": [
+          "gold_452_149_005"
+        ],
+        "score": 0.9866666666666667
+      }
+    },
+    {
+      "case_id": "55_74",
+      "relation_index": 0,
+      "label": "ATTACK",
+      "source_text": "Answer 4: simply by the way of expressing it, it should already have been ruled out\n",
+      "target_text": "The report allows to rule out papillary carcinoma with total certainty in the remaining thyroid\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_55_74_007",
+        "candidate_ids": [
+          "gold_55_74_007"
+        ],
+        "score": 0.9940119760479041
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_55_74_004",
+        "candidate_ids": [
+          "gold_55_74_004"
+        ],
+        "score": 0.9947643979057592
+      }
+    },
+    {
+      "case_id": "55_74",
+      "relation_index": 1,
+      "label": "ATTACK",
+      "source_text": "Answer 5: you already know that calcitonin is used in medullary carcinoma and not in differentiated carcinoma\n",
+      "target_text": "Measurement of plasma calcitonin will allow us to differentiate between papillary and follicular carcinoma\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_55_74_008",
+        "candidate_ids": [
+          "gold_55_74_008"
+        ],
+        "score": 0.9954337899543378
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_55_74_005",
+        "candidate_ids": [
+          "gold_55_74_005"
+        ],
+        "score": 0.9953051643192489
+      }
+    },
+    {
+      "case_id": "55_74",
+      "relation_index": 2,
+      "label": "ATTACK",
+      "source_text": "Answer 2: prophylactic emptying is indicated in the medullary\n",
+      "target_text": "The follicular pattern is an indication for prophylactic cervical lymph node emptying\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_55_74_006",
+        "candidate_ids": [
+          "gold_55_74_006"
+        ],
+        "score": 0.991869918699187
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_55_74_002",
+        "candidate_ids": [
+          "gold_55_74_002"
+        ],
+        "score": 0.9941520467836257
+      }
+    },
+    {
+      "case_id": "55_74",
+      "relation_index": 3,
+      "label": "ATTACK",
+      "source_text": "The only ones in which complete thyroidectomy is not recommended are microcarcinomas measuring less than 1 cm\n",
+      "target_text": "As there is no capsular invasion it is not convenient to perform further surgery\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_55_74_010",
+        "candidate_ids": [
+          "gold_55_74_010"
+        ],
+        "score": 0.9954337899543378
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_55_74_001",
+        "candidate_ids": [
+          "gold_55_74_001"
+        ],
+        "score": 0.9937888198757764
+      }
+    },
+    {
+      "case_id": "55_74",
+      "relation_index": 4,
+      "label": "SUPPORT",
+      "source_text": "The only ones in which complete thyroidectomy is not recommended are microcarcinomas measuring less than 1 cm\n",
+      "target_text": "It is a follicular carcinoma and requires completion of thyroidectomy\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_55_74_010",
+        "candidate_ids": [
+          "gold_55_74_010"
+        ],
+        "score": 0.9954337899543378
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_55_74_003",
+        "candidate_ids": [
+          "gold_55_74_003"
+        ],
+        "score": 0.9928057553956835
+      }
+    },
+    {
+      "case_id": "281_33",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "The correct answer would be 2, HORMONE AND HER2 RECEPTOR STUDY\n",
+      "target_text": "Study of hormone receptors and HER2\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_281_33_006",
+        "candidate_ids": [
+          "gold_281_33_006"
+        ],
+        "score": 0.992
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_281_33_003",
+        "candidate_ids": [
+          "gold_281_33_003"
+        ],
+        "score": 0.9859154929577465
+      }
+    },
+    {
+      "case_id": "281_33",
+      "relation_index": 1,
+      "label": "SUPPORT",
+      "source_text": "positive HER2 receptors imply greater aggressiveness of the tumor\n",
+      "target_text": "The correct answer would be 2, HORMONE AND HER2 RECEPTOR STUDY\n",
+      "source_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_281_33_007",
+        "score": 1.0
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_281_33_006",
+        "candidate_ids": [
+          "gold_281_33_006"
+        ],
+        "score": 0.992
+      }
+    }
+  ],
+  "unresolved_mapping_samples": [
+    {
+      "case_id": "416_76",
+      "relation_index": 2,
+      "label": "SUPPORT",
+      "source_text": "Acute abdominal pain\n",
+      "target_text": "ischemia\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_416_76_011",
+        "candidate_ids": [
+          "gold_416_76_011"
+        ],
+        "score": 0.975609756097561
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8
+      }
+    },
+    {
+      "case_id": "416_76",
+      "relation_index": 3,
+      "label": "SUPPORT",
+      "source_text": "SIRS\n",
+      "target_text": "ischemia\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8888888888888888
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8
+      }
+    },
+    {
+      "case_id": "416_76",
+      "relation_index": 4,
+      "label": "SUPPORT",
+      "source_text": "renal failure\n",
+      "target_text": "ischemia\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_416_76_013",
+        "candidate_ids": [
+          "gold_416_76_013"
+        ],
+        "score": 0.9629629629629629
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8
+      }
+    },
+    {
+      "case_id": "416_76",
+      "relation_index": 5,
+      "label": "SUPPORT",
+      "source_text": "metabolic acidosis\n",
+      "target_text": "ischemia\n",
+      "source_resolution": {
+        "status": "exact_unique",
+        "component_type": "premise",
+        "component_id": "gold_416_76_014",
+        "score": 1.0
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8
+      }
+    },
+    {
+      "case_id": "416_76",
+      "relation_index": 6,
+      "label": "SUPPORT",
+      "source_text": "probably an elevated lactic...\n",
+      "target_text": "ischemia\n",
+      "source_resolution": {
+        "status": "exact_unique",
+        "component_type": "premise",
+        "component_id": "gold_416_76_016",
+        "score": 1.0
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8
+      }
+    },
+    {
+      "case_id": "416_76",
+      "relation_index": 8,
+      "label": "SUPPORT",
+      "source_text": "ischemia\n",
+      "target_text": "Mesenteric ischemia\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_416_76_008",
+        "candidate_ids": [
+          "gold_416_76_008"
+        ],
+        "score": 0.9743589743589743
+      }
+    },
+    {
+      "case_id": "407_81",
+      "relation_index": 4,
+      "label": "SUPPORT",
+      "source_text": "hyperthyroidism\n",
+      "target_text": "Factitious thyrotoxicosis\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.5555555555555556
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_407_81_005",
+        "candidate_ids": [
+          "gold_407_81_005"
+        ],
+        "score": 0.9803921568627451
+      }
+    },
+    {
+      "case_id": "322_85",
+      "relation_index": 3,
+      "label": "ATTACK",
+      "source_text": "he has normal PRL\n",
+      "target_text": "Bromocriptine is a dopaminergic agonist used in hyperPRL (he has normal PRL), pituitary tumors...\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.34146341463414637
+      },
+      "target_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_322_85_010",
+        "score": 1.0
+      }
+    },
+    {
+      "case_id": "128_79",
+      "relation_index": 6,
+      "label": "ATTACK",
+      "source_text": "Tumor headache is usually \"in crescendo\", not recurrent as the case suggests, and is accompanied by other neurological symptoms or intracranial hypertension\n",
+      "target_text": "Oncologi\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_128_79_013",
+        "candidate_ids": [
+          "gold_128_79_013"
+        ],
+        "score": 0.9968051118210862
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8888888888888888
+      }
+    },
+    {
+      "case_id": "128_79",
+      "relation_index": 7,
+      "label": "ATTACK",
+      "source_text": "Although she has been having similar episodes for more than a year, in the last 2 months they have worsened considerably\n",
+      "target_text": "Oncologi\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_128_79_003",
+        "candidate_ids": [
+          "gold_128_79_003"
+        ],
+        "score": 0.995850622406639
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8888888888888888
+      }
+    },
+    {
+      "case_id": "514_97",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "In this case, we have a patient who has an ocular opening to the call (ocular response 3 out of 4), emits inappropriate words (verbal response 3 out of 5) and localizes pain with right extremities (motor response 5 out of 6)\n",
+      "target_text": "ocular response 3 out of 4\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_514_97_008",
+        "candidate_ids": [
+          "gold_514_97_008"
+        ],
+        "score": 0.9977728285077951
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.379746835443038
+      }
+    },
+    {
+      "case_id": "514_97",
+      "relation_index": 1,
+      "label": "SUPPORT",
+      "source_text": "In this case, we have a patient who has an ocular opening to the call (ocular response 3 out of 4), emits inappropriate words (verbal response 3 out of 5) and localizes pain with right extremities (motor response 5 out of 6)\n",
+      "target_text": "verbal response 3 out of 5\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_514_97_008",
+        "candidate_ids": [
+          "gold_514_97_008"
+        ],
+        "score": 0.9977728285077951
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.45569620253164556
+      }
+    },
+    {
+      "case_id": "514_97",
+      "relation_index": 2,
+      "label": "SUPPORT",
+      "source_text": "In this case, we have a patient who has an ocular opening to the call (ocular response 3 out of 4), emits inappropriate words (verbal response 3 out of 5) and localizes pain with right extremities (motor response 5 out of 6)\n",
+      "target_text": "motor response 5 out of 6\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "premise",
+        "component_id": "gold_514_97_008",
+        "candidate_ids": [
+          "gold_514_97_008"
+        ],
+        "score": 0.9977728285077951
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.3333333333333333
+      }
+    },
+    {
+      "case_id": "514_97",
+      "relation_index": 4,
+      "label": "SUPPORT",
+      "source_text": "ocular response 3 out of 4\n",
+      "target_text": "The Glasgow Coma Scale score would be 11 (out of 15)\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.379746835443038
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_514_97_009",
+        "candidate_ids": [
+          "gold_514_97_009"
+        ],
+        "score": 0.9904761904761905
+      }
+    },
+    {
+      "case_id": "514_97",
+      "relation_index": 5,
+      "label": "SUPPORT",
+      "source_text": "verbal response 3 out of 5\n",
+      "target_text": "The Glasgow Coma Scale score would be 11 (out of 15)\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.45569620253164556
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_514_97_009",
+        "candidate_ids": [
+          "gold_514_97_009"
+        ],
+        "score": 0.9904761904761905
+      }
+    },
+    {
+      "case_id": "514_97",
+      "relation_index": 6,
+      "label": "SUPPORT",
+      "source_text": "motor response 5 out of 6\n",
+      "target_text": "The Glasgow Coma Scale score would be 11 (out of 15)\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.3333333333333333
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_514_97_009",
+        "candidate_ids": [
+          "gold_514_97_009"
+        ],
+        "score": 0.9904761904761905
+      }
+    },
+    {
+      "case_id": "514_97",
+      "relation_index": 8,
+      "label": "SUPPORT",
+      "source_text": "ocular response 3 out of 4\n",
+      "target_text": "E3V3M5\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.379746835443038
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_514_97_005",
+        "candidate_ids": [
+          "gold_514_97_005"
+        ],
+        "score": 0.9230769230769231
+      }
+    },
+    {
+      "case_id": "514_97",
+      "relation_index": 9,
+      "label": "SUPPORT",
+      "source_text": "verbal response 3 out of 5\n",
+      "target_text": "E3V3M5\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.45569620253164556
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_514_97_005",
+        "candidate_ids": [
+          "gold_514_97_005"
+        ],
+        "score": 0.9230769230769231
+      }
+    },
+    {
+      "case_id": "514_97",
+      "relation_index": 10,
+      "label": "SUPPORT",
+      "source_text": "motor response 5 out of 6\n",
+      "target_text": "E3V3M5\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.3333333333333333
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_514_97_005",
+        "candidate_ids": [
+          "gold_514_97_005"
+        ],
+        "score": 0.9230769230769231
+      }
+    },
+    {
+      "case_id": "479_164",
+      "relation_index": 2,
+      "label": "SUPPORT",
+      "source_text": "although in this case simply applying common sense, the patient should be admitted to the ICU\n",
+      "target_text": "Admission to the Intensive Care Unit\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.3068181818181818
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_479_164_008",
+        "candidate_ids": [
+          "gold_479_164_008"
+        ],
+        "score": 0.9863013698630136
+      }
+    },
+    {
+      "case_id": "515_101",
+      "relation_index": 2,
+      "label": "SUPPORT",
+      "source_text": "tachycardia, hypoxemia, tachypnea... although we do not receive data, for example, on lactacidemia\n",
+      "target_text": "With the data provided by the question, a patient who seems to be in shock (tachycardia, hypoxemia, tachypnea... although we do not receive data, for example, on lactacidemia), and in whom we have to our knowledge a left thoracic trauma, which not only implies bone injury, but may mask other injuries of high severity and which are not diagnosed with a chest X-ray: myocardial contusion, pericardial effusion, splenic injury, diaphragmatic injury...\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.35766423357664234
+      },
+      "target_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_515_101_013",
+        "score": 1.0
+      }
+    },
+    {
+      "case_id": "40_136",
+      "relation_index": 6,
+      "label": "ATTACK",
+      "source_text": "You have already passed the Pneumology and Digestive blocks\n",
+      "target_text": "Lung\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_40_136_007",
+        "candidate_ids": [
+          "gold_40_136_007"
+        ],
+        "score": 0.9915966386554622
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8888888888888888
+      }
+    },
+    {
+      "case_id": "511_152",
+      "relation_index": 1,
+      "label": "SUPPORT",
+      "source_text": "band of collagen underlying the epithelium greater than 10 microns\n",
+      "target_text": "In our case, the patient presents findings compatible with collagenous colitis (band of collagen underlying the epithelium greater than 10 microns) and lymphocytic (more than 20 intraepithelial lymphocytes)\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.4835164835164835
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_511_152_010",
+        "candidate_ids": [
+          "gold_511_152_010"
+        ],
+        "score": 0.9975786924939467
+      }
+    },
+    {
+      "case_id": "511_152",
+      "relation_index": 2,
+      "label": "SUPPORT",
+      "source_text": "more than 20 intraepithelial lymphocytes\n",
+      "target_text": "In our case, the patient presents findings compatible with collagenous colitis (band of collagen underlying the epithelium greater than 10 microns) and lymphocytic (more than 20 intraepithelial lymphocytes)\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.32388663967611336
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_511_152_010",
+        "candidate_ids": [
+          "gold_511_152_010"
+        ],
+        "score": 0.9975786924939467
+      }
+    },
+    {
+      "case_id": "300_106",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "the presence of a pneumonia of long evolution that does not improve with antibiotic treatment, with an effusion with abundant leukocytes and lymphocytic predominance, in which the presence of neoplasia is ruled out, with values higher than 70 UI/L\n",
+      "target_text": "The determination of ADA, in the presence of a pneumonia of long evolution that does not improve with antibiotic treatment, with an effusion with abundant leukocytes and lymphocytic predominance, in which the presence of neoplasia is ruled out, with values higher than 70 UI/L, should lead us to have a high degree of suspicion about tuberculous etiology and send the pleural fluid to microbiology for tuberculosis study\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.7395209580838323
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_300_106_010",
+        "candidate_ids": [
+          "gold_300_106_010"
+        ],
+        "score": 0.9988109393579072
+      }
+    },
+    {
+      "case_id": "524_54",
+      "relation_index": 2,
+      "label": "SUPPORT",
+      "source_text": "the NNT is 33.3\n",
+      "target_text": "33,3\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_524_54_011",
+        "candidate_ids": [
+          "gold_524_54_011"
+        ],
+        "score": 0.967741935483871
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8888888888888888
+      }
+    },
+    {
+      "case_id": "221_48",
+      "relation_index": 3,
+      "label": "SUPPORT",
+      "source_text": "long and thin cytoplasmic processes, which are the ones that give the name \"pilocytic\"\n",
+      "target_text": "the cell morphology described (long and thin cytoplasmic processes, which are the ones that give the name \"pilocytic\") keeps us the first option as the correct one\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.688
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_221_48_009",
+        "candidate_ids": [
+          "gold_221_48_009"
+        ],
+        "score": 0.9969418960244648
+      }
+    },
+    {
+      "case_id": "221_48",
+      "relation_index": 4,
+      "label": "ATTACK",
+      "source_text": "long and thin cytoplasmic processes, which are the ones that give the name \"pilocytic\"\n",
+      "target_text": "The Rosenthal fibers may confuse us as they are not very specific, and make us think, for example, of pleomorphic xanthoastrocytoma in which they can also be found\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.688
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_221_48_008",
+        "candidate_ids": [
+          "gold_221_48_008"
+        ],
+        "score": 0.9969418960244648
+      }
+    },
+    {
+      "case_id": "412_54",
+      "relation_index": 4,
+      "label": "SUPPORT",
+      "source_text": "therefore her daughter has a 25% chance of having inherited the mutated gene from her grandmother\n",
+      "target_text": "1/4\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_412_54_016",
+        "candidate_ids": [
+          "gold_412_54_016"
+        ],
+        "score": 0.9948717948717949
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8571428571428571
+      }
+    },
+    {
+      "case_id": "225_64",
+      "relation_index": 7,
+      "label": "SUPPORT",
+      "source_text": "he has sinoatrial block\n",
+      "target_text": "In option 4, stating that he has sinoatrial block is a bit of a rap: without an electrophysiological study it cannot be said\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.45901639344262296
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_225_64_023",
+        "candidate_ids": [
+          "gold_225_64_023"
+        ],
+        "score": 0.9959839357429718
+      }
+    },
+    {
+      "case_id": "199_74",
+      "relation_index": 2,
+      "label": "ATTACK",
+      "source_text": "The key in the question is \"stopping the clinical course\", as Hungtinton's disease, Tourette's and Parkinson's disease do not have treatments that can stop the clinical course\n",
+      "target_text": "uvenile-onset Parkinson's disease\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_199_74_008",
+        "candidate_ids": [
+          "gold_199_74_008"
+        ],
+        "score": 0.9971509971509972
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.6296296296296297
+      }
+    },
+    {
+      "case_id": "536_122",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "The current treatment of choice for corticosteroid sparing is Tocilizumab (answer 4 incorrect), which has also been shown to reduce recurrences\n",
+      "target_text": "answer 4 incorrect\n",
+      "source_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_536_122_013",
+        "score": 1.0
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8717948717948718
+      }
+    },
+    {
+      "case_id": "536_122",
+      "relation_index": 1,
+      "label": "ATTACK",
+      "source_text": "answer 4 incorrect\n",
+      "target_text": "In conjunction with glucocorticoid boluses of 1 g/day, infliximab should be used as a first-line drug for remission induction\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8717948717948718
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_536_122_009",
+        "candidate_ids": [
+          "gold_536_122_009"
+        ],
+        "score": 0.9960159362549801
+      }
+    },
+    {
+      "case_id": "536_122",
+      "relation_index": 2,
+      "label": "ATTACK",
+      "source_text": "answer 1 incorrect\n",
+      "target_text": "Rituximab should be administered, since glucocorticoids have been relegated to second-line treatment due to their side effects\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8717948717948718
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_536_122_006",
+        "candidate_ids": [
+          "gold_536_122_006"
+        ],
+        "score": 0.9960474308300395
+      }
+    },
+    {
+      "case_id": "536_122",
+      "relation_index": 4,
+      "label": "SUPPORT",
+      "source_text": "Corticosteroid therapy remains the first choice (answer 1 incorrect), to be administered as pulses (doses differ according to the literature, but at least 125 mg/d) in case of ocular involvement\n",
+      "target_text": "answer 1 incorrect\n",
+      "source_resolution": {
+        "status": "exact_unique",
+        "component_type": "claim",
+        "component_id": "gold_536_122_011",
+        "score": 1.0
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8717948717948718
+      }
+    },
+    {
+      "case_id": "536_122",
+      "relation_index": 5,
+      "label": "SUPPORT",
+      "source_text": "answer 1 incorrect\n",
+      "target_text": "answer 3 incorrect\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8717948717948718
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_536_122_012",
+        "candidate_ids": [
+          "gold_536_122_012"
+        ],
+        "score": 0.9230769230769231
+      }
+    },
+    {
+      "case_id": "387_156",
+      "relation_index": 0,
+      "label": "SUPPORT",
+      "source_text": "APLV\n",
+      "target_text": "Cow's milk protein allergy\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8888888888888888
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_387_156_007",
+        "candidate_ids": [
+          "gold_387_156_007"
+        ],
+        "score": 0.9811320754716981
+      }
+    },
+    {
+      "case_id": "60_59",
+      "relation_index": 1,
+      "label": "SUPPORT",
+      "source_text": "Actually, it can be all of them\n",
+      "target_text": "EAP\n",
+      "source_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_60_59_009",
+        "candidate_ids": [
+          "gold_60_59_009"
+        ],
+        "score": 0.9841269841269841
+      },
+      "target_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.8571428571428571
+      }
+    },
+    {
+      "case_id": "66_106",
+      "relation_index": 2,
+      "label": "ATTACK",
+      "source_text": "although they do not give us urine ion data to confirm it\n",
+      "target_text": "it is most likely that their renal failure (although they do not give us urine ion data to confirm it) is of prerenal type\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.6333333333333333
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_66_106_027",
+        "candidate_ids": [
+          "gold_66_106_027"
+        ],
+        "score": 0.9959183673469387
+      }
+    },
+    {
+      "case_id": "66_106",
+      "relation_index": 3,
+      "label": "SUPPORT",
+      "source_text": "supported by the stains on the dress\n",
+      "target_text": "the most frequent cause (supported by the stains on the dress) would be diarrhea\n",
+      "source_resolution": {
+        "status": "unmapped",
+        "component_type": null,
+        "component_id": null,
+        "score": 0.6153846153846154
+      },
+      "target_resolution": {
+        "status": "fuzzy_unique",
+        "component_type": "claim",
+        "component_id": "gold_66_106_026",
+        "candidate_ids": [
+          "gold_66_106_026"
+        ],
+        "score": 0.9937888198757764
+      }
+    }
+  ]
+}

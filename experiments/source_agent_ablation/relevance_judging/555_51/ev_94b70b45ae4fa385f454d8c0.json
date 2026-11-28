@@ -1,0 +1,14 @@
+{
+  "case_id": "555_51",
+  "evidence_id": "ev_94b70b45ae4fa385f454d8c0",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n55-year-old woman with type 1 diabetes diagnosed at age 15 years who refers nausea and abdominal distention, especially after meals.\nEvaluation is consistent with diabetic gastroparesis.\n\nClinical question:\nWhich of the following medications would be the most appropriate treatment to improve her symptoms:\n\nEvidence passage:\nMetoclopramide nasal spray (MNS) was developed as an alternative to oral metoclopramide. Prior phase 2 studies demonstrated efficacy in reducing symptoms in women, but not men with diabetic gastroparesis. The aim of this phase 3 study was to further determine the safety and efficacy of MNS compared with placebo in reducing symptoms of diabetic gastroparesis in women.\n",
+  "prompt_sha256": "d7954060f83ff19b34cdabe7fad602049292fc8e28841caa72b99a7b677d0d8f",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRR9i11DjURtzMP9z8hPVnP0jW0Q",
+  "timestamp": "2026-10-07T19:17:51.765319+00:00",
+  "elapsed_seconds": 0.612,
+  "gold_opened": false
+}

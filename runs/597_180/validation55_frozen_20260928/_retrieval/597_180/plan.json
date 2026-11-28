@@ -1,0 +1,31 @@
+{
+  "clinical_aspects": [
+    "Systemic lupus erythematosus with new severe anemia",
+    "Macrocytic anemia (MCV 108 fL) in a young adult",
+    "Differential diagnosis of anemia in SLE: vitamin B12 deficiency versus autoimmune hemolytic anemia",
+    "Diagnostic utility of vitamin B12 testing, Coombs test, and hemolysis markers in macrocytic anemia"
+  ],
+  "rationale": "The key clinical issue is identifying the most informative diagnostic determination in an SLE patient with severe macrocytic anemia. Evidence is needed on the recommended diagnostic approach to macrocytic anemia and on distinguishing megaloblastic anemia from hemolytic anemia in SLE. Guidelines may address standard workup algorithms, while primary literature and reviews can clarify the diagnostic performance and clinical relevance of vitamin B12 testing versus Coombs test or haptoglobin in this context.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations for the diagnostic evaluation of macrocytic anemia and anemia in systemic lupus erythematosus, including indications for vitamin B12 testing, Coombs test, and hemolysis studies.",
+      "queries": [
+        "macrocytic anemia diagnostic evaluation guideline vitamin B12 Coombs",
+        "megaloblastic anemia guideline vitamin B12 testing",
+        "systemic lupus erythematosus anemia evaluation guideline autoimmune hemolytic anemia",
+        "British Society Haematology macrocytic anemia guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and clinical studies comparing causes and diagnostic evaluation of macrocytic anemia in SLE, focusing on vitamin B12 deficiency versus autoimmune hemolytic anemia and the utility of relevant laboratory tests.",
+      "queries": [
+        "systemic lupus erythematosus macrocytic anemia vitamin B12 deficiency review",
+        "autoimmune hemolytic anemia in SLE direct Coombs test macrocytosis",
+        "macrocytosis differential diagnosis hemolysis versus vitamin B12 deficiency",
+        "diagnostic approach macrocytic anemia review haptoglobin Coombs vitamin B12"
+      ]
+    }
+  ]
+}

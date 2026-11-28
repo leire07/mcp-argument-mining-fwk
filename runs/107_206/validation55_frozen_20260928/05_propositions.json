@@ -1,0 +1,1550 @@
+{
+  "schema_version": "1.0",
+  "count": 19,
+  "backend_calls": [
+    {
+      "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "c92560a11edf6323d39af279bb37c53ce5eb6f4f08c253e3fdb67b547e128c2b",
+      "response_sha256": "fd427dbef9cf839449299fcc4cb45c2a51e2a474530726f43d33d37b64483f12",
+      "started_at": "2026-09-28T13:22:54.461252+00:00",
+      "completed_at": "2026-09-28T13:22:55.227456+00:00",
+      "attempts": 1
+    },
+    {
+      "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "1c4aebc5c37be4a3c094e41891e22765cb05ca5fefb50ae5ab8f589155541240",
+      "response_sha256": "d07b3148bed85ef7eec18d523bda77af65f09e24eb7bad096611af3bdc387e06",
+      "started_at": "2026-09-28T13:22:55.287172+00:00",
+      "completed_at": "2026-09-28T13:22:56.017006+00:00",
+      "attempts": 1
+    },
+    {
+      "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "2e5e25983679b0f1f73424b59e8ca1f6d8ce8bcce97b82788f49a7f894772580",
+      "response_sha256": "9ec29c9b9ec407720f7abd713731359eae8e34e097e2be7ec87efe74bdf8cdf9",
+      "started_at": "2026-09-28T13:22:56.029215+00:00",
+      "completed_at": "2026-09-28T13:22:56.708425+00:00",
+      "attempts": 1
+    }
+  ],
+  "propositions": [
+    {
+      "proposition_id": "cl_4daa60b92aa491204a0accb5",
+      "text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus.",
+      "type": null,
+      "source_span_id": "sp_ab31192727a63ff0cd5c5f4c",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "l_node_id": "1",
+      "i_node_id": "9",
+      "provenance": {
+        "evidence_id": "ev_3051fc1824f709459acd49e0",
+        "passage_text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus. Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used. Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible. Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities. Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients. It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed. Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders. An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy. The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 123,
+          "text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus."
+        },
+        "document": {
+          "document_id": "PMID:32080053",
+          "title": "Preimplantation Genetic Testing: ACOG Committee Opinion, Number 799.",
+          "source": "europe_pmc",
+          "source_type": "guideline",
+          "url": "https://europepmc.org/article/MED/32080053",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Practice Guideline",
+            "Journal Article"
+          ],
+          "doi": "10.1097/aog.0000000000003714",
+          "pmid": "32080053",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(TITLE_ABS:(preimplantation genetic testing monogenic disorders recommendations) AND PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/32080053",
+            "retrieved_at": "2026-09-28T13:22:20.775120+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/6fc27a65cbf64f238b29800dcfbc6da6.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 3,
+            "reason": "Guía ACOG sobre PGT. El fragmento define PGT-M para enfermedades monogénicas y señala limitaciones y necesidad de pruebas diagnósticas posteriores. Es relevante para el requisito general de disponer de un trastorno monogénico definido antes de PGT-M, aunque no aborda específicamente NF1 ni los criterios diagnósticos maternos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "c92560a11edf6323d39af279bb37c53ce5eb6f4f08c253e3fdb67b547e128c2b",
+        "response_sha256": "fd427dbef9cf839449299fcc4cb45c2a51e2a474530726f43d33d37b64483f12",
+        "started_at": "2026-09-28T13:22:54.461252+00:00",
+        "completed_at": "2026-09-28T13:22:55.227456+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3051fc1824f709459acd49e0.json"
+    },
+    {
+      "proposition_id": "cl_e9265ed3ab2d3d25cbfa0d26",
+      "text": "Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used.",
+      "type": null,
+      "source_span_id": "sp_21dbe0f843e6d23b9dd277c5",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "l_node_id": "2",
+      "i_node_id": "11",
+      "provenance": {
+        "evidence_id": "ev_3051fc1824f709459acd49e0",
+        "passage_text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus. Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used. Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible. Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities. Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients. It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed. Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders. An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy. The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic",
+        "source_span": {
+          "start_char": 124,
+          "end_char": 635,
+          "text": "Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used."
+        },
+        "document": {
+          "document_id": "PMID:32080053",
+          "title": "Preimplantation Genetic Testing: ACOG Committee Opinion, Number 799.",
+          "source": "europe_pmc",
+          "source_type": "guideline",
+          "url": "https://europepmc.org/article/MED/32080053",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Practice Guideline",
+            "Journal Article"
+          ],
+          "doi": "10.1097/aog.0000000000003714",
+          "pmid": "32080053",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(TITLE_ABS:(preimplantation genetic testing monogenic disorders recommendations) AND PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/32080053",
+            "retrieved_at": "2026-09-28T13:22:20.775120+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/6fc27a65cbf64f238b29800dcfbc6da6.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 3,
+            "reason": "Guía ACOG sobre PGT. El fragmento define PGT-M para enfermedades monogénicas y señala limitaciones y necesidad de pruebas diagnósticas posteriores. Es relevante para el requisito general de disponer de un trastorno monogénico definido antes de PGT-M, aunque no aborda específicamente NF1 ni los criterios diagnósticos maternos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "c92560a11edf6323d39af279bb37c53ce5eb6f4f08c253e3fdb67b547e128c2b",
+        "response_sha256": "fd427dbef9cf839449299fcc4cb45c2a51e2a474530726f43d33d37b64483f12",
+        "started_at": "2026-09-28T13:22:54.461252+00:00",
+        "completed_at": "2026-09-28T13:22:55.227456+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3051fc1824f709459acd49e0.json"
+    },
+    {
+      "proposition_id": "cl_7eb8bf151c2d467f7f2a6a7c",
+      "text": "Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible.",
+      "type": null,
+      "source_span_id": "sp_beb47c867edbe9d920b2f81e",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "l_node_id": "3",
+      "i_node_id": "13",
+      "provenance": {
+        "evidence_id": "ev_3051fc1824f709459acd49e0",
+        "passage_text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus. Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used. Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible. Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities. Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients. It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed. Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders. An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy. The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic",
+        "source_span": {
+          "start_char": 636,
+          "end_char": 761,
+          "text": "Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible."
+        },
+        "document": {
+          "document_id": "PMID:32080053",
+          "title": "Preimplantation Genetic Testing: ACOG Committee Opinion, Number 799.",
+          "source": "europe_pmc",
+          "source_type": "guideline",
+          "url": "https://europepmc.org/article/MED/32080053",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Practice Guideline",
+            "Journal Article"
+          ],
+          "doi": "10.1097/aog.0000000000003714",
+          "pmid": "32080053",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(TITLE_ABS:(preimplantation genetic testing monogenic disorders recommendations) AND PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/32080053",
+            "retrieved_at": "2026-09-28T13:22:20.775120+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/6fc27a65cbf64f238b29800dcfbc6da6.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 3,
+            "reason": "Guía ACOG sobre PGT. El fragmento define PGT-M para enfermedades monogénicas y señala limitaciones y necesidad de pruebas diagnósticas posteriores. Es relevante para el requisito general de disponer de un trastorno monogénico definido antes de PGT-M, aunque no aborda específicamente NF1 ni los criterios diagnósticos maternos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "c92560a11edf6323d39af279bb37c53ce5eb6f4f08c253e3fdb67b547e128c2b",
+        "response_sha256": "fd427dbef9cf839449299fcc4cb45c2a51e2a474530726f43d33d37b64483f12",
+        "started_at": "2026-09-28T13:22:54.461252+00:00",
+        "completed_at": "2026-09-28T13:22:55.227456+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3051fc1824f709459acd49e0.json"
+    },
+    {
+      "proposition_id": "cl_e1cb87ac2fced111db7852f3",
+      "text": "Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities.",
+      "type": null,
+      "source_span_id": "sp_2325c1d31a88af58ebaff59e",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "l_node_id": "4",
+      "i_node_id": "15",
+      "provenance": {
+        "evidence_id": "ev_3051fc1824f709459acd49e0",
+        "passage_text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus. Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used. Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible. Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities. Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients. It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed. Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders. An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy. The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic",
+        "source_span": {
+          "start_char": 762,
+          "end_char": 939,
+          "text": "Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities."
+        },
+        "document": {
+          "document_id": "PMID:32080053",
+          "title": "Preimplantation Genetic Testing: ACOG Committee Opinion, Number 799.",
+          "source": "europe_pmc",
+          "source_type": "guideline",
+          "url": "https://europepmc.org/article/MED/32080053",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Practice Guideline",
+            "Journal Article"
+          ],
+          "doi": "10.1097/aog.0000000000003714",
+          "pmid": "32080053",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(TITLE_ABS:(preimplantation genetic testing monogenic disorders recommendations) AND PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/32080053",
+            "retrieved_at": "2026-09-28T13:22:20.775120+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/6fc27a65cbf64f238b29800dcfbc6da6.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 3,
+            "reason": "Guía ACOG sobre PGT. El fragmento define PGT-M para enfermedades monogénicas y señala limitaciones y necesidad de pruebas diagnósticas posteriores. Es relevante para el requisito general de disponer de un trastorno monogénico definido antes de PGT-M, aunque no aborda específicamente NF1 ni los criterios diagnósticos maternos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "c92560a11edf6323d39af279bb37c53ce5eb6f4f08c253e3fdb67b547e128c2b",
+        "response_sha256": "fd427dbef9cf839449299fcc4cb45c2a51e2a474530726f43d33d37b64483f12",
+        "started_at": "2026-09-28T13:22:54.461252+00:00",
+        "completed_at": "2026-09-28T13:22:55.227456+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3051fc1824f709459acd49e0.json"
+    },
+    {
+      "proposition_id": "cl_670c5699a27ac1a2aeda433c",
+      "text": "Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients.",
+      "type": null,
+      "source_span_id": "sp_36ce08fc8253cabf8878ff83",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "l_node_id": "5",
+      "i_node_id": "17",
+      "provenance": {
+        "evidence_id": "ev_3051fc1824f709459acd49e0",
+        "passage_text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus. Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used. Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible. Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities. Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients. It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed. Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders. An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy. The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic",
+        "source_span": {
+          "start_char": 940,
+          "end_char": 1151,
+          "text": "Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients."
+        },
+        "document": {
+          "document_id": "PMID:32080053",
+          "title": "Preimplantation Genetic Testing: ACOG Committee Opinion, Number 799.",
+          "source": "europe_pmc",
+          "source_type": "guideline",
+          "url": "https://europepmc.org/article/MED/32080053",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Practice Guideline",
+            "Journal Article"
+          ],
+          "doi": "10.1097/aog.0000000000003714",
+          "pmid": "32080053",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(TITLE_ABS:(preimplantation genetic testing monogenic disorders recommendations) AND PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/32080053",
+            "retrieved_at": "2026-09-28T13:22:20.775120+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/6fc27a65cbf64f238b29800dcfbc6da6.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 3,
+            "reason": "Guía ACOG sobre PGT. El fragmento define PGT-M para enfermedades monogénicas y señala limitaciones y necesidad de pruebas diagnósticas posteriores. Es relevante para el requisito general de disponer de un trastorno monogénico definido antes de PGT-M, aunque no aborda específicamente NF1 ni los criterios diagnósticos maternos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "c92560a11edf6323d39af279bb37c53ce5eb6f4f08c253e3fdb67b547e128c2b",
+        "response_sha256": "fd427dbef9cf839449299fcc4cb45c2a51e2a474530726f43d33d37b64483f12",
+        "started_at": "2026-09-28T13:22:54.461252+00:00",
+        "completed_at": "2026-09-28T13:22:55.227456+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3051fc1824f709459acd49e0.json"
+    },
+    {
+      "proposition_id": "cl_83d8aab708a3a4705f470d2d",
+      "text": "It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed.",
+      "type": null,
+      "source_span_id": "sp_266eefbed6153b836f74bb0b",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "l_node_id": "6",
+      "i_node_id": "19",
+      "provenance": {
+        "evidence_id": "ev_3051fc1824f709459acd49e0",
+        "passage_text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus. Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used. Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible. Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities. Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients. It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed. Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders. An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy. The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic",
+        "source_span": {
+          "start_char": 1152,
+          "end_char": 1418,
+          "text": "It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed."
+        },
+        "document": {
+          "document_id": "PMID:32080053",
+          "title": "Preimplantation Genetic Testing: ACOG Committee Opinion, Number 799.",
+          "source": "europe_pmc",
+          "source_type": "guideline",
+          "url": "https://europepmc.org/article/MED/32080053",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Practice Guideline",
+            "Journal Article"
+          ],
+          "doi": "10.1097/aog.0000000000003714",
+          "pmid": "32080053",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(TITLE_ABS:(preimplantation genetic testing monogenic disorders recommendations) AND PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/32080053",
+            "retrieved_at": "2026-09-28T13:22:20.775120+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/6fc27a65cbf64f238b29800dcfbc6da6.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 3,
+            "reason": "Guía ACOG sobre PGT. El fragmento define PGT-M para enfermedades monogénicas y señala limitaciones y necesidad de pruebas diagnósticas posteriores. Es relevante para el requisito general de disponer de un trastorno monogénico definido antes de PGT-M, aunque no aborda específicamente NF1 ni los criterios diagnósticos maternos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "c92560a11edf6323d39af279bb37c53ce5eb6f4f08c253e3fdb67b547e128c2b",
+        "response_sha256": "fd427dbef9cf839449299fcc4cb45c2a51e2a474530726f43d33d37b64483f12",
+        "started_at": "2026-09-28T13:22:54.461252+00:00",
+        "completed_at": "2026-09-28T13:22:55.227456+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3051fc1824f709459acd49e0.json"
+    },
+    {
+      "proposition_id": "cl_f631b0a9b6de39d37338330f",
+      "text": "Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders.",
+      "type": null,
+      "source_span_id": "sp_547cca8fd0ce9a7642f16b71",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "l_node_id": "7",
+      "i_node_id": "21",
+      "provenance": {
+        "evidence_id": "ev_3051fc1824f709459acd49e0",
+        "passage_text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus. Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used. Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible. Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities. Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients. It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed. Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders. An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy. The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic",
+        "source_span": {
+          "start_char": 1419,
+          "end_char": 1594,
+          "text": "Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders."
+        },
+        "document": {
+          "document_id": "PMID:32080053",
+          "title": "Preimplantation Genetic Testing: ACOG Committee Opinion, Number 799.",
+          "source": "europe_pmc",
+          "source_type": "guideline",
+          "url": "https://europepmc.org/article/MED/32080053",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Practice Guideline",
+            "Journal Article"
+          ],
+          "doi": "10.1097/aog.0000000000003714",
+          "pmid": "32080053",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(TITLE_ABS:(preimplantation genetic testing monogenic disorders recommendations) AND PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/32080053",
+            "retrieved_at": "2026-09-28T13:22:20.775120+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/6fc27a65cbf64f238b29800dcfbc6da6.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 3,
+            "reason": "Guía ACOG sobre PGT. El fragmento define PGT-M para enfermedades monogénicas y señala limitaciones y necesidad de pruebas diagnósticas posteriores. Es relevante para el requisito general de disponer de un trastorno monogénico definido antes de PGT-M, aunque no aborda específicamente NF1 ni los criterios diagnósticos maternos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "c92560a11edf6323d39af279bb37c53ce5eb6f4f08c253e3fdb67b547e128c2b",
+        "response_sha256": "fd427dbef9cf839449299fcc4cb45c2a51e2a474530726f43d33d37b64483f12",
+        "started_at": "2026-09-28T13:22:54.461252+00:00",
+        "completed_at": "2026-09-28T13:22:55.227456+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3051fc1824f709459acd49e0.json"
+    },
+    {
+      "proposition_id": "cl_ec360384c4a49ca9a8a7b8ee",
+      "text": "An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy.",
+      "type": null,
+      "source_span_id": "sp_bf8749554e719e1d5149c6d6",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "l_node_id": "8",
+      "i_node_id": "23",
+      "provenance": {
+        "evidence_id": "ev_3051fc1824f709459acd49e0",
+        "passage_text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus. Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used. Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible. Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities. Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients. It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed. Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders. An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy. The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic",
+        "source_span": {
+          "start_char": 1595,
+          "end_char": 1697,
+          "text": "An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy."
+        },
+        "document": {
+          "document_id": "PMID:32080053",
+          "title": "Preimplantation Genetic Testing: ACOG Committee Opinion, Number 799.",
+          "source": "europe_pmc",
+          "source_type": "guideline",
+          "url": "https://europepmc.org/article/MED/32080053",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Practice Guideline",
+            "Journal Article"
+          ],
+          "doi": "10.1097/aog.0000000000003714",
+          "pmid": "32080053",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(TITLE_ABS:(preimplantation genetic testing monogenic disorders recommendations) AND PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/32080053",
+            "retrieved_at": "2026-09-28T13:22:20.775120+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/6fc27a65cbf64f238b29800dcfbc6da6.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 3,
+            "reason": "Guía ACOG sobre PGT. El fragmento define PGT-M para enfermedades monogénicas y señala limitaciones y necesidad de pruebas diagnósticas posteriores. Es relevante para el requisito general de disponer de un trastorno monogénico definido antes de PGT-M, aunque no aborda específicamente NF1 ni los criterios diagnósticos maternos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "c92560a11edf6323d39af279bb37c53ce5eb6f4f08c253e3fdb67b547e128c2b",
+        "response_sha256": "fd427dbef9cf839449299fcc4cb45c2a51e2a474530726f43d33d37b64483f12",
+        "started_at": "2026-09-28T13:22:54.461252+00:00",
+        "completed_at": "2026-09-28T13:22:55.227456+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3051fc1824f709459acd49e0.json"
+    },
+    {
+      "proposition_id": "cl_949ac371133b870e5c45615b",
+      "text": "The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic",
+      "type": null,
+      "source_span_id": "sp_ff56928d8896223c93c75578",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "l_node_id": "9",
+      "i_node_id": "25",
+      "provenance": {
+        "evidence_id": "ev_3051fc1824f709459acd49e0",
+        "passage_text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus. Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used. Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible. Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities. Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients. It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed. Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders. An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy. The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic",
+        "source_span": {
+          "start_char": 1698,
+          "end_char": 1791,
+          "text": "The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic"
+        },
+        "document": {
+          "document_id": "PMID:32080053",
+          "title": "Preimplantation Genetic Testing: ACOG Committee Opinion, Number 799.",
+          "source": "europe_pmc",
+          "source_type": "guideline",
+          "url": "https://europepmc.org/article/MED/32080053",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2020",
+          "publication_types": [
+            "Practice Guideline",
+            "Journal Article"
+          ],
+          "doi": "10.1097/aog.0000000000003714",
+          "pmid": "32080053",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(TITLE_ABS:(preimplantation genetic testing monogenic disorders recommendations) AND PUB_TYPE:guideline) AND (PUB_TYPE:\"Guideline\" OR PUB_TYPE:\"Practice Guideline\")",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/32080053",
+            "retrieved_at": "2026-09-28T13:22:20.775120+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/6fc27a65cbf64f238b29800dcfbc6da6.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 3,
+            "reason": "Guía ACOG sobre PGT. El fragmento define PGT-M para enfermedades monogénicas y señala limitaciones y necesidad de pruebas diagnósticas posteriores. Es relevante para el requisito general de disponer de un trastorno monogénico definido antes de PGT-M, aunque no aborda específicamente NF1 ni los criterios diagnósticos maternos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "c92560a11edf6323d39af279bb37c53ce5eb6f4f08c253e3fdb67b547e128c2b",
+        "response_sha256": "fd427dbef9cf839449299fcc4cb45c2a51e2a474530726f43d33d37b64483f12",
+        "started_at": "2026-09-28T13:22:54.461252+00:00",
+        "completed_at": "2026-09-28T13:22:55.227456+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3051fc1824f709459acd49e0.json"
+    },
+    {
+      "proposition_id": "cl_183ce72ef10d2f752db7964a",
+      "text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children.",
+      "type": null,
+      "source_span_id": "sp_0fad0481c532d9f602a5272b",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "l_node_id": "1",
+      "i_node_id": "9",
+      "provenance": {
+        "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+        "passage_text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children. While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry. We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1. Transcripts were de-identified, coded, and thematically analyzed using the Framework Method. Coding matrices were created to synthesize data and generate themes. We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations. The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making. Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk. Future research should address these concerns to improve",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 210,
+          "text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children."
+        },
+        "document": {
+          "document_id": "PMID:42681889",
+          "title": "Decision-Making Around Preimplantation Genetic Testing by Individuals With Neurofibromatosis Type I: A Qualitative Study.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42681889",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "research-article",
+            "Journal Article"
+          ],
+          "doi": "10.1002/jgc4.70282",
+          "pmid": "42681889",
+          "pmcid": "PMC13534881"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(NF1 PGT-M reproductive counseling)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42681889",
+            "retrieved_at": "2026-09-28T13:22:35.787328+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/10cb9393c58a4eefbeaa98c94f757303.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio cualitativo sobre asesoramiento reproductivo y uso de PGT-M en personas con NF1. El fragmento explica que el PGT-M se usa para evitar transmitir variantes genéticas conocidas, apoyando indirectamente que debe identificarse una variante familiar causal antes de realizar PGD/PGT-M. También menciona la importancia del consejo genético y la variabilidad clínica de NF1. Limitaciones: no aborda directamente criterios diagnósticos de NF1 en progenitores con hallazgos mínimos ni protocolos técnicos de identificación mutacional."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "1c4aebc5c37be4a3c094e41891e22765cb05ca5fefb50ae5ab8f589155541240",
+        "response_sha256": "d07b3148bed85ef7eec18d523bda77af65f09e24eb7bad096611af3bdc387e06",
+        "started_at": "2026-09-28T13:22:55.287172+00:00",
+        "completed_at": "2026-09-28T13:22:56.017006+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_79a0c32ac2c808eaa5e94b19.json"
+    },
+    {
+      "proposition_id": "cl_4425725a73c38237f839b313",
+      "text": "While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry.",
+      "type": null,
+      "source_span_id": "sp_09f50661a42849d9c0b67efd",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "l_node_id": "2",
+      "i_node_id": "11",
+      "provenance": {
+        "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+        "passage_text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children. While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry. We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1. Transcripts were de-identified, coded, and thematically analyzed using the Framework Method. Coding matrices were created to synthesize data and generate themes. We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations. The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making. Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk. Future research should address these concerns to improve",
+        "source_span": {
+          "start_char": 211,
+          "end_char": 593,
+          "text": "While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry."
+        },
+        "document": {
+          "document_id": "PMID:42681889",
+          "title": "Decision-Making Around Preimplantation Genetic Testing by Individuals With Neurofibromatosis Type I: A Qualitative Study.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42681889",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "research-article",
+            "Journal Article"
+          ],
+          "doi": "10.1002/jgc4.70282",
+          "pmid": "42681889",
+          "pmcid": "PMC13534881"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(NF1 PGT-M reproductive counseling)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42681889",
+            "retrieved_at": "2026-09-28T13:22:35.787328+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/10cb9393c58a4eefbeaa98c94f757303.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio cualitativo sobre asesoramiento reproductivo y uso de PGT-M en personas con NF1. El fragmento explica que el PGT-M se usa para evitar transmitir variantes genéticas conocidas, apoyando indirectamente que debe identificarse una variante familiar causal antes de realizar PGD/PGT-M. También menciona la importancia del consejo genético y la variabilidad clínica de NF1. Limitaciones: no aborda directamente criterios diagnósticos de NF1 en progenitores con hallazgos mínimos ni protocolos técnicos de identificación mutacional."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "1c4aebc5c37be4a3c094e41891e22765cb05ca5fefb50ae5ab8f589155541240",
+        "response_sha256": "d07b3148bed85ef7eec18d523bda77af65f09e24eb7bad096611af3bdc387e06",
+        "started_at": "2026-09-28T13:22:55.287172+00:00",
+        "completed_at": "2026-09-28T13:22:56.017006+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_79a0c32ac2c808eaa5e94b19.json"
+    },
+    {
+      "proposition_id": "cl_218e5a2cb9cc32e22c0e4177",
+      "text": "We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1.",
+      "type": null,
+      "source_span_id": "sp_6ae74fb680cdd20b3922af43",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "l_node_id": "3",
+      "i_node_id": "13",
+      "provenance": {
+        "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+        "passage_text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children. While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry. We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1. Transcripts were de-identified, coded, and thematically analyzed using the Framework Method. Coding matrices were created to synthesize data and generate themes. We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations. The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making. Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk. Future research should address these concerns to improve",
+        "source_span": {
+          "start_char": 594,
+          "end_char": 747,
+          "text": "We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1."
+        },
+        "document": {
+          "document_id": "PMID:42681889",
+          "title": "Decision-Making Around Preimplantation Genetic Testing by Individuals With Neurofibromatosis Type I: A Qualitative Study.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42681889",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "research-article",
+            "Journal Article"
+          ],
+          "doi": "10.1002/jgc4.70282",
+          "pmid": "42681889",
+          "pmcid": "PMC13534881"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(NF1 PGT-M reproductive counseling)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42681889",
+            "retrieved_at": "2026-09-28T13:22:35.787328+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/10cb9393c58a4eefbeaa98c94f757303.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio cualitativo sobre asesoramiento reproductivo y uso de PGT-M en personas con NF1. El fragmento explica que el PGT-M se usa para evitar transmitir variantes genéticas conocidas, apoyando indirectamente que debe identificarse una variante familiar causal antes de realizar PGD/PGT-M. También menciona la importancia del consejo genético y la variabilidad clínica de NF1. Limitaciones: no aborda directamente criterios diagnósticos de NF1 en progenitores con hallazgos mínimos ni protocolos técnicos de identificación mutacional."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "1c4aebc5c37be4a3c094e41891e22765cb05ca5fefb50ae5ab8f589155541240",
+        "response_sha256": "d07b3148bed85ef7eec18d523bda77af65f09e24eb7bad096611af3bdc387e06",
+        "started_at": "2026-09-28T13:22:55.287172+00:00",
+        "completed_at": "2026-09-28T13:22:56.017006+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_79a0c32ac2c808eaa5e94b19.json"
+    },
+    {
+      "proposition_id": "cl_da78cbb3fb07ec52b40aade2",
+      "text": "Transcripts were de-identified, coded, and thematically analyzed using the Framework Method.",
+      "type": null,
+      "source_span_id": "sp_ed07958d7f4e764be9a485e5",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "l_node_id": "4",
+      "i_node_id": "15",
+      "provenance": {
+        "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+        "passage_text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children. While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry. We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1. Transcripts were de-identified, coded, and thematically analyzed using the Framework Method. Coding matrices were created to synthesize data and generate themes. We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations. The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making. Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk. Future research should address these concerns to improve",
+        "source_span": {
+          "start_char": 748,
+          "end_char": 840,
+          "text": "Transcripts were de-identified, coded, and thematically analyzed using the Framework Method."
+        },
+        "document": {
+          "document_id": "PMID:42681889",
+          "title": "Decision-Making Around Preimplantation Genetic Testing by Individuals With Neurofibromatosis Type I: A Qualitative Study.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42681889",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "research-article",
+            "Journal Article"
+          ],
+          "doi": "10.1002/jgc4.70282",
+          "pmid": "42681889",
+          "pmcid": "PMC13534881"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(NF1 PGT-M reproductive counseling)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42681889",
+            "retrieved_at": "2026-09-28T13:22:35.787328+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/10cb9393c58a4eefbeaa98c94f757303.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio cualitativo sobre asesoramiento reproductivo y uso de PGT-M en personas con NF1. El fragmento explica que el PGT-M se usa para evitar transmitir variantes genéticas conocidas, apoyando indirectamente que debe identificarse una variante familiar causal antes de realizar PGD/PGT-M. También menciona la importancia del consejo genético y la variabilidad clínica de NF1. Limitaciones: no aborda directamente criterios diagnósticos de NF1 en progenitores con hallazgos mínimos ni protocolos técnicos de identificación mutacional."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "1c4aebc5c37be4a3c094e41891e22765cb05ca5fefb50ae5ab8f589155541240",
+        "response_sha256": "d07b3148bed85ef7eec18d523bda77af65f09e24eb7bad096611af3bdc387e06",
+        "started_at": "2026-09-28T13:22:55.287172+00:00",
+        "completed_at": "2026-09-28T13:22:56.017006+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_79a0c32ac2c808eaa5e94b19.json"
+    },
+    {
+      "proposition_id": "cl_471ffbd35c5c9117a788676a",
+      "text": "Coding matrices were created to synthesize data and generate themes.",
+      "type": null,
+      "source_span_id": "sp_fbc467b2f56c699081d28fc5",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "l_node_id": "5",
+      "i_node_id": "17",
+      "provenance": {
+        "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+        "passage_text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children. While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry. We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1. Transcripts were de-identified, coded, and thematically analyzed using the Framework Method. Coding matrices were created to synthesize data and generate themes. We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations. The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making. Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk. Future research should address these concerns to improve",
+        "source_span": {
+          "start_char": 841,
+          "end_char": 909,
+          "text": "Coding matrices were created to synthesize data and generate themes."
+        },
+        "document": {
+          "document_id": "PMID:42681889",
+          "title": "Decision-Making Around Preimplantation Genetic Testing by Individuals With Neurofibromatosis Type I: A Qualitative Study.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42681889",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "research-article",
+            "Journal Article"
+          ],
+          "doi": "10.1002/jgc4.70282",
+          "pmid": "42681889",
+          "pmcid": "PMC13534881"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(NF1 PGT-M reproductive counseling)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42681889",
+            "retrieved_at": "2026-09-28T13:22:35.787328+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/10cb9393c58a4eefbeaa98c94f757303.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio cualitativo sobre asesoramiento reproductivo y uso de PGT-M en personas con NF1. El fragmento explica que el PGT-M se usa para evitar transmitir variantes genéticas conocidas, apoyando indirectamente que debe identificarse una variante familiar causal antes de realizar PGD/PGT-M. También menciona la importancia del consejo genético y la variabilidad clínica de NF1. Limitaciones: no aborda directamente criterios diagnósticos de NF1 en progenitores con hallazgos mínimos ni protocolos técnicos de identificación mutacional."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "1c4aebc5c37be4a3c094e41891e22765cb05ca5fefb50ae5ab8f589155541240",
+        "response_sha256": "d07b3148bed85ef7eec18d523bda77af65f09e24eb7bad096611af3bdc387e06",
+        "started_at": "2026-09-28T13:22:55.287172+00:00",
+        "completed_at": "2026-09-28T13:22:56.017006+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_79a0c32ac2c808eaa5e94b19.json"
+    },
+    {
+      "proposition_id": "cl_e65c29eb279b2146bad6d422",
+      "text": "We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations.",
+      "type": null,
+      "source_span_id": "sp_5cc12f38b59e909c66d2017a",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "l_node_id": "6",
+      "i_node_id": "19",
+      "provenance": {
+        "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+        "passage_text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children. While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry. We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1. Transcripts were de-identified, coded, and thematically analyzed using the Framework Method. Coding matrices were created to synthesize data and generate themes. We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations. The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making. Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk. Future research should address these concerns to improve",
+        "source_span": {
+          "start_char": 910,
+          "end_char": 1214,
+          "text": "We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations."
+        },
+        "document": {
+          "document_id": "PMID:42681889",
+          "title": "Decision-Making Around Preimplantation Genetic Testing by Individuals With Neurofibromatosis Type I: A Qualitative Study.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42681889",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "research-article",
+            "Journal Article"
+          ],
+          "doi": "10.1002/jgc4.70282",
+          "pmid": "42681889",
+          "pmcid": "PMC13534881"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(NF1 PGT-M reproductive counseling)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42681889",
+            "retrieved_at": "2026-09-28T13:22:35.787328+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/10cb9393c58a4eefbeaa98c94f757303.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio cualitativo sobre asesoramiento reproductivo y uso de PGT-M en personas con NF1. El fragmento explica que el PGT-M se usa para evitar transmitir variantes genéticas conocidas, apoyando indirectamente que debe identificarse una variante familiar causal antes de realizar PGD/PGT-M. También menciona la importancia del consejo genético y la variabilidad clínica de NF1. Limitaciones: no aborda directamente criterios diagnósticos de NF1 en progenitores con hallazgos mínimos ni protocolos técnicos de identificación mutacional."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "1c4aebc5c37be4a3c094e41891e22765cb05ca5fefb50ae5ab8f589155541240",
+        "response_sha256": "d07b3148bed85ef7eec18d523bda77af65f09e24eb7bad096611af3bdc387e06",
+        "started_at": "2026-09-28T13:22:55.287172+00:00",
+        "completed_at": "2026-09-28T13:22:56.017006+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_79a0c32ac2c808eaa5e94b19.json"
+    },
+    {
+      "proposition_id": "cl_b78314cd0d334701bd0f86e3",
+      "text": "The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making.",
+      "type": null,
+      "source_span_id": "sp_ed4833cde09410a727ca9299",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "l_node_id": "7",
+      "i_node_id": "21",
+      "provenance": {
+        "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+        "passage_text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children. While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry. We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1. Transcripts were de-identified, coded, and thematically analyzed using the Framework Method. Coding matrices were created to synthesize data and generate themes. We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations. The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making. Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk. Future research should address these concerns to improve",
+        "source_span": {
+          "start_char": 1215,
+          "end_char": 1550,
+          "text": "The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making."
+        },
+        "document": {
+          "document_id": "PMID:42681889",
+          "title": "Decision-Making Around Preimplantation Genetic Testing by Individuals With Neurofibromatosis Type I: A Qualitative Study.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42681889",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "research-article",
+            "Journal Article"
+          ],
+          "doi": "10.1002/jgc4.70282",
+          "pmid": "42681889",
+          "pmcid": "PMC13534881"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(NF1 PGT-M reproductive counseling)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42681889",
+            "retrieved_at": "2026-09-28T13:22:35.787328+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/10cb9393c58a4eefbeaa98c94f757303.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio cualitativo sobre asesoramiento reproductivo y uso de PGT-M en personas con NF1. El fragmento explica que el PGT-M se usa para evitar transmitir variantes genéticas conocidas, apoyando indirectamente que debe identificarse una variante familiar causal antes de realizar PGD/PGT-M. También menciona la importancia del consejo genético y la variabilidad clínica de NF1. Limitaciones: no aborda directamente criterios diagnósticos de NF1 en progenitores con hallazgos mínimos ni protocolos técnicos de identificación mutacional."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "1c4aebc5c37be4a3c094e41891e22765cb05ca5fefb50ae5ab8f589155541240",
+        "response_sha256": "d07b3148bed85ef7eec18d523bda77af65f09e24eb7bad096611af3bdc387e06",
+        "started_at": "2026-09-28T13:22:55.287172+00:00",
+        "completed_at": "2026-09-28T13:22:56.017006+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_79a0c32ac2c808eaa5e94b19.json"
+    },
+    {
+      "proposition_id": "cl_1d5b5841894ad8db43718ee8",
+      "text": "Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk.",
+      "type": null,
+      "source_span_id": "sp_d6da350d6018b2c21dedf9ea",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "l_node_id": "8",
+      "i_node_id": "23",
+      "provenance": {
+        "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+        "passage_text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children. While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry. We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1. Transcripts were de-identified, coded, and thematically analyzed using the Framework Method. Coding matrices were created to synthesize data and generate themes. We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations. The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making. Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk. Future research should address these concerns to improve",
+        "source_span": {
+          "start_char": 1551,
+          "end_char": 1734,
+          "text": "Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk."
+        },
+        "document": {
+          "document_id": "PMID:42681889",
+          "title": "Decision-Making Around Preimplantation Genetic Testing by Individuals With Neurofibromatosis Type I: A Qualitative Study.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42681889",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "research-article",
+            "Journal Article"
+          ],
+          "doi": "10.1002/jgc4.70282",
+          "pmid": "42681889",
+          "pmcid": "PMC13534881"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(NF1 PGT-M reproductive counseling)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42681889",
+            "retrieved_at": "2026-09-28T13:22:35.787328+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/10cb9393c58a4eefbeaa98c94f757303.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio cualitativo sobre asesoramiento reproductivo y uso de PGT-M en personas con NF1. El fragmento explica que el PGT-M se usa para evitar transmitir variantes genéticas conocidas, apoyando indirectamente que debe identificarse una variante familiar causal antes de realizar PGD/PGT-M. También menciona la importancia del consejo genético y la variabilidad clínica de NF1. Limitaciones: no aborda directamente criterios diagnósticos de NF1 en progenitores con hallazgos mínimos ni protocolos técnicos de identificación mutacional."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "1c4aebc5c37be4a3c094e41891e22765cb05ca5fefb50ae5ab8f589155541240",
+        "response_sha256": "d07b3148bed85ef7eec18d523bda77af65f09e24eb7bad096611af3bdc387e06",
+        "started_at": "2026-09-28T13:22:55.287172+00:00",
+        "completed_at": "2026-09-28T13:22:56.017006+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_79a0c32ac2c808eaa5e94b19.json"
+    },
+    {
+      "proposition_id": "cl_e4315d4f53f667b420c96e1b",
+      "text": "Future research should address these concerns to improve",
+      "type": null,
+      "source_span_id": "sp_b3f4676d5b843583c4bf8ca8",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "l_node_id": "9",
+      "i_node_id": "25",
+      "provenance": {
+        "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+        "passage_text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children. While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry. We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1. Transcripts were de-identified, coded, and thematically analyzed using the Framework Method. Coding matrices were created to synthesize data and generate themes. We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations. The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making. Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk. Future research should address these concerns to improve",
+        "source_span": {
+          "start_char": 1735,
+          "end_char": 1791,
+          "text": "Future research should address these concerns to improve"
+        },
+        "document": {
+          "document_id": "PMID:42681889",
+          "title": "Decision-Making Around Preimplantation Genetic Testing by Individuals With Neurofibromatosis Type I: A Qualitative Study.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42681889",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "research-article",
+            "Journal Article"
+          ],
+          "doi": "10.1002/jgc4.70282",
+          "pmid": "42681889",
+          "pmcid": "PMC13534881"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(NF1 PGT-M reproductive counseling)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42681889",
+            "retrieved_at": "2026-09-28T13:22:35.787328+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/10cb9393c58a4eefbeaa98c94f757303.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio cualitativo sobre asesoramiento reproductivo y uso de PGT-M en personas con NF1. El fragmento explica que el PGT-M se usa para evitar transmitir variantes genéticas conocidas, apoyando indirectamente que debe identificarse una variante familiar causal antes de realizar PGD/PGT-M. También menciona la importancia del consejo genético y la variabilidad clínica de NF1. Limitaciones: no aborda directamente criterios diagnósticos de NF1 en progenitores con hallazgos mínimos ni protocolos técnicos de identificación mutacional."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "1c4aebc5c37be4a3c094e41891e22765cb05ca5fefb50ae5ab8f589155541240",
+        "response_sha256": "d07b3148bed85ef7eec18d523bda77af65f09e24eb7bad096611af3bdc387e06",
+        "started_at": "2026-09-28T13:22:55.287172+00:00",
+        "completed_at": "2026-09-28T13:22:56.017006+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_79a0c32ac2c808eaa5e94b19.json"
+    },
+    {
+      "proposition_id": "cl_3c87405e24da4a6d73ac53d3",
+      "text": "reproductive counseling for individuals with NF1.",
+      "type": null,
+      "source_span_id": "sp_eccf42e8f14fc67fb4ca2793",
+      "evidence_id": "ev_35a4d531e28bcf9c60f1407b",
+      "l_node_id": "0",
+      "i_node_id": "1",
+      "provenance": {
+        "evidence_id": "ev_35a4d531e28bcf9c60f1407b",
+        "passage_text": "reproductive counseling for individuals with NF1.",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 49,
+          "text": "reproductive counseling for individuals with NF1."
+        },
+        "document": {
+          "document_id": "PMID:42681889",
+          "title": "Decision-Making Around Preimplantation Genetic Testing by Individuals With Neurofibromatosis Type I: A Qualitative Study.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42681889",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "research-article",
+            "Journal Article"
+          ],
+          "doi": "10.1002/jgc4.70282",
+          "pmid": "42681889",
+          "pmcid": "PMC13534881"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "TITLE_ABS:(NF1 PGT-M reproductive counseling)",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42681889",
+            "retrieved_at": "2026-09-28T13:22:35.787328+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/10cb9393c58a4eefbeaa98c94f757303.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Fragmento muy breve que sólo menciona el asesoramiento reproductivo en NF1. Relevancia parcial por contextualizar el uso de PGT-M en consejo genético, pero sin detalles sobre requisitos diagnósticos o identificación de la mutación causal."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "2e5e25983679b0f1f73424b59e8ca1f6d8ce8bcce97b82788f49a7f894772580",
+        "response_sha256": "9ec29c9b9ec407720f7abd713731359eae8e34e097e2be7ec87efe74bdf8cdf9",
+        "started_at": "2026-09-28T13:22:56.029215+00:00",
+        "completed_at": "2026-09-28T13:22:56.708425+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_35a4d531e28bcf9c60f1407b.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_35a4d531e28bcf9c60f1407b.json"
+    }
+  ]
+}

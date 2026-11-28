@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "60-year-old woman with diabetes mellitus on insulin",
+    "Shoulder pain (omalgia) with nocturnal predominance",
+    "Progressive limitation of both active and passive shoulder range of motion",
+    "No history of trauma",
+    "Differential diagnosis includes adhesive capsulitis, septic arthritis, malignant bone tumor, and acromioclavicular osteoarthritis"
+  ],
+  "rationale": "The presentation strongly suggests adhesive capsulitis, particularly given diabetes and global restriction of active and passive motion. Evidence retrieval should focus on diagnostic clinical patterns and differential diagnosis from guidelines and reviews. Guidelines can clarify diagnostic criteria and distinguishing features, while literature reviews can provide epidemiology and characteristic examination findings associated with adhesive capsulitis and competing diagnoses.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations and diagnostic criteria for adhesive capsulitis and key distinguishing clinical features versus other causes of shoulder pain and stiffness.",
+      "queries": [
+        "adhesive capsulitis clinical diagnosis guideline shoulder stiffness diabetes",
+        "frozen shoulder guideline passive and active range of motion restriction",
+        "shoulder pain and stiffness differential diagnosis guideline septic arthritis tumor osteoarthritis",
+        "AAOS guideline adhesive capsulitis shoulder"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and primary studies describing the typical clinical presentation, risk factors, and differential diagnosis of adhesive capsulitis in adults with shoulder pain.",
+      "queries": [
+        "adhesive capsulitis clinical presentation nocturnal shoulder pain diabetes review",
+        "frozen shoulder active and passive range of motion limitation review",
+        "adhesive capsulitis risk factors diabetes prevalence study",
+        "differential diagnosis shoulder pain stiffness septic arthritis tumor acromioclavicular osteoarthritis review"
+      ]
+    }
+  ]
+}

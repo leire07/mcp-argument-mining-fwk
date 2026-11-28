@@ -1,0 +1,14 @@
+{
+  "case_id": "460_174",
+  "evidence_id": "ev_2c2cb869cc7e52205d2cbc35",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 60-year-old, insulin-dependent diabetic woman presents with right-sided, nocturnal-predominant omalgia of several weeks' duration.\nShe does not report any trauma.\nPhysical examination shows active and passive limitation of all the arcs of movement of the shoulder.\n\nClinical question:\nWhich clinical picture do you suspect as the first diagnostic possibility?\n\nEvidence passage:\nAdhesive capsulitis presents clinically as limited, active and passive range of motion caused by the formation of adhesions of the glenohumeral joint capsule. Radiographically, it is thickening of the capsule and rotator interval. The pathology of the disease, and its classification, relates to inflammation and formation of extensive scar tissue. Risk factors include diabetes, hyperthyroidism, and previous cervical spine surgery. Nonsurgical management includes physical therapy, corticosteroid injections, extracorporeal shock wave therapy, calcitonin, ultrasonography-guided hydrodissection, and hyaluronic acid injections. Most patients will see complete resolution of symptoms with nonsurgical management, and there appears to be a role of early corticosteroid injection in shortening the overall duration of symptoms. Surgical intervention, including manipulation under anesthesia, arthroscopic capsular release both limited and circumferential, and the authors' technique are described in this article. Complications include fracture, glenoid and labral injuries, neurapraxia, and rotator cuff pathology. Postoperative care should always include early physical therapy.\n",
+  "prompt_sha256": "0d32d7174ed41448264186ce97a10671a5c38d0c2f953e4aa86af6e0a604953c",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQX7G2MpplmXdZ5kdkeiRR07axx",
+  "timestamp": "2026-10-07T19:17:14.598156+00:00",
+  "elapsed_seconds": 0.824,
+  "gold_opened": false
+}

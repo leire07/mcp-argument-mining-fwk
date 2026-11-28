@@ -1,0 +1,28 @@
+{
+  "ablation_condition": "GUIDELINE_ONLY",
+  "decision_input": {
+    "case_id": "617_119",
+    "clinical_case": "13-year-old female, with no relevant history, with menarche 3 months ago, followed since the age of 10 years for idiopathic scoliosis that has worsened.",
+    "question": "In the physical examination she presents a hump of 7 degrees in the Adams test and in the scoliogram a T4-L1 thoracolumbar curve of 35 degrees of Cobb and a Risser 0:",
+    "options": [
+      "1- Recommend swimming and revision in three months.",
+      "2- Prescribe a brace type orthosis.",
+      "3- Refer to physiotherapy for spine elastification.",
+      "4- Revise in 6 months with a new X-ray."
+    ],
+    "condition": "CASE_EVIDENCE",
+    "condition_context": "EXTERNAL EVIDENCE:\n[E001] evidence_id=ev_adc69a481093e845a0b92b31\nTitle: Conservative management of idiopathic scoliosis--guidelines based on SOSORT 2006 Consensus.\nPassage: Based on the knowledge of the natural history of idiopathic scoliosis, factors of progression and on the SOSORT experts' opinion, guidelines are proposed for clinicians treating children and adolescents with idiopathic scoliosis, including the timing and course of brace treatment and the types of exercises.\nSource: pubmed; document_id=PMID:19920281; url=https://pubmed.ncbi.nlm.nih.gov/19920281/\n\n[E002] evidence_id=ev_bc0054493940bcb7a29880f0\nTitle: Conservative management of idiopathic scoliosis--guidelines based on SOSORT 2006 Consensus.\nPassage: A model of therapeutic management is presented based on the experience of Polish clinicians specialising in the treatment of scoliosis as well as the effects of work of a panel of experts of SOSORT (Society on Scoliosis Orthopaedic and Rehabilitation Treatment). The model comprises the indications for conservative treatment according to age, curve type and size and Risser grading. The aetiology, classifications, usefulness of the Lonstein and Carlson factor of progression and other methods of determining the probability of scoliosis progression, as well as the psychological aspects of conservative management are presented.\nSource: pubmed; document_id=PMID:19920281; url=https://pubmed.ncbi.nlm.nih.gov/19920281/\n\n[E003] evidence_id=ev_1180f1e34fbe28eed3caf454\nTitle: Conservative management of idiopathic scoliosis--guidelines based on SOSORT 2006 Consensus.\nPassage: Idiopathic scoliosis, defined as a lateral curvature of the spine of above 10 degrees (Cobb angle), is seen in 2-3% of the growing age population, while curves above 20 degrees , requiring conservative treatment, are found in 0.3-0.5%. In our observation, both under-treatment of progressive curves and over-treatment of stable cases are common during conservative management of scoliosis.\nSource: pubmed; document_id=PMID:19920281; url=https://pubmed.ncbi.nlm.nih.gov/19920281/",
+    "input_artifacts": {
+      "case": "608cc66c682eb339b0adbb5498ef9dd38b341b867f3ac793f8c3a97b815aa0cc",
+      "frozen_evidence_file": "e196ea40fa1ab4a6ce7865d325a5330ef67b15ad0767478a951b476aaadf226f",
+      "evidence_subset": "59e79bea5cc9024f2cde7ceff2ae0d5a34a2c1980d1560322b48b7b85cf15482"
+    }
+  },
+  "num_evidence_records": 3,
+  "included_evidence_ids": [
+    "ev_adc69a481093e845a0b92b31",
+    "ev_bc0054493940bcb7a29880f0",
+    "ev_1180f1e34fbe28eed3caf454"
+  ],
+  "frozen_evidence_path": "runs/617_119/case_centred_final_v1/03_evidence_records.json"
+}

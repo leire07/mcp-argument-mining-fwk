@@ -1,0 +1,30 @@
+{
+  "purpose": "Frozen English Debate ARI evaluation on CasiMedicos validation",
+  "scope": "oracle relation classification; no candidate generation",
+  "model": "raruidol/ArgumentMining-EN-ARI-Debate",
+  "model_revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+  "input": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\experiments\\casimedicos_relation_classifier\\data_seed42_clean\\validation.jsonl",
+  "input_examples": 742,
+  "input_distribution": {
+    "NONE": 371,
+    "SUPPORT": 273,
+    "ATTACK": 98
+  },
+  "endpoint_id_note": "official positive relations provide source/target text but no reconstructed component IDs; missing IDs are preserved as null",
+  "none_origin": "existing seed=42 within-case sample; unchanged",
+  "input_contract": "tokenizer(source_text, target_text)",
+  "direction": "source_text -> target_text",
+  "label_mapping": {
+    "0": "NONE",
+    "1": "SUPPORT",
+    "2": "ATTACK"
+  },
+  "max_length": 512,
+  "batch_size": 8,
+  "decision_rule": "argmax",
+  "training_or_tuning": false,
+  "validation_modified": false,
+  "test_used": false,
+  "main_pipeline_modified": false,
+  "aamas_final_modified": false
+}

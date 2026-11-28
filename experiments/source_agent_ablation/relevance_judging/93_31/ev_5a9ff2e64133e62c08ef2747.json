@@ -1,0 +1,14 @@
+{
+  "case_id": "93_31",
+  "evidence_id": "ev_5a9ff2e64133e62c08ef2747",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 17-year-old boy with Crohn's disease with colonic involvement of 2 years of evolution, in maintenance treatment with azathioprine, consults for the appearance for 5 days of subcutaneous purplish red, hot, painful, bilateral, pretibial localization nodules, associated with an increase in the number of stools and abdominal pain.\n\nClinical question:\nThe most appropriate approach in this case is:\n\nEvidence passage:\nBackground/Objectives:  Inflammatory bowel diseases (IBD) including ulcerative colitis and Crohn's disease can be associated with other immune-mediated inflammatory diseases (IMIDs) and extraintestinal manifestations (EIM) including dermatological manifestations, ophthalmologic manifestations, musculoskeletal manifestations and neurological manifestations. The aim of this narrative review is to discuss the optimal management and treatment strategy of IBD with immune-mediated inflammatory disease and extraintestinal manifestations.  Methods:  This review is based on published studies searched in PubMed until 31 December 2025. Our search focused on systemic reviews, review articles, randomized trials, cohort studies, guidelines and case series.  Results:  In IBD, the presence of additional immune-mediated inflammatory diseases (IMIDs) should be considered a poor prognostic factor, prompting closer disease monitoring and earlier escalation to or optimization of advanced therapy. Therapeutic management requires careful consideration including a multidisciplinary approach and a selection of the most appropriate treatment option(s) based on the presence, severity of IBD and/or IMIDs and/or EIM. For patients with refractory disease affecting multiple organs, emerging strategies include dual biologic therapies.  Conclusions:  The optimal management of IBD with associated IMIDs/EIM should be multidisciplinary in close cooperation among specialists to align treatment goals and management plans.\n",
+  "prompt_sha256": "6aa8e80c77079b3eeba3aad3fbcb9c6f505eee78a9b0f98ba3b7473f8d7b596b",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRUQ2rx5t9p7664vsnupkAgxZkpA",
+  "timestamp": "2026-10-07T19:21:15.616682+00:00",
+  "elapsed_seconds": 0.93,
+  "gold_opened": false
+}

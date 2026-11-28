@@ -1,0 +1,14 @@
+{
+  "case_id": "456_200",
+  "evidence_id": "ev_6245242ae67b8df3bb4ca083",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 67-year-old man, diabetic and asthmatic, with primary open-angle glaucoma in both eyes.\nHe has an ocular pressure of 34 mmHg in his right eye and 31 mmHg in his left eye.\n\nClinical question:\nWhich of the following pharmacological groups is the most indicated as first choice as hypotensive treatment?\n\nEvidence passage:\nEmbase and PubMed were searched through May 20, 2025, for randomized controlled trials comparing IOP-lowering effects of topical glaucoma medications in patients with primary open-angle glaucoma or ocular hypertension. The medications evaluated included prostaglandin F2α analogs (PGFAs), nitric oxide-donating prostaglandin analogs (NO-PGA), EP2 agonists, unoprostone, α2-adrenergic agonists (AAAs), β-adrenergic blockers (BABs), carbonic anhydrase inhibitors (CAIs), ROCKIs, and their combinations. A network meta-analysis (NMA) using contrast-based frequentist random-effects models calculated the weighted mean difference in IOP reduction, with rankings determined using P scores. The risk of bias was assessed with Cochrane Risk of Bias Tool, and the certainty of evidence (COE) was evaluated using confidence in network meta-analysis. Component NMA explored interactions between different medications. The study was registered with the International Prospective Register of Systematic Reviews (identifier, CRD42024573926).\n",
+  "prompt_sha256": "c867c66ad07c4b56c737f5d4a821003f58bf33e754c6f2c8bd401f218cadf12f",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRU5sXExNFjN6Bs6BBAG07M2unbr",
+  "timestamp": "2026-10-07T19:20:53.973352+00:00",
+  "elapsed_seconds": 0.635,
+  "gold_opened": false
+}

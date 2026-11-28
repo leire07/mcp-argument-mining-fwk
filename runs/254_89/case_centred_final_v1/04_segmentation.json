@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.1",
+  "count": 4,
+  "external_count": 0,
+  "clinical_count": 4,
+  "spans": [
+    {
+      "span_id": "csp_75470b9afa5f3f50d35ab3af",
+      "text": "A 17-year-old boy, athletic and with no history of interest, comes to the doctor for occasional conjunctival jaundice.",
+      "evidence_id": null,
+      "clinical_case_id": "254_89",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:54.287205+00:00",
+        "completed_at": "2026-10-03T19:33:54.598332+00:00",
+        "elapsed_seconds": 0.311,
+        "input_sha256": "3d7ad7cf1c8c07e41fac7558a08547f61918fa43ea947b6eb6c18e6046d93cba",
+        "response_sha256": "cb3eb443ab552e84c4dd082e73887fdd9c855f000c4433b5ee433565188e3b50",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 118
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_3a3374c803f0741aeeee36d4",
+      "text": "He denies drug intake and abdominal pain.",
+      "evidence_id": null,
+      "clinical_case_id": "254_89",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:54.287205+00:00",
+        "completed_at": "2026-10-03T19:33:54.598332+00:00",
+        "elapsed_seconds": 0.311,
+        "input_sha256": "3d7ad7cf1c8c07e41fac7558a08547f61918fa43ea947b6eb6c18e6046d93cba",
+        "response_sha256": "cb3eb443ab552e84c4dd082e73887fdd9c855f000c4433b5ee433565188e3b50",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 119,
+        "end_char": 160
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_cd00a1357d9bbe1bf10ff8e1",
+      "text": "Laboratory tests show normal ALT, AST, GGT and FA, with total bilirubin of 3.2 mg/dl and direct bilirubin of 0.4 mg/dl.",
+      "evidence_id": null,
+      "clinical_case_id": "254_89",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:54.287205+00:00",
+        "completed_at": "2026-10-03T19:33:54.598332+00:00",
+        "elapsed_seconds": 0.311,
+        "input_sha256": "3d7ad7cf1c8c07e41fac7558a08547f61918fa43ea947b6eb6c18e6046d93cba",
+        "response_sha256": "cb3eb443ab552e84c4dd082e73887fdd9c855f000c4433b5ee433565188e3b50",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 161,
+        "end_char": 280
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_369ef2ebbe5bf359fa06b265",
+      "text": "She has no anemia and the liver is ultrasonographically normal.",
+      "evidence_id": null,
+      "clinical_case_id": "254_89",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:33:54.287205+00:00",
+        "completed_at": "2026-10-03T19:33:54.598332+00:00",
+        "elapsed_seconds": 0.311,
+        "input_sha256": "3d7ad7cf1c8c07e41fac7558a08547f61918fa43ea947b6eb6c18e6046d93cba",
+        "response_sha256": "cb3eb443ab552e84c4dd082e73887fdd9c855f000c4433b5ee433565188e3b50",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 281,
+        "end_char": 344
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "185_66",
+  "evidence_id": "ev_e222bbc337e817a04c5f374c",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 74-year-old patient with bowel resection following mesenteric thrombosis comes to consult for fatigue and bone pain.\nHe had suffered a Colles' fracture three months earlier.\nLaboratory tests showed anemia of 9.5 g/dl, microcytic, albumin 3.5 g/di, calcium 7.5 mg/dl, phosphate 2.0 mg/dl and alkaline phosphatase 224 IU (normal up to 120 IU).\nRadiographs of the femur show radiolucent bands perpendicular to the cortex on the inner side of the upper femur.\n\nClinical question:\nWhat is the most likely diagnosis?\n\nEvidence passage:\nA 45-year-old woman reported the development of thigh pain followed within a year by proximal muscle weakness. Clinical findings included short stature, prominent kyphoscoliosis, proximal weakness, and brisk reflexes. Recognition of an increased level of serum alkaline phosphatase and hypophosphatemia led to the diagnosis of osteomalacia. Identification of iron deficiency anemia and hypocholesterolemia implicated previously unrecognized gluten-sensitive enteropathy with associated vitamin D malabsorption as the cause of the osteomalacia. Adherence to a gluten-free diet and treatment with vitamin D2 resulted in weight gain, resolution of pain, and improvement in strength within 3 months. Painful proximal weakness and hyperreflexia may be the initial and primary manifestations of osteomalacia, a readily treatable cause of muscle and bone disease.\n",
+  "prompt_sha256": "bf87ed5877a22df46f9c574498d1ad2e947ceafaec8d446361063fcae9707c3f",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTAeF5LoJRDrdfgvGvyM7zwk8P2",
+  "timestamp": "2026-10-07T19:19:56.910254+00:00",
+  "elapsed_seconds": 0.867,
+  "gold_opened": false
+}

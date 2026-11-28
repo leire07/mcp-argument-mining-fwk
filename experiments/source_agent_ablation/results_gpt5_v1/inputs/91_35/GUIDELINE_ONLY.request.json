@@ -1,0 +1,40 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 26-year-old woman presenting with fecal incontinence after a prolonged instrumental delivery.\nAn endoanal ultrasound was performed showing a section of the external anal sphincter of 30º amplitude.\nThe electrophysiological study shows normal innervation.\n\nQUESTION:\nWhat is the most indicated treatment?\n\nOPTIONS:\n1- Medical treatment with hygienic and dietary norms.\n2- Sphincter biofeedback.\n3- Surgical sphincteroplasty.\n4- Surgical repair of the pelvic floor.\n5- Artificial anal sphincter.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n[E001] evidence_id=ev_580644be1c681f57fb93e876\nTitle: Obstetrical Anal Sphincter Injuries (OASIS): Prevention, Recognition, and Repair.\nPassage: Obstetrical care providers caring for women with OASIS have the option of repairing the anal sphincter using end-to-end or overlapping techniques. They may also be involved in counselling women with prior OASIS regarding the route of delivery for future pregnancies.\nSource: pubmed; document_id=PMID:26637088; url=https://pubmed.ncbi.nlm.nih.gov/26637088/\n\n[E002] evidence_id=ev_eae377fbdc1808796d5bbfd3\nTitle: Obstetrical Anal Sphincter Injuries (OASIS): Prevention, Recognition, and Repair.\nPassage: To review the evidence relating to obstetrical anal sphincter injuries (OASIS) with respect to diagnosis, repair techniques and outcomes. To formulate recommendations as to patient counselling regarding route of delivery for subsequent pregnancy after OASIS.\nSource: pubmed; document_id=PMID:26637088; url=https://pubmed.ncbi.nlm.nih.gov/26637088/\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

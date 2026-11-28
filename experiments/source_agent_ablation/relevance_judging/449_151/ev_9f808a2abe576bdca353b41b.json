@@ -1,0 +1,14 @@
+{
+  "case_id": "449_151",
+  "evidence_id": "ev_9f808a2abe576bdca353b41b",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 13-year-old boy presents with subacute headache and diplopia.\nNeurologic examination shows vertical gaze palsy and MRI shows a contrast-enhancing lesion in the pineal region obstructing the aqueduct of Sylvius.\n\nClinical question:\nThe most likely diagnosis is:\n\nEvidence passage:\nGranular cell astrocytoma (GCA) is a rare type of infiltrative brain tumor with most reported cases occurring in the suprasellar region. A pineal localization is extremely rare, with only 4 previously reported cases in the literature. The authors describe the case of a 16-year-old boy who developed signs of increased intracranial pressure and Parinaud syndrome. Cranial CT and MRI revealed a well-demarcated and enhanced mass in the pineal region accompanied by obstructive hydrocephalus. Subtotal resection was performed via a subtemporal approach. A histological diagnosis of GCA was made. Three years after surgery, the patient was alive and well without adjuvant therapy, and serial MRI showed no signs of progression of a small residual tumor. After a thorough review of the different epidemiological, clinical, and imaging features; treatments; and prognoses of GCAs in other intracranial localizations, the authors analyzed features of this tumor in the pineal region.\n",
+  "prompt_sha256": "f3eac4c4064137b36a7e09f0dbcf3db6e9198cf0c5f29eb7e4487d2aad912493",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRgl2dn2bTr5phKOJnJ3uQTQQph",
+  "timestamp": "2026-10-07T19:18:25.128611+00:00",
+  "elapsed_seconds": 0.823,
+  "gold_opened": false
+}

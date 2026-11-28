@@ -1,0 +1,26 @@
+{
+  "case_id": "241_229",
+  "status": "completed",
+  "elapsed_seconds": 112.766,
+  "candidate_count": 27,
+  "selected_count": 8,
+  "agent_status": {
+    "coordinator_agent": "completed",
+    "guideline_agent": "completed",
+    "literature_agent": "completed"
+  },
+  "errors": [],
+  "llm_calls": 9,
+  "tool_calls": {
+    "guideline_agent": 6,
+    "literature_agent": 3
+  },
+  "token_usage": {
+    "cached_content_token_count": 16640,
+    "candidates_token_count": 1940,
+    "prompt_token_count": 44439,
+    "total_token_count": 46379
+  },
+  "monetary_cost": null,
+  "ranking": "max_agent_relevance_then_source_rank; uncalibrated LLM scores"
+}

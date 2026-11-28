@@ -1,0 +1,14 @@
+{
+  "case_id": "571_170",
+  "evidence_id": "ev_5e61f56a6891bae167255e1b",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 75-year-old woman on sertraline treatment who comes to the emergency department with confusional symptoms.\nThere is no evidence of edema and blood pressure is 130/70.\nThe blood test shows Na 126 mEq/l and K 4 mEq/l, natriuria is 45 mEq/l and diuretic intake has been ruled out.\n\nClinical question:\nWhich of the following is the most correct approach?\n\nEvidence passage:\nSelective serotonin reuptake inhibitors have gained widespread use in the treatment of depression. A 78-year-old woman became hyponatremic 3 days after being treated with sertraline and was subsequently diagnosed with the syndrome of inappropriate antidiuretic hormone (SIADH). She became symptomatic, but experienced rapid resolution of the laboratory and clinical abnormalities associated with SIADH on discontinuing sertraline and receiving fluid restriction, hypertonic saline, and demeclocycline. Several mechanisms may relate SIADH and vasopressin release to serotonin.\n",
+  "prompt_sha256": "ce727e5c683d9a0048bce08f586363101dcdd484290228a09123e5106ca4edff",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRPOW5mMiFzROvdfCrPz1Nylm9qf",
+  "timestamp": "2026-10-07T19:16:03.034634+00:00",
+  "elapsed_seconds": 1.606,
+  "gold_opened": false
+}

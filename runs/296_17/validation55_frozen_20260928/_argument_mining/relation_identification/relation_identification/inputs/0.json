@@ -1,0 +1,117 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "PJP occurs predominantly in patients with HIV infection with a CD4 count of less than 200.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "Although the incidence of PJP has been decreasing since the advent of HAART, PJP remains the most common opportunistic infection in HIV patients and accounts for the highest proportion of AIDS-related deaths [2].",
+        "type": "L"
+      },
+      {
+        "nodeID": 2,
+        "text": "Patients with PJP always present with subacute to chronic low-grade fever, cough, and progressive exertional shortness of breath [3].",
+        "type": "L"
+      },
+      {
+        "nodeID": 3,
+        "text": "Sudden onset of new or worsening respiratory symptoms in patients with PJP may indicate the development of PJP-related complications, including pneumothorax.",
+        "type": "L"
+      },
+      {
+        "nodeID": 4,
+        "text": "PJP occurs predominantly in patients with HIV infection with a CD4 count of less than 200.",
+        "type": "I"
+      },
+      {
+        "nodeID": 5,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 6,
+        "text": "Although the incidence of PJP has been decreasing since the advent of HAART, PJP remains the most common opportunistic infection in HIV patients and accounts for the highest proportion of AIDS-related deaths [2].",
+        "type": "I"
+      },
+      {
+        "nodeID": 7,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 8,
+        "text": "Patients with PJP always present with subacute to chronic low-grade fever, cough, and progressive exertional shortness of breath [3].",
+        "type": "I"
+      },
+      {
+        "nodeID": 9,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 10,
+        "text": "Sudden onset of new or worsening respiratory symptoms in patients with PJP may indicate the development of PJP-related complications, including pneumothorax.",
+        "type": "I"
+      },
+      {
+        "nodeID": 11,
+        "text": "Default Illocuting",
+        "type": "YA"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 5
+      },
+      {
+        "edgeID": 1,
+        "fromID": 5,
+        "toID": 4
+      },
+      {
+        "edgeID": 2,
+        "fromID": 1,
+        "toID": 7
+      },
+      {
+        "edgeID": 3,
+        "fromID": 7,
+        "toID": 6
+      },
+      {
+        "edgeID": 4,
+        "fromID": 2,
+        "toID": 9
+      },
+      {
+        "edgeID": 5,
+        "fromID": 9,
+        "toID": 8
+      },
+      {
+        "edgeID": 6,
+        "fromID": 3,
+        "toID": 11
+      },
+      {
+        "edgeID": 7,
+        "fromID": 11,
+        "toID": 10
+      }
+    ],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "PJP occurs predominantly in patients with HIV infection with a CD4 count of less than 200.\nAlthough the incidence of PJP has been decreasing since the advent of HAART, PJP remains the most common opportunistic infection in HIV patients and accounts for the highest proportion of AIDS-related deaths [2].\nPatients with PJP always present with subacute to chronic low-grade fever, cough, and progressive exertional shortness of breath [3].\nSudden onset of new or worsening respiratory symptoms in patients with PJP may indicate the development of PJP-related complications, including pneumothorax."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nAn 18-year-old man arrives at the hospital emergency department transported by a basic life support unit.\nHe has been hit by a car while riding a bicycle.\nOn arrival he has a heart rate of 115 bpm, a blood pressure of 110/75 mmHg, a palpable radial pulse, a capillary refill of 2.5 seconds and a respiratory rate of 25 rpm.\n\nQUESTION:\nWhat do these data tell us:\n\nOPTIONS:\n1- The patient has lost 15 to 30% of blood volume and requires volume replacement.\n2- She has lost more than 30% of volemia and needs volume and blood replacement.\n3- He has lost more than 40% of blood volume and will require surgical treatment.\n4- Has lost more than 50% of volemia and requires volume and blood replacement.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

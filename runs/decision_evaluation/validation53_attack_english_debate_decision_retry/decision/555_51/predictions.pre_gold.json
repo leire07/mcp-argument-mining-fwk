@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "555_51",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "4- Metoclopramide.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-555_51",
+    "timestamp": "2026-10-03T17:32:24.014212+00:00",
+    "prompt_sha256": "757328758f757e90338df239a1fdc6957a626e20743e621f3be25de84cc0a87b",
+    "input_hashes": {
+      "case": "7c261fc5e5bf4fa0153e27ad17d8e861dedd18fcab7c9e137644ddce64b25e9b"
+    },
+    "provider_response_id": "chatcmpl-EUxstC38ud8oaeClye5ljibIM0GSG"
+  },
+  {
+    "case_id": "555_51",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "4- Metoclopramide.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-555_51",
+    "timestamp": "2026-10-03T17:32:24.885162+00:00",
+    "prompt_sha256": "a8c31637e94b7201fe14a77ae1703dd66d6bcab26ef14683d8e7e31925cfb7a7",
+    "input_hashes": {
+      "case": "7c261fc5e5bf4fa0153e27ad17d8e861dedd18fcab7c9e137644ddce64b25e9b",
+      "evidence": "a6177f91e628407325e5e579f97ca8dec719a034759195f4cf1472200aa3b642"
+    },
+    "provider_response_id": "chatcmpl-EUxsuQJLHnvLv8CRcZrAyScLg8MY3"
+  },
+  {
+    "case_id": "555_51",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "4- Metoclopramide.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-555_51",
+    "timestamp": "2026-10-03T17:32:25.876269+00:00",
+    "prompt_sha256": "1b2f5e78a1077c833313937acc696279ba49ee53695d78008ecfc7d9a4d18194",
+    "input_hashes": {
+      "case": "7c261fc5e5bf4fa0153e27ad17d8e861dedd18fcab7c9e137644ddce64b25e9b",
+      "propositions": "b0ef2d8cabc8206f2edc3c75077c031d0c317922851c6b61c0aff8e2668ce4f8"
+    },
+    "provider_response_id": "chatcmpl-EUxsvr2m1bMOt30ZYFKoA9l4d7dey"
+  },
+  {
+    "case_id": "555_51",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "4- Metoclopramide.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-555_51",
+    "timestamp": "2026-10-03T17:32:27.012482+00:00",
+    "prompt_sha256": "6a3cc1232e1c9c9155624275d5bc7c99e80012a50ec1a6e64526780db378bf3b",
+    "input_hashes": {
+      "case": "7c261fc5e5bf4fa0153e27ad17d8e861dedd18fcab7c9e137644ddce64b25e9b",
+      "xaif": "60fbbcb32713f326a6b44920dd7c45c1090189e40b7ba39e4a5167cc312c327e",
+      "provenance": "559b2f21ac00ebd41dac233c580368da26fe635a8ce388d9e935e8469303e8e5"
+    },
+    "provider_response_id": "chatcmpl-EUxswiU82cnhOrh7nXy3ImuiwxAgv"
+  }
+]

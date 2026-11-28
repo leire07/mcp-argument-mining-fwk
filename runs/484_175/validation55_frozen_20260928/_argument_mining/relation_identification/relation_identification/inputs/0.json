@@ -1,0 +1,67 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "lower in patients who required blood product replacement due to traumatic shock compared to those who did not.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "These results suggest that PPI measurements may serve as an effective assessment method for predicting the need for blood product replacement, particularly in patients in the Class II shock group according to the ATLS shock classification.",
+        "type": "L"
+      },
+      {
+        "nodeID": 2,
+        "text": "lower in patients who required blood product replacement due to traumatic shock compared to those who did not.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 4,
+        "text": "These results suggest that PPI measurements may serve as an effective assessment method for predicting the need for blood product replacement, particularly in patients in the Class II shock group according to the ATLS shock classification.",
+        "type": "I"
+      },
+      {
+        "nodeID": 5,
+        "text": "Default Illocuting",
+        "type": "YA"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 3
+      },
+      {
+        "edgeID": 1,
+        "fromID": 3,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 1,
+        "toID": 5
+      },
+      {
+        "edgeID": 3,
+        "fromID": 5,
+        "toID": 4
+      }
+    ],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "lower in patients who required blood product replacement due to traumatic shock compared to those who did not.\nThese results suggest that PPI measurements may serve as an effective assessment method for predicting the need for blood product replacement, particularly in patients in the Class II shock group according to the ATLS shock classification."
+  }
+}

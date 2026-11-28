@@ -1,0 +1,14 @@
+{
+  "case_id": "241_229",
+  "evidence_id": "ev_b2fc24c84feb18e986756711",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 29-year-old obese woman, with no past history of interest, consults for a month of intense, bilateral, pulsating headache, accompanied by horizontal diplopia and episodes of monocular amaurosis lasting seconds.\nExamination is normal, except for the presence of bilateral papilledema.\n\nClinical question:\nWhich of these tests do you think will allow you to fully confirm the diagnosis?\n\nEvidence passage:\nBackground Idiopathic Intracranial Hypertension (IIH) is characterized by an elevation of intracranial pressure (ICP no identifiable cause. The aetiology remains largely unknown, however observations made in a number of recent clinical studies are increasing the understanding of the disease and now provide the basis for evidence-based treatment strategies. Methods The Embase, CDSR, CENTRAL, DARE and MEDLINE databases were searched up to 1st June 2018. We analyzed randomized controlled trials and systematic reviews that investigate IIH. Results Diagnostic uncertainty, headache morbidity and visual loss are among the highest concerns of clinicians and patients in this disease area. Research in this field is infrequent due to the rarity of the disease and the lack of understanding of the underlying pathology. Conclusions This European Headache Federation consensus paper provides evidence-based recommendations and practical advice on the investigation and management of IIH.\n",
+  "prompt_sha256": "04011266dec7bd3f9ac4592e9ead19237a8c1ccdad3e85b760dc3093d5757bb1",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQBwyLL4zcdGGE4WA9pwhObYR6m",
+  "timestamp": "2026-10-07T19:16:51.676333+00:00",
+  "elapsed_seconds": 0.815,
+  "gold_opened": false
+}

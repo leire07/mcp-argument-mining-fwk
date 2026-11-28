@@ -1,0 +1,14 @@
+{
+  "case_id": "241_229",
+  "evidence_id": "ev_a3cddefbfd469e69fa8eab19",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 29-year-old obese woman, with no past history of interest, consults for a month of intense, bilateral, pulsating headache, accompanied by horizontal diplopia and episodes of monocular amaurosis lasting seconds.\nExamination is normal, except for the presence of bilateral papilledema.\n\nClinical question:\nWhich of these tests do you think will allow you to fully confirm the diagnosis?\n\nEvidence passage:\nThe diagnostic criteria for definite IIHWOP are the same as for IIH, except there is no papilloedema, but unilateral or bilateral sixth nerve palsies may be present. A diagnosis of possible IIHWOP can be made without the presence of unilateral or bilateral sixth nerve palsies, however in this case at least 3 out of the following 4 features on brain imaging need to be present: an empty sella, flattening of the eye globe, widening of the space around the optic nerve and/or transverse venous sinus stenosis [2]. In patients with IIHWOP risk of vision loss has not been identified and does not seem to develop over the disease course. The commonest symptoms of IIHWOP include headache, pulsatile tinnitus, visual phenomena such as visual obscurations, blurred vision, photopsia and diplopia (due to sixth nerve palsy) [27].\n",
+  "prompt_sha256": "3801d205876acfc007e621ec4fcfaa1f9f046bfd5990d74f339d68c24a71321f",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQEqAXfpg2aX4g1R9cnmTxp4tEF",
+  "timestamp": "2026-10-07T19:16:55.816406+00:00",
+  "elapsed_seconds": 1.854,
+  "gold_opened": false
+}

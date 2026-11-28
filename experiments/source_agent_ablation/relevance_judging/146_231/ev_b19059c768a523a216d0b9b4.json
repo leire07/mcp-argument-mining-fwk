@@ -1,0 +1,14 @@
+{
+  "case_id": "146_231",
+  "evidence_id": "ev_b19059c768a523a216d0b9b4",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 7-month-old infant comes to the emergency department referred by his pediatrician for suspected Kawasaki disease.\nHe reports a fever of up to 39.5ºC of 5 days evolution that does not subside despite treatment with amoxicillin prescribed 72 hours ago for suspected acute pharyngotonsillitis.\nDuring the last 24 hours he has had erythematous and pruritic exanthema of cephalocaudal evolution and during the last few days his parents have noticed a cough and intense conjunctivitis.\nNo rhinorrhea was reported.\nClinical examination showed subcrepitant in both lung bases without tachypnea or signs of respiratory distress.\nOn oropharyngeal examination there are whitish spots in the jugal mucosa.\n\nClinical question:\nWhat is the most probable diagnosis?\n\nEvidence passage:\nKawasaki disease: The final diagnosis of KD is based on the presence of ≥5 days of fever and ≥4 of the following main clinical features: bilateral non-exudative conjunctivitis, erythema of lips and oral mucosa, changes in the extremities, skin rash, and cervical lymphadenopathy.4\n",
+  "prompt_sha256": "0b511ecaa0cd3de5b4e1b4ceb48624d12e715f018be199cbdc7099aea3340fb8",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRUDlgFRRCRobJhdUhmx4ULcZ2wM",
+  "timestamp": "2026-10-07T19:21:02.987455+00:00",
+  "elapsed_seconds": 1.872,
+  "gold_opened": false
+}

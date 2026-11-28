@@ -1,0 +1,14 @@
+{
+  "case_id": "576_103",
+  "evidence_id": "ev_d5fac740fc3a77d4397ec28f",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 30-year-old male who consults for unilateral periocular headaches that rapidly progress to become very intense.\nThe pain attacks last 30-60 minutes, occur 2-3 times a day, and are accompanied by tearing in the painful eye and unilateral rhinorrhea.\n\nClinical question:\nWhat is the most appropriate preventive treatment?\n\nEvidence passage:\nCluster headache is a relatively rare, disabling primary headache disorder with a major impact on patients' quality of life. This work presents evidence-based recommendations for the treatment of cluster headache derived from a systematic review of the literature and consensus among a panel of experts.\n",
+  "prompt_sha256": "8fbbfc79b066051032a91ba61a91c113c6bae323e5137d0f5c2dda478ea4a0e6",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTdCk6sf6zbO3jZwp8FnQRcFmVF",
+  "timestamp": "2026-10-07T19:20:26.291165+00:00",
+  "elapsed_seconds": 0.809,
+  "gold_opened": false
+}

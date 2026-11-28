@@ -1,0 +1,39 @@
+{
+  "status": "aborted_excessive_cpu_runtime",
+  "started_at_epoch_seconds": 1790181558.0214765,
+  "device": "cpu",
+  "cuda_device": null,
+  "cuda_available": false,
+  "mixed_precision": "none",
+  "per_device_train_batch_size": 2,
+  "gradient_accumulation_steps": 1,
+  "effective_train_batch_size": 2,
+  "per_device_eval_batch_size": 4,
+  "gradient_checkpointing": false,
+  "train_examples": 180,
+  "validation_examples": 742,
+  "train_sha256": "1f7639309a7ac1ad5e8322b666cbf20259a7e17f4fdf20413e019b3d952f26fe",
+  "validation_sha256": "68dbd8c724c423a879f833112737b897a72fa964ea6fd68f5f193274448d940e",
+  "versions": {
+    "python": "3.11.9",
+    "torch": "2.14.0+cpu",
+    "transformers": "4.57.6",
+    "accelerate": "1.12.0",
+    "scikit_learn": "1.7.2"
+  },
+  "hardware_at_start": {
+    "logical_cpu_count": 8,
+    "total_ram_gb": 15.747,
+    "available_ram_gb": 2.651
+  },
+  "model_loaded_at_epoch_seconds": 1790181565.2699378,
+  "optimizer_steps_planned": 90,
+  "optimizer_steps_observed": 1,
+  "observed_first_trainer_step_seconds": 55.85,
+  "projected_training_seconds_from_observed_step": 5026.5,
+  "projected_training_minutes_from_observed_step": 83.775,
+  "abort_threshold_minutes": 45,
+  "validation_evaluated": false,
+  "checkpoint_written": false,
+  "abort_reason": "The real Trainer step projected more than 83 minutes for training alone, exceeding the predefined 45-minute smoke-test threshold. Execution was stopped before validation."
+}

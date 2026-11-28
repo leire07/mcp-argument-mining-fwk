@@ -1,0 +1,1804 @@
+{
+  "schema_version": "1.1",
+  "count": 50,
+  "external_count": 44,
+  "clinical_count": 6,
+  "spans": [
+    {
+      "span_id": "sp_80f39c78bcb12bbc8530cfbe",
+      "text": "Among patients with a septic shock of unknown etiology, fatal evolution due to C. canimorsus should be avoided by systematic use of early antibiotherapy with amoxicilline and clavulanic acid, especially in patients who live near a pet, even if they are immunocompetent.",
+      "evidence_id": "ev_9d3f334b32f57295948a2fc4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_9d3f334b32f57295948a2fc4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "c068979dd2d7d865a25d75e157f083d4b8c74dff4f1d28482bdd1f04c7a8960b",
+        "response_sha256": "c068979dd2d7d865a25d75e157f083d4b8c74dff4f1d28482bdd1f04c7a8960b",
+        "started_at": "2026-09-28T12:57:54.047634+00:00",
+        "completed_at": "2026-09-28T12:57:54.848976+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 269
+      },
+      "l_node_id": "0",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_9d3f334b32f57295948a2fc4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_9d3f334b32f57295948a2fc4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7a17103aa8747350850b1634",
+      "text": "Capnocytophaga canimorsus  is a gram-negative, anaerobic bacillus commonly found in the oral flora of dogs and cats.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 116
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4d20ca75ecdf691dd4ad0a12",
+      "text": "While often transmitted through animal bites or scratches, severe infections can occur even without documented exposure, particularly in immunocompromised individuals such as asplenic patients.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 117,
+        "end_char": 310
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_685dae59ab529aecbf8feb71",
+      "text": "Although rare, mycotic aneurysms caused by  C. canimorsus  are associated with high mortality.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 311,
+        "end_char": 405
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3e51c037a59f5a2c88a19033",
+      "text": "We report the case of a 53-year-old male with a history of splenectomy due to diffuse large B-cell lymphoma, currently in remission, who presented with malaise, fever, dyspnea, and abdominal pain.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 406,
+        "end_char": 602
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_60231a918a5f67b51a698678",
+      "text": "He rapidly progressed to septic shock and multiorgan failure, including coagulopathy consistent with disseminated intravascular coagulation (DIC).",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 603,
+        "end_char": 749
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_36b7e6b16146b8d580538218",
+      "text": "Despite broad-spectrum antibiotics and intensive support, the patient died within hours of admission.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 750,
+        "end_char": 851
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c866b48a7785dda0fb044484",
+      "text": "Blood cultures later confirmed  C. canimorsus  bacteremia.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 852,
+        "end_char": 910
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_292eed3789a7e1dd31c9465c",
+      "text": "Postmortem examination revealed a ruptured aortic aneurysm.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 911,
+        "end_char": 970
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5937ff37015fefedcf6d5db5",
+      "text": "This case highlights the fulminant progression of  C. canimorsus  infection in an asplenic patient, culminating in a fatal aortic aneurysm rupture.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 971,
+        "end_char": 1118
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_736868a880fca437eb5434fc",
+      "text": "Notably, there was no history of animal exposure, reinforcing the need for high clinical suspicion, especially in high-risk populations.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1119,
+        "end_char": 1255
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ca65a11ff539817682d89ebb",
+      "text": "Although empiric therapy with beta-lactam/beta-lactamase inhibitors is recommended, early recognition and possible surgical intervention remain crucial for survival.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1256,
+        "end_char": 1421
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_31bc669cbd68e17445830895",
+      "text": "Infections caused by  C. canimorsus  should be considered in septic patients with risk factors such as splenectomy, even in the absence of animal contact.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1422,
+        "end_char": 1576
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a4d6fa4e2cdd80be48f22872",
+      "text": "Rapid deterioration and rare complications, like aortic aneurysm rupture, underscore the importance of early diagnosis and aggressive multidisciplinary management.",
+      "evidence_id": "ev_3b3c832c38c83b5e31dd7e3a",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3b3c832c38c83b5e31dd7e3a"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "cd9cc2aa9233d2dd889639f4248b781ada86b0c58b28fed4355426f7ec526a27",
+        "response_sha256": "8274ac4345127e3a8c8c72fc3c669e88dc581c194d4bcd70cf80188b29dc7e3d",
+        "started_at": "2026-09-28T12:57:54.863875+00:00",
+        "completed_at": "2026-09-28T12:57:55.830124+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1577,
+        "end_char": 1740
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3b3c832c38c83b5e31dd7e3a.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_50e99812cf0fe347971eae82",
+      "text": "Capnocytophaga is a fastidious, gram-negative bacillus.",
+      "evidence_id": "ev_4d55167674ba0376e62420b4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4d55167674ba0376e62420b4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5e3af4dbc8d3c7ee151d2f938aaf8f10376d117e20814a78d7d57094d7fb15b0",
+        "response_sha256": "deba06a277a4f2412cb609ec1986e0091a63b43c71ac7cd8fe905793f1bf4943",
+        "started_at": "2026-09-28T12:57:55.838660+00:00",
+        "completed_at": "2026-09-28T12:57:57.151228+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 55
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4d55167674ba0376e62420b4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4d55167674ba0376e62420b4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_73a0706b594485049f0ac1a5",
+      "text": "Diagnosis can be made by culture; however, since the organism grows slowly (2–7 days) and requires blood or chocolate agar incubated with 10% carbon dioxide, the diagnosis can be missed.",
+      "evidence_id": "ev_4d55167674ba0376e62420b4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4d55167674ba0376e62420b4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5e3af4dbc8d3c7ee151d2f938aaf8f10376d117e20814a78d7d57094d7fb15b0",
+        "response_sha256": "deba06a277a4f2412cb609ec1986e0091a63b43c71ac7cd8fe905793f1bf4943",
+        "started_at": "2026-09-28T12:57:55.838660+00:00",
+        "completed_at": "2026-09-28T12:57:57.151228+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 56,
+        "end_char": 242
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4d55167674ba0376e62420b4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4d55167674ba0376e62420b4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_80b7b613c125b20ad760aa5e",
+      "text": "Polymerase chain reaction (PCR) can be a valuable tool in establishing the diagnosis in cases of suspected infection, especially in the setting of negative cultures and/or prior antibiotic exposure.",
+      "evidence_id": "ev_4d55167674ba0376e62420b4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4d55167674ba0376e62420b4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5e3af4dbc8d3c7ee151d2f938aaf8f10376d117e20814a78d7d57094d7fb15b0",
+        "response_sha256": "deba06a277a4f2412cb609ec1986e0091a63b43c71ac7cd8fe905793f1bf4943",
+        "started_at": "2026-09-28T12:57:55.838660+00:00",
+        "completed_at": "2026-09-28T12:57:57.151228+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 243,
+        "end_char": 441
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4d55167674ba0376e62420b4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4d55167674ba0376e62420b4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cb778578a5ff19dba5222717",
+      "text": "While treatment is generally with beta-lactam antibiotics, including penicillins, there is a lack of clinical data on the optimal treatment type and duration especially for severe infections such as meningitis.",
+      "evidence_id": "ev_4d55167674ba0376e62420b4",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4d55167674ba0376e62420b4"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5e3af4dbc8d3c7ee151d2f938aaf8f10376d117e20814a78d7d57094d7fb15b0",
+        "response_sha256": "deba06a277a4f2412cb609ec1986e0091a63b43c71ac7cd8fe905793f1bf4943",
+        "started_at": "2026-09-28T12:57:55.838660+00:00",
+        "completed_at": "2026-09-28T12:57:57.151228+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 442,
+        "end_char": 652
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4d55167674ba0376e62420b4.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4d55167674ba0376e62420b4.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_93744736aa9d63927222f45b",
+      "text": "We present a case of Capnocytophaga canimorsus fulminant infection linked to a dog bite in a splenectomized patient.",
+      "evidence_id": "ev_4d5bfdc00bf6415d1413ee90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4d5bfdc00bf6415d1413ee90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01d1655c7a6c3f7964d9cc3f6841f7bee7fc5512e1c5c8ed6a300a6b51123ec4",
+        "response_sha256": "955291bd97308913c818a530c55b1aeab1aff259f4f168813d08b5ff267531a1",
+        "started_at": "2026-09-28T12:57:57.566923+00:00",
+        "completed_at": "2026-09-28T12:57:58.994459+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 116
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4d5bfdc00bf6415d1413ee90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4d5bfdc00bf6415d1413ee90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1bac6c800249aab24ffd13c1",
+      "text": "Capnocytophaga canimorsus is a gram-negative rod that typically causes septicaemia with disseminated intravascular coagulation in both immunocompromised and immunocompetent hosts.",
+      "evidence_id": "ev_4d5bfdc00bf6415d1413ee90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4d5bfdc00bf6415d1413ee90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01d1655c7a6c3f7964d9cc3f6841f7bee7fc5512e1c5c8ed6a300a6b51123ec4",
+        "response_sha256": "955291bd97308913c818a530c55b1aeab1aff259f4f168813d08b5ff267531a1",
+        "started_at": "2026-09-28T12:57:57.566923+00:00",
+        "completed_at": "2026-09-28T12:57:58.994459+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 117,
+        "end_char": 296
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4d5bfdc00bf6415d1413ee90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4d5bfdc00bf6415d1413ee90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_09b752af27a3271ad75f55da",
+      "text": "It is associated with high mortality.",
+      "evidence_id": "ev_4d5bfdc00bf6415d1413ee90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4d5bfdc00bf6415d1413ee90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01d1655c7a6c3f7964d9cc3f6841f7bee7fc5512e1c5c8ed6a300a6b51123ec4",
+        "response_sha256": "955291bd97308913c818a530c55b1aeab1aff259f4f168813d08b5ff267531a1",
+        "started_at": "2026-09-28T12:57:57.566923+00:00",
+        "completed_at": "2026-09-28T12:57:58.994459+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 297,
+        "end_char": 334
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4d5bfdc00bf6415d1413ee90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4d5bfdc00bf6415d1413ee90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3a50c6cbf6301a48f917a49d",
+      "text": "We also reviewed the literature and provide some recommendations on the management of bite wound as well as on both prevention and treatment of infection in asplenic state.",
+      "evidence_id": "ev_4d5bfdc00bf6415d1413ee90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_4d5bfdc00bf6415d1413ee90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "01d1655c7a6c3f7964d9cc3f6841f7bee7fc5512e1c5c8ed6a300a6b51123ec4",
+        "response_sha256": "955291bd97308913c818a530c55b1aeab1aff259f4f168813d08b5ff267531a1",
+        "started_at": "2026-09-28T12:57:57.566923+00:00",
+        "completed_at": "2026-09-28T12:57:58.994459+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 335,
+        "end_char": 507
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_4d5bfdc00bf6415d1413ee90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_4d5bfdc00bf6415d1413ee90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2ac14781c4888f590cdbe721",
+      "text": "Capnocytophaga canimorsus  is a commensal bacterium found in the oral flora of dogs and cats.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 93
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ab7393301a22087140100b10",
+      "text": "Close animal contact with humans through biting, scratching, or wound licking may lead to transmission of this microorganism.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 94,
+        "end_char": 219
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_126489d98975760e6e88c726",
+      "text": "Although infections are uncommon, they can be severe, particularly in individuals with predisposing risk factors.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 220,
+        "end_char": 333
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7ca2b5148a61f73509d0a17d",
+      "text": "Transmission has most commonly been associated with dogs and, less frequently, cats.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 334,
+        "end_char": 418
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_00d417141820f60a62d843f7",
+      "text": "Reports involving other animal sources remain rare.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 419,
+        "end_char": 470
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1451c7b549a621120ea52b40",
+      "text": "We report the case of a male patient who presented to the Emergency Department with fever and abdominal pain approximately one week after sustaining a skin laceration on his right hand from a bite by a domesticated fox.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 471,
+        "end_char": 690
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0728625891c633b8aab50c36",
+      "text": "He was promptly started on broad-spectrum antibiotics and responded quickly to treatment.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 691,
+        "end_char": 780
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7bf8c377f82055a1a10899fa",
+      "text": "Ten days after discharge from the hospital, blood cultures were reported positive for  C. canimorsus .",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 781,
+        "end_char": 883
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_94e018021c90ffaf66afdb3e",
+      "text": "Severe infections with this bacterium have been reported in immunocompromised individuals but may also occur in previously healthy persons.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 884,
+        "end_char": 1023
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_bf31c3633e818bc692a55f97",
+      "text": "Mortality rates from  C. canimorsus  sepsis range between 10% and 30%; therefore, prompt recognition and treatment are essential for favorable outcomes.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1024,
+        "end_char": 1176
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3f14197845c4c7bfd25e1230",
+      "text": "Although a definitive causal relationship cannot be established without microbiologic testing of the animal source, the wound the patient presented with, and the recent exposure to a fox, raised concern for this.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1177,
+        "end_char": 1389
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f5bba592b11f24e553f11bec",
+      "text": "The temporal association between the fox bite and the patient's illness raises the possibility of zoonotic transmission.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1390,
+        "end_char": 1510
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c0d824e8b510807132e7f370",
+      "text": "This case highlights the importance of obtaining a detailed exposure history in patients presenting with sepsis of unclear origin and suggests that additional animal reservoirs for  C. canimorsus  may exist.",
+      "evidence_id": "ev_412a74bf726397e4462af91f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_412a74bf726397e4462af91f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "506d9d6565e0735a4102e7ab3c91faeb3b1646469d8a4ee380b64e4c0ec90afb",
+        "response_sha256": "e5665defbe56a4ac88508d1d4c1676288625165ff0d9791fa7100c62f142b8df",
+        "started_at": "2026-09-28T12:57:59.000460+00:00",
+        "completed_at": "2026-09-28T12:58:00.051805+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1511,
+        "end_char": 1718
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_412a74bf726397e4462af91f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_412a74bf726397e4462af91f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4228f2259f9a5810685dbd17",
+      "text": "A total of 37 cases of Capnocytophaga canimorsus meningitis were identified including the current case (Table 1)",
+      "evidence_id": "ev_298e3feb7e76b7bfe59ed79d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_298e3feb7e76b7bfe59ed79d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5e8763548167c75549b78351f87e0ef87aed8b9f1caf72a307653c67c14e177f",
+        "response_sha256": "e906956584b4d76a83c10236eeb4a55f0784d01e1c64777c34528aa85f5da755",
+        "started_at": "2026-09-28T12:58:00.058817+00:00",
+        "completed_at": "2026-09-28T12:58:01.293483+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 112
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_298e3feb7e76b7bfe59ed79d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_298e3feb7e76b7bfe59ed79d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_08f248eca6e4b68560cd1a24",
+      "text": "[2, 4, 8–28].",
+      "evidence_id": "ev_298e3feb7e76b7bfe59ed79d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_298e3feb7e76b7bfe59ed79d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5e8763548167c75549b78351f87e0ef87aed8b9f1caf72a307653c67c14e177f",
+        "response_sha256": "e906956584b4d76a83c10236eeb4a55f0784d01e1c64777c34528aa85f5da755",
+        "started_at": "2026-09-28T12:58:00.058817+00:00",
+        "completed_at": "2026-09-28T12:58:01.293483+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 113,
+        "end_char": 126
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_298e3feb7e76b7bfe59ed79d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_298e3feb7e76b7bfe59ed79d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_363849cd23cc4c9a7862ccbf",
+      "text": "Median age at presentation was 63 years (range, 12 days to 83 years) with a male predominance (28/37, 76%).",
+      "evidence_id": "ev_298e3feb7e76b7bfe59ed79d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_298e3feb7e76b7bfe59ed79d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5e8763548167c75549b78351f87e0ef87aed8b9f1caf72a307653c67c14e177f",
+        "response_sha256": "e906956584b4d76a83c10236eeb4a55f0784d01e1c64777c34528aa85f5da755",
+        "started_at": "2026-09-28T12:58:00.058817+00:00",
+        "completed_at": "2026-09-28T12:58:01.293483+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 127,
+        "end_char": 234
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_298e3feb7e76b7bfe59ed79d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_298e3feb7e76b7bfe59ed79d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a097faaff66bddeddf34a9e8",
+      "text": "While C. canimorsus meningitis has classically been characterized as a disease of immunocompromised patients, particularly patients who are asplenic, only 16% (6/37) of published cases occurred in patients with splenectomies.",
+      "evidence_id": "ev_298e3feb7e76b7bfe59ed79d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_298e3feb7e76b7bfe59ed79d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5e8763548167c75549b78351f87e0ef87aed8b9f1caf72a307653c67c14e177f",
+        "response_sha256": "e906956584b4d76a83c10236eeb4a55f0784d01e1c64777c34528aa85f5da755",
+        "started_at": "2026-09-28T12:58:00.058817+00:00",
+        "completed_at": "2026-09-28T12:58:01.293483+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 235,
+        "end_char": 460
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_298e3feb7e76b7bfe59ed79d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_298e3feb7e76b7bfe59ed79d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6b0158fa1acdcd9fd2480563",
+      "text": "Five percent (2/37) had active steroid use.",
+      "evidence_id": "ev_298e3feb7e76b7bfe59ed79d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_298e3feb7e76b7bfe59ed79d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5e8763548167c75549b78351f87e0ef87aed8b9f1caf72a307653c67c14e177f",
+        "response_sha256": "e906956584b4d76a83c10236eeb4a55f0784d01e1c64777c34528aa85f5da755",
+        "started_at": "2026-09-28T12:58:00.058817+00:00",
+        "completed_at": "2026-09-28T12:58:01.293483+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 461,
+        "end_char": 504
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_298e3feb7e76b7bfe59ed79d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_298e3feb7e76b7bfe59ed79d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_29b4680c1ea6fe904a619166",
+      "text": "When summating all possible immunosuppressive states (e.g., medications or the presence of splenectomy or hematologic/autoimmune condition that impairs the immune system), 24% (9/37) of cases had one of these conditions: 5 splenectomy, 1 splenectomy and lymphoma, 2 steroid use, and 1 rheumatoid arthritis.",
+      "evidence_id": "ev_298e3feb7e76b7bfe59ed79d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_298e3feb7e76b7bfe59ed79d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5e8763548167c75549b78351f87e0ef87aed8b9f1caf72a307653c67c14e177f",
+        "response_sha256": "e906956584b4d76a83c10236eeb4a55f0784d01e1c64777c34528aa85f5da755",
+        "started_at": "2026-09-28T12:58:00.058817+00:00",
+        "completed_at": "2026-09-28T12:58:01.293483+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 505,
+        "end_char": 811
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_298e3feb7e76b7bfe59ed79d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_298e3feb7e76b7bfe59ed79d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_84c27342bd6b407a545312b5",
+      "text": "Additionally, alcoholism was noted in 19% (7/37) and was the most common single medical condition identified.",
+      "evidence_id": "ev_298e3feb7e76b7bfe59ed79d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_298e3feb7e76b7bfe59ed79d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5e8763548167c75549b78351f87e0ef87aed8b9f1caf72a307653c67c14e177f",
+        "response_sha256": "e906956584b4d76a83c10236eeb4a55f0784d01e1c64777c34528aa85f5da755",
+        "started_at": "2026-09-28T12:58:00.058817+00:00",
+        "completed_at": "2026-09-28T12:58:01.293483+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 812,
+        "end_char": 921
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_298e3feb7e76b7bfe59ed79d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_298e3feb7e76b7bfe59ed79d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_96f9f06bc11c833daea1c268",
+      "text": "Bites from animal and humans represent a very small proportion of all the patients presenting to emergency departments, However, they require prompt medical and surgical intervention in order to minimise the risk of infection, that may lead to limb and life-threatening complications.",
+      "evidence_id": "ev_5c174a9ac210b521ab08db50",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5c174a9ac210b521ab08db50"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "1ef9190285ebce8093770e939e1e5495135a037387ac70311e9eb8c19b982f8c",
+        "response_sha256": "f201c311f32dca32239718b11e985e21afe4ab50b5cd620c3822014d14f8798e",
+        "started_at": "2026-09-28T12:58:01.304484+00:00",
+        "completed_at": "2026-09-28T12:58:02.072069+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 284
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5c174a9ac210b521ab08db50.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5c174a9ac210b521ab08db50.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f5cd7e27736c46da48763e77",
+      "text": "In this review article we synthesise the existing literature for treatment of human and animal bites and offer practical considerations when managing bite injuries.",
+      "evidence_id": "ev_5c174a9ac210b521ab08db50",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_5c174a9ac210b521ab08db50"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-433_118-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "1ef9190285ebce8093770e939e1e5495135a037387ac70311e9eb8c19b982f8c",
+        "response_sha256": "f201c311f32dca32239718b11e985e21afe4ab50b5cd620c3822014d14f8798e",
+        "started_at": "2026-09-28T12:58:01.304484+00:00",
+        "completed_at": "2026-09-28T12:58:02.072069+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 285,
+        "end_char": 449
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_5c174a9ac210b521ab08db50.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_5c174a9ac210b521ab08db50.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_445ff79a0145947b1d982d2e",
+      "text": "Luis is a 25-year-old young man who underwent splenectomy after a bicycle accident 1 year ago.",
+      "evidence_id": null,
+      "clinical_case_id": "433_118",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:37.210296+00:00",
+        "completed_at": "2026-10-03T19:35:37.494556+00:00",
+        "elapsed_seconds": 0.284,
+        "input_sha256": "4cd4930245675e4374bf60a2f71a3a0526eb9c9a4383a5bb1800f80f126b6ec5",
+        "response_sha256": "e3346c0c40e887d92135593e6b50adda2a20b7f6d3e61e5715623133ba4d3a62",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 94
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_077831852bc4c980582fee14",
+      "text": "He has a dog that bit him 24 hours ago and has caused a small wound on his right hand.",
+      "evidence_id": null,
+      "clinical_case_id": "433_118",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:37.210296+00:00",
+        "completed_at": "2026-10-03T19:35:37.494556+00:00",
+        "elapsed_seconds": 0.284,
+        "input_sha256": "4cd4930245675e4374bf60a2f71a3a0526eb9c9a4383a5bb1800f80f126b6ec5",
+        "response_sha256": "e3346c0c40e887d92135593e6b50adda2a20b7f6d3e61e5715623133ba4d3a62",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 95,
+        "end_char": 181
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_3427cec44daf8c6179d9cdc7",
+      "text": "She comes to her health center (located 3 hours from the nearest hospital) with fever of 39°C, pain in the wound and general malaise.",
+      "evidence_id": null,
+      "clinical_case_id": "433_118",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:37.210296+00:00",
+        "completed_at": "2026-10-03T19:35:37.494556+00:00",
+        "elapsed_seconds": 0.284,
+        "input_sha256": "4cd4930245675e4374bf60a2f71a3a0526eb9c9a4383a5bb1800f80f126b6ec5",
+        "response_sha256": "e3346c0c40e887d92135593e6b50adda2a20b7f6d3e61e5715623133ba4d3a62",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 182,
+        "end_char": 315
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_a3339723e8217df0015b2870",
+      "text": "On examination,",
+      "evidence_id": null,
+      "clinical_case_id": "433_118",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:37.210296+00:00",
+        "completed_at": "2026-10-03T19:35:37.494556+00:00",
+        "elapsed_seconds": 0.284,
+        "input_sha256": "4cd4930245675e4374bf60a2f71a3a0526eb9c9a4383a5bb1800f80f126b6ec5",
+        "response_sha256": "e3346c0c40e887d92135593e6b50adda2a20b7f6d3e61e5715623133ba4d3a62",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 316,
+        "end_char": 331
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_71dd9cd96687e1ff60246f87",
+      "text": "BP 100/60 mm",
+      "evidence_id": null,
+      "clinical_case_id": "433_118",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:37.210296+00:00",
+        "completed_at": "2026-10-03T19:35:37.494556+00:00",
+        "elapsed_seconds": 0.284,
+        "input_sha256": "4cd4930245675e4374bf60a2f71a3a0526eb9c9a4383a5bb1800f80f126b6ec5",
+        "response_sha256": "e3346c0c40e887d92135593e6b50adda2a20b7f6d3e61e5715623133ba4d3a62",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 332,
+        "end_char": 344
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_4b983f3dd6f3e5dfb7e20876",
+      "text": "Hg, HR 110 beats per minute, slight swelling in the wound without pus.",
+      "evidence_id": null,
+      "clinical_case_id": "433_118",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:37.210296+00:00",
+        "completed_at": "2026-10-03T19:35:37.494556+00:00",
+        "elapsed_seconds": 0.284,
+        "input_sha256": "4cd4930245675e4374bf60a2f71a3a0526eb9c9a4383a5bb1800f80f126b6ec5",
+        "response_sha256": "e3346c0c40e887d92135593e6b50adda2a20b7f6d3e61e5715623133ba4d3a62",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 345,
+        "end_char": 415
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

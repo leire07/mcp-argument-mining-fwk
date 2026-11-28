@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1390" viewBox="0 0 2200 1390" role="img">
+<defs><marker id="support-arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#2f855a" stroke-width="2"/></marker><marker id="attack-arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#c2413b" stroke-width="2"/></marker><marker id="neutral-arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#607086" stroke-width="2"/></marker></defs>
+<rect width="100%" height="100%" fill="#f7f9fc"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#17233b" text-anchor="start"><tspan x="50" y="58">CASE_XAIF decision context</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="normal" fill="#627187" text-anchor="start"><tspan x="50" y="92">case_id=402_183 • focus=cl_a461f90da8ab3bf3b55b2c7b</tspan></text>
+<g id="decision-input">
+<rect x="45" y="145" width="470" height="1170" rx="18" fill="#eef4ff" stroke="#3974b8" stroke-width="2"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="bold" fill="#275f9b" text-anchor="start"><tspan x="75" y="190">SEPARATE DECISION INPUT</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="bold" fill="#26364a" text-anchor="start"><tspan x="75" y="232">Clinical Case</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="75" y="260">Juan, a second year resident, attends Sofia, a 15</tspan><tspan x="75" y="278">year old girl in the emergency room, who apparently</tspan><tspan x="75" y="296">fainted at school without losing consciousness. The</tspan><tspan x="75" y="314">patient says that she was due to take an exam, which</tspan><tspan x="75" y="332">caused her a lot of anxiety. From the interrogation,</tspan><tspan x="75" y="350">it appears that she was being bullied by her</tspan><tspan x="75" y="368">classmates and that she may have an eating disorder.</tspan><tspan x="75" y="386">Vital signs and neurological examination are normal.</tspan><tspan x="75" y="404">Juan keeps Soﬁa under observation while waiting for</tspan><tspan x="75" y="422">her parents to come to the service, periodically…</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="bold" fill="#26364a" text-anchor="start"><tspan x="75" y="500">Question</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="75" y="528">What do you think is Juan&#x27;s best response?</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="bold" fill="#26364a" text-anchor="start"><tspan x="75" y="625">Candidate options</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="75" y="655">1- Tell him to make the friend request and that he</tspan><tspan x="75" y="672">will accept it, as he is sure that there are no</tspan><tspan x="75" y="689">inappropriate items on his page for a girl of…</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="75" y="748">2- Because you consider Soﬁa a vulnerable patient</tspan><tspan x="75" y="765">and are concerned that she may misinterpret a</tspan><tspan x="75" y="782">rejection, agree to let her make the request but…</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="75" y="841">3- Answer that it is important to maintain certain</tspan><tspan x="75" y="858">professional boundaries between patients and</tspan><tspan x="75" y="875">physicians and that, unfortunately, if you make the…</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="75" y="934">4- Tell him to make the request but without any</tspan><tspan x="75" y="951">intention of accepting it.</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold" fill="#275f9b" text-anchor="start"><tspan x="75" y="1285">Not part of xAIF</tspan></text>
+</g>
+<g id="decision-agent">
+<rect x="780" y="145" width="500" height="145" rx="22" fill="#eee9ff" stroke="#6847c7" stroke-width="3"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="bold" fill="#38247e" text-anchor="middle"><tspan x="1030" y="195">DECISION AGENT</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="normal" fill="#59677a" text-anchor="middle"><tspan x="1030" y="230">Receives two independent inputs:</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="normal" fill="#59677a" text-anchor="middle"><tspan x="1030" y="255">case/question/options + serialized CASE_XAIF</tspan></text>
+</g>
+<path d="M515 245 C650 245 650 215 780 215" fill="none" stroke="#3974b8" stroke-width="3" marker-end="url(#neutral-arrow)"/>
+<text x="635" y="205" font-family="Arial" font-size="15" fill="#3974b8">clinical input</text>
+<g id="xaif-argument-graph">
+<rect x="565" y="390" width="850" height="950" rx="20" fill="#ffffff" stroke="#6e7e91" stroke-width="2"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="bold" fill="#34465c" text-anchor="start"><tspan x="595" y="430">xAIF ARGUMENT GRAPH</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="normal" fill="#64748b" text-anchor="start"><tspan x="595" y="458">I-node = proposition • RA = Support • CA = Attack</tspan></text>
+<path d="M990 390 L990 305" fill="none" stroke="#6e7e91" stroke-width="3" marker-end="url(#neutral-arrow)"/>
+<text x="1010" y="350" font-family="Arial" font-size="15" fill="#607086">serialized graph input</text>
+<path d="M1170 535 C1205 535.0 745 535.0 780 535" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="983.0" y="529.0">Support</tspan></text>
+<path d="M1170 535 C1240 630.0 1100 630.0 1170 725" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="1178.0" y="624.0">Support</tspan></text>
+<path d="M1170 535 C1205 725.0 745 725.0 780 915" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="983.0" y="719.0">Support</tspan></text>
+<path d="M1170 535 C1205 630.0 745 630.0 780 725" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="983.0" y="624.0">Support</tspan></text>
+<path d="M1170 535 C1240 725.0 1100 725.0 1170 915" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="1178.0" y="719.0">Support</tspan></text>
+<path d="M780 535 C815 630.0 1135 630.0 1170 725" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="983.0" y="624.0">Support</tspan></text>
+<path d="M780 535 C850 725.0 710 725.0 780 915" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="788.0" y="719.0">Support</tspan></text>
+<path d="M780 535 C850 630.0 710 630.0 780 725" fill="none" stroke="#c2413b" stroke-width="2.5" marker-end="url(#attack-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#c2413b" text-anchor="start"><tspan x="788.0" y="624.0">Attack</tspan></text>
+<path d="M780 535 C815 725.0 1135 725.0 1170 915" fill="none" stroke="#c2413b" stroke-width="2.5" marker-end="url(#attack-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#c2413b" text-anchor="start"><tspan x="983.0" y="719.0">Attack</tspan></text>
+<path d="M1170 725 C1205 820.0 745 820.0 780 915" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="983.0" y="814.0">Support</tspan></text>
+<path d="M1170 725 C1205 725.0 745 725.0 780 725" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="983.0" y="719.0">Support</tspan></text>
+<path d="M1170 725 C1240 820.0 1100 820.0 1170 915" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="1178.0" y="814.0">Support</tspan></text>
+<path d="M780 915 C850 820.0 710 820.0 780 725" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="788.0" y="814.0">Support</tspan></text>
+<path d="M780 915 C815 915.0 1135 915.0 1170 915" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="983.0" y="909.0">Support</tspan></text>
+<path d="M780 725 C815 820.0 1135 820.0 1170 915" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#support-arrow)"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#2f855a" text-anchor="start"><tspan x="983.0" y="814.0">Support</tspan></text>
+<g class="proposition" data-proposition-id="cl_a461f90da8ab3bf3b55b2c7b">
+<rect x="630" y="480" width="300" height="110" rx="14" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#8a5914" text-anchor="start"><tspan x="645" y="505">I-node 14</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="normal" fill="#26364a" text-anchor="start"><tspan x="645" y="530">The authors hypothesized that</tspan><tspan x="645" y="546">although general platitudes for use</tspan><tspan x="645" y="562">exist in the literature, guidelines…</tspan></text>
+</g>
+<g class="proposition" data-proposition-id="cl_ddcd4124757efd9a42e35e27">
+<rect x="1020" y="480" width="300" height="110" rx="14" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#8a5914" text-anchor="start"><tspan x="1035" y="505">I-node 11</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="normal" fill="#26364a" text-anchor="start"><tspan x="1035" y="530">Although certain medical societies</tspan><tspan x="1035" y="546">have released guidelines on the use</tspan><tspan x="1035" y="562">of social media, plastic surgery,…</tspan></text>
+</g>
+<g class="proposition" data-proposition-id="cl_74ad28d7a87dc3abd91955da">
+<rect x="630" y="670" width="300" height="110" rx="14" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#8a5914" text-anchor="start"><tspan x="645" y="695">I-node 23</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="normal" fill="#26364a" text-anchor="start"><tspan x="645" y="720">In addition, the authors manually</tspan><tspan x="645" y="736">searched the three highest impact</tspan><tspan x="645" y="752">plastic surgery journals (ending in…</tspan></text>
+</g>
+<g class="proposition" data-proposition-id="cl_3f38bc6f364600a8cc6b5790">
+<rect x="1020" y="670" width="300" height="110" rx="14" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#8a5914" text-anchor="start"><tspan x="1035" y="695">I-node 17</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="normal" fill="#26364a" text-anchor="start"><tspan x="1035" y="720">Systematic searches of MEDLINE,</tspan><tspan x="1035" y="736">Embase.com, and Cochrane Central</tspan><tspan x="1035" y="752">Register of Controlled Trials were…</tspan></text>
+</g>
+<g class="proposition" data-proposition-id="cl_ab1a8d355aadde0e3b2f87bc">
+<rect x="630" y="860" width="300" height="110" rx="14" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#8a5914" text-anchor="start"><tspan x="645" y="885">I-node 20</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="normal" fill="#26364a" text-anchor="start"><tspan x="645" y="910">Searches consisted of a combination</tspan><tspan x="645" y="926">of Medical Subject Headings terms</tspan><tspan x="645" y="942">and title and abstract keywords for…</tspan></text>
+</g>
+<g class="proposition" data-proposition-id="cl_2f0b951aeb459fde14962dcc">
+<rect x="1020" y="860" width="300" height="110" rx="14" fill="#fff2d8" stroke="#b6791f" stroke-width="2"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#8a5914" text-anchor="start"><tspan x="1035" y="885">I-node 26</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="normal" fill="#26364a" text-anchor="start"><tspan x="1035" y="910">Two authors screened all titles and</tspan><tspan x="1035" y="926">abstracts.</tspan></text>
+</g>
+</g>
+<g id="provenance">
+<rect x="1460" y="390" width="690" height="950" rx="20" fill="#f2f4f7" stroke="#8793a3" stroke-width="2"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="bold" fill="#536173" text-anchor="start"><tspan x="1490" y="430">PROVENANCE / ORIGINAL SOURCES</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="normal" fill="#697789" text-anchor="start"><tspan x="1490" y="458">Dashed grey links are provenance, not Support/Attack.</tspan></text>
+<path d="M930 535 C1420 535 1420 545 1460 545" fill="none" stroke="#8793a3" stroke-width="1.7" stroke-dasharray="8 6"/>
+<rect x="1490" y="500" width="625" height="125" rx="12" fill="#ffffff" stroke="#a7b0bd" stroke-width="1.5"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="1510" y="522">cl_a461f90da8ab3bf…</tspan><tspan x="1510" y="540">evidence_id=ev_24ed2880bc35a8d73bb3a889</tspan><tspan x="1510" y="558">document=PMID:30148789 • PMID=30148789</tspan><tspan x="1510" y="576">source=pubmed</tspan><tspan x="1510" y="594">URL=https://pubmed.ncbi.nlm.nih.gov/30148789/</tspan><tspan x="1510" y="612">Passage: Although certain medical societies have released guidelines on the…</tspan></text>
+<path d="M1320 535 C1420 535 1420 690 1460 690" fill="none" stroke="#8793a3" stroke-width="1.7" stroke-dasharray="8 6"/>
+<rect x="1490" y="645" width="625" height="125" rx="12" fill="#ffffff" stroke="#a7b0bd" stroke-width="1.5"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="1510" y="667">cl_ddcd4124757efd9…</tspan><tspan x="1510" y="685">evidence_id=ev_24ed2880bc35a8d73bb3a889</tspan><tspan x="1510" y="703">document=PMID:30148789 • PMID=30148789</tspan><tspan x="1510" y="721">source=pubmed</tspan><tspan x="1510" y="739">URL=https://pubmed.ncbi.nlm.nih.gov/30148789/</tspan><tspan x="1510" y="757">Passage: Although certain medical societies have released guidelines on the…</tspan></text>
+<path d="M930 725 C1420 725 1420 835 1460 835" fill="none" stroke="#8793a3" stroke-width="1.7" stroke-dasharray="8 6"/>
+<rect x="1490" y="790" width="625" height="125" rx="12" fill="#ffffff" stroke="#a7b0bd" stroke-width="1.5"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="1510" y="812">cl_74ad28d7a87dc3a…</tspan><tspan x="1510" y="830">evidence_id=ev_24ed2880bc35a8d73bb3a889</tspan><tspan x="1510" y="848">document=PMID:30148789 • PMID=30148789</tspan><tspan x="1510" y="866">source=pubmed</tspan><tspan x="1510" y="884">URL=https://pubmed.ncbi.nlm.nih.gov/30148789/</tspan><tspan x="1510" y="902">Passage: Although certain medical societies have released guidelines on the…</tspan></text>
+<path d="M1320 725 C1420 725 1420 980 1460 980" fill="none" stroke="#8793a3" stroke-width="1.7" stroke-dasharray="8 6"/>
+<rect x="1490" y="935" width="625" height="125" rx="12" fill="#ffffff" stroke="#a7b0bd" stroke-width="1.5"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="1510" y="957">cl_3f38bc6f364600a…</tspan><tspan x="1510" y="975">evidence_id=ev_24ed2880bc35a8d73bb3a889</tspan><tspan x="1510" y="993">document=PMID:30148789 • PMID=30148789</tspan><tspan x="1510" y="1011">source=pubmed</tspan><tspan x="1510" y="1029">URL=https://pubmed.ncbi.nlm.nih.gov/30148789/</tspan><tspan x="1510" y="1047">Passage: Although certain medical societies have released guidelines on the…</tspan></text>
+<path d="M930 915 C1420 915 1420 1125 1460 1125" fill="none" stroke="#8793a3" stroke-width="1.7" stroke-dasharray="8 6"/>
+<rect x="1490" y="1080" width="625" height="125" rx="12" fill="#ffffff" stroke="#a7b0bd" stroke-width="1.5"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="1510" y="1102">cl_ab1a8d355aadde0…</tspan><tspan x="1510" y="1120">evidence_id=ev_24ed2880bc35a8d73bb3a889</tspan><tspan x="1510" y="1138">document=PMID:30148789 • PMID=30148789</tspan><tspan x="1510" y="1156">source=pubmed</tspan><tspan x="1510" y="1174">URL=https://pubmed.ncbi.nlm.nih.gov/30148789/</tspan><tspan x="1510" y="1192">Passage: Although certain medical societies have released guidelines on the…</tspan></text>
+<path d="M1320 915 C1420 915 1420 1270 1460 1270" fill="none" stroke="#8793a3" stroke-width="1.7" stroke-dasharray="8 6"/>
+<rect x="1490" y="1225" width="625" height="125" rx="12" fill="#ffffff" stroke="#a7b0bd" stroke-width="1.5"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" fill="#48586d" text-anchor="start"><tspan x="1510" y="1247">cl_2f0b951aeb459fd…</tspan><tspan x="1510" y="1265">evidence_id=ev_24ed2880bc35a8d73bb3a889</tspan><tspan x="1510" y="1283">document=PMID:30148789 • PMID=30148789</tspan><tspan x="1510" y="1301">source=pubmed</tspan><tspan x="1510" y="1319">URL=https://pubmed.ncbi.nlm.nih.gov/30148789/</tspan><tspan x="1510" y="1337">Passage: Although certain medical societies have released guidelines on the…</tspan></text>
+</g>
+<g id="prediction">
+<path d="M1280 215 L1510 215" fill="none" stroke="#6847c7" stroke-width="3" marker-end="url(#neutral-arrow)"/>
+<rect x="1510" y="155" width="430" height="120" rx="18" fill="#f2effd" stroke="#6847c7" stroke-width="2"/>
+<text font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="bold" fill="#6847c7" text-anchor="middle"><tspan x="1725" y="195">PREDICTION</tspan></text>
+<text font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="bold" fill="#2f245b" text-anchor="middle"><tspan x="1725" y="232">Predicted option 3</tspan></text>
+</g>
+<text font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="normal" fill="#566579" text-anchor="start"><tspan x="565" y="1366">Projection only • 6 propositions • 13 Support • 2 Attack • no gold used</tspan></text>
+</svg>

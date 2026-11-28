@@ -1,0 +1,14 @@
+{
+  "case_id": "466_91",
+  "evidence_id": "ev_244414b869c2224d0751bb2c",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nAn 11-year-old, 6-month-old, premenarchal girl with known idiopathic scoliosis.\nThe spine x-ray performed 6 months ago showed a left thoracolumbar curve of 18º (Cobb angle).\nThe current x-ray shows a Cobb angle of 28º, with an iliac crest maturation (Risser's sign) of 2.\n\nClinical question:\nAt this stage of evolution, what is the most appropriate treatment to try to stop the progression of the curve?\n\nEvidence passage:\nThe trial was stopped early owing to the efficacy of bracing. In an analysis that included both the randomized and preference cohorts, the rate of treatment success was 72% after bracing, as compared with 48% after observation (propensity-score-adjusted odds ratio for treatment success, 1.93; 95% confidence interval [CI], 1.08 to 3.46). In the intention-to-treat analysis, the rate of treatment success was 75% among patients randomly assigned to bracing, as compared with 42% among those randomly assigned to observation (odds ratio, 4.11; 95% CI, 1.85 to 9.16). There was a significant positive association between hours of brace wear and rate of treatment success (P<0.001).\n",
+  "prompt_sha256": "ec2193fead8845773d00f0ff76bd72a316f76a9dcaa7b2cb4f886d5389825a3a",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTO6lsKD8BnsOO9WOk1sRHQ0Mq3",
+  "timestamp": "2026-10-07T19:20:11.001250+00:00",
+  "elapsed_seconds": 0.774,
+  "gold_opened": false
+}

@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-10-03T12:24:45.797516+00:00",
+  "cases": 53,
+  "case_source": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation55_frozen_gpt41mini_20260928\\config.json",
+  "conditions": [
+    "CASE_ONLY",
+    "CASE_EVIDENCE",
+    "CASE_PROPOSITIONS",
+    "CASE_XAIF"
+  ],
+  "decision_model": "gpt-4.1-mini",
+  "decision_temperature": 0.0,
+  "attack_model": "raruidol/ArgumentMining-EN-ARI-Debate",
+  "attack_model_revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+  "attack_input": "existing within-passage directed candidate pairs",
+  "fusion_rule": "SARIM NONE -> ATTACK only when detector predicts ATTACK",
+  "max_length": 512,
+  "batch_size": 8,
+  "gold_used_by_attack_module": false,
+  "test_used": false,
+  "original_runs_modified": false,
+  "aamas_final_modified": false
+}

@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "HIV infection with severe immunosuppression (CD4 176 cells/µL)",
+    "Acute pleuritic chest pain, dyspnea, hypoxemia, hypotension and tracheal deviation compatible with tension pneumothorax",
+    "Subacute febrile respiratory illness with dry cough preceding acute deterioration",
+    "Association between Pneumocystis jirovecii pneumonia and spontaneous pneumothorax in HIV patients",
+    "Differential diagnosis with pulmonary tuberculosis, necrotizing bacterial pneumonia, and ruptured emphysematous bullae"
+  ],
+  "rationale": "The key diagnostic issue is identifying the condition most associated with spontaneous/tension pneumothorax in an HIV-positive patient with subacute fever and dry cough. Literature on Pneumocystis jirovecii pneumonia presenting with pneumothorax and imaging/clinical differentials is likely more informative than guideline documents alone. Guidelines may complement with characteristic presentations and recognized complications in HIV-associated opportunistic infections.",
+  "tasks": [
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve evidence on causes of spontaneous or tension pneumothorax in HIV-positive patients, especially the association with Pneumocystis jirovecii pneumonia and distinguishing features from tuberculosis, necrotizing pneumonia, or emphysematous bullae.",
+      "queries": [
+        "HIV spontaneous pneumothorax Pneumocystis jirovecii pneumonia",
+        "tension pneumothorax AIDS dry cough fever Pneumocystis",
+        "Pneumocystis pneumonia secondary spontaneous pneumothorax review",
+        "HIV pneumothorax differential tuberculosis necrotizing pneumonia emphysematous bullae"
+      ]
+    },
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline descriptions of typical presentation and complications of Pneumocystis jirovecii pneumonia and other opportunistic pulmonary infections in HIV patients.",
+      "queries": [
+        "NIH HIV opportunistic infections Pneumocystis pneumonia pneumothorax",
+        "IDSA guideline Pneumocystis jirovecii pneumonia HIV clinical presentation",
+        "HIV pulmonary tuberculosis guideline differential diagnosis pneumothorax",
+        "guideline secondary spontaneous pneumothorax Pneumocystis AIDS"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "experiment_id": "casimedicos_distilroberta_cpu_smoke_seed42",
+  "purpose": "CPU-only go/no-go smoke test; not a paper result",
+  "model_name": "distilbert/distilroberta-base",
+  "num_labels": 3,
+  "labels": {
+    "0": "NONE",
+    "1": "SUPPORT",
+    "2": "ATTACK"
+  },
+  "input_encoding": "tokenizer(source_text, target_text), equivalent to <s> source </s></s> target </s>",
+  "max_length": 256,
+  "learning_rate": 2e-05,
+  "epochs": 1,
+  "weight_decay": 0.01,
+  "train_batch_size": 2,
+  "eval_batch_size": 4,
+  "mixed_precision": false,
+  "gradient_checkpointing": false,
+  "seed": 42,
+  "preflight_train_batches": 3,
+  "preflight_eval_batches": 3,
+  "maximum_estimated_total_seconds": 1800,
+  "test_used": false
+}

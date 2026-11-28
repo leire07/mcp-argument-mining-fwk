@@ -1,0 +1,14 @@
+{
+  "case_id": "235_107",
+  "evidence_id": "ev_02c4a3ef6e6208f4ed2e18fd",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.\n\nClinical question:\nWhat would be the fundamental therapeutic approach?\n\nEvidence passage:\nEvidence has accumulated in the recent years further corroborating an immune-mediated process underlying aplastic anemia pathogenesis. Hematopoietic stem-cell transplantation from a matched sibling donor is preferred for children and young adults with severe aplastic anemia, and immunosuppressive therapy is employed when hematopoietic stem-cell transplantation is not feasible due to age, lack of a histocompatible sibling, co-morbidities, or by patient choice.\n",
+  "prompt_sha256": "50f0d2d3837d9d61b0a8858330ac04887aec18fe2bab861170fcc84a541a64ac",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQiamunVF0xpHsAo5a1ZAlVIVVa",
+  "timestamp": "2026-10-07T19:17:24.893130+00:00",
+  "elapsed_seconds": 0.722,
+  "gold_opened": false
+}

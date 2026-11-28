@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Microcytic anemia in a young premenopausal woman",
+    "Low ferritin suggesting iron deficiency anemia",
+    "Differential diagnosis of microcytosis including thalassemia trait",
+    "Recommended diagnostic evaluation for iron deficiency anemia in premenopausal women",
+    "Role of gynecologic versus gastrointestinal evaluation in asymptomatic iron deficiency anemia"
+  ],
+  "rationale": "The question asks for the most appropriate next examination in a young woman with laboratory findings consistent with iron deficiency anemia. Evidence is needed from clinical guidelines on the recommended diagnostic approach in premenopausal women and from reviews or studies addressing differentiation from thalassemia trait and indications for gastrointestinal or gynecologic evaluation.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations for diagnostic evaluation of iron deficiency anemia in premenopausal women, including when gynecologic assessment, gastrointestinal testing, or hemoglobin electrophoresis are indicated.",
+      "queries": [
+        "iron deficiency anemia premenopausal women guideline evaluation",
+        "microcytic anemia low ferritin diagnostic workup guideline",
+        "AGA guideline gastrointestinal evaluation iron deficiency anemia premenopausal women",
+        "British Society Haematology guideline iron deficiency anemia investigation women"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews or comparative studies on differential diagnosis and evaluation of microcytic anemia with low ferritin in young women, including distinction from thalassemia trait and utility of occult blood testing or gynecologic evaluation.",
+      "queries": [
+        "microcytic anemia low ferritin differential diagnosis thalassemia trait review",
+        "evaluation of iron deficiency anemia in premenopausal women review",
+        "fecal occult blood testing iron deficiency anemia young women",
+        "hemoglobin electrophoresis indications microcytic anemia iron deficiency"
+      ]
+    }
+  ]
+}

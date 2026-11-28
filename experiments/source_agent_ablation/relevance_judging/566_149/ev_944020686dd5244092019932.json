@@ -1,0 +1,14 @@
+{
+  "case_id": "566_149",
+  "evidence_id": "ev_944020686dd5244092019932",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 67-year-old woman with chronic kidney disease secondary to diabetic nephropathy.\nShe currently has a creatinine of 3.2 mg/dL with estimated glomerular filtration rate (CKD-EPI) 14 ml/min.\n\nClinical question:\nWhich of the following is true?\n\nEvidence passage:\nDiabetic kidney disease (DKD) is one of the most common microvascular complication of both type 1 (T1DM) and type 2 diabetes mellitus (T2DM), and the leading cause of end-stage renal disease (ESRD) worldwide. Persistent inflammation and subsequent chronic fibrosis are major causes of loss of renal function, which is associated with the progression of DKD to ESRD. In fact, DKD progression is affected by a combination of genetic and environmental factors. Approximately, one-third of diabetic patients progress to develop DKD despite intensive glycemic control, which propose an essential concept \"metabolic memory.\" Epigenetic modifications, an extensively studied mechanism of metabolic memory, have been shown to contribute to the susceptibility to develop DKD. Epigenetic modifications also play a regulatory role in the interactions between the genes and the environmental factors. The epigenetic contributions to the processes of inflammation and fibrogenesis involved in DKD occur at different regulatory levels, including DNA methylation, histone modification and non-coding RNA modulation. Compared with genetic factors, epigenetics represents a new therapeutic frontier in understanding the development DKD and may lead to therapeutic breakthroughs due to the possibility to reverse these modifications therapeutically. Early recognition of epigenetic events and biomarkers is crucial for timely diagnosis and intervention of DKD, and for the prevention of the progression of DKD to ESRD. Herein, we will review the latest epigenetic mechanisms involved in the renal pathology of both type 1 (T1DN) and type 2 diabetic nephropathy (T2DN) and highlight the emerging role and possible therapeutic strategies based on the understanding of the role of epigenetics in DKD-associated\n",
+  "prompt_sha256": "7bf8671005233285ed28e6f650ea86daa87bf693747a1973edc2cbb1e74c3a8c",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQXezDJO8YX7QSd8JdY52aq51Cv",
+  "timestamp": "2026-10-07T19:17:13.771528+00:00",
+  "elapsed_seconds": 0.771,
+  "gold_opened": false
+}

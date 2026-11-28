@@ -1,0 +1,28 @@
+{
+  "ablation_condition": "GUIDELINE_ONLY",
+  "decision_input": {
+    "case_id": "91_35",
+    "clinical_case": "A 26-year-old woman presenting with fecal incontinence after a prolonged instrumental delivery.\nAn endoanal ultrasound was performed showing a section of the external anal sphincter of 30º amplitude.\nThe electrophysiological study shows normal innervation.",
+    "question": "What is the most indicated treatment?",
+    "options": [
+      "1- Medical treatment with hygienic and dietary norms.",
+      "2- Sphincter biofeedback.",
+      "3- Surgical sphincteroplasty.",
+      "4- Surgical repair of the pelvic floor.",
+      "5- Artificial anal sphincter."
+    ],
+    "condition": "CASE_EVIDENCE",
+    "condition_context": "EXTERNAL EVIDENCE:\n[E001] evidence_id=ev_580644be1c681f57fb93e876\nTitle: Obstetrical Anal Sphincter Injuries (OASIS): Prevention, Recognition, and Repair.\nPassage: Obstetrical care providers caring for women with OASIS have the option of repairing the anal sphincter using end-to-end or overlapping techniques. They may also be involved in counselling women with prior OASIS regarding the route of delivery for future pregnancies.\nSource: pubmed; document_id=PMID:26637088; url=https://pubmed.ncbi.nlm.nih.gov/26637088/\n\n[E002] evidence_id=ev_eae377fbdc1808796d5bbfd3\nTitle: Obstetrical Anal Sphincter Injuries (OASIS): Prevention, Recognition, and Repair.\nPassage: To review the evidence relating to obstetrical anal sphincter injuries (OASIS) with respect to diagnosis, repair techniques and outcomes. To formulate recommendations as to patient counselling regarding route of delivery for subsequent pregnancy after OASIS.\nSource: pubmed; document_id=PMID:26637088; url=https://pubmed.ncbi.nlm.nih.gov/26637088/",
+    "input_artifacts": {
+      "case": "867b4796c04a18bb8ca25efdc4e2f8c6311b7adc5e29069f2ae6dc3c2ef94f87",
+      "frozen_evidence_file": "19d6e6bd1c39307c539bf63ae69354dc00b3db9fdeba292a8f7eaa7bd456fef1",
+      "evidence_subset": "1ed7cf97fc99118649806868287fd46d4893c84d97b7f925de8e042312606c78"
+    }
+  },
+  "num_evidence_records": 2,
+  "included_evidence_ids": [
+    "ev_580644be1c681f57fb93e876",
+    "ev_eae377fbdc1808796d5bbfd3"
+  ],
+  "frozen_evidence_path": "runs/91_35/case_centred_final_v1/03_evidence_records.json"
+}

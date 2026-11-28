@@ -1,0 +1,14 @@
+{
+  "case_id": "615_118",
+  "evidence_id": "ev_6056d2ff842912c77311ad2f",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 41-year-old male consults for gonalgia of several days' evolution.\nDuring the examination, the Thessaly test is performed (pain with internal and external rotation movements with the knee flexed), which is positive.\n\nClinical question:\nWhich of the following lesions is more probable?\n\nEvidence passage:\nThe Thessaly test at 20 degrees of knee flexion can be used effectively as a first-line clinical screening test for meniscal tears, reducing the need for and the cost of modern magnetic resonance imaging methods.\n",
+  "prompt_sha256": "15c8e2b7240e3b21ccdb2dbc9fe598af4e050f578ff3777034339785239b4d28",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQspJBh3L1vf9ZpUoIUH6WUCLa1",
+  "timestamp": "2026-10-07T19:17:35.172778+00:00",
+  "elapsed_seconds": 0.772,
+  "gold_opened": false
+}

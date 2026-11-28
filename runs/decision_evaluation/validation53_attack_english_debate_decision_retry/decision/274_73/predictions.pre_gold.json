@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "274_73",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "1- In the initial endoscopy it is indicated to apply an endoscopic therapy and subsequently to establish endovenous treatment with high doses of a proton pump inhibitor. This strategy has been shown to reduce the risk of hemorrhagic recurrence and mortality.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-274_73",
+    "timestamp": "2026-10-03T17:33:15.252670+00:00",
+    "prompt_sha256": "cd4c368b654ccb7b2fa113299ebbf816b921f9837d5cee6e3bcb366774c48bb6",
+    "input_hashes": {
+      "case": "c39957dfc7d99cf903035fee929ddd900f1a91b4f9cf98af291be6081310b19e"
+    },
+    "provider_response_id": "chatcmpl-EUxtjjixgO7nT3LVRoUN0a65Iekem"
+  },
+  {
+    "case_id": "274_73",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "1- In the initial endoscopy it is indicated to apply an endoscopic therapy and subsequently to establish endovenous treatment with high doses of a proton pump inhibitor. This strategy has been shown to reduce the risk of hemorrhagic recurrence and mortality.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-274_73",
+    "timestamp": "2026-10-03T17:33:16.057376+00:00",
+    "prompt_sha256": "c574f6fe0a3dfa0cbab0d0d672b091cf95e6ba8ed6368388287024b53469cc15",
+    "input_hashes": {
+      "case": "c39957dfc7d99cf903035fee929ddd900f1a91b4f9cf98af291be6081310b19e",
+      "evidence": "a6cc8f2bef509b33c2271ee15541dcacb85dfbc7e9c52dc978f7189c4772b39b"
+    },
+    "provider_response_id": "chatcmpl-EUxtjYpqiYkMl6ohAKxiVDuZ5L9nk"
+  },
+  {
+    "case_id": "274_73",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "1- In the initial endoscopy it is indicated to apply an endoscopic therapy and subsequently to establish endovenous treatment with high doses of a proton pump inhibitor. This strategy has been shown to reduce the risk of hemorrhagic recurrence and mortality.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-274_73",
+    "timestamp": "2026-10-03T17:33:16.865426+00:00",
+    "prompt_sha256": "ff3608487ed466a89b955395682561b8c77f9b5ada68164c75ff06054efdcf33",
+    "input_hashes": {
+      "case": "c39957dfc7d99cf903035fee929ddd900f1a91b4f9cf98af291be6081310b19e",
+      "propositions": "250d7d4b350499b385f8a185adc9aa00b1d1a468e64f94b6e416ec867448f4af"
+    },
+    "provider_response_id": "chatcmpl-EUxtkHpUjW9aPDPEXWEpM2Op4c8Lk"
+  },
+  {
+    "case_id": "274_73",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "1- In the initial endoscopy it is indicated to apply an endoscopic therapy and subsequently to establish endovenous treatment with high doses of a proton pump inhibitor. This strategy has been shown to reduce the risk of hemorrhagic recurrence and mortality.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-274_73",
+    "timestamp": "2026-10-03T17:33:18.453282+00:00",
+    "prompt_sha256": "53e53aa78ac6df52a94992e1a501116fc298496bf086ddbb2c39d0e5cd1fa93a",
+    "input_hashes": {
+      "case": "c39957dfc7d99cf903035fee929ddd900f1a91b4f9cf98af291be6081310b19e",
+      "xaif": "0a5ab047f886e1688679a27493790479114096ea03f7dcbbc8b883246a981dfe",
+      "provenance": "ae544e8f6c51f70181bb1a550cf19288c94312284f9a610e3037e6c68403dc86"
+    },
+    "provider_response_id": "chatcmpl-EUxtljyjPShdbScxMbDfcQJEPZjHy"
+  }
+]

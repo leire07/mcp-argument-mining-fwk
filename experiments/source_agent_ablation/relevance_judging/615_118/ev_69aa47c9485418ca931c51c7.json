@@ -1,0 +1,14 @@
+{
+  "case_id": "615_118",
+  "evidence_id": "ev_69aa47c9485418ca931c51c7",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 41-year-old male consults for gonalgia of several days' evolution.\nDuring the examination, the Thessaly test is performed (pain with internal and external rotation movements with the knee flexed), which is positive.\n\nClinical question:\nWhich of the following lesions is more probable?\n\nEvidence passage:\nArthroscopy confirmed 188 meniscal tears. The McMurray demonstrated the most balanced performance, with sensitivity of 91% at T1 to 80% at T2 with specificity increase from 55% to 79% showing the highest positive predictive value (PPV) of 92% at T2. Combining McMurray and Apley yielded the best accuracy minimizing false positive. McMurray and Hyper-flexion were more sensitive to medial chondropathy; Thessaly, Ege, and Hyper-flexion were more influenced by anterior knee pain.\n",
+  "prompt_sha256": "e14e1067d4443af8f1f4018ad48c0db613b0612f0e62ae5e668c43ae659d5509",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQrTfNByUtGHf3WdkZA9LX7QDOT",
+  "timestamp": "2026-10-07T19:17:34.395513+00:00",
+  "elapsed_seconds": 0.979,
+  "gold_opened": false
+}

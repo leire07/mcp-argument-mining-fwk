@@ -1,0 +1,3369 @@
+{
+  "schema_version": "1.1",
+  "count": 40,
+  "external_count": 37,
+  "clinical_count": 3,
+  "propositions": [
+    {
+      "proposition_id": "cl_30213f557b80c96683be71b9",
+      "text": "Biliary atresia (BA) is a condition unique to infancy.",
+      "type": null,
+      "source_span_id": "sp_e0b767f0232231a53d570556",
+      "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+      "l_node_id": "1",
+      "i_node_id": "8",
+      "provenance": {
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "passage_text": "Biliary atresia (BA) is a condition unique to infancy. It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts. It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age. Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful. Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment. Success of surgery depends on the age at which it is performed. With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%. The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review.",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 54,
+          "text": "Biliary atresia (BA) is a condition unique to infancy."
+        },
+        "document": {
+          "document_id": "PMID:19533128",
+          "title": "Biliary atresia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2009",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1007/s00281-009-0171-6",
+          "pmid": "19533128",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión directamente relevante: describe que la atresia biliar se presenta en las primeras semanas con hiperbilirrubinemia conjugada, orina oscura y heces hipocólicas. Útil para diferenciar colestasis de causas indirectas. Limitación: revisión narrativa y no compara cuantitativamente con otras etiologías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5bcc9d0315e9b209b2e211081bc1735913fa900aa66432dc6fded73d64943399",
+        "response_sha256": "49891affb150d7a988cf4a24f508844da8c7e69bb2c23bc0388a497039bd1cbc",
+        "started_at": "2026-09-28T12:54:48.935886+00:00",
+        "completed_at": "2026-09-28T12:54:49.429544+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_9cc03c5c2a89b46424817edf.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_9cc03c5c2a89b46424817edf.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_e0b767f0232231a53d570556",
+        "text": "Biliary atresia (BA) is a condition unique to infancy.",
+        "start_char": 0,
+        "end_char": 54,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_f2dfc75eb872ee6af722c26d",
+      "text": "It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts.",
+      "type": null,
+      "source_span_id": "sp_19a57306100642878d8e2ae7",
+      "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+      "l_node_id": "2",
+      "i_node_id": "10",
+      "provenance": {
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "passage_text": "Biliary atresia (BA) is a condition unique to infancy. It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts. It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age. Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful. Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment. Success of surgery depends on the age at which it is performed. With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%. The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review.",
+        "source_span": {
+          "start_char": 55,
+          "end_char": 144,
+          "text": "It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts."
+        },
+        "document": {
+          "document_id": "PMID:19533128",
+          "title": "Biliary atresia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2009",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1007/s00281-009-0171-6",
+          "pmid": "19533128",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión directamente relevante: describe que la atresia biliar se presenta en las primeras semanas con hiperbilirrubinemia conjugada, orina oscura y heces hipocólicas. Útil para diferenciar colestasis de causas indirectas. Limitación: revisión narrativa y no compara cuantitativamente con otras etiologías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5bcc9d0315e9b209b2e211081bc1735913fa900aa66432dc6fded73d64943399",
+        "response_sha256": "49891affb150d7a988cf4a24f508844da8c7e69bb2c23bc0388a497039bd1cbc",
+        "started_at": "2026-09-28T12:54:48.935886+00:00",
+        "completed_at": "2026-09-28T12:54:49.429544+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_9cc03c5c2a89b46424817edf.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_9cc03c5c2a89b46424817edf.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_19a57306100642878d8e2ae7",
+        "text": "It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts.",
+        "start_char": 55,
+        "end_char": 144,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_72e5ba5320c5af12fea46f3c",
+      "text": "It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age.",
+      "type": null,
+      "source_span_id": "sp_e36bf1e25bbcbe8f628092a1",
+      "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+      "l_node_id": "3",
+      "i_node_id": "12",
+      "provenance": {
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "passage_text": "Biliary atresia (BA) is a condition unique to infancy. It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts. It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age. Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful. Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment. Success of surgery depends on the age at which it is performed. With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%. The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review.",
+        "source_span": {
+          "start_char": 145,
+          "end_char": 295,
+          "text": "It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age."
+        },
+        "document": {
+          "document_id": "PMID:19533128",
+          "title": "Biliary atresia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2009",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1007/s00281-009-0171-6",
+          "pmid": "19533128",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión directamente relevante: describe que la atresia biliar se presenta en las primeras semanas con hiperbilirrubinemia conjugada, orina oscura y heces hipocólicas. Útil para diferenciar colestasis de causas indirectas. Limitación: revisión narrativa y no compara cuantitativamente con otras etiologías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5bcc9d0315e9b209b2e211081bc1735913fa900aa66432dc6fded73d64943399",
+        "response_sha256": "49891affb150d7a988cf4a24f508844da8c7e69bb2c23bc0388a497039bd1cbc",
+        "started_at": "2026-09-28T12:54:48.935886+00:00",
+        "completed_at": "2026-09-28T12:54:49.429544+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_9cc03c5c2a89b46424817edf.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_9cc03c5c2a89b46424817edf.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_e36bf1e25bbcbe8f628092a1",
+        "text": "It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age.",
+        "start_char": 145,
+        "end_char": 295,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_50dfdfae86e7778d4c3e02b2",
+      "text": "Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful.",
+      "type": null,
+      "source_span_id": "sp_977ebe216a43722d63c4e7a5",
+      "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+      "l_node_id": "4",
+      "i_node_id": "14",
+      "provenance": {
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "passage_text": "Biliary atresia (BA) is a condition unique to infancy. It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts. It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age. Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful. Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment. Success of surgery depends on the age at which it is performed. With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%. The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review.",
+        "source_span": {
+          "start_char": 296,
+          "end_char": 571,
+          "text": "Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful."
+        },
+        "document": {
+          "document_id": "PMID:19533128",
+          "title": "Biliary atresia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2009",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1007/s00281-009-0171-6",
+          "pmid": "19533128",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión directamente relevante: describe que la atresia biliar se presenta en las primeras semanas con hiperbilirrubinemia conjugada, orina oscura y heces hipocólicas. Útil para diferenciar colestasis de causas indirectas. Limitación: revisión narrativa y no compara cuantitativamente con otras etiologías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5bcc9d0315e9b209b2e211081bc1735913fa900aa66432dc6fded73d64943399",
+        "response_sha256": "49891affb150d7a988cf4a24f508844da8c7e69bb2c23bc0388a497039bd1cbc",
+        "started_at": "2026-09-28T12:54:48.935886+00:00",
+        "completed_at": "2026-09-28T12:54:49.429544+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_9cc03c5c2a89b46424817edf.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_9cc03c5c2a89b46424817edf.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_977ebe216a43722d63c4e7a5",
+        "text": "Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful.",
+        "start_char": 296,
+        "end_char": 571,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_6bdd505a737ab6c434f7bd71",
+      "text": "Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment.",
+      "type": null,
+      "source_span_id": "sp_9231b38801206790177f1480",
+      "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+      "l_node_id": "5",
+      "i_node_id": "16",
+      "provenance": {
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "passage_text": "Biliary atresia (BA) is a condition unique to infancy. It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts. It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age. Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful. Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment. Success of surgery depends on the age at which it is performed. With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%. The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review.",
+        "source_span": {
+          "start_char": 572,
+          "end_char": 702,
+          "text": "Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment."
+        },
+        "document": {
+          "document_id": "PMID:19533128",
+          "title": "Biliary atresia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2009",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1007/s00281-009-0171-6",
+          "pmid": "19533128",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión directamente relevante: describe que la atresia biliar se presenta en las primeras semanas con hiperbilirrubinemia conjugada, orina oscura y heces hipocólicas. Útil para diferenciar colestasis de causas indirectas. Limitación: revisión narrativa y no compara cuantitativamente con otras etiologías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5bcc9d0315e9b209b2e211081bc1735913fa900aa66432dc6fded73d64943399",
+        "response_sha256": "49891affb150d7a988cf4a24f508844da8c7e69bb2c23bc0388a497039bd1cbc",
+        "started_at": "2026-09-28T12:54:48.935886+00:00",
+        "completed_at": "2026-09-28T12:54:49.429544+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_9cc03c5c2a89b46424817edf.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_9cc03c5c2a89b46424817edf.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_9231b38801206790177f1480",
+        "text": "Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment.",
+        "start_char": 572,
+        "end_char": 702,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_5fe995d34e7918ea77b05509",
+      "text": "Success of surgery depends on the age at which it is performed.",
+      "type": null,
+      "source_span_id": "sp_84f8c5aeacdb69a4256f48f3",
+      "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+      "l_node_id": "6",
+      "i_node_id": "18",
+      "provenance": {
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "passage_text": "Biliary atresia (BA) is a condition unique to infancy. It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts. It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age. Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful. Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment. Success of surgery depends on the age at which it is performed. With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%. The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review.",
+        "source_span": {
+          "start_char": 703,
+          "end_char": 766,
+          "text": "Success of surgery depends on the age at which it is performed."
+        },
+        "document": {
+          "document_id": "PMID:19533128",
+          "title": "Biliary atresia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2009",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1007/s00281-009-0171-6",
+          "pmid": "19533128",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión directamente relevante: describe que la atresia biliar se presenta en las primeras semanas con hiperbilirrubinemia conjugada, orina oscura y heces hipocólicas. Útil para diferenciar colestasis de causas indirectas. Limitación: revisión narrativa y no compara cuantitativamente con otras etiologías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5bcc9d0315e9b209b2e211081bc1735913fa900aa66432dc6fded73d64943399",
+        "response_sha256": "49891affb150d7a988cf4a24f508844da8c7e69bb2c23bc0388a497039bd1cbc",
+        "started_at": "2026-09-28T12:54:48.935886+00:00",
+        "completed_at": "2026-09-28T12:54:49.429544+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_9cc03c5c2a89b46424817edf.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_9cc03c5c2a89b46424817edf.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_84f8c5aeacdb69a4256f48f3",
+        "text": "Success of surgery depends on the age at which it is performed.",
+        "start_char": 703,
+        "end_char": 766,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_2a2b651106e14eac62304d2f",
+      "text": "With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%.",
+      "type": null,
+      "source_span_id": "sp_59d4b152caf17c17a27c886b",
+      "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+      "l_node_id": "7",
+      "i_node_id": "20",
+      "provenance": {
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "passage_text": "Biliary atresia (BA) is a condition unique to infancy. It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts. It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age. Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful. Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment. Success of surgery depends on the age at which it is performed. With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%. The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review.",
+        "source_span": {
+          "start_char": 767,
+          "end_char": 891,
+          "text": "With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%."
+        },
+        "document": {
+          "document_id": "PMID:19533128",
+          "title": "Biliary atresia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2009",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1007/s00281-009-0171-6",
+          "pmid": "19533128",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión directamente relevante: describe que la atresia biliar se presenta en las primeras semanas con hiperbilirrubinemia conjugada, orina oscura y heces hipocólicas. Útil para diferenciar colestasis de causas indirectas. Limitación: revisión narrativa y no compara cuantitativamente con otras etiologías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5bcc9d0315e9b209b2e211081bc1735913fa900aa66432dc6fded73d64943399",
+        "response_sha256": "49891affb150d7a988cf4a24f508844da8c7e69bb2c23bc0388a497039bd1cbc",
+        "started_at": "2026-09-28T12:54:48.935886+00:00",
+        "completed_at": "2026-09-28T12:54:49.429544+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_9cc03c5c2a89b46424817edf.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_9cc03c5c2a89b46424817edf.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_59d4b152caf17c17a27c886b",
+        "text": "With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%.",
+        "start_char": 767,
+        "end_char": 891,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_254afe08ab066358bbc14c73",
+      "text": "The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review.",
+      "type": null,
+      "source_span_id": "sp_3885bdb5bb78eedc5a51bc37",
+      "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+      "l_node_id": "8",
+      "i_node_id": "22",
+      "provenance": {
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "passage_text": "Biliary atresia (BA) is a condition unique to infancy. It results from inflammatory destruction of the intrahepatic and extrahepatic bile ducts. It is the most frequent surgically correctable liver disorder in infancy and the most frequent indication for liver transplantation in paediatric age. Clinical presentation is in the first few weeks of life with conjugated hyperbilirubinaemia (dark urine and pale stools); other manifestations of liver disease, such as failure to thrive, splenomegaly and ascites, appear only later, when surgery is unlikely to be successful. Hence, all infants with conjugated hyperbilirubinaemia must be urgently referred to specialised centres for appropriate treatment. Success of surgery depends on the age at which it is performed. With corrective surgery, followed, when necessary, by liver transplantation, the overall survival rate is approximately 90%. The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review.",
+        "source_span": {
+          "start_char": 892,
+          "end_char": 1052,
+          "text": "The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review."
+        },
+        "document": {
+          "document_id": "PMID:19533128",
+          "title": "Biliary atresia.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2009",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1007/s00281-009-0171-6",
+          "pmid": "19533128",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19533128/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión directamente relevante: describe que la atresia biliar se presenta en las primeras semanas con hiperbilirrubinemia conjugada, orina oscura y heces hipocólicas. Útil para diferenciar colestasis de causas indirectas. Limitación: revisión narrativa y no compara cuantitativamente con otras etiologías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "5bcc9d0315e9b209b2e211081bc1735913fa900aa66432dc6fded73d64943399",
+        "response_sha256": "49891affb150d7a988cf4a24f508844da8c7e69bb2c23bc0388a497039bd1cbc",
+        "started_at": "2026-09-28T12:54:48.935886+00:00",
+        "completed_at": "2026-09-28T12:54:49.429544+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_9cc03c5c2a89b46424817edf.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_9cc03c5c2a89b46424817edf.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_3885bdb5bb78eedc5a51bc37",
+        "text": "The cause of BA is unknown, but there is evidence for the involvement of infectious, genetic and immunologic mechanisms, which will be discussed in this review.",
+        "start_char": 892,
+        "end_char": 1052,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_9cc03c5c2a89b46424817edf",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_7936aaa96ef161f3a84bfb91",
+      "text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease.",
+      "type": null,
+      "source_span_id": "sp_2e28493ee436a50f131c9328",
+      "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+      "l_node_id": "1",
+      "i_node_id": "9",
+      "provenance": {
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "passage_text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease. This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic. Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well. If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed. Early diagnosis is critical for the best outcome. In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old. Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible. Alternatively, liver transplantation may be life saving. Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 77,
+          "text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease."
+        },
+        "document": {
+          "document_id": "PMID:15001124",
+          "title": "Neonatal hepatitis syndrome.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2003",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/S1084-2756(03)00093-9",
+          "pmid": "15001124",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión sobre síndrome de hepatitis neonatal; enfatiza que la hiperbilirrubinemia conjugada en lactantes implica enfermedad hepática neonatal y menciona necesidad de medir bilirrubina conjugada a las 2-4 semanas. Relevante para diferenciar atresia biliar de ictericias indirectas. Limitación: no aborda específicamente lactancia materna o hemólisis."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "239ae2d22689bed8fa971dca3d62cc47f6238f884cab105dda65b3587f87f34b",
+        "response_sha256": "a2d794330dba2ee1eb341fd0db5676d06f7aef93fde1184527938003cfce327e",
+        "started_at": "2026-09-28T12:54:49.435547+00:00",
+        "completed_at": "2026-09-28T12:54:49.929977+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_2e28493ee436a50f131c9328",
+        "text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease.",
+        "start_char": 0,
+        "end_char": 77,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_cb1b51892fcfa3a249bf8b1b",
+      "text": "This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic.",
+      "type": null,
+      "source_span_id": "sp_3cb96e1ccd1e0c5e4e899471",
+      "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+      "l_node_id": "2",
+      "i_node_id": "11",
+      "provenance": {
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "passage_text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease. This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic. Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well. If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed. Early diagnosis is critical for the best outcome. In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old. Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible. Alternatively, liver transplantation may be life saving. Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.",
+        "source_span": {
+          "start_char": 78,
+          "end_char": 258,
+          "text": "This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic."
+        },
+        "document": {
+          "document_id": "PMID:15001124",
+          "title": "Neonatal hepatitis syndrome.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2003",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/S1084-2756(03)00093-9",
+          "pmid": "15001124",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión sobre síndrome de hepatitis neonatal; enfatiza que la hiperbilirrubinemia conjugada en lactantes implica enfermedad hepática neonatal y menciona necesidad de medir bilirrubina conjugada a las 2-4 semanas. Relevante para diferenciar atresia biliar de ictericias indirectas. Limitación: no aborda específicamente lactancia materna o hemólisis."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "239ae2d22689bed8fa971dca3d62cc47f6238f884cab105dda65b3587f87f34b",
+        "response_sha256": "a2d794330dba2ee1eb341fd0db5676d06f7aef93fde1184527938003cfce327e",
+        "started_at": "2026-09-28T12:54:49.435547+00:00",
+        "completed_at": "2026-09-28T12:54:49.929977+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_3cb96e1ccd1e0c5e4e899471",
+        "text": "This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic.",
+        "start_char": 78,
+        "end_char": 258,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_969a159f5e7f7a171fe9daec",
+      "text": "Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well.",
+      "type": null,
+      "source_span_id": "sp_b836c47e713a6a3edea3440e",
+      "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+      "l_node_id": "3",
+      "i_node_id": "13",
+      "provenance": {
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "passage_text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease. This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic. Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well. If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed. Early diagnosis is critical for the best outcome. In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old. Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible. Alternatively, liver transplantation may be life saving. Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.",
+        "source_span": {
+          "start_char": 259,
+          "end_char": 395,
+          "text": "Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well."
+        },
+        "document": {
+          "document_id": "PMID:15001124",
+          "title": "Neonatal hepatitis syndrome.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2003",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/S1084-2756(03)00093-9",
+          "pmid": "15001124",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión sobre síndrome de hepatitis neonatal; enfatiza que la hiperbilirrubinemia conjugada en lactantes implica enfermedad hepática neonatal y menciona necesidad de medir bilirrubina conjugada a las 2-4 semanas. Relevante para diferenciar atresia biliar de ictericias indirectas. Limitación: no aborda específicamente lactancia materna o hemólisis."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "239ae2d22689bed8fa971dca3d62cc47f6238f884cab105dda65b3587f87f34b",
+        "response_sha256": "a2d794330dba2ee1eb341fd0db5676d06f7aef93fde1184527938003cfce327e",
+        "started_at": "2026-09-28T12:54:49.435547+00:00",
+        "completed_at": "2026-09-28T12:54:49.929977+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_b836c47e713a6a3edea3440e",
+        "text": "Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well.",
+        "start_char": 259,
+        "end_char": 395,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_16c404722de4519831f8e9de",
+      "text": "If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed.",
+      "type": null,
+      "source_span_id": "sp_97b3ef4131db82e29fa08226",
+      "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+      "l_node_id": "4",
+      "i_node_id": "15",
+      "provenance": {
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "passage_text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease. This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic. Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well. If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed. Early diagnosis is critical for the best outcome. In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old. Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible. Alternatively, liver transplantation may be life saving. Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.",
+        "source_span": {
+          "start_char": 396,
+          "end_char": 518,
+          "text": "If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed."
+        },
+        "document": {
+          "document_id": "PMID:15001124",
+          "title": "Neonatal hepatitis syndrome.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2003",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/S1084-2756(03)00093-9",
+          "pmid": "15001124",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión sobre síndrome de hepatitis neonatal; enfatiza que la hiperbilirrubinemia conjugada en lactantes implica enfermedad hepática neonatal y menciona necesidad de medir bilirrubina conjugada a las 2-4 semanas. Relevante para diferenciar atresia biliar de ictericias indirectas. Limitación: no aborda específicamente lactancia materna o hemólisis."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "239ae2d22689bed8fa971dca3d62cc47f6238f884cab105dda65b3587f87f34b",
+        "response_sha256": "a2d794330dba2ee1eb341fd0db5676d06f7aef93fde1184527938003cfce327e",
+        "started_at": "2026-09-28T12:54:49.435547+00:00",
+        "completed_at": "2026-09-28T12:54:49.929977+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_97b3ef4131db82e29fa08226",
+        "text": "If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed.",
+        "start_char": 396,
+        "end_char": 518,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_5d73d010e1bd6dc96bcbc276",
+      "text": "Early diagnosis is critical for the best outcome.",
+      "type": null,
+      "source_span_id": "sp_8434b379b3131c200ea25576",
+      "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+      "l_node_id": "5",
+      "i_node_id": "17",
+      "provenance": {
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "passage_text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease. This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic. Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well. If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed. Early diagnosis is critical for the best outcome. In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old. Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible. Alternatively, liver transplantation may be life saving. Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.",
+        "source_span": {
+          "start_char": 519,
+          "end_char": 568,
+          "text": "Early diagnosis is critical for the best outcome."
+        },
+        "document": {
+          "document_id": "PMID:15001124",
+          "title": "Neonatal hepatitis syndrome.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2003",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/S1084-2756(03)00093-9",
+          "pmid": "15001124",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión sobre síndrome de hepatitis neonatal; enfatiza que la hiperbilirrubinemia conjugada en lactantes implica enfermedad hepática neonatal y menciona necesidad de medir bilirrubina conjugada a las 2-4 semanas. Relevante para diferenciar atresia biliar de ictericias indirectas. Limitación: no aborda específicamente lactancia materna o hemólisis."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "239ae2d22689bed8fa971dca3d62cc47f6238f884cab105dda65b3587f87f34b",
+        "response_sha256": "a2d794330dba2ee1eb341fd0db5676d06f7aef93fde1184527938003cfce327e",
+        "started_at": "2026-09-28T12:54:49.435547+00:00",
+        "completed_at": "2026-09-28T12:54:49.929977+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_8434b379b3131c200ea25576",
+        "text": "Early diagnosis is critical for the best outcome.",
+        "start_char": 519,
+        "end_char": 568,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_7b6f46d013bb4416520fc65c",
+      "text": "In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old.",
+      "type": null,
+      "source_span_id": "sp_f9acf3d659958106cb412f0f",
+      "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+      "l_node_id": "6",
+      "i_node_id": "19",
+      "provenance": {
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "passage_text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease. This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic. Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well. If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed. Early diagnosis is critical for the best outcome. In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old. Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible. Alternatively, liver transplantation may be life saving. Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.",
+        "source_span": {
+          "start_char": 569,
+          "end_char": 713,
+          "text": "In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old."
+        },
+        "document": {
+          "document_id": "PMID:15001124",
+          "title": "Neonatal hepatitis syndrome.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2003",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/S1084-2756(03)00093-9",
+          "pmid": "15001124",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión sobre síndrome de hepatitis neonatal; enfatiza que la hiperbilirrubinemia conjugada en lactantes implica enfermedad hepática neonatal y menciona necesidad de medir bilirrubina conjugada a las 2-4 semanas. Relevante para diferenciar atresia biliar de ictericias indirectas. Limitación: no aborda específicamente lactancia materna o hemólisis."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "239ae2d22689bed8fa971dca3d62cc47f6238f884cab105dda65b3587f87f34b",
+        "response_sha256": "a2d794330dba2ee1eb341fd0db5676d06f7aef93fde1184527938003cfce327e",
+        "started_at": "2026-09-28T12:54:49.435547+00:00",
+        "completed_at": "2026-09-28T12:54:49.929977+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_f9acf3d659958106cb412f0f",
+        "text": "In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old.",
+        "start_char": 569,
+        "end_char": 713,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_c86509d6417f6b2f05ac2221",
+      "text": "Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible.",
+      "type": null,
+      "source_span_id": "sp_7678bf3bd4ee5202d0d884b3",
+      "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+      "l_node_id": "7",
+      "i_node_id": "21",
+      "provenance": {
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "passage_text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease. This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic. Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well. If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed. Early diagnosis is critical for the best outcome. In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old. Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible. Alternatively, liver transplantation may be life saving. Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.",
+        "source_span": {
+          "start_char": 714,
+          "end_char": 831,
+          "text": "Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible."
+        },
+        "document": {
+          "document_id": "PMID:15001124",
+          "title": "Neonatal hepatitis syndrome.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2003",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/S1084-2756(03)00093-9",
+          "pmid": "15001124",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión sobre síndrome de hepatitis neonatal; enfatiza que la hiperbilirrubinemia conjugada en lactantes implica enfermedad hepática neonatal y menciona necesidad de medir bilirrubina conjugada a las 2-4 semanas. Relevante para diferenciar atresia biliar de ictericias indirectas. Limitación: no aborda específicamente lactancia materna o hemólisis."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "239ae2d22689bed8fa971dca3d62cc47f6238f884cab105dda65b3587f87f34b",
+        "response_sha256": "a2d794330dba2ee1eb341fd0db5676d06f7aef93fde1184527938003cfce327e",
+        "started_at": "2026-09-28T12:54:49.435547+00:00",
+        "completed_at": "2026-09-28T12:54:49.929977+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_7678bf3bd4ee5202d0d884b3",
+        "text": "Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible.",
+        "start_char": 714,
+        "end_char": 831,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_19e189825fa643e66f33b4cd",
+      "text": "Alternatively, liver transplantation may be life saving.",
+      "type": null,
+      "source_span_id": "sp_2708f125d6fb459ebaaa9981",
+      "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+      "l_node_id": "8",
+      "i_node_id": "23",
+      "provenance": {
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "passage_text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease. This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic. Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well. If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed. Early diagnosis is critical for the best outcome. In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old. Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible. Alternatively, liver transplantation may be life saving. Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.",
+        "source_span": {
+          "start_char": 832,
+          "end_char": 888,
+          "text": "Alternatively, liver transplantation may be life saving."
+        },
+        "document": {
+          "document_id": "PMID:15001124",
+          "title": "Neonatal hepatitis syndrome.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2003",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/S1084-2756(03)00093-9",
+          "pmid": "15001124",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión sobre síndrome de hepatitis neonatal; enfatiza que la hiperbilirrubinemia conjugada en lactantes implica enfermedad hepática neonatal y menciona necesidad de medir bilirrubina conjugada a las 2-4 semanas. Relevante para diferenciar atresia biliar de ictericias indirectas. Limitación: no aborda específicamente lactancia materna o hemólisis."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "239ae2d22689bed8fa971dca3d62cc47f6238f884cab105dda65b3587f87f34b",
+        "response_sha256": "a2d794330dba2ee1eb341fd0db5676d06f7aef93fde1184527938003cfce327e",
+        "started_at": "2026-09-28T12:54:49.435547+00:00",
+        "completed_at": "2026-09-28T12:54:49.929977+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_2708f125d6fb459ebaaa9981",
+        "text": "Alternatively, liver transplantation may be life saving.",
+        "start_char": 832,
+        "end_char": 888,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_cb6f3bb675058b3bf8b27d0c",
+      "text": "Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.",
+      "type": null,
+      "source_span_id": "sp_7c42c3c1be1299fbc7b40e31",
+      "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+      "l_node_id": "9",
+      "i_node_id": "25",
+      "provenance": {
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "passage_text": "Conjugated hyperbilirubinaemia in an infant indicates neonatal liver disease. This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic. Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well. If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed. Early diagnosis is critical for the best outcome. In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old. Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible. Alternatively, liver transplantation may be life saving. Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.",
+        "source_span": {
+          "start_char": 889,
+          "end_char": 1016,
+          "text": "Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome."
+        },
+        "document": {
+          "document_id": "PMID:15001124",
+          "title": "Neonatal hepatitis syndrome.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2003",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/S1084-2756(03)00093-9",
+          "pmid": "15001124",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15001124/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión sobre síndrome de hepatitis neonatal; enfatiza que la hiperbilirrubinemia conjugada en lactantes implica enfermedad hepática neonatal y menciona necesidad de medir bilirrubina conjugada a las 2-4 semanas. Relevante para diferenciar atresia biliar de ictericias indirectas. Limitación: no aborda específicamente lactancia materna o hemólisis."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "239ae2d22689bed8fa971dca3d62cc47f6238f884cab105dda65b3587f87f34b",
+        "response_sha256": "a2d794330dba2ee1eb341fd0db5676d06f7aef93fde1184527938003cfce327e",
+        "started_at": "2026-09-28T12:54:49.435547+00:00",
+        "completed_at": "2026-09-28T12:54:49.929977+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_8b3c0a69fc38b291fb2d7e11.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_7c42c3c1be1299fbc7b40e31",
+        "text": "Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.",
+        "start_char": 889,
+        "end_char": 1016,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_59ead56c01a9bd63401978b6",
+      "text": "portoenterostomy should be done before there is irreversible sclerosis of the intrahepatic bile ducts.",
+      "type": null,
+      "source_span_id": "sp_4674a66303aeb812d12230b6",
+      "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+      "l_node_id": "1",
+      "i_node_id": "5",
+      "provenance": {
+        "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+        "passage_text": "portoenterostomy should be done before there is irreversible sclerosis of the intrahepatic bile ducts. Consequently, a prompt evaluation is indicated for any infant older than 14 days with jaundice to determine if conjugated hyperbilirubinemia is present. If infectious, metabolic, endocrine disorders are unlikely and if the child has findings consistent with biliary atresia, then exploratory laparotomy and intraoperative cholangiogram should be done expeditiously by a surgeon who has experience doing the Kasai portoenteostomy. Biliary atresia represents the most common indication for pediatric liver transplantation, representing more than 50% of cases in most series. Transplantation is indicated when symptoms of end stage liver disease occur, including recurrent cholangitis, progressive jaundice, portal hypertension complications, ascites, decreased synthetic function, and growth/nutritional failure.",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 102,
+          "text": "portoenterostomy should be done before there is irreversible sclerosis of the intrahepatic bile ducts."
+        },
+        "document": {
+          "document_id": "PMID:9773428",
+          "title": "Biliary atresia: pathogenesis and treatment.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9773428/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1055/s-2007-1007164",
+          "pmid": "9773428",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9773428/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión relevante porque indica que cualquier lactante >14 días con ictericia debe evaluarse para hiperbilirrubinemia conjugada y sospecha de atresia biliar. Ayuda a distinguir colestasis obstructiva de causas indirectas persistentes. Limitación: revisión antigua."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "43120d90700945c84639d98a28ed12ebcd8cdb186b8a03a7c3ac6f231dd2d7c0",
+        "response_sha256": "02f38f338043676fe4cfde3cdc8073e6871b76ace2638fe2ef65804ca185daf4",
+        "started_at": "2026-09-28T12:54:49.935895+00:00",
+        "completed_at": "2026-09-28T12:54:50.490488+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3795aa8c8fd7f6a708f4055d.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3795aa8c8fd7f6a708f4055d.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_4674a66303aeb812d12230b6",
+        "text": "portoenterostomy should be done before there is irreversible sclerosis of the intrahepatic bile ducts.",
+        "start_char": 0,
+        "end_char": 102,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_45a5d3c181a6a6ef705e40d3",
+      "text": "Consequently, a prompt evaluation is indicated for any infant older than 14 days with jaundice to determine if conjugated hyperbilirubinemia is present.",
+      "type": null,
+      "source_span_id": "sp_4646d350a90c6c553f7ac794",
+      "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+      "l_node_id": "2",
+      "i_node_id": "7",
+      "provenance": {
+        "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+        "passage_text": "portoenterostomy should be done before there is irreversible sclerosis of the intrahepatic bile ducts. Consequently, a prompt evaluation is indicated for any infant older than 14 days with jaundice to determine if conjugated hyperbilirubinemia is present. If infectious, metabolic, endocrine disorders are unlikely and if the child has findings consistent with biliary atresia, then exploratory laparotomy and intraoperative cholangiogram should be done expeditiously by a surgeon who has experience doing the Kasai portoenteostomy. Biliary atresia represents the most common indication for pediatric liver transplantation, representing more than 50% of cases in most series. Transplantation is indicated when symptoms of end stage liver disease occur, including recurrent cholangitis, progressive jaundice, portal hypertension complications, ascites, decreased synthetic function, and growth/nutritional failure.",
+        "source_span": {
+          "start_char": 103,
+          "end_char": 255,
+          "text": "Consequently, a prompt evaluation is indicated for any infant older than 14 days with jaundice to determine if conjugated hyperbilirubinemia is present."
+        },
+        "document": {
+          "document_id": "PMID:9773428",
+          "title": "Biliary atresia: pathogenesis and treatment.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9773428/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1055/s-2007-1007164",
+          "pmid": "9773428",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9773428/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión relevante porque indica que cualquier lactante >14 días con ictericia debe evaluarse para hiperbilirrubinemia conjugada y sospecha de atresia biliar. Ayuda a distinguir colestasis obstructiva de causas indirectas persistentes. Limitación: revisión antigua."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "43120d90700945c84639d98a28ed12ebcd8cdb186b8a03a7c3ac6f231dd2d7c0",
+        "response_sha256": "02f38f338043676fe4cfde3cdc8073e6871b76ace2638fe2ef65804ca185daf4",
+        "started_at": "2026-09-28T12:54:49.935895+00:00",
+        "completed_at": "2026-09-28T12:54:50.490488+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3795aa8c8fd7f6a708f4055d.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3795aa8c8fd7f6a708f4055d.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_4646d350a90c6c553f7ac794",
+        "text": "Consequently, a prompt evaluation is indicated for any infant older than 14 days with jaundice to determine if conjugated hyperbilirubinemia is present.",
+        "start_char": 103,
+        "end_char": 255,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_bce9a4e579a3dca24e63e71b",
+      "text": "If infectious, metabolic, endocrine disorders are unlikely and if the child has findings consistent with biliary atresia, then exploratory laparotomy and intraoperative cholangiogram should be done expeditiously by a surgeon who has experience doing the Kasai portoenteostomy.",
+      "type": null,
+      "source_span_id": "sp_72b6b451c5398039788b523f",
+      "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+      "l_node_id": "3",
+      "i_node_id": "9",
+      "provenance": {
+        "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+        "passage_text": "portoenterostomy should be done before there is irreversible sclerosis of the intrahepatic bile ducts. Consequently, a prompt evaluation is indicated for any infant older than 14 days with jaundice to determine if conjugated hyperbilirubinemia is present. If infectious, metabolic, endocrine disorders are unlikely and if the child has findings consistent with biliary atresia, then exploratory laparotomy and intraoperative cholangiogram should be done expeditiously by a surgeon who has experience doing the Kasai portoenteostomy. Biliary atresia represents the most common indication for pediatric liver transplantation, representing more than 50% of cases in most series. Transplantation is indicated when symptoms of end stage liver disease occur, including recurrent cholangitis, progressive jaundice, portal hypertension complications, ascites, decreased synthetic function, and growth/nutritional failure.",
+        "source_span": {
+          "start_char": 256,
+          "end_char": 532,
+          "text": "If infectious, metabolic, endocrine disorders are unlikely and if the child has findings consistent with biliary atresia, then exploratory laparotomy and intraoperative cholangiogram should be done expeditiously by a surgeon who has experience doing the Kasai portoenteostomy."
+        },
+        "document": {
+          "document_id": "PMID:9773428",
+          "title": "Biliary atresia: pathogenesis and treatment.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9773428/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1055/s-2007-1007164",
+          "pmid": "9773428",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9773428/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión relevante porque indica que cualquier lactante >14 días con ictericia debe evaluarse para hiperbilirrubinemia conjugada y sospecha de atresia biliar. Ayuda a distinguir colestasis obstructiva de causas indirectas persistentes. Limitación: revisión antigua."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "43120d90700945c84639d98a28ed12ebcd8cdb186b8a03a7c3ac6f231dd2d7c0",
+        "response_sha256": "02f38f338043676fe4cfde3cdc8073e6871b76ace2638fe2ef65804ca185daf4",
+        "started_at": "2026-09-28T12:54:49.935895+00:00",
+        "completed_at": "2026-09-28T12:54:50.490488+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3795aa8c8fd7f6a708f4055d.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3795aa8c8fd7f6a708f4055d.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_72b6b451c5398039788b523f",
+        "text": "If infectious, metabolic, endocrine disorders are unlikely and if the child has findings consistent with biliary atresia, then exploratory laparotomy and intraoperative cholangiogram should be done expeditiously by a surgeon who has experience doing the Kasai portoenteostomy.",
+        "start_char": 256,
+        "end_char": 532,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_b53077fafc852e17b03d4402",
+      "text": "Biliary atresia represents the most common indication for pediatric liver transplantation, representing more than 50% of cases in most series.",
+      "type": null,
+      "source_span_id": "sp_5d737868547672a9609c54c6",
+      "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+      "l_node_id": "4",
+      "i_node_id": "11",
+      "provenance": {
+        "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+        "passage_text": "portoenterostomy should be done before there is irreversible sclerosis of the intrahepatic bile ducts. Consequently, a prompt evaluation is indicated for any infant older than 14 days with jaundice to determine if conjugated hyperbilirubinemia is present. If infectious, metabolic, endocrine disorders are unlikely and if the child has findings consistent with biliary atresia, then exploratory laparotomy and intraoperative cholangiogram should be done expeditiously by a surgeon who has experience doing the Kasai portoenteostomy. Biliary atresia represents the most common indication for pediatric liver transplantation, representing more than 50% of cases in most series. Transplantation is indicated when symptoms of end stage liver disease occur, including recurrent cholangitis, progressive jaundice, portal hypertension complications, ascites, decreased synthetic function, and growth/nutritional failure.",
+        "source_span": {
+          "start_char": 533,
+          "end_char": 675,
+          "text": "Biliary atresia represents the most common indication for pediatric liver transplantation, representing more than 50% of cases in most series."
+        },
+        "document": {
+          "document_id": "PMID:9773428",
+          "title": "Biliary atresia: pathogenesis and treatment.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9773428/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1055/s-2007-1007164",
+          "pmid": "9773428",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9773428/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión relevante porque indica que cualquier lactante >14 días con ictericia debe evaluarse para hiperbilirrubinemia conjugada y sospecha de atresia biliar. Ayuda a distinguir colestasis obstructiva de causas indirectas persistentes. Limitación: revisión antigua."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "43120d90700945c84639d98a28ed12ebcd8cdb186b8a03a7c3ac6f231dd2d7c0",
+        "response_sha256": "02f38f338043676fe4cfde3cdc8073e6871b76ace2638fe2ef65804ca185daf4",
+        "started_at": "2026-09-28T12:54:49.935895+00:00",
+        "completed_at": "2026-09-28T12:54:50.490488+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3795aa8c8fd7f6a708f4055d.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3795aa8c8fd7f6a708f4055d.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_5d737868547672a9609c54c6",
+        "text": "Biliary atresia represents the most common indication for pediatric liver transplantation, representing more than 50% of cases in most series.",
+        "start_char": 533,
+        "end_char": 675,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_e51462e3f54398585fdee9b9",
+      "text": "Transplantation is indicated when symptoms of end stage liver disease occur, including recurrent cholangitis, progressive jaundice, portal hypertension complications, ascites, decreased synthetic function, and growth/nutritional failure.",
+      "type": null,
+      "source_span_id": "sp_71ca19ce8b25e0851af56049",
+      "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+      "l_node_id": "5",
+      "i_node_id": "13",
+      "provenance": {
+        "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+        "passage_text": "portoenterostomy should be done before there is irreversible sclerosis of the intrahepatic bile ducts. Consequently, a prompt evaluation is indicated for any infant older than 14 days with jaundice to determine if conjugated hyperbilirubinemia is present. If infectious, metabolic, endocrine disorders are unlikely and if the child has findings consistent with biliary atresia, then exploratory laparotomy and intraoperative cholangiogram should be done expeditiously by a surgeon who has experience doing the Kasai portoenteostomy. Biliary atresia represents the most common indication for pediatric liver transplantation, representing more than 50% of cases in most series. Transplantation is indicated when symptoms of end stage liver disease occur, including recurrent cholangitis, progressive jaundice, portal hypertension complications, ascites, decreased synthetic function, and growth/nutritional failure.",
+        "source_span": {
+          "start_char": 676,
+          "end_char": 913,
+          "text": "Transplantation is indicated when symptoms of end stage liver disease occur, including recurrent cholangitis, progressive jaundice, portal hypertension complications, ascites, decreased synthetic function, and growth/nutritional failure."
+        },
+        "document": {
+          "document_id": "PMID:9773428",
+          "title": "Biliary atresia: pathogenesis and treatment.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9773428/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1055/s-2007-1007164",
+          "pmid": "9773428",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9773428/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Revisión relevante porque indica que cualquier lactante >14 días con ictericia debe evaluarse para hiperbilirrubinemia conjugada y sospecha de atresia biliar. Ayuda a distinguir colestasis obstructiva de causas indirectas persistentes. Limitación: revisión antigua."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "43120d90700945c84639d98a28ed12ebcd8cdb186b8a03a7c3ac6f231dd2d7c0",
+        "response_sha256": "02f38f338043676fe4cfde3cdc8073e6871b76ace2638fe2ef65804ca185daf4",
+        "started_at": "2026-09-28T12:54:49.935895+00:00",
+        "completed_at": "2026-09-28T12:54:50.490488+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3795aa8c8fd7f6a708f4055d.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3795aa8c8fd7f6a708f4055d.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_71ca19ce8b25e0851af56049",
+        "text": "Transplantation is indicated when symptoms of end stage liver disease occur, including recurrent cholangitis, progressive jaundice, portal hypertension complications, ascites, decreased synthetic function, and growth/nutritional failure.",
+        "start_char": 676,
+        "end_char": 913,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_3795aa8c8fd7f6a708f4055d",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_51cb4df70be23ab4e9a8b324",
+      "text": "INH is the most common diagnosis for conjugated hyperbilirubinemia in infancy while EHBA and infection are the most commonly identified etiologies.",
+      "type": null,
+      "source_span_id": "sp_258a0600e3a2ebdb55db24e5",
+      "evidence_id": "ev_3c85d418127916338fa5e438",
+      "l_node_id": "1",
+      "i_node_id": "2",
+      "provenance": {
+        "evidence_id": "ev_3c85d418127916338fa5e438",
+        "passage_text": "INH is the most common diagnosis for conjugated hyperbilirubinemia in infancy while EHBA and infection are the most commonly identified etiologies. The present review is intended to be a guide to the differential diagnosis and evaluation of the infant presenting with conjugated hyperbilirubinemia.",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 147,
+          "text": "INH is the most common diagnosis for conjugated hyperbilirubinemia in infancy while EHBA and infection are the most commonly identified etiologies."
+        },
+        "document": {
+          "document_id": "PMID:26589959",
+          "title": "Etiologies of conjugated hyperbilirubinemia in infancy: a systematic review of 1692 subjects.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26589959/",
+          "content_type": "abstract",
+          "section": "CONCLUSIONS",
+          "publication_year": "2015",
+          "publication_types": [
+            "Journal Article",
+            "Systematic Review"
+          ],
+          "doi": "10.1186/s12887-015-0506-5",
+          "pmid": "26589959",
+          "pmcid": "PMC4654877"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26589959/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Conclusión de revisión sistemática sobre diagnóstico diferencial de hiperbilirrubinemia conjugada en lactantes. Parcialmente relevante para contextualizar que la atresia biliar pertenece a causas conjugadas. Limitación: no discrimina manifestaciones clínicas concretas del caso."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "ea6db6acf242f333e1758347213ebfdc914143f5757045b22017e797e6a9a0a5",
+        "response_sha256": "6371e5a13df1f9b5d5b0892f609de7b70fcc6d1ad11afdd55431a82cca805ad5",
+        "started_at": "2026-09-28T12:54:50.496484+00:00",
+        "completed_at": "2026-09-28T12:54:51.052170+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3c85d418127916338fa5e438.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3c85d418127916338fa5e438.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_258a0600e3a2ebdb55db24e5",
+        "text": "INH is the most common diagnosis for conjugated hyperbilirubinemia in infancy while EHBA and infection are the most commonly identified etiologies.",
+        "start_char": 0,
+        "end_char": 147,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_3c85d418127916338fa5e438",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_ae16060c80b2abb578213f84",
+      "text": "The present review is intended to be a guide to the differential diagnosis and evaluation of the infant presenting with conjugated hyperbilirubinemia.",
+      "type": null,
+      "source_span_id": "sp_e26cb7e6c0c26145cd8aaa08",
+      "evidence_id": "ev_3c85d418127916338fa5e438",
+      "l_node_id": "2",
+      "i_node_id": "4",
+      "provenance": {
+        "evidence_id": "ev_3c85d418127916338fa5e438",
+        "passage_text": "INH is the most common diagnosis for conjugated hyperbilirubinemia in infancy while EHBA and infection are the most commonly identified etiologies. The present review is intended to be a guide to the differential diagnosis and evaluation of the infant presenting with conjugated hyperbilirubinemia.",
+        "source_span": {
+          "start_char": 148,
+          "end_char": 298,
+          "text": "The present review is intended to be a guide to the differential diagnosis and evaluation of the infant presenting with conjugated hyperbilirubinemia."
+        },
+        "document": {
+          "document_id": "PMID:26589959",
+          "title": "Etiologies of conjugated hyperbilirubinemia in infancy: a systematic review of 1692 subjects.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26589959/",
+          "content_type": "abstract",
+          "section": "CONCLUSIONS",
+          "publication_year": "2015",
+          "publication_types": [
+            "Journal Article",
+            "Systematic Review"
+          ],
+          "doi": "10.1186/s12887-015-0506-5",
+          "pmid": "26589959",
+          "pmcid": "PMC4654877"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26589959/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Conclusión de revisión sistemática sobre diagnóstico diferencial de hiperbilirrubinemia conjugada en lactantes. Parcialmente relevante para contextualizar que la atresia biliar pertenece a causas conjugadas. Limitación: no discrimina manifestaciones clínicas concretas del caso."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "ea6db6acf242f333e1758347213ebfdc914143f5757045b22017e797e6a9a0a5",
+        "response_sha256": "6371e5a13df1f9b5d5b0892f609de7b70fcc6d1ad11afdd55431a82cca805ad5",
+        "started_at": "2026-09-28T12:54:50.496484+00:00",
+        "completed_at": "2026-09-28T12:54:51.052170+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_3c85d418127916338fa5e438.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_3c85d418127916338fa5e438.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_e26cb7e6c0c26145cd8aaa08",
+        "text": "The present review is intended to be a guide to the differential diagnosis and evaluation of the infant presenting with conjugated hyperbilirubinemia.",
+        "start_char": 148,
+        "end_char": 298,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_3c85d418127916338fa5e438",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_86fe2ee51b6c0830c61c58b1",
+      "text": "From 237 studies identified, 17 studies encompassing 1692 infants were selected.",
+      "type": null,
+      "source_span_id": "sp_30ad45b4dd15b80a2ec555e8",
+      "evidence_id": "ev_e8171dd4e09b333937035ab5",
+      "l_node_id": "1",
+      "i_node_id": "3",
+      "provenance": {
+        "evidence_id": "ev_e8171dd4e09b333937035ab5",
+        "passage_text": "From 237 studies identified, 17 studies encompassing 1692 infants were selected. Idiopathic neonatal hepatitis (INH) occurred in 26.0% of cases; the most common specific etiologies were extrahepatic biliary atresia (EHBA) (25.89%), infection (11.47%), TPN- associated cholestasis (6.44%), metabolic disease (4.37%), alpha-1 anti-trypsin deficiency (4.14%), and perinatal hypoxia/ischemia (3.66%). CMV was the most common infection identified (31.51%) and galactosemia (36.49%) was the most common metabolic disease identified.",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 80,
+          "text": "From 237 studies identified, 17 studies encompassing 1692 infants were selected."
+        },
+        "document": {
+          "document_id": "PMID:26589959",
+          "title": "Etiologies of conjugated hyperbilirubinemia in infancy: a systematic review of 1692 subjects.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26589959/",
+          "content_type": "abstract",
+          "section": "RESULTS",
+          "publication_year": "2015",
+          "publication_types": [
+            "Journal Article",
+            "Systematic Review"
+          ],
+          "doi": "10.1186/s12887-015-0506-5",
+          "pmid": "26589959",
+          "pmcid": "PMC4654877"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26589959/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Resumen sistemático de etiologías de hiperbilirrubinemia conjugada infantil; muestra que la atresia biliar extrahepática es una causa frecuente de colestasis. Limitación: el fragmento no detalla patrones bioquímicos específicos ni comparación con hiperbilirrubinemia indirecta."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "cb5a7d134fd8b28e04bf9878e82fdee5de778c71142bacadf95066b4252d763f",
+        "response_sha256": "2fcfd8a89f21fdc61b98c37280d8184133a386cc372cc313f6c4e4aed758d808",
+        "started_at": "2026-09-28T12:54:51.056170+00:00",
+        "completed_at": "2026-09-28T12:54:51.564983+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_e8171dd4e09b333937035ab5.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_e8171dd4e09b333937035ab5.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_30ad45b4dd15b80a2ec555e8",
+        "text": "From 237 studies identified, 17 studies encompassing 1692 infants were selected.",
+        "start_char": 0,
+        "end_char": 80,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_e8171dd4e09b333937035ab5",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_cdfee4078cfb9e9f904a5f43",
+      "text": "Idiopathic neonatal hepatitis (INH) occurred in 26.0% of cases; the most common specific etiologies were extrahepatic biliary atresia (EHBA) (25.89%), infection (11.47%), TPN- associated cholestasis (6.44%), metabolic disease (4.37%), alpha-1 anti-trypsin deficiency (4.14%), and perinatal hypoxia/ischemia (3.66%).",
+      "type": null,
+      "source_span_id": "sp_65fdacac3eeb9df21cadef30",
+      "evidence_id": "ev_e8171dd4e09b333937035ab5",
+      "l_node_id": "2",
+      "i_node_id": "5",
+      "provenance": {
+        "evidence_id": "ev_e8171dd4e09b333937035ab5",
+        "passage_text": "From 237 studies identified, 17 studies encompassing 1692 infants were selected. Idiopathic neonatal hepatitis (INH) occurred in 26.0% of cases; the most common specific etiologies were extrahepatic biliary atresia (EHBA) (25.89%), infection (11.47%), TPN- associated cholestasis (6.44%), metabolic disease (4.37%), alpha-1 anti-trypsin deficiency (4.14%), and perinatal hypoxia/ischemia (3.66%). CMV was the most common infection identified (31.51%) and galactosemia (36.49%) was the most common metabolic disease identified.",
+        "source_span": {
+          "start_char": 81,
+          "end_char": 396,
+          "text": "Idiopathic neonatal hepatitis (INH) occurred in 26.0% of cases; the most common specific etiologies were extrahepatic biliary atresia (EHBA) (25.89%), infection (11.47%), TPN- associated cholestasis (6.44%), metabolic disease (4.37%), alpha-1 anti-trypsin deficiency (4.14%), and perinatal hypoxia/ischemia (3.66%)."
+        },
+        "document": {
+          "document_id": "PMID:26589959",
+          "title": "Etiologies of conjugated hyperbilirubinemia in infancy: a systematic review of 1692 subjects.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26589959/",
+          "content_type": "abstract",
+          "section": "RESULTS",
+          "publication_year": "2015",
+          "publication_types": [
+            "Journal Article",
+            "Systematic Review"
+          ],
+          "doi": "10.1186/s12887-015-0506-5",
+          "pmid": "26589959",
+          "pmcid": "PMC4654877"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26589959/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Resumen sistemático de etiologías de hiperbilirrubinemia conjugada infantil; muestra que la atresia biliar extrahepática es una causa frecuente de colestasis. Limitación: el fragmento no detalla patrones bioquímicos específicos ni comparación con hiperbilirrubinemia indirecta."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "cb5a7d134fd8b28e04bf9878e82fdee5de778c71142bacadf95066b4252d763f",
+        "response_sha256": "2fcfd8a89f21fdc61b98c37280d8184133a386cc372cc313f6c4e4aed758d808",
+        "started_at": "2026-09-28T12:54:51.056170+00:00",
+        "completed_at": "2026-09-28T12:54:51.564983+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_e8171dd4e09b333937035ab5.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_e8171dd4e09b333937035ab5.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_65fdacac3eeb9df21cadef30",
+        "text": "Idiopathic neonatal hepatitis (INH) occurred in 26.0% of cases; the most common specific etiologies were extrahepatic biliary atresia (EHBA) (25.89%), infection (11.47%), TPN- associated cholestasis (6.44%), metabolic disease (4.37%), alpha-1 anti-trypsin deficiency (4.14%), and perinatal hypoxia/ischemia (3.66%).",
+        "start_char": 81,
+        "end_char": 396,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_e8171dd4e09b333937035ab5",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_6f4e34b293a85f7f264e3de8",
+      "text": "CMV was the most common infection identified (31.51%) and galactosemia (36.49%) was the most common metabolic disease identified.",
+      "type": null,
+      "source_span_id": "sp_030d8cc7238954552b82ec48",
+      "evidence_id": "ev_e8171dd4e09b333937035ab5",
+      "l_node_id": "3",
+      "i_node_id": "7",
+      "provenance": {
+        "evidence_id": "ev_e8171dd4e09b333937035ab5",
+        "passage_text": "From 237 studies identified, 17 studies encompassing 1692 infants were selected. Idiopathic neonatal hepatitis (INH) occurred in 26.0% of cases; the most common specific etiologies were extrahepatic biliary atresia (EHBA) (25.89%), infection (11.47%), TPN- associated cholestasis (6.44%), metabolic disease (4.37%), alpha-1 anti-trypsin deficiency (4.14%), and perinatal hypoxia/ischemia (3.66%). CMV was the most common infection identified (31.51%) and galactosemia (36.49%) was the most common metabolic disease identified.",
+        "source_span": {
+          "start_char": 397,
+          "end_char": 526,
+          "text": "CMV was the most common infection identified (31.51%) and galactosemia (36.49%) was the most common metabolic disease identified."
+        },
+        "document": {
+          "document_id": "PMID:26589959",
+          "title": "Etiologies of conjugated hyperbilirubinemia in infancy: a systematic review of 1692 subjects.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26589959/",
+          "content_type": "abstract",
+          "section": "RESULTS",
+          "publication_year": "2015",
+          "publication_types": [
+            "Journal Article",
+            "Systematic Review"
+          ],
+          "doi": "10.1186/s12887-015-0506-5",
+          "pmid": "26589959",
+          "pmcid": "PMC4654877"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26589959/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Resumen sistemático de etiologías de hiperbilirrubinemia conjugada infantil; muestra que la atresia biliar extrahepática es una causa frecuente de colestasis. Limitación: el fragmento no detalla patrones bioquímicos específicos ni comparación con hiperbilirrubinemia indirecta."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "cb5a7d134fd8b28e04bf9878e82fdee5de778c71142bacadf95066b4252d763f",
+        "response_sha256": "2fcfd8a89f21fdc61b98c37280d8184133a386cc372cc313f6c4e4aed758d808",
+        "started_at": "2026-09-28T12:54:51.056170+00:00",
+        "completed_at": "2026-09-28T12:54:51.564983+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_e8171dd4e09b333937035ab5.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_e8171dd4e09b333937035ab5.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_030d8cc7238954552b82ec48",
+        "text": "CMV was the most common infection identified (31.51%) and galactosemia (36.49%) was the most common metabolic disease identified.",
+        "start_char": 397,
+        "end_char": 526,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_e8171dd4e09b333937035ab5",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_b997aaa7172234a0d6675f74",
+      "text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis.",
+      "type": null,
+      "source_span_id": "sp_adcba26cb4baf4c4774bbab8",
+      "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+      "l_node_id": "1",
+      "i_node_id": "10",
+      "provenance": {
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "passage_text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis. The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance. The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis. There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome. In this chapter we will discuss the familial hyperbilirubinaemia syndromes. This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury. The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome. The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes. The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome. These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 103,
+          "text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis."
+        },
+        "document": {
+          "document_id": "PMID:9890077",
+          "title": "The hereditary hyperbilirubinaemias.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/s0950-3528(98)90139-7",
+          "pmid": "9890077",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de hiperbilirrubinemias hereditarias; menciona que Gilbert y hemólisis causan elevación de bilirrubina sin lesión hepatocelular y distingue causas conjugadas versus no conjugadas. Útil para el diferencial conceptual. Limitación: revisión amplia y antigua, sin datos específicos neonatales comparativos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a533b1faeafbd468b20f42cb17e6bba2e29aab0e04fafe2f68bdb36e8672a5f5",
+        "response_sha256": "89884b9b2a09e218d6c3db7ec5eaa9dbdbf9f57d2021a6c325859c0bf40f2b65",
+        "started_at": "2026-09-28T12:54:51.568986+00:00",
+        "completed_at": "2026-09-28T12:54:52.064927+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1124a328da3f52b4afdb3fbc.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1124a328da3f52b4afdb3fbc.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_adcba26cb4baf4c4774bbab8",
+        "text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis.",
+        "start_char": 0,
+        "end_char": 103,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_19282a0a91282d1c75740013",
+      "text": "The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance.",
+      "type": null,
+      "source_span_id": "sp_d6df393922bfd51807254283",
+      "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+      "l_node_id": "2",
+      "i_node_id": "12",
+      "provenance": {
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "passage_text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis. The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance. The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis. There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome. In this chapter we will discuss the familial hyperbilirubinaemia syndromes. This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury. The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome. The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes. The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome. These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+        "source_span": {
+          "start_char": 104,
+          "end_char": 221,
+          "text": "The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance."
+        },
+        "document": {
+          "document_id": "PMID:9890077",
+          "title": "The hereditary hyperbilirubinaemias.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/s0950-3528(98)90139-7",
+          "pmid": "9890077",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de hiperbilirrubinemias hereditarias; menciona que Gilbert y hemólisis causan elevación de bilirrubina sin lesión hepatocelular y distingue causas conjugadas versus no conjugadas. Útil para el diferencial conceptual. Limitación: revisión amplia y antigua, sin datos específicos neonatales comparativos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a533b1faeafbd468b20f42cb17e6bba2e29aab0e04fafe2f68bdb36e8672a5f5",
+        "response_sha256": "89884b9b2a09e218d6c3db7ec5eaa9dbdbf9f57d2021a6c325859c0bf40f2b65",
+        "started_at": "2026-09-28T12:54:51.568986+00:00",
+        "completed_at": "2026-09-28T12:54:52.064927+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1124a328da3f52b4afdb3fbc.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1124a328da3f52b4afdb3fbc.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_d6df393922bfd51807254283",
+        "text": "The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance.",
+        "start_char": 104,
+        "end_char": 221,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_49d77a32498ac218f23f954c",
+      "text": "The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis.",
+      "type": null,
+      "source_span_id": "sp_bd3245db4188dba39b555fa6",
+      "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+      "l_node_id": "3",
+      "i_node_id": "14",
+      "provenance": {
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "passage_text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis. The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance. The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis. There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome. In this chapter we will discuss the familial hyperbilirubinaemia syndromes. This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury. The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome. The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes. The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome. These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+        "source_span": {
+          "start_char": 222,
+          "end_char": 387,
+          "text": "The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis."
+        },
+        "document": {
+          "document_id": "PMID:9890077",
+          "title": "The hereditary hyperbilirubinaemias.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/s0950-3528(98)90139-7",
+          "pmid": "9890077",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de hiperbilirrubinemias hereditarias; menciona que Gilbert y hemólisis causan elevación de bilirrubina sin lesión hepatocelular y distingue causas conjugadas versus no conjugadas. Útil para el diferencial conceptual. Limitación: revisión amplia y antigua, sin datos específicos neonatales comparativos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a533b1faeafbd468b20f42cb17e6bba2e29aab0e04fafe2f68bdb36e8672a5f5",
+        "response_sha256": "89884b9b2a09e218d6c3db7ec5eaa9dbdbf9f57d2021a6c325859c0bf40f2b65",
+        "started_at": "2026-09-28T12:54:51.568986+00:00",
+        "completed_at": "2026-09-28T12:54:52.064927+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1124a328da3f52b4afdb3fbc.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1124a328da3f52b4afdb3fbc.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_bd3245db4188dba39b555fa6",
+        "text": "The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis.",
+        "start_char": 222,
+        "end_char": 387,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_1a26f48f64865e57a55b29d7",
+      "text": "There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome.",
+      "type": null,
+      "source_span_id": "sp_b84ba5a8e6390584273d8e8a",
+      "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+      "l_node_id": "4",
+      "i_node_id": "16",
+      "provenance": {
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "passage_text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis. The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance. The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis. There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome. In this chapter we will discuss the familial hyperbilirubinaemia syndromes. This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury. The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome. The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes. The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome. These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+        "source_span": {
+          "start_char": 388,
+          "end_char": 544,
+          "text": "There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome."
+        },
+        "document": {
+          "document_id": "PMID:9890077",
+          "title": "The hereditary hyperbilirubinaemias.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/s0950-3528(98)90139-7",
+          "pmid": "9890077",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de hiperbilirrubinemias hereditarias; menciona que Gilbert y hemólisis causan elevación de bilirrubina sin lesión hepatocelular y distingue causas conjugadas versus no conjugadas. Útil para el diferencial conceptual. Limitación: revisión amplia y antigua, sin datos específicos neonatales comparativos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a533b1faeafbd468b20f42cb17e6bba2e29aab0e04fafe2f68bdb36e8672a5f5",
+        "response_sha256": "89884b9b2a09e218d6c3db7ec5eaa9dbdbf9f57d2021a6c325859c0bf40f2b65",
+        "started_at": "2026-09-28T12:54:51.568986+00:00",
+        "completed_at": "2026-09-28T12:54:52.064927+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1124a328da3f52b4afdb3fbc.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1124a328da3f52b4afdb3fbc.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_b84ba5a8e6390584273d8e8a",
+        "text": "There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome.",
+        "start_char": 388,
+        "end_char": 544,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_929d0ceaadfc510a2d342646",
+      "text": "In this chapter we will discuss the familial hyperbilirubinaemia syndromes.",
+      "type": null,
+      "source_span_id": "sp_cd7ebe2bbbc7e225b102d839",
+      "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+      "l_node_id": "5",
+      "i_node_id": "18",
+      "provenance": {
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "passage_text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis. The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance. The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis. There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome. In this chapter we will discuss the familial hyperbilirubinaemia syndromes. This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury. The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome. The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes. The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome. These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+        "source_span": {
+          "start_char": 545,
+          "end_char": 620,
+          "text": "In this chapter we will discuss the familial hyperbilirubinaemia syndromes."
+        },
+        "document": {
+          "document_id": "PMID:9890077",
+          "title": "The hereditary hyperbilirubinaemias.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/s0950-3528(98)90139-7",
+          "pmid": "9890077",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de hiperbilirrubinemias hereditarias; menciona que Gilbert y hemólisis causan elevación de bilirrubina sin lesión hepatocelular y distingue causas conjugadas versus no conjugadas. Útil para el diferencial conceptual. Limitación: revisión amplia y antigua, sin datos específicos neonatales comparativos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a533b1faeafbd468b20f42cb17e6bba2e29aab0e04fafe2f68bdb36e8672a5f5",
+        "response_sha256": "89884b9b2a09e218d6c3db7ec5eaa9dbdbf9f57d2021a6c325859c0bf40f2b65",
+        "started_at": "2026-09-28T12:54:51.568986+00:00",
+        "completed_at": "2026-09-28T12:54:52.064927+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1124a328da3f52b4afdb3fbc.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1124a328da3f52b4afdb3fbc.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_cd7ebe2bbbc7e225b102d839",
+        "text": "In this chapter we will discuss the familial hyperbilirubinaemia syndromes.",
+        "start_char": 545,
+        "end_char": 620,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_4f0e195e7ca1a91092002dcd",
+      "text": "This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury.",
+      "type": null,
+      "source_span_id": "sp_80981e86a0df675588344f14",
+      "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+      "l_node_id": "6",
+      "i_node_id": "20",
+      "provenance": {
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "passage_text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis. The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance. The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis. There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome. In this chapter we will discuss the familial hyperbilirubinaemia syndromes. This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury. The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome. The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes. The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome. These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+        "source_span": {
+          "start_char": 621,
+          "end_char": 733,
+          "text": "This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury."
+        },
+        "document": {
+          "document_id": "PMID:9890077",
+          "title": "The hereditary hyperbilirubinaemias.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/s0950-3528(98)90139-7",
+          "pmid": "9890077",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de hiperbilirrubinemias hereditarias; menciona que Gilbert y hemólisis causan elevación de bilirrubina sin lesión hepatocelular y distingue causas conjugadas versus no conjugadas. Útil para el diferencial conceptual. Limitación: revisión amplia y antigua, sin datos específicos neonatales comparativos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a533b1faeafbd468b20f42cb17e6bba2e29aab0e04fafe2f68bdb36e8672a5f5",
+        "response_sha256": "89884b9b2a09e218d6c3db7ec5eaa9dbdbf9f57d2021a6c325859c0bf40f2b65",
+        "started_at": "2026-09-28T12:54:51.568986+00:00",
+        "completed_at": "2026-09-28T12:54:52.064927+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1124a328da3f52b4afdb3fbc.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1124a328da3f52b4afdb3fbc.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_80981e86a0df675588344f14",
+        "text": "This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury.",
+        "start_char": 621,
+        "end_char": 733,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_6c688976919cdc8a6f5d7909",
+      "text": "The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome.",
+      "type": null,
+      "source_span_id": "sp_3f7310abfe621a6ee3a9f98a",
+      "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+      "l_node_id": "7",
+      "i_node_id": "22",
+      "provenance": {
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "passage_text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis. The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance. The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis. There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome. In this chapter we will discuss the familial hyperbilirubinaemia syndromes. This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury. The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome. The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes. The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome. These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+        "source_span": {
+          "start_char": 734,
+          "end_char": 896,
+          "text": "The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome."
+        },
+        "document": {
+          "document_id": "PMID:9890077",
+          "title": "The hereditary hyperbilirubinaemias.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/s0950-3528(98)90139-7",
+          "pmid": "9890077",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de hiperbilirrubinemias hereditarias; menciona que Gilbert y hemólisis causan elevación de bilirrubina sin lesión hepatocelular y distingue causas conjugadas versus no conjugadas. Útil para el diferencial conceptual. Limitación: revisión amplia y antigua, sin datos específicos neonatales comparativos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a533b1faeafbd468b20f42cb17e6bba2e29aab0e04fafe2f68bdb36e8672a5f5",
+        "response_sha256": "89884b9b2a09e218d6c3db7ec5eaa9dbdbf9f57d2021a6c325859c0bf40f2b65",
+        "started_at": "2026-09-28T12:54:51.568986+00:00",
+        "completed_at": "2026-09-28T12:54:52.064927+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1124a328da3f52b4afdb3fbc.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1124a328da3f52b4afdb3fbc.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_3f7310abfe621a6ee3a9f98a",
+        "text": "The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome.",
+        "start_char": 734,
+        "end_char": 896,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_be2e939c2183499eff0483cd",
+      "text": "The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes.",
+      "type": null,
+      "source_span_id": "sp_248041684a6119a87ee2b172",
+      "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+      "l_node_id": "8",
+      "i_node_id": "24",
+      "provenance": {
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "passage_text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis. The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance. The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis. There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome. In this chapter we will discuss the familial hyperbilirubinaemia syndromes. This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury. The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome. The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes. The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome. These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+        "source_span": {
+          "start_char": 897,
+          "end_char": 1100,
+          "text": "The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes."
+        },
+        "document": {
+          "document_id": "PMID:9890077",
+          "title": "The hereditary hyperbilirubinaemias.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/s0950-3528(98)90139-7",
+          "pmid": "9890077",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de hiperbilirrubinemias hereditarias; menciona que Gilbert y hemólisis causan elevación de bilirrubina sin lesión hepatocelular y distingue causas conjugadas versus no conjugadas. Útil para el diferencial conceptual. Limitación: revisión amplia y antigua, sin datos específicos neonatales comparativos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a533b1faeafbd468b20f42cb17e6bba2e29aab0e04fafe2f68bdb36e8672a5f5",
+        "response_sha256": "89884b9b2a09e218d6c3db7ec5eaa9dbdbf9f57d2021a6c325859c0bf40f2b65",
+        "started_at": "2026-09-28T12:54:51.568986+00:00",
+        "completed_at": "2026-09-28T12:54:52.064927+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1124a328da3f52b4afdb3fbc.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1124a328da3f52b4afdb3fbc.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_248041684a6119a87ee2b172",
+        "text": "The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes.",
+        "start_char": 897,
+        "end_char": 1100,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_f4684f61703540122a6f7c90",
+      "text": "The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome.",
+      "type": null,
+      "source_span_id": "sp_56eca15b3142d6e018e8a575",
+      "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+      "l_node_id": "9",
+      "i_node_id": "26",
+      "provenance": {
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "passage_text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis. The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance. The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis. There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome. In this chapter we will discuss the familial hyperbilirubinaemia syndromes. This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury. The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome. The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes. The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome. These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+        "source_span": {
+          "start_char": 1101,
+          "end_char": 1222,
+          "text": "The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome."
+        },
+        "document": {
+          "document_id": "PMID:9890077",
+          "title": "The hereditary hyperbilirubinaemias.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/s0950-3528(98)90139-7",
+          "pmid": "9890077",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de hiperbilirrubinemias hereditarias; menciona que Gilbert y hemólisis causan elevación de bilirrubina sin lesión hepatocelular y distingue causas conjugadas versus no conjugadas. Útil para el diferencial conceptual. Limitación: revisión amplia y antigua, sin datos específicos neonatales comparativos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a533b1faeafbd468b20f42cb17e6bba2e29aab0e04fafe2f68bdb36e8672a5f5",
+        "response_sha256": "89884b9b2a09e218d6c3db7ec5eaa9dbdbf9f57d2021a6c325859c0bf40f2b65",
+        "started_at": "2026-09-28T12:54:51.568986+00:00",
+        "completed_at": "2026-09-28T12:54:52.064927+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1124a328da3f52b4afdb3fbc.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1124a328da3f52b4afdb3fbc.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_56eca15b3142d6e018e8a575",
+        "text": "The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome.",
+        "start_char": 1101,
+        "end_char": 1222,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_547c0b9c31e63908b9fa1a54",
+      "text": "These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+      "type": null,
+      "source_span_id": "sp_c06b781b68d261015afcab91",
+      "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+      "l_node_id": "10",
+      "i_node_id": "28",
+      "provenance": {
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "passage_text": "The presence of jaundice in the neonate, infant or young child presents a broad differential diagnosis. The 'disease' may be benign, as in breast-milk jaundice, or potentially fatal, as in hereditary fructose intolerance. The cause of the jaundice may be a primary hepatic disorder, such as extrahepatic biliary atresia, or secondary to a non-hepatic cause, such as haemolysis or sepsis. There may be significant hepatic injury and dysfunction, as in fulminant viral hepatitis, or simply elevation of plasma bilirubin, as in Gilbert's syndrome. In this chapter we will discuss the familial hyperbilirubinaemia syndromes. This diverse group of disorders is characterized by hepatic dysfunction in the absence of hepatocellular injury. The first section of the chapter will discuss the unconjugated hyperbilirubinaemias: Crigler-Najjar syndrome I, Crigler-Najjar syndrome II and Gilbert's syndrome. The discovery of the gene for bilirubin uridine diphosphate glucuronosyltransferase has increased our understanding of the genetic heterogeneity and clinical presentation of the Crigler-Najjar syndromes. The remainder of the chapter will discuss the conjugated hyper-bilirubinemias: Rotor syndrome and Dubin-Johnson syndrome. These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+        "source_span": {
+          "start_char": 1223,
+          "end_char": 1361,
+          "text": "These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile."
+        },
+        "document": {
+          "document_id": "PMID:9890077",
+          "title": "The hereditary hyperbilirubinaemias.",
+          "source": "pubmed",
+          "source_type": "literature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "1998",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/s0950-3528(98)90139-7",
+          "pmid": "9890077",
+          "pmcid": ""
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "biliary atresia presentation conjugated hyperbilirubinemia review",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9890077/",
+            "retrieved_at": "2026-09-28T12:54:28.260174+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/1be33b00f646494a84221da9e3c7036f.xml"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de hiperbilirrubinemias hereditarias; menciona que Gilbert y hemólisis causan elevación de bilirrubina sin lesión hepatocelular y distingue causas conjugadas versus no conjugadas. Útil para el diferencial conceptual. Limitación: revisión amplia y antigua, sin datos específicos neonatales comparativos."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-231_180-e2e-validation55_frozen_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "a533b1faeafbd468b20f42cb17e6bba2e29aab0e04fafe2f68bdb36e8672a5f5",
+        "response_sha256": "89884b9b2a09e218d6c3db7ec5eaa9dbdbf9f57d2021a6c325859c0bf40f2b65",
+        "started_at": "2026-09-28T12:54:51.568986+00:00",
+        "completed_at": "2026-09-28T12:54:52.064927+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1124a328da3f52b4afdb3fbc.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1124a328da3f52b4afdb3fbc.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_c06b781b68d261015afcab91",
+        "text": "These rare diseases share many clinical features; however, they can be readily distinguished by biochemical markers in the urine and bile.",
+        "start_char": 1223,
+        "end_char": 1361,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1124a328da3f52b4afdb3fbc",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cp_e952a8a7ae7d93c8f512a3f5",
+      "text": "A 1-month-old infant comes to the hospital emergency department referred by his pediatrician for jaundice.",
+      "type": null,
+      "source_span_id": "csp_563897b918e199f43d5960b2",
+      "evidence_id": null,
+      "clinical_case_id": "231_180",
+      "origin_type": "clinical_case",
+      "source_span": {
+        "span_id": "csp_563897b918e199f43d5960b2",
+        "text": "A 1-month-old infant comes to the hospital emergency department referred by his pediatrician for jaundice.",
+        "start_char": 0,
+        "end_char": 106,
+        "origin_type": "clinical_case",
+        "clinical_case_id": "231_180",
+        "evidence_id": null
+      },
+      "l_node_id": "1",
+      "i_node_id": "3",
+      "backend": {
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:27.137967+00:00",
+        "completed_at": "2026-10-03T19:35:27.371760+00:00",
+        "elapsed_seconds": 0.234,
+        "input_sha256": "1e595c2fa3c4cced7948aa69e1aace26399365e9205ca749e5a0421599088517",
+        "response_sha256": "cabe127393dc4941345c33cd5b0313a2aa738a1f7e5c24fb0fd8389bf3400ec8",
+        "module_id": "SPG",
+        "model": null
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_clinical/SPG.input.json",
+      "raw_backend_output": "_clinical/SPG.response.json"
+    },
+    {
+      "proposition_id": "cp_aba6aa21bbd832e13072d416",
+      "text": "He reports jaundice for 10 days and it has been increasing.",
+      "type": null,
+      "source_span_id": "csp_1e5258de4ae500491577bb45",
+      "evidence_id": null,
+      "clinical_case_id": "231_180",
+      "origin_type": "clinical_case",
+      "source_span": {
+        "span_id": "csp_1e5258de4ae500491577bb45",
+        "text": "He reports jaundice for 10 days and it has been increasing.",
+        "start_char": 107,
+        "end_char": 166,
+        "origin_type": "clinical_case",
+        "clinical_case_id": "231_180",
+        "evidence_id": null
+      },
+      "l_node_id": "2",
+      "i_node_id": "5",
+      "backend": {
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:27.137967+00:00",
+        "completed_at": "2026-10-03T19:35:27.371760+00:00",
+        "elapsed_seconds": 0.234,
+        "input_sha256": "1e595c2fa3c4cced7948aa69e1aace26399365e9205ca749e5a0421599088517",
+        "response_sha256": "cabe127393dc4941345c33cd5b0313a2aa738a1f7e5c24fb0fd8389bf3400ec8",
+        "module_id": "SPG",
+        "model": null
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_clinical/SPG.input.json",
+      "raw_backend_output": "_clinical/SPG.response.json"
+    },
+    {
+      "proposition_id": "cp_384bea04cda6063c846263bb",
+      "text": "The blood test showed a total bilirubin of 7mg/dl with an indirect bilirubin of 1.5mg/dl.",
+      "type": null,
+      "source_span_id": "csp_56e3ccf4447ec4b157d870bb",
+      "evidence_id": null,
+      "clinical_case_id": "231_180",
+      "origin_type": "clinical_case",
+      "source_span": {
+        "span_id": "csp_56e3ccf4447ec4b157d870bb",
+        "text": "The blood test showed a total bilirubin of 7mg/dl with an indirect bilirubin of 1.5mg/dl.",
+        "start_char": 167,
+        "end_char": 256,
+        "origin_type": "clinical_case",
+        "clinical_case_id": "231_180",
+        "evidence_id": null
+      },
+      "l_node_id": "3",
+      "i_node_id": "7",
+      "backend": {
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:35:27.137967+00:00",
+        "completed_at": "2026-10-03T19:35:27.371760+00:00",
+        "elapsed_seconds": 0.234,
+        "input_sha256": "1e595c2fa3c4cced7948aa69e1aace26399365e9205ca749e5a0421599088517",
+        "response_sha256": "cabe127393dc4941345c33cd5b0313a2aa738a1f7e5c24fb0fd8389bf3400ec8",
+        "module_id": "SPG",
+        "model": null
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_clinical/SPG.input.json",
+      "raw_backend_output": "_clinical/SPG.response.json"
+    }
+  ]
+}

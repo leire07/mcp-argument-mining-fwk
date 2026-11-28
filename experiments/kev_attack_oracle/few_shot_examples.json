@@ -1,0 +1,56 @@
+[
+  {
+    "example_id": "rel_3ad5ce0e3d4ef40f60520d19",
+    "case_id": "393_224",
+    "source": "Neither would it be a hypochondriacal disorder",
+    "target": "Hypochondriac disorder",
+    "gold": "ATTACK",
+    "original_label": "ATTACK",
+    "reason": "Explicitly rejects the diagnosis stated by the target."
+  },
+  {
+    "example_id": "rel_5413818a95324c57f3f16350",
+    "case_id": "535_121",
+    "source": "As for the rest, anti-Sm are specific to SLE",
+    "target": "The anti-Sm antibodies are not specific for this pathology",
+    "gold": "ATTACK",
+    "original_label": "ATTACK",
+    "reason": "Direct factual contradiction about anti-Sm specificity."
+  },
+  {
+    "example_id": "rel_91f1658dd787711dfab7f878",
+    "case_id": "227_72",
+    "source": "A patent ductus would give cyanosis: ruled out",
+    "target": "Patent ductus arteriosus",
+    "gold": "ATTACK",
+    "original_label": "ATTACK",
+    "reason": "Uses an incompatible expected finding to rule out the target diagnosis."
+  },
+  {
+    "example_id": "rel_c316c27b3b745b9cdd61d74c",
+    "case_id": "447_131",
+    "source": "Of the options given, only membranoproliferative glomerulonephritis presents with hypocomplementemia",
+    "target": "Membranoproliferative glomerulonephritis",
+    "gold": "NO_ATTACK",
+    "original_label": "SUPPORT",
+    "reason": "The source provides a diagnostic feature supporting the target."
+  },
+  {
+    "example_id": "rel_a101116bf4ce41e7fe9d87e3",
+    "case_id": "253_86",
+    "source": "When a severe flare does not respond to iv corticosteroid therapy at full doses (1mg/kg body weight), it is necessary to switch to cyclosporine or infliximab",
+    "target": "Intravenous cyclosporine 2mg/kg",
+    "gold": "NO_ATTACK",
+    "original_label": "SUPPORT",
+    "reason": "The source recommends the treatment named by the target."
+  },
+  {
+    "example_id": "rel_f8c1f170f170c32d34762fbf",
+    "case_id": "294_44",
+    "source": "Indeed, the genetic defect is a 22q11.2 deletion (which if we know it, the better, but with the clinic it would be enough for us)",
+    "target": "22q11 deletion study (Di George or Velo-cardio-facial syndrome)",
+    "gold": "NO_ATTACK",
+    "original_label": "SUPPORT",
+    "reason": "The source affirms the genetic defect investigated by the target."
+  }
+]

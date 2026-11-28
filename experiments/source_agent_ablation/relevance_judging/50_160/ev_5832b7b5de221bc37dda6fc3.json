@@ -1,0 +1,14 @@
+{
+  "case_id": "50_160",
+  "evidence_id": "ev_5832b7b5de221bc37dda6fc3",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 5-year-old girl, completely asymptomatic, who comes to the pediatrician for a regular check-up.\nShe consults because her mother was operated on for a thyroid tumor and a grandmother died 10 years ago from a pheochromocytoma.\n\nClinical question:\nThe priority therapeutic attitude we will adopt will be:\n\nEvidence passage:\nIntroduction The multiple endocrine neoplasia type 2A (MEN 2A) syndrome, comprising medullary thyroid carcinoma (MTC), pheochromocytoma and primary hyperparathyroidism (PHPT) is most frequently caused by codon 634 activating mutations of the RET (rearranged during transfection) proto-oncogene on chromosome 10. For this codon-mutation carriers, earlier thyroidectomy (before the age of 5 years) would be advantageous in limiting the potential for the development of MTC as well as parathyroid adenomas. Case outline This is a case report of 3-year-old boy from the MEN 2A family (the boy's father and grandmother and paternal aunt) in which cysteine substitutes for phenylalanine at codon 634 in exon 11 of the RET proto-oncogene, who underwent thyroidectomy solely on the basis of genetic information. A boy had no thyromegaly, thyroidal irregularities or lymphadenopathy and no abnormality on the neck ultrasound examination. The pathology finding of thyroid gland was negative for MTC. Two years after total thyroidectomy, 5-year-old boy is healthy with permanent thyroxine replacement. His serum calcitonin level is < 2 pg/ml (normal < 13 pg/ml), has normal serum calcium and parathyroid hormone levels and negative urinary catecholamines. Long-term follow-up of this patient is required to determine whether very early thyroidectomy improves the long-term outcome of PHPT. Conclusion Children with familial antecedents of MEN 2A should be genetically studied for the purpose of determining the risk of MTC and assessing the possibilities of making prophylactic thyroidectomy before the age of 5 years.\n",
+  "prompt_sha256": "383a5212b33e7b6228348e2947561c1ad396bbd90e570b1dfd5a0a324a1e01fe",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRR1XtWJ3EWR2kX4jgU39DdCVAyP",
+  "timestamp": "2026-10-07T19:17:44.468937+00:00",
+  "elapsed_seconds": 0.887,
+  "gold_opened": false
+}

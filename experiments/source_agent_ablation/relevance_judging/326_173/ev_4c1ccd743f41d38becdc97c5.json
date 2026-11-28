@@ -1,0 +1,14 @@
+{
+  "case_id": "326_173",
+  "evidence_id": "ev_4c1ccd743f41d38becdc97c5",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 35-year-old man suffers a high-voltage electrical burn (3000 volts) from direct contact with wire with his left hand.\n\nClinical question:\nOn admission he presents flexion contracture of the hand, pallor of the fingers and absence of radial and ulnar pulse on palpation What is the emergency invasive measure to be performed?\n\nEvidence passage:\nEighty-nine patients were identified and a total of 522 operations were performed. Escharotomy and fasciotomies were performed in 40.5% and 24.7% of cases, respectively, mainly at admission. The total amputation rate was 13.5% (23 amputations, 12 patients). Development of compartment syndrome, rhabdomyolysis, high myoglobin and CK blood levels, kidney failure, sepsis and respiratory complications during the course were related to higher risk of amputation (p < 0.001). Sixty-six flap-based reconstructions were performed (25% cases): 49 loco-regional flaps, 3 distant pedicled flaps, 14 free flaps. Two flaps were lost (flap failure rate 14%). Both flap losses occurred in cases of early reconstruction (within 5-21 days).\n",
+  "prompt_sha256": "c8541e4ef128af9d11cbfbea4059c198802fdc5728d483ff098c875e72441e57",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSly5jcdVwSuJCKOH1jNVqhTn24",
+  "timestamp": "2026-10-07T19:19:32.451056+00:00",
+  "elapsed_seconds": 0.817,
+  "gold_opened": false
+}

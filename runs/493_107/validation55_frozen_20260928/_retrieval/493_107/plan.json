@@ -1,0 +1,33 @@
+{
+  "clinical_aspects": [
+    "Severe isolated thrombocytopenia in a young adult",
+    "Mucocutaneous bleeding (epistaxis, ecchymoses)",
+    "Large platelets on peripheral smear",
+    "Normal coagulation studies and biochemistry",
+    "Absence of fever, hemolysis, leukocyte abnormalities, or splenomegaly",
+    "Differential diagnosis between primary immune thrombocytopenia and other causes of thrombocytopenia such as TTP, DIC, or infection-related thrombocytopenia"
+  ],
+  "rationale": "The question asks for the most probable diagnosis among thrombocytopenic disorders. Evidence is needed on diagnostic criteria and distinguishing clinical/laboratory features of primary immune thrombocytopenia versus thrombotic microangiopathy, disseminated intravascular coagulation, and infection-associated thrombocytopenia. Current guidelines and review literature are complementary: guidelines summarize diagnostic approaches for ITP, while reviews help compare differential diagnoses and smear findings such as large platelets.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations for diagnosis and differential diagnosis of primary immune thrombocytopenia in adolescents/young adults with isolated severe thrombocytopenia and mucocutaneous bleeding.",
+      "queries": [
+        "primary immune thrombocytopenia diagnosis guideline isolated thrombocytopenia young adult",
+        "ASH guideline immune thrombocytopenia diagnostic evaluation peripheral smear",
+        "international consensus report immune thrombocytopenia differential diagnosis",
+        "ITP evaluation normal coagulation large platelets guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews or key studies comparing clinical and laboratory features of immune thrombocytopenia versus TTP, DIC, and infection-related thrombocytopenia, including significance of giant platelets and normal coagulation tests.",
+      "queries": [
+        "immune thrombocytopenia versus thrombotic thrombocytopenic purpura differential diagnosis review",
+        "disseminated intravascular coagulation compared with immune thrombocytopenia coagulation tests review",
+        "giant platelets peripheral smear immune thrombocytopenia review",
+        "isolated thrombocytopenia mucocutaneous bleeding young adult review diagnosis"
+      ]
+    }
+  ]
+}

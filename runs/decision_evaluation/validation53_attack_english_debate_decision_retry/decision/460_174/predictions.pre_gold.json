@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "460_174",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- Adhesive capsulitis.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-460_174",
+    "timestamp": "2026-10-03T17:32:02.752383+00:00",
+    "prompt_sha256": "cb8d3b8ce5055e4afcfcb4e8b47162644a5cf1b964f31a415f8452bf902b835c",
+    "input_hashes": {
+      "case": "46de62fa7dbe4cf3e8f656e60db78854d02fb39497da57b3c4a5dcd15e311618"
+    },
+    "provider_response_id": "chatcmpl-EUxsYu6QeqIW3YR9lpqr7YcmTwdHN"
+  },
+  {
+    "case_id": "460_174",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- Adhesive capsulitis.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-460_174",
+    "timestamp": "2026-10-03T17:32:03.555403+00:00",
+    "prompt_sha256": "14041efc044febce1d1ee2a132b8b3816632669fc3b299e0362b60aad7c795a1",
+    "input_hashes": {
+      "case": "46de62fa7dbe4cf3e8f656e60db78854d02fb39497da57b3c4a5dcd15e311618",
+      "evidence": "1602bbeb2da3e14facf5789b03e62d7f1a9c16356cef2bcfb14abe821c16ad8e"
+    },
+    "provider_response_id": "chatcmpl-EUxsZqmIgqBLbUV8zx6pXT6ZHRW4e"
+  },
+  {
+    "case_id": "460_174",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "3- Adhesive capsulitis.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-460_174",
+    "timestamp": "2026-10-03T17:32:04.352330+00:00",
+    "prompt_sha256": "94d081ba11f9671ec0496a0fe4b4c1b6fb2f60491beb11759f5cd4cbac3497ef",
+    "input_hashes": {
+      "case": "46de62fa7dbe4cf3e8f656e60db78854d02fb39497da57b3c4a5dcd15e311618",
+      "propositions": "e7b9484c782d5410618a4a75042951f404125c8b33e6589bf7279884ec1ac94c"
+    },
+    "provider_response_id": "chatcmpl-EUxsaDytdZkM71OK9ysBRhWfBBkWx"
+  },
+  {
+    "case_id": "460_174",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "3- Adhesive capsulitis.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-460_174",
+    "timestamp": "2026-10-03T17:32:05.482713+00:00",
+    "prompt_sha256": "ac0fc2a0485ddbe7f66a4fc9d8ce9b393e0e784f758cb1ac1984c5e96b789823",
+    "input_hashes": {
+      "case": "46de62fa7dbe4cf3e8f656e60db78854d02fb39497da57b3c4a5dcd15e311618",
+      "xaif": "563234f72dd542eb6e628f463b44fe4ddfba0e6969ce2281fa4e7d40205efed7",
+      "provenance": "1bb296a04574a45ea10f01ad6df5536cfb6265fe007774e75836a891d2dd4af2"
+    },
+    "provider_response_id": "chatcmpl-EUxsaxtKs2vK9BXSbhoX52i39Olvm"
+  }
+]

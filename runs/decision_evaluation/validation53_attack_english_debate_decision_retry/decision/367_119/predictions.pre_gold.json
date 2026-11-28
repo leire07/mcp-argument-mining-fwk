@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "367_119",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- Methacholine test.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-367_119",
+    "timestamp": "2026-10-03T17:35:04.166530+00:00",
+    "prompt_sha256": "634b370b95d66555d1c04b82d51e6bd58fa13ff15774adefaa256ad5d1926fc1",
+    "input_hashes": {
+      "case": "fbe605a4589261c43c07fd1b65a32180cba3633a37dbfba190a911fc2e15ddfd"
+    },
+    "provider_response_id": "chatcmpl-EUxvUHwsCQiLZU1Jwhl6Ec5IqXiyV"
+  },
+  {
+    "case_id": "367_119",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- Methacholine test.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-367_119",
+    "timestamp": "2026-10-03T17:35:04.579363+00:00",
+    "prompt_sha256": "b621babc6133c0d0dad4654904692c2f2a988ffd20f913258fa3b13e8d24acdd",
+    "input_hashes": {
+      "case": "fbe605a4589261c43c07fd1b65a32180cba3633a37dbfba190a911fc2e15ddfd",
+      "evidence": "33d77c40bec077cca4c3062534532f5046533a9b1f3e7ab35670d52665205abb"
+    },
+    "provider_response_id": "chatcmpl-EUxvUYPorTsvWX4nsF5ZYXHOM8GdI"
+  },
+  {
+    "case_id": "367_119",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "3- Methacholine test.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-367_119",
+    "timestamp": "2026-10-03T17:35:05.435315+00:00",
+    "prompt_sha256": "82df9197311f569d7aa65c58dad51c321107d56d8d95da9f9ab7535a7f793af5",
+    "input_hashes": {
+      "case": "fbe605a4589261c43c07fd1b65a32180cba3633a37dbfba190a911fc2e15ddfd",
+      "propositions": "18d362d5a36deedd84e54bf2cf3796ca7ddbe7d3583821d89020fc5854e9a02b"
+    },
+    "provider_response_id": "chatcmpl-EUxvVuHDEGvZf3iw51p65UzWBGduo"
+  },
+  {
+    "case_id": "367_119",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "3- Methacholine test.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-367_119",
+    "timestamp": "2026-10-03T17:35:06.664866+00:00",
+    "prompt_sha256": "ff98f7ba7e2a3af4ede439d0723ed72d0c6e28e0d3e53d4d2cb258b6c446c085",
+    "input_hashes": {
+      "case": "fbe605a4589261c43c07fd1b65a32180cba3633a37dbfba190a911fc2e15ddfd",
+      "xaif": "620a7b0bcb71372b288c2f7257c542b80ddaee41168a9d0ab0c4ea9a612412f4",
+      "provenance": "07152cf376fb78103310c24c425a00ca8752382d20a0d610f28dca76da5c1c4c"
+    },
+    "provider_response_id": "chatcmpl-EUxvWg1XfONiwcoqhaZc5BB6qweYl"
+  }
+]

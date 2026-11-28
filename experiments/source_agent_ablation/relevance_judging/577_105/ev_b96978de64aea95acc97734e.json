@@ -1,0 +1,14 @@
+{
+  "case_id": "577_105",
+  "evidence_id": "ev_b96978de64aea95acc97734e",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 45-year-old male brought to the consultation by his relatives for a one-year history of memory loss, which has progressed to the point of needing help with some activities of daily living.\nHe has a history of migraines and some episode of self-limited neurological focality for which he has never consulted.\nThe neuropsychological examination is compatible with an initial dementia and the brain MRI shows a severe leukoencephalopathy.\n\nClinical question:\nWhich test should be ordered?\n\nEvidence passage:\nCADASIL and CARASIL are hereditary small vessel diseases leading to vascular dementia. CADASIL commonly begins with migraine followed by minor strokes in mid-adulthood. Dominantly inherited CADASIL is caused by mutations (n > 230) in NOTCH3 gene, which encodes Notch3 receptor expressed in vascular smooth muscle cells (VSMC). Notch3 extracellular domain (N3ECD) accumulates in arterial walls followed by VSMC degeneration and subsequent fibrosis and stenosis of arterioles, predominantly in cerebral white matter, where characteristic ischemic MRI changes and lacunar infarcts emerge. The likely pathogenesis of CADASIL is toxic gain of function related to mutation-induced unpaired cysteine in N3ECD. Definite diagnosis is made by molecular genetics but is also possible by electron microscopic demonstration of pathognomonic granular osmiophilic material at VSMCs or by positive immunohistochemistry for N3ECD in dermal arteries. In rare, recessively inherited CARASIL the clinical picture and white matter changes are similar as in CADASIL, but cognitive decline begins earlier. In addition, gait disturbance, low back pain and alopecia are characteristic features. CARASIL is caused by mutations (presently n = 10) in high-temperature requirement. A serine peptidase 1 (HTRA1) gene, which result in reduced function of HTRA1 as repressor of transforming growth factor-β (TGF β) -signaling. Cerebral arteries show loss of VSMCs and marked hyalinosis, but not stenosis.\n",
+  "prompt_sha256": "dea5279f52bbdfc257457ddd424ef47813f715fa5b39085b150427642865d7ed",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRjjsRHd1TYHrap8TbVioxZHaxj",
+  "timestamp": "2026-10-07T19:18:28.149567+00:00",
+  "elapsed_seconds": 1.05,
+  "gold_opened": false
+}

@@ -1,0 +1,67 @@
+{
+  "AIF": {
+    "descriptorfulfillments": null,
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 3
+      },
+      {
+        "edgeID": 1,
+        "fromID": 3,
+        "toID": 2
+      },
+      {
+        "edgeID": 2,
+        "fromID": 1,
+        "toID": 5
+      },
+      {
+        "edgeID": 3,
+        "fromID": 5,
+        "toID": 4
+      }
+    ],
+    "locutions": [],
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "A 5-year-old girl, completely asymptomatic, who comes to the pediatrician for a regular check-up.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "She consults because her mother was operated on for a thyroid tumor and a grandmother died 10 years ago from a pheochromocytoma.",
+        "type": "L"
+      },
+      {
+        "nodeID": 2,
+        "text": "A 5-year-old girl, completely asymptomatic, who comes to the pediatrician for a regular check-up.",
+        "type": "I"
+      },
+      {
+        "nodeID": 3,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 4,
+        "text": "She consults because her mother was operated on for a thyroid tumor and a grandmother died 10 years ago from a pheochromocytoma.",
+        "type": "I"
+      },
+      {
+        "nodeID": 5,
+        "text": "Default Illocuting",
+        "type": "YA"
+      }
+    ],
+    "participants": [],
+    "schemefulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "A 5-year-old girl, completely asymptomatic, who comes to the pediatrician for a regular check-up.\nShe consults because her mother was operated on for a thyroid tumor and a grandmother died 10 years ago from a pheochromocytoma."
+  }
+}

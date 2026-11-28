@@ -1,0 +1,89 @@
+{
+  "run_id": "decision-attack-augmented-566_149",
+  "timestamp": "2026-10-03T17:32:00.497954+00:00",
+  "model": "gpt-4.1-mini",
+  "parameters": {
+    "temperature": 0.0,
+    "structured_output": true
+  },
+  "conditions": [
+    "CASE_ONLY",
+    "CASE_EVIDENCE",
+    "CASE_PROPOSITIONS",
+    "CASE_XAIF"
+  ],
+  "cases": [
+    {
+      "case_id": "566_149",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\validation53_attack_english_debate_20261003T123559Z\\staged_case_runs\\566_149"
+    }
+  ],
+  "gold_loaded_after_predictions": true,
+  "all_prompt_audits_passed": true,
+  "prompt_audits": [
+    {
+      "case_id": "566_149",
+      "condition": "CASE_ONLY",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": false,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": false,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "566_149",
+      "condition": "CASE_EVIDENCE",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": true,
+      "propositions_present": false,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": true,
+        "expected_propositions": false,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "566_149",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "566_149",
+      "condition": "CASE_XAIF",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": false,
+      "argument_graph_present": true,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": false,
+        "expected_argument_graph": true
+      }
+    }
+  ]
+}

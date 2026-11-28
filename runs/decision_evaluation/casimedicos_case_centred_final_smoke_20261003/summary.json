@@ -1,0 +1,94 @@
+{
+  "status": "completed",
+  "updated_at": "2026-10-03T19:26:53.004571+00:00",
+  "requested_cases": 1,
+  "completed_cases": 1,
+  "failed_cases": 0,
+  "conditions": [
+    "CASE_ONLY",
+    "CASE_EVIDENCE",
+    "CASE_PROPOSITIONS",
+    "CASE_XAIF"
+  ],
+  "model": "gpt-4.1-mini",
+  "temperature": 0.0,
+  "metrics": {
+    "CASE_ONLY": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "CASE_EVIDENCE": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "CASE_PROPOSITIONS": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "CASE_XAIF": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    }
+  },
+  "calls_total": {
+    "retrieval": 0,
+    "DSG": 1,
+    "SPG": 1,
+    "SARIM": 0,
+    "English_Debate": 0,
+    "DecisionAgent": 4
+  },
+  "calls_this_invocation": {
+    "retrieval": 0,
+    "DSG": 0,
+    "SPG": 0,
+    "SARIM": 0,
+    "English_Debate": 0,
+    "DecisionAgent": 0
+  },
+  "results": [
+    {
+      "case_id": "571_170",
+      "status": "completed",
+      "resumed_decision": true,
+      "elapsed_seconds": 0.002,
+      "integrated_run": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\571_170\\case_centred_final_v1",
+      "decision_output": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\decision_evaluation\\casimedicos_case_centred_final_smoke_20261003\\cases\\571_170",
+      "counts": {
+        "clinical_spans": 3,
+        "clinical_propositions": 3,
+        "external_propositions": 50,
+        "historical_relations": 169
+      },
+      "checks": {
+        "clinical_propositions_present": true,
+        "external_propositions_present": true,
+        "historical_relation_file_byte_identical": true,
+        "historical_graph_prefix_preserved": true,
+        "clinical_evidence_ids_all_null": true,
+        "gold_opened": false,
+        "new_relations_generated": 0
+      },
+      "calls_this_invocation": {
+        "DSG": 0,
+        "SPG": 0,
+        "SARIM": 0,
+        "retrieval": 0,
+        "English_Debate": 0,
+        "DecisionAgent": 0
+      },
+      "calls_total": {
+        "DSG": 1,
+        "SPG": 1,
+        "SARIM": 0,
+        "retrieval": 0,
+        "English_Debate": 0,
+        "DecisionAgent": 4
+      }
+    }
+  ]
+}

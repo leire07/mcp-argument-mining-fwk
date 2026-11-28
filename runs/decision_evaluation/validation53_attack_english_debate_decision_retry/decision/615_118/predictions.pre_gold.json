@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "615_118",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "1- Meniscal injury.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-615_118",
+    "timestamp": "2026-10-03T17:32:13.082958+00:00",
+    "prompt_sha256": "d4746578b1b51912888e4cde6c6df397ab07d38a3a3235673cb991ca9f2a23f5",
+    "input_hashes": {
+      "case": "597420521a5356f1381648533e0b50cb7ccb0a3a5cb4388a92b91363adeacb3e"
+    },
+    "provider_response_id": "chatcmpl-EUxsjvDbEXRE7BjTvWCQfFHOw3swx"
+  },
+  {
+    "case_id": "615_118",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "1- Meniscal injury.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-615_118",
+    "timestamp": "2026-10-03T17:32:14.498165+00:00",
+    "prompt_sha256": "a32456bab038185bb3813154490559e6f48991a55ddeb0d131983cc0d3889bb4",
+    "input_hashes": {
+      "case": "597420521a5356f1381648533e0b50cb7ccb0a3a5cb4388a92b91363adeacb3e",
+      "evidence": "927af2e705499dcb064f5de8735c32318ab464b2b54d74e58c9a394a7d6b1629"
+    },
+    "provider_response_id": "chatcmpl-EUxsjXmItvnOnfKejIckgtncnxyY3"
+  },
+  {
+    "case_id": "615_118",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "1- Meniscal injury.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-615_118",
+    "timestamp": "2026-10-03T17:32:15.304044+00:00",
+    "prompt_sha256": "1d5a8439cd125769ccc6343d2f4e7a6b1c73ad441c292cecba9863ba7fd840f6",
+    "input_hashes": {
+      "case": "597420521a5356f1381648533e0b50cb7ccb0a3a5cb4388a92b91363adeacb3e",
+      "propositions": "e060f6aed6468632a6c12b3bea668219c1112c1c4ee2cd3cc9ca51f87ea6f42c"
+    },
+    "provider_response_id": "chatcmpl-EUxskvqnp78Q5WCMQk1Ow8J3lHCvu"
+  },
+  {
+    "case_id": "615_118",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "1- Meniscal injury.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-615_118",
+    "timestamp": "2026-10-03T17:32:16.332731+00:00",
+    "prompt_sha256": "330613b1a3970b346dec64c20757c7b3baa88324eb5298bfc5e4f71330664dde",
+    "input_hashes": {
+      "case": "597420521a5356f1381648533e0b50cb7ccb0a3a5cb4388a92b91363adeacb3e",
+      "xaif": "019da08816076f64ebbdb5699bf7d2d1eb6b4417ce25dd2d93be185f4dd3415e",
+      "provenance": "1161b7eebee6d33437194b07dd00c91fec57171591dfa96b48b37229e9bca53c"
+    },
+    "provider_response_id": "chatcmpl-EUxsl2BNmv5jnk79fdrobEXyRzI7S"
+  }
+]

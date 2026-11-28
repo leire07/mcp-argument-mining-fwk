@@ -1,0 +1,14 @@
+{
+  "case_id": "615_118",
+  "evidence_id": "ev_43bbcd5274bd4ef1ac18a44e",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 41-year-old male consults for gonalgia of several days' evolution.\nDuring the examination, the Thessaly test is performed (pain with internal and external rotation movements with the knee flexed), which is positive.\n\nClinical question:\nWhich of the following lesions is more probable?\n\nEvidence passage:\nThe Thessaly test at 20 degrees of knee flexion had a high diagnostic accuracy rate of 94% in the detection of tears of the medial meniscus and 96% in the detection of tears of the lateral meniscus, and it had a low rate of false-positive and false-negative recordings. Other traditional clinical examination tests, with the exception of joint-line tenderness, which presented a diagnostic accuracy rate of 89% in the detection of lateral meniscal tears, showed inferior rates.\n",
+  "prompt_sha256": "24ede0f2cbd3dcecabe89be15a6846ebd8c738ddc7c550490c3e011c3dc08cfc",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQodRqwyRnoAXQiCGTG9a5tzGRd",
+  "timestamp": "2026-10-07T19:17:30.939172+00:00",
+  "elapsed_seconds": 0.783,
+  "gold_opened": false
+}

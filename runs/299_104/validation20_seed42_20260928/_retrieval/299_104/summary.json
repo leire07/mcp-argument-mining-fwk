@@ -1,0 +1,39 @@
+{
+  "case_id": "299_104",
+  "status": "partial",
+  "elapsed_seconds": 71.078,
+  "candidate_count": 1,
+  "selected_count": 1,
+  "agent_status": {
+    "coordinator_agent": "completed",
+    "guideline_agent": "completed",
+    "literature_agent": "completed"
+  },
+  "errors": [
+    {
+      "agent": "guideline_agent",
+      "message": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22skin+and+soft+tissue+infections%22+AND+TITLE_ABS%3Anecrotizing+AND+PUB_TYPE%3Apractice_guideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+    },
+    {
+      "agent": "guideline_agent",
+      "message": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22necrotizing+fasciitis%22+AND+PUB_TYPE%3Aguideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+    },
+    {
+      "agent": "guideline_agent",
+      "message": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida"
+    }
+  ],
+  "llm_calls": 9,
+  "tool_calls": {
+    "guideline_agent": 5,
+    "literature_agent": 5
+  },
+  "token_usage": {
+    "cached_content_token_count": 2432,
+    "candidates_token_count": 1474,
+    "prompt_token_count": 18327,
+    "total_token_count": 19801
+  },
+  "monetary_cost": null,
+  "ranking": "max_agent_relevance_then_source_rank; uncalibrated LLM scores"
+}

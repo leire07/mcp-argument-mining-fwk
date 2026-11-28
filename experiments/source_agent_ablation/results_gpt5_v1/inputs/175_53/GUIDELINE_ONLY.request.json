@@ -1,0 +1,40 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\n71-year-old male, retired waiter, non-smoker, who consults for nocturnal snoring.\nThe patient has a body mass index of 31.5 kg/m2 and reports mild postprandial daytime sleepiness (Epworth Sleepiness Scale of 3) with no other relevant symptoms, signs or clinical history.\nThe apnea-hypopnea index obtained in the polysomnography was 18.\n\nQUESTION:\nWith these data, what is the most appropriate measure to adopt in this patient?\n\nOPTIONS:\n1- Hygienic-dietary measures and evolution control.\n2- Uvulopalatopharyngoplasty.\n3- Nasal CPAP (Continuous Positive Airway Pressure).\n4- Non-invasive mechanical ventilation.\n5- Nocturnal oxygen therapy.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n[E001] evidence_id=ev_7b29249312ed37feab868753\nTitle: Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An American Academy of Sleep Medicine Clinical Practice Guideline.\nPassage: clinicians should follow under most circumstances. A CONDITIONAL recommendation (ie, \"We suggest…\") reflects a lower degree of certainty regarding the outcome and appropriateness of the patient-care strategy for all patients. The ultimate judgment regarding any specific care must be made by the treating clinician and the patient, taking into consideration the individual circumstances of the patient, available treatment options, and resources. (1) We recommend that clinicians use PAP, compared to no therapy, to treat OSA in adults with excessive sleepiness. (STRONG) (2) We suggest that clinicians use PAP, compared to no therapy, to treat OSA in adults with impaired sleep-related quality of life. (CONDITIONAL) (3) We suggest that clinicians use PAP, compared to no therapy, to treat OSA in adults with comorbid hypertension. (CONDITIONAL) (4) We recommend that PAP therapy be initiated using either APAP at home or in-laboratory PAP titration in adults with OSA and no significant comorbidities. (STRONG) (5) We recommend that clinicians use either CPAP or APAP for ongoing treatment of OSA in adults. (STRONG) (6) We suggest that clinicians use CPAP or APAP over BPAP in the routine treatment of OSA in adults. (CONDITIONAL) (7) We recommend that educational interventions be given with initiation of PAP therapy in adults with OSA. (STRONG) (8) We suggest that behavioral and/or troubleshooting interventions be given during the initial period of PAP therapy in adults with OSA. (CONDITIONAL) (9) We suggest that clinicians use telemonitoring-guided interventions during the initial period of PAP therapy in adults with OSA. (CONDITIONAL).\nSource: europe_pmc; document_id=PMID:30736887; url=https://europepmc.org/article/MED/30736887\n\n[E002] evidence_id=ev_26700ecfedddbccd74b211f6\nTitle: Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An American Academy of Sleep Medicine Clinical Practice Guideline.\nPassage: Introduction This guideline establishes clinical practice recommendations for positive airway pressure (PAP) treatment of obstructive sleep apnea (OSA) in adults and is intended for use in conjunction with other American Academy of Sleep Medicine (AASM) guidelines in the evaluation and treatment of sleep-disordered breathing in adults. Methods The AASM commissioned a task force of experts in sleep medicine. A systematic review was conducted to identify studies, and the Grading of Recommendations Assessment, Development and Evaluation (GRADE) process was used to assess the evidence. The task force developed recommendations and assigned strengths based on the quality of evidence, the balance of clinically significant benefits and harms, patient values and preferences, and resource use. In addition, the task force adopted recommendations from prior guidelines as \"good practice statements\" that establish the basis for appropriate and effective treatment of OSA. The AASM Board of Directors approved the final recommendations. Good practice statements The following good practice statements are based on expert consensus, and their implementation is necessary for appropriate and effective management of patients with OSA treated with positive airway pressure: (1) Treatment of OSA with PAP therapy should be based on a diagnosis of OSA established using objective sleep apnea testing. (2) Adequate follow-up, including troubleshooting and monitoring of objective efficacy and usage data to ensure adequate treatment and adherence, should occur following PAP therapy initiation and during treatment of OSA. Recommendations The following recommendations are intended as a guide for clinicians using PAP to treat OSA in adults. A STRONG (ie, \"We recommend…\") recommendation is one that\nSource: europe_pmc; document_id=PMID:30736887; url=https://europepmc.org/article/MED/30736887\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

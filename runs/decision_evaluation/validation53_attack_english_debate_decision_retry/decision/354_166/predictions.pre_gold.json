@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "354_166",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "3- Chronic hypertension.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-354_166",
+    "timestamp": "2026-10-03T17:30:53.268836+00:00",
+    "prompt_sha256": "008a5304d460f4f68e9dfb7ab71bfe42b102d0066e5bf4c36db31dbf8fdb0d63",
+    "input_hashes": {
+      "case": "2f78174e9ce1be331d5db2207c14d88117bcc591a007579504e35be7f9f731e4"
+    },
+    "provider_response_id": "chatcmpl-EUxrRQGXklAWATZDHaR4FcBNJB2Gr"
+  },
+  {
+    "case_id": "354_166",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- Chronic hypertension.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-354_166",
+    "timestamp": "2026-10-03T17:30:54.355064+00:00",
+    "prompt_sha256": "6ed9e624a297116202751e753768aa4c34d9c75c9aa165fafb5c76051a62993a",
+    "input_hashes": {
+      "case": "2f78174e9ce1be331d5db2207c14d88117bcc591a007579504e35be7f9f731e4",
+      "evidence": "f37fb7712221f56e47bf932832df75a9755bcc8fcadd247f7edc3fdae5748378"
+    },
+    "provider_response_id": "chatcmpl-EUxrSxmuy1fGhqIqM1MlvDsSa6ZY1"
+  },
+  {
+    "case_id": "354_166",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "3- Chronic hypertension.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-354_166",
+    "timestamp": "2026-10-03T17:30:55.859865+00:00",
+    "prompt_sha256": "c4fd02cabbe0a26f5daa3115db01c4d5643d1a379bf28bbae06ce3d8772edc59",
+    "input_hashes": {
+      "case": "2f78174e9ce1be331d5db2207c14d88117bcc591a007579504e35be7f9f731e4",
+      "propositions": "7a3b71d905239a6802b26bbc375d57e7b4ad994147347394a9a37f6b8c40d497"
+    },
+    "provider_response_id": "chatcmpl-EUxrSCUUg9ZHQbciiYCzR4Sbh6UXB"
+  },
+  {
+    "case_id": "354_166",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "3- Chronic hypertension.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-354_166",
+    "timestamp": "2026-10-03T17:30:57.428050+00:00",
+    "prompt_sha256": "b791eaace26531538ba766146a557e7c9aab95623064f2df5491912b327587d5",
+    "input_hashes": {
+      "case": "2f78174e9ce1be331d5db2207c14d88117bcc591a007579504e35be7f9f731e4",
+      "xaif": "a13b368fde53968fa510e7802a7e10ad95e0d0963f19e0533a51755bc431faef",
+      "provenance": "eaa80a997f68dd2345da8f210af9a411c033a790f7bf4caaee2c647602d8c0d5"
+    },
+    "provider_response_id": "chatcmpl-EUxrUQj1XWtz0HRTGMd4lI8xkJ5ZD"
+  }
+]

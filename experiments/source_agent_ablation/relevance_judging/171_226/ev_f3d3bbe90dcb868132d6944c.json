@@ -1,0 +1,14 @@
+{
+  "case_id": "171_226",
+  "evidence_id": "ev_f3d3bbe90dcb868132d6944c",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 26-year-old male patient, competitive athlete, is studied because his brother has had a sudden death.\nComplementary tests detect the existence of obstructive hypertrophic cardiomyopathy.\n\nClinical question:\nMark the FALSE option regarding this pathology:\n\nEvidence passage:\nadvocate for a more nuanced, individualized approach based on shared decision-making and comprehensive evaluation through cardiopulmonary exercise testing (CPET), exercise echocardiography, and longitudinal follow-up. The evolving role of exercise in HCM highlights the need for structured, personalized prescriptions that consider arrhythmic risk stratification and patient preferences and goals. The present work aims to critically synthesize contemporary evidence regarding HCM and physical activity, with particular focus on the incidence of major adverse cardiovascular events (MACE) in athletic populations, and the implications for future clinical management. The meta-analysis included 8 studies on 2217 patients with HCM, of whom 1204 were in the exercise group and 1013 in the control group. The results demonstrate that exercise is safe and does not increase the risk of MACE (RR 1.01,  p  = 0.97) and is effective in improving cardiorespiratory fitness (+1.76 ml/kg/min in VO2 peak,  p  < 0.0001). These results support the inclusion of structured and supervised exercise in the clinical management of patients with HCM.\n",
+  "prompt_sha256": "e65cab57075c2d4998645789e9512eb8ac91fd5618d928efc8b8072061b373a5",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRQzlrPAWVf4Ta3qMhUBRiQX2mT",
+  "timestamp": "2026-10-07T19:18:08.968701+00:00",
+  "elapsed_seconds": 0.854,
+  "gold_opened": false
+}

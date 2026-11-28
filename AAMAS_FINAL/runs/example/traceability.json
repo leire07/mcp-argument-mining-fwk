@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic_t2d_ckd_001",
+  "run_id": "example-001",
+  "propositions": [
+    {
+      "proposition_id": "p1",
+      "xaif_node_id": 2,
+      "span_id": "span_external",
+      "origin_type": "external",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 26
+      },
+      "evidence_id": "ev_example",
+      "clinical_case_id": null,
+      "source_artifact": {
+        "path": "03_evidence_records.json",
+        "json_pointer": "/0"
+      },
+      "passage_reference": {
+        "artifact": "03_evidence_records.json",
+        "field": "passage_text",
+        "start_char": 0,
+        "end_char": 26
+      },
+      "original_source": {
+        "document_id": "DOC:example",
+        "source": "example_source",
+        "url": "https://example.org/document",
+        "raw_file": null
+      },
+      "retrieval": {
+        "agent": "example_agent",
+        "tool": "example_tool",
+        "query": "example"
+      }
+    },
+    {
+      "proposition_id": "p2",
+      "xaif_node_id": 5,
+      "span_id": "span_clinical",
+      "origin_type": "clinical_case",
+      "source_span": {
+        "start_char": 0,
+        "end_char": 40
+      },
+      "evidence_id": null,
+      "clinical_case_id": "synthetic_t2d_ckd_001",
+      "source_artifact": {
+        "path": "00_input.json",
+        "json_pointer": "/clinical_case"
+      },
+      "passage_reference": {
+        "artifact": "00_input.json",
+        "field": "clinical_case",
+        "start_char": 0,
+        "end_char": 40
+      },
+      "original_source": null,
+      "retrieval": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "xaif_node_id": 6,
+      "source_proposition_id": "p1",
+      "target_proposition_id": "p2",
+      "source_trace_ref": "propositions/p1",
+      "target_trace_ref": "propositions/p2",
+      "relation_type": "support",
+      "generated_by": null,
+      "run_id": "example-001",
+      "confidence": null
+    }
+  ],
+  "artifacts": [
+    {
+      "role": "input",
+      "path": "00_input.json",
+      "sha256": "70459517f9bf916d02711f4f6a490ba46008a5d80f32923a5eeb766f84c08f18"
+    },
+    {
+      "role": "retrieval_plan",
+      "path": "01_retrieval_plan.json",
+      "sha256": "5a8b5b7d8bf6d608c2f9496740de9d6beec2507dfbe27be52840cc2a5c0daa48"
+    },
+    {
+      "role": "evidence_records",
+      "path": "03_evidence_records.json",
+      "sha256": "71f6ce801acda5ab1e4febb958523f01a89ffdc6bda38fe90397982c5abf4943"
+    },
+    {
+      "role": "spans",
+      "path": "04_spans.json",
+      "sha256": "f9c4951938c8e85c0df262fa19264e1bca406604da0a7598ab1214594b640426"
+    },
+    {
+      "role": "propositions",
+      "path": "05_propositions.json",
+      "sha256": "91797407be15a2de3c433ede606765fa22a760a3c5d48551c4b6710e62d4cd89"
+    },
+    {
+      "role": "relations",
+      "path": "07_relations.json",
+      "sha256": "0a963bad3f43f51b2e4bf77cc5ca3d4620bb62417ee164130325cba5095c992f"
+    },
+    {
+      "role": "argument_graph",
+      "path": "08_graph.xaif.json",
+      "sha256": "3db10a14e0f1867f57d891bfd5e3f77db7a1ee1d1520be03d03bd58dd540692a"
+    }
+  ]
+}

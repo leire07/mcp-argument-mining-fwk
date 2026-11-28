@@ -1,0 +1,14 @@
+{
+  "case_id": "577_105",
+  "evidence_id": "ev_c8bc166222ebb0e8d01730d0",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 45-year-old male brought to the consultation by his relatives for a one-year history of memory loss, which has progressed to the point of needing help with some activities of daily living.\nHe has a history of migraines and some episode of self-limited neurological focality for which he has never consulted.\nThe neuropsychological examination is compatible with an initial dementia and the brain MRI shows a severe leukoencephalopathy.\n\nClinical question:\nWhich test should be ordered?\n\nEvidence passage:\nScores for hyperintensities of the temporal white matter and external capsule-insula region were significantly higher in patients with CADASIL. Hyperintensity confined to the pole of the temporal lobe was a characteristic finding in CADASIL, occurring in 19 patients with CADASIL but no patients with ischemic leukoaraiosis. Involvement of the external capsule, though less specific, was seen early in the disease course. In a few patients with CADASIL, involvement of the corpus callosum was observed.\n",
+  "prompt_sha256": "ac29cb01ce3b754a48ac1594b600798b232bafdf543379e0058950f504b34996",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRkrc0nIoSFrWBSwsVgtGvZiZMm",
+  "timestamp": "2026-10-07T19:18:28.847399+00:00",
+  "elapsed_seconds": 0.691,
+  "gold_opened": false
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "231_180",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "1- Bile duct atresia.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-5",
+    "run_id": "case-centred-final-231_180",
+    "timestamp": "2026-10-03T22:51:30.857912+00:00",
+    "prompt_sha256": "cdb5aa02a48652245f37dfef69ccfc63859dc0c1fa73925107080175a8daf4ff",
+    "input_hashes": {
+      "case": "5249e5e554c766758c9d266e24137683fc552b26e822b6fb2dfe28135d0c5118"
+    },
+    "provider_response_id": "chatcmpl-EV2riXfEU1HA0i698Cs2gxjoK3YB1"
+  },
+  {
+    "case_id": "231_180",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "1- Bile duct atresia.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-5",
+    "run_id": "case-centred-final-231_180",
+    "timestamp": "2026-10-03T22:51:31.708885+00:00",
+    "prompt_sha256": "65476fa97679a8b7e4f60cdc7d47aad463f1b9bdf1412eda74d33787ecff5ef2",
+    "input_hashes": {
+      "case": "5249e5e554c766758c9d266e24137683fc552b26e822b6fb2dfe28135d0c5118",
+      "evidence": "86109bb38c9cbeb1290d9ab74f105639e42d0ce950a65244ff2f5e238a6efd70"
+    },
+    "provider_response_id": "chatcmpl-EV2rjy2OHx13siyQ49snZMlUktT2f"
+  },
+  {
+    "case_id": "231_180",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "1- Bile duct atresia.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-5",
+    "run_id": "case-centred-final-231_180",
+    "timestamp": "2026-10-03T22:51:33.602824+00:00",
+    "prompt_sha256": "678cd0989822f0a6781894b1509a9daae9bc7548b49b098e084e611bb0c8fd59",
+    "input_hashes": {
+      "case": "5249e5e554c766758c9d266e24137683fc552b26e822b6fb2dfe28135d0c5118",
+      "propositions": "97a49ce8bb2e2240405a5d25355f3fe231969604049a038aa76d9c003f2692c5"
+    },
+    "provider_response_id": "chatcmpl-EV2rj7YWalkdMyIYny7smepcZSXEA"
+  },
+  {
+    "case_id": "231_180",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "1- Bile duct atresia.",
+    "predicted_option": "1",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-5",
+    "run_id": "case-centred-final-231_180",
+    "timestamp": "2026-10-03T22:51:35.391365+00:00",
+    "prompt_sha256": "8efb24713e134d5c7d3ede519012163ddc251e1e9124f499795e5c6247836af6",
+    "input_hashes": {
+      "case": "5249e5e554c766758c9d266e24137683fc552b26e822b6fb2dfe28135d0c5118",
+      "xaif": "8969aa9cf0d9b6fb7dffc3eb6fb40ebd5f45d954c83911a63eecf2a109825ca9",
+      "provenance": "91597ef4428401c475909addff2fef00176fbac18f3b546b9c9d3e59e024bd0c"
+    },
+    "provider_response_id": "chatcmpl-EV2rla830YLrPzVUUWMvb3PlMFlYd"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "case_id": "185_66",
+  "evidence_id": "ev_99f7853cea0f0b11f3c2f6e3",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 74-year-old patient with bowel resection following mesenteric thrombosis comes to consult for fatigue and bone pain.\nHe had suffered a Colles' fracture three months earlier.\nLaboratory tests showed anemia of 9.5 g/dl, microcytic, albumin 3.5 g/di, calcium 7.5 mg/dl, phosphate 2.0 mg/dl and alkaline phosphatase 224 IU (normal up to 120 IU).\nRadiographs of the femur show radiolucent bands perpendicular to the cortex on the inner side of the upper femur.\n\nClinical question:\nWhat is the most likely diagnosis?\n\nEvidence passage:\nPrimary intestinal lymphangiectasis (PIL), also known as Waldmann's disease, is a rare protein-losing enteropathy characterized by abnormal enlargement of the lymphatic ducts in the bowel wall. The symptoms usually start in early infancy. We report a case of osteomalacia in a 63-year-old patient with delayed-onset of PIL, for which she was on dietary treatment. She presented with a 3-year history of mechanical pain in the back and pelvis. Mild ascites and edema with functional impairment of the lower limbs were noted. The neurological evaluation was normal. Blood tests showed hypocalcemia, hypophosphatemia, alkaline phosphatase elevation, and evidence of intestinal malabsorption. Radiographs of the pelvis disclosed a fracture, Looser's zones in the iliopubic rami and left femoral neck, and a washed-out appearance of the vertebras. Dual-energy X-ray absorptiometry showed bone loss with T-score values of -1.2SD at the lumbar spine and -2.5SD at the femoral necks. A diagnosis of osteomalacia related to vitamin D deficiency was given. Serum 25-OH-vitamin D was 18.2ng/ml (normal, 20-40ng/ml) and serum parathyroid hormone was 620pg/ml (normal, 15-65pg/ml), suggesting secondary hyperparathyroidism. Intramuscular vitamin D was given, together with oral calcium and an adequate diet. At follow-up 8 months later, small improvements were noted in the symptoms and absorptiometry findings.\n",
+  "prompt_sha256": "6f0a2dd0ad0167b7ea4aacdad34f445dfcbadfe65b70f5b3659474aa193f78ae",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRT3fHqnhXHT5Eth3SgkVwjjmIbz",
+  "timestamp": "2026-10-07T19:19:49.695749+00:00",
+  "elapsed_seconds": 0.733,
+  "gold_opened": false
+}

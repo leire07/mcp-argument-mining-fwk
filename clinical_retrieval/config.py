@@ -19,7 +19,7 @@ def positive_env(name: str, default: int, ceiling: int) -> int:
 
 @dataclass(frozen=True)
 class Settings:
-    model: str = "gpt-oss-120b"
+    model: str = "gpt-5"
     llm_timeout: int = 120
     max_llm_calls: int = 24
     max_search_calls: int = 4
@@ -33,7 +33,7 @@ class Settings:
         if (ROOT / ".env").exists():
             cargar_env()
         return cls(
-            model=os.getenv("LLM_MODEL", "gpt-oss-120b"),
+            model=os.getenv("LLM_MODEL", "gpt-5"),
             llm_timeout=positive_env("LLM_TIMEOUT", 120, 600),
             max_llm_calls=positive_env("MAX_LLM_CALLS", 24, 100),
             max_search_calls=positive_env("MAX_SEARCH_CALLS_PER_AGENT", 4, 10),

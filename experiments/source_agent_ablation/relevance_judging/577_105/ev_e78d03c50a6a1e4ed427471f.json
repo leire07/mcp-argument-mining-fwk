@@ -1,0 +1,14 @@
+{
+  "case_id": "577_105",
+  "evidence_id": "ev_e78d03c50a6a1e4ed427471f",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 45-year-old male brought to the consultation by his relatives for a one-year history of memory loss, which has progressed to the point of needing help with some activities of daily living.\nHe has a history of migraines and some episode of self-limited neurological focality for which he has never consulted.\nThe neuropsychological examination is compatible with an initial dementia and the brain MRI shows a severe leukoencephalopathy.\n\nClinical question:\nWhich test should be ordered?\n\nEvidence passage:\n128 patients (mean age 56.3 ± 12.4 years) were included. A NOTCH3 mutation was found in 12.5% of them. A family history of stroke, the presence of dementia and external capsule lesions on MRI were the only features significantly associated with the diagnosis of CADASIL. Although thalamic, temporal pole gliosis and severe white matter hyperintensities were less specific for CADASIL diagnosis, the combination of a number of these factors together with familial history for stroke result in a higher positive predictive value and specificity.\n",
+  "prompt_sha256": "05ba7aad76f8218347cb2daa74a2ff50816db381ef62fdd7c61c79b4d9554fae",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRqbt6lSbpvW11h4fWGdavxE1OL",
+  "timestamp": "2026-10-07T19:18:34.759420+00:00",
+  "elapsed_seconds": 0.788,
+  "gold_opened": false
+}

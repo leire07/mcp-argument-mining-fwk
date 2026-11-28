@@ -1,0 +1,418 @@
+{
+  "run_id": "decision-validation20-seed42-gpt41mini-propositions-20260928",
+  "timestamp": "2026-09-28T11:50:56.687209+00:00",
+  "model": "gpt-4.1-mini",
+  "parameters": {
+    "temperature": 0.0,
+    "structured_output": true
+  },
+  "conditions": [
+    "CASE_PROPOSITIONS"
+  ],
+  "cases": [
+    {
+      "case_id": "571_170",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\571_170\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "121_114",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\121_114\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "233_104",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\233_104\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "354_166",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\354_166\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "467_92",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\467_92\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "617_119",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\617_119\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "320_142",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\320_142\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "241_229",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\241_229\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "16_131",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\16_131\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "91_35",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\91_35\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "87_54",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\87_54\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "299_104",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\299_104\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "566_149",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\566_149\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "460_174",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\460_174\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "235_107",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\235_107\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "615_118",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\615_118\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "50_160",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\50_160\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "555_51",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\555_51\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "531_58",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\531_58\\validation20_seed42_20260928"
+    },
+    {
+      "case_id": "61_92",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\61_92\\validation20_seed42_20260928"
+    }
+  ],
+  "gold_loaded_after_predictions": true,
+  "all_prompt_audits_passed": true,
+  "prompt_audits": [
+    {
+      "case_id": "571_170",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "121_114",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "233_104",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "354_166",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "467_92",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "617_119",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "320_142",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "241_229",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "16_131",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "91_35",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "87_54",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "299_104",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "566_149",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "460_174",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "235_107",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "615_118",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "50_160",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "555_51",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "531_58",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    },
+    {
+      "case_id": "61_92",
+      "condition": "CASE_PROPOSITIONS",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": true,
+      "argument_graph_present": false,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": true,
+        "expected_argument_graph": false
+      }
+    }
+  ]
+}

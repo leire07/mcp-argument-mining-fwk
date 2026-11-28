@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "333_90",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "4- Delay initiation of TSH replacement-suppressive treatment with levothyroxine and refer the patient to the Nuclear Medicine service for administration of an ablative dose of 100 mCi of I131.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-333_90",
+    "timestamp": "2026-10-03T17:33:43.826770+00:00",
+    "prompt_sha256": "97357952230cbe4ec8c60c4b2863d54830d376c9d1ede47234792a5c439c2313",
+    "input_hashes": {
+      "case": "352a2cb8530e44b125f12c5d99379718e24e3142ef019b1f342ebd5e6f8e2dbc"
+    },
+    "provider_response_id": "chatcmpl-EUxuBl6DTzJY8y13XSDUyer6SQVX9"
+  },
+  {
+    "case_id": "333_90",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "4- Delay initiation of TSH replacement-suppressive treatment with levothyroxine and refer the patient to the Nuclear Medicine service for administration of an ablative dose of 100 mCi of I131.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-333_90",
+    "timestamp": "2026-10-03T17:33:45.319902+00:00",
+    "prompt_sha256": "33286305c309b446301c852d21be1ccda85b62d768968ec925f63a7105b9e818",
+    "input_hashes": {
+      "case": "352a2cb8530e44b125f12c5d99379718e24e3142ef019b1f342ebd5e6f8e2dbc",
+      "evidence": "84b5eecd025ad7899ffd2677f55c49f8dd8191a54d273035dd4ffdd716954d4e"
+    },
+    "provider_response_id": "chatcmpl-EUxuCtVDo7sDTbOngc6QGOpjlLWvl"
+  },
+  {
+    "case_id": "333_90",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "4- Delay initiation of TSH replacement-suppressive treatment with levothyroxine and refer the patient to the Nuclear Medicine service for administration of an ablative dose of 100 mCi of I131.",
+    "predicted_option": "4",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-333_90",
+    "timestamp": "2026-10-03T17:33:46.812287+00:00",
+    "prompt_sha256": "326ef23f8d57c7722043c0d7f5f9ab1f1ead4d577f36f17a3a0a21f82b8ee712",
+    "input_hashes": {
+      "case": "352a2cb8530e44b125f12c5d99379718e24e3142ef019b1f342ebd5e6f8e2dbc",
+      "propositions": "595260c85474e9c2e8962d89ee5cd041d4098ff8241a39fa753b231bdec29a1c"
+    },
+    "provider_response_id": "chatcmpl-EUxuDiF6J0IdKhyFVsXDOWFlApqlL"
+  },
+  {
+    "case_id": "333_90",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "2- Initiate treatment with a dose of TSH-suppressing levothyroxine and schedule for review 6 months later with a new analytical determination of thyroglobulin and cervical ultrasound.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-333_90",
+    "timestamp": "2026-10-03T17:33:49.188858+00:00",
+    "prompt_sha256": "8f7d088188f13ec4873c80ce439f34b207c590e15c6f4329aaaf84d873eb1c1a",
+    "input_hashes": {
+      "case": "352a2cb8530e44b125f12c5d99379718e24e3142ef019b1f342ebd5e6f8e2dbc",
+      "xaif": "d1aae2711120928fd046c47505ab788fa9c4bd6abc3b41353eb37ee0681c0d7c",
+      "provenance": "a45c86f58cfee9d1098ff4d7e4ac65f6affdb5df7120764ce2a4eae19f4e3bba"
+    },
+    "provider_response_id": "chatcmpl-EUxuF0CS32WACn0COugq9D0Wx2xuB"
+  }
+]

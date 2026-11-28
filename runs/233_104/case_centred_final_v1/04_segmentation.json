@@ -1,0 +1,2099 @@
+{
+  "schema_version": "1.1",
+  "count": 57,
+  "external_count": 55,
+  "clinical_count": 2,
+  "spans": [
+    {
+      "span_id": "sp_5a1fc4e13a8a52a2ffa15a11",
+      "text": "Endoscopy revealed a clinically important lesion in 23 (12%) of 186 patients.",
+      "evidence_id": "ev_67811123568d58d92f85aa9c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_67811123568d58d92f85aa9c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "90cc243667c32c8668aadbcfd5637565faca7175c7ca0b89f489dccc4c01580f",
+        "response_sha256": "cf07f1ed89ba1ac981356b305044979eb83786dc725508c870dec0f7714f5b36",
+        "started_at": "2026-09-28T10:39:26.788362+00:00",
+        "completed_at": "2026-09-28T10:39:27.451971+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 77
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_67811123568d58d92f85aa9c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_67811123568d58d92f85aa9c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fda17d14860550776e426a11",
+      "text": "An upper gastrointestinal source was identified in 12 patients, most commonly due to gastric cancer (3%) or peptic ulcer disease (3%).",
+      "evidence_id": "ev_67811123568d58d92f85aa9c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_67811123568d58d92f85aa9c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "90cc243667c32c8668aadbcfd5637565faca7175c7ca0b89f489dccc4c01580f",
+        "response_sha256": "cf07f1ed89ba1ac981356b305044979eb83786dc725508c870dec0f7714f5b36",
+        "started_at": "2026-09-28T10:39:26.788362+00:00",
+        "completed_at": "2026-09-28T10:39:27.451971+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 78,
+        "end_char": 212
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_67811123568d58d92f85aa9c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_67811123568d58d92f85aa9c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_01c593da17bff9793f8553da",
+      "text": "A colonic lesion was detected in 11 patients, with colon cancer in six (3%).",
+      "evidence_id": "ev_67811123568d58d92f85aa9c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_67811123568d58d92f85aa9c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "90cc243667c32c8668aadbcfd5637565faca7175c7ca0b89f489dccc4c01580f",
+        "response_sha256": "cf07f1ed89ba1ac981356b305044979eb83786dc725508c870dec0f7714f5b36",
+        "started_at": "2026-09-28T10:39:26.788362+00:00",
+        "completed_at": "2026-09-28T10:39:27.451971+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 213,
+        "end_char": 289
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_67811123568d58d92f85aa9c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_67811123568d58d92f85aa9c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4bfb78e70e0c5277abc8144f",
+      "text": "No patient had a lesion identified in both the upper and lower gastrointestinal tract.",
+      "evidence_id": "ev_67811123568d58d92f85aa9c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_67811123568d58d92f85aa9c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "90cc243667c32c8668aadbcfd5637565faca7175c7ca0b89f489dccc4c01580f",
+        "response_sha256": "cf07f1ed89ba1ac981356b305044979eb83786dc725508c870dec0f7714f5b36",
+        "started_at": "2026-09-28T10:39:26.788362+00:00",
+        "completed_at": "2026-09-28T10:39:27.451971+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 290,
+        "end_char": 376
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_67811123568d58d92f85aa9c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_67811123568d58d92f85aa9c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f98ed70624255155daaf1e64",
+      "text": "Small bowel biopsies and radiography were normal in all patients in whom they were obtained.",
+      "evidence_id": "ev_67811123568d58d92f85aa9c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_67811123568d58d92f85aa9c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "90cc243667c32c8668aadbcfd5637565faca7175c7ca0b89f489dccc4c01580f",
+        "response_sha256": "cf07f1ed89ba1ac981356b305044979eb83786dc725508c870dec0f7714f5b36",
+        "started_at": "2026-09-28T10:39:26.788362+00:00",
+        "completed_at": "2026-09-28T10:39:27.451971+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 377,
+        "end_char": 469
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_67811123568d58d92f85aa9c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_67811123568d58d92f85aa9c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4797bd05e0c07d70a58a7541",
+      "text": "Independent predictors for having a gastrointestinal lesion identified by endoscopy include a positive fecal occult blood test, a hemoglobin of <10 g/dL, and abdominal symptoms.",
+      "evidence_id": "ev_67811123568d58d92f85aa9c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_67811123568d58d92f85aa9c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "90cc243667c32c8668aadbcfd5637565faca7175c7ca0b89f489dccc4c01580f",
+        "response_sha256": "cf07f1ed89ba1ac981356b305044979eb83786dc725508c870dec0f7714f5b36",
+        "started_at": "2026-09-28T10:39:26.788362+00:00",
+        "completed_at": "2026-09-28T10:39:27.451971+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 470,
+        "end_char": 647
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_67811123568d58d92f85aa9c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_67811123568d58d92f85aa9c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0c0b17490f8384ba72356809",
+      "text": "Long-term follow-up data suggested a favorable prognosis, and iron deficiency anemia resolved with appropriate therapy in nearly all patients.",
+      "evidence_id": "ev_67811123568d58d92f85aa9c",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_67811123568d58d92f85aa9c"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "90cc243667c32c8668aadbcfd5637565faca7175c7ca0b89f489dccc4c01580f",
+        "response_sha256": "cf07f1ed89ba1ac981356b305044979eb83786dc725508c870dec0f7714f5b36",
+        "started_at": "2026-09-28T10:39:26.788362+00:00",
+        "completed_at": "2026-09-28T10:39:27.451971+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 648,
+        "end_char": 790
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_67811123568d58d92f85aa9c.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_67811123568d58d92f85aa9c.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fb1409765a0a193ed5b800e8",
+      "text": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test.",
+      "evidence_id": "ev_330af76f77f037a73974f232",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_330af76f77f037a73974f232"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e982d84399dacc350ed292c88434a3fdf5287d7e95b308de37de0a7c6daa8d81",
+        "response_sha256": "a04b26f0a7f1540087f819dce853496dbcd18a9d958d2c229b8bf775a1abdaad",
+        "started_at": "2026-09-28T10:39:27.461849+00:00",
+        "completed_at": "2026-09-28T10:39:29.182473+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 255
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_330af76f77f037a73974f232.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_330af76f77f037a73974f232.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_62c94a716106b969319c4f2c",
+      "text": "A stepwise evaluation will identify the cause of bleeding in the majority of patients.",
+      "evidence_id": "ev_330af76f77f037a73974f232",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_330af76f77f037a73974f232"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e982d84399dacc350ed292c88434a3fdf5287d7e95b308de37de0a7c6daa8d81",
+        "response_sha256": "a04b26f0a7f1540087f819dce853496dbcd18a9d958d2c229b8bf775a1abdaad",
+        "started_at": "2026-09-28T10:39:27.461849+00:00",
+        "completed_at": "2026-09-28T10:39:29.182473+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 256,
+        "end_char": 342
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_330af76f77f037a73974f232.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_330af76f77f037a73974f232.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b3fa05a429eb7124b67c62c3",
+      "text": "Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients.",
+      "evidence_id": "ev_330af76f77f037a73974f232",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_330af76f77f037a73974f232"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e982d84399dacc350ed292c88434a3fdf5287d7e95b308de37de0a7c6daa8d81",
+        "response_sha256": "a04b26f0a7f1540087f819dce853496dbcd18a9d958d2c229b8bf775a1abdaad",
+        "started_at": "2026-09-28T10:39:27.461849+00:00",
+        "completed_at": "2026-09-28T10:39:29.182473+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 343,
+        "end_char": 454
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_330af76f77f037a73974f232.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_330af76f77f037a73974f232.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0e2009424f9c8067e805dd0e",
+      "text": "In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings.",
+      "evidence_id": "ev_330af76f77f037a73974f232",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_330af76f77f037a73974f232"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e982d84399dacc350ed292c88434a3fdf5287d7e95b308de37de0a7c6daa8d81",
+        "response_sha256": "a04b26f0a7f1540087f819dce853496dbcd18a9d958d2c229b8bf775a1abdaad",
+        "started_at": "2026-09-28T10:39:27.461849+00:00",
+        "completed_at": "2026-09-28T10:39:29.182473+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 455,
+        "end_char": 600
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_330af76f77f037a73974f232.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_330af76f77f037a73974f232.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3988defc7474979e8f62912f",
+      "text": "If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent.",
+      "evidence_id": "ev_330af76f77f037a73974f232",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_330af76f77f037a73974f232"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e982d84399dacc350ed292c88434a3fdf5287d7e95b308de37de0a7c6daa8d81",
+        "response_sha256": "a04b26f0a7f1540087f819dce853496dbcd18a9d958d2c229b8bf775a1abdaad",
+        "started_at": "2026-09-28T10:39:27.461849+00:00",
+        "completed_at": "2026-09-28T10:39:29.182473+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 601,
+        "end_char": 733
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_330af76f77f037a73974f232.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_330af76f77f037a73974f232.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_03c057889fc9e862113fb3d3",
+      "text": "Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography.",
+      "evidence_id": "ev_330af76f77f037a73974f232",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_330af76f77f037a73974f232"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e982d84399dacc350ed292c88434a3fdf5287d7e95b308de37de0a7c6daa8d81",
+        "response_sha256": "a04b26f0a7f1540087f819dce853496dbcd18a9d958d2c229b8bf775a1abdaad",
+        "started_at": "2026-09-28T10:39:27.461849+00:00",
+        "completed_at": "2026-09-28T10:39:29.182473+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 734,
+        "end_char": 904
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_330af76f77f037a73974f232.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_330af76f77f037a73974f232.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7915a7e0c91751596094b4b8",
+      "text": "Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops.",
+      "evidence_id": "ev_330af76f77f037a73974f232",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_330af76f77f037a73974f232"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e982d84399dacc350ed292c88434a3fdf5287d7e95b308de37de0a7c6daa8d81",
+        "response_sha256": "a04b26f0a7f1540087f819dce853496dbcd18a9d958d2c229b8bf775a1abdaad",
+        "started_at": "2026-09-28T10:39:27.461849+00:00",
+        "completed_at": "2026-09-28T10:39:29.182473+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 905,
+        "end_char": 1149
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_330af76f77f037a73974f232.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_330af76f77f037a73974f232.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ecbf1a3a3236f938b1dd73bc",
+      "text": "All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding.",
+      "evidence_id": "ev_330af76f77f037a73974f232",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_330af76f77f037a73974f232"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e982d84399dacc350ed292c88434a3fdf5287d7e95b308de37de0a7c6daa8d81",
+        "response_sha256": "a04b26f0a7f1540087f819dce853496dbcd18a9d958d2c229b8bf775a1abdaad",
+        "started_at": "2026-09-28T10:39:27.461849+00:00",
+        "completed_at": "2026-09-28T10:39:29.182473+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1150,
+        "end_char": 1367
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_330af76f77f037a73974f232.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_330af76f77f037a73974f232.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a948c0e71874fd6ba3cb3d47",
+      "text": "Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation.",
+      "evidence_id": "ev_330af76f77f037a73974f232",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_330af76f77f037a73974f232"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e982d84399dacc350ed292c88434a3fdf5287d7e95b308de37de0a7c6daa8d81",
+        "response_sha256": "a04b26f0a7f1540087f819dce853496dbcd18a9d958d2c229b8bf775a1abdaad",
+        "started_at": "2026-09-28T10:39:27.461849+00:00",
+        "completed_at": "2026-09-28T10:39:29.182473+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1368,
+        "end_char": 1511
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_330af76f77f037a73974f232.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_330af76f77f037a73974f232.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5ae80ba97fc808fa86758733",
+      "text": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 204
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f611648c48ffba89ba9da5b5",
+      "text": "In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 205,
+        "end_char": 317
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3a569c37bac27794ed0673eb",
+      "text": "In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 318,
+        "end_char": 450
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c7f9c10e617d8948ac0203fe",
+      "text": "Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 451,
+        "end_char": 595
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f1aabc4c070456da67fe0b75",
+      "text": "However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 596,
+        "end_char": 723
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e59502b09acd512c68004ebc",
+      "text": "Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 724,
+        "end_char": 886
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_13e6e5dc59d34e159e1330f4",
+      "text": "The cause of iron deficiency must be identified.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 887,
+        "end_char": 935
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2b8d708cd60224271113c0cd",
+      "text": "If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer).",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 936,
+        "end_char": 1130
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_92ab41e80f944b7579442069",
+      "text": "Several studies have examined the relationship between iron deficiency and hair loss.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1131,
+        "end_char": 1216
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a9e4352722eb3409ee07e636",
+      "text": "Almost all have addressed women exclusively and have focused on noncicatricial hair loss.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1217,
+        "end_char": 1306
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_65f58ac76831c0e4bc967ad8",
+      "text": "Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1307,
+        "end_char": 1461
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_217294bbe2a58da640aac6fc",
+      "text": "Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1462,
+        "end_char": 1584
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b9c3f29a9379a1a4588fa479",
+      "text": "In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia.",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1585,
+        "end_char": 1766
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_abb3554ddd65562701553119",
+      "text": "The decision to do either should",
+      "evidence_id": "ev_f8692559bc23bef8828b702d",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_f8692559bc23bef8828b702d"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "fb72d96da73c789c8c8b74c96cbf1d0c1fcddb3e88a62137a8a4b25c1c74c79d",
+        "response_sha256": "d09ac7d5cf5ee566307399b20c42e2ab0868ba7400df343be6fae67e3bf879fa",
+        "started_at": "2026-09-28T10:39:29.187549+00:00",
+        "completed_at": "2026-09-28T10:39:29.789900+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1767,
+        "end_char": 1799
+      },
+      "l_node_id": "14",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_f8692559bc23bef8828b702d.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_f8692559bc23bef8828b702d.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_90febbf68e86086cbb2a0098",
+      "text": "Description In this Clinical Practice Update (CPU), we will Best Practice Advice (BPA) guidance on the appropriate management of iron deficiency anemia.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 152
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_821bb3dac0357320098f6fef",
+      "text": "Methods This expert review was commissioned and approved by the AGA Institute Clinical Practice Updates Committee (CPUC) and the AGA Governing Board to provide timely guidance on a topic of high clinical importance to the AGA membership, and underwent internal peer review by the CPUC and external peer review through standard procedures of Clinical Gastroenterology and Hepatology.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 153,
+        "end_char": 535
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3a0680fd22be74ecf76ad0c2",
+      "text": "These Best Practice Advice (BPA) statements were drawn from a review of the published literature and from expert opinion.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 536,
+        "end_char": 657
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_400f6221bfaed35589da5dc6",
+      "text": "Since systematic reviews were not performed, these BPA statements do not carry formal ratings regarding the quality of evidence or strength of the presented considerations.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 658,
+        "end_char": 830
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0fb626e49c4913192a3e8ede",
+      "text": "BEST PRACTICE ADVICE 1: No single formulation of oral iron has any advantages over any other.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 831,
+        "end_char": 924
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ed2bf0a409e21ed0042bf79a",
+      "text": "Ferrous sulfate is preferred as the least expensive iron formulation.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 925,
+        "end_char": 994
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_210284c0a6e6ae79dae407c9",
+      "text": "BEST PRACTICE ADVICE 2: Give oral iron once a day at most.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 995,
+        "end_char": 1053
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_705782b283cc338d31849a73",
+      "text": "Every-other-day iron dosing may be better tolerated for some patients with similar or equal rates of iron absorption as daily dosing.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1054,
+        "end_char": 1187
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_56c4011df0e2663a374b10e3",
+      "text": "BEST PRACTICE ADVICE 3: Add vitamin C to oral iron supplementation to improve absorption.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1188,
+        "end_char": 1277
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_cd54e899fec57619d2de0b43",
+      "text": "BEST PRACTICE ADVICE 4: Intravenous iron should be used if the patient does not tolerate oral iron, ferritin levels do not improve with a trial of oral iron, or the patient has a condition in which oral iron is not likely to be absorbed.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1278,
+        "end_char": 1515
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_17077a52008c77b0771dbb3e",
+      "text": "BEST PRACTICE ADVICE 5: Intravenous iron formulations that can replace iron deficits with 1 or 2 infusions are preferred over those that require more than 2 infusions.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1516,
+        "end_char": 1683
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_29fd4970cae437c6892a8d00",
+      "text": "BEST PRACTICE ADVICE 6: All intravenous iron formulations have similar risks; true anaphylaxis is very rare.",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1684,
+        "end_char": 1792
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_60959e387d80991626ca1cd1",
+      "text": "The",
+      "evidence_id": "ev_0fe36806b272f74dad1e6a82",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0fe36806b272f74dad1e6a82"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "e9da4ca1202f756c803abb746054e1768c85cb0bd770b5bf216e1cf942839d8a",
+        "response_sha256": "457965e1cc5cb2b46bfd38d1ed93c53afaef036b37fa44a4279e3e996871ecfa",
+        "started_at": "2026-09-28T10:39:29.802375+00:00",
+        "completed_at": "2026-09-28T10:39:30.454576+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1793,
+        "end_char": 1796
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0fe36806b272f74dad1e6a82.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0fe36806b272f74dad1e6a82.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8129f8a0119337fbb4f87575",
+      "text": "Iron deficiency anemia is often attributed to menstrual blood loss in premenopausal women.",
+      "evidence_id": "ev_1710c9c236b401bd32cc6893",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1710c9c236b401bd32cc6893"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "dc856f2412d67fc135bed575e557f5843abc87a5c0b886a017c2353d6d1302c8",
+        "response_sha256": "544bed0078683941a795d5b9f7e4a4a0aa16790a3c455949f3dcf0a80bec83b5",
+        "started_at": "2026-09-28T10:39:30.460012+00:00",
+        "completed_at": "2026-09-28T10:39:31.013621+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 90
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1710c9c236b401bd32cc6893.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1710c9c236b401bd32cc6893.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8afca043d194b5639c54284c",
+      "text": "The aims of this study were to determine the diagnostic yield of endoscopy and to evaluate the clinical outcome in these women.",
+      "evidence_id": "ev_1710c9c236b401bd32cc6893",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1710c9c236b401bd32cc6893"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "dc856f2412d67fc135bed575e557f5843abc87a5c0b886a017c2353d6d1302c8",
+        "response_sha256": "544bed0078683941a795d5b9f7e4a4a0aa16790a3c455949f3dcf0a80bec83b5",
+        "started_at": "2026-09-28T10:39:30.460012+00:00",
+        "completed_at": "2026-09-28T10:39:31.013621+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 91,
+        "end_char": 218
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1710c9c236b401bd32cc6893.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1710c9c236b401bd32cc6893.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_93efa4b3d39b9522e8ed0568",
+      "text": "Endoscopy yields important findings in premenopausal women with iron deficiency anemia, which should not be attributed solely to menstrual blood loss.",
+      "evidence_id": "ev_da301dd7cd0e59107a0a7407",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_da301dd7cd0e59107a0a7407"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "7b62cadde4868ce8305ac42edb966d6cc0a9926e83d55b1cd6f315961df6b454",
+        "response_sha256": "7b62cadde4868ce8305ac42edb966d6cc0a9926e83d55b1cd6f315961df6b454",
+        "started_at": "2026-09-28T10:39:31.017517+00:00",
+        "completed_at": "2026-09-28T10:39:31.544629+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 150
+      },
+      "l_node_id": "0",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_da301dd7cd0e59107a0a7407.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_da301dd7cd0e59107a0a7407.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b16850bb42eb4beafe183bf9",
+      "text": "Iron deficiency anaemia (IDA) is the most common form of anaemia worldwide.",
+      "evidence_id": "ev_bf3e5b4dad4595e0736e7d05",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bf3e5b4dad4595e0736e7d05"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5497f07a06be10833f7e4e81caa641d86ed30274a9085dba6a4500bdbac586c8",
+        "response_sha256": "d19e32e4bdd40f834881c64deeae34f21d55d980b3a5d5d33a3d86849b48fba2",
+        "started_at": "2026-09-28T10:39:31.554057+00:00",
+        "completed_at": "2026-09-28T10:39:32.325214+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 75
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bf3e5b4dad4595e0736e7d05.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bf3e5b4dad4595e0736e7d05.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c0a00a3c2c1abdfe336b051f",
+      "text": "In men and postmenopausal women the commonest cause of IDA is blood loss from lesions in the gastrointestinal tract, making it a common cause of referral to gastroenterologists.",
+      "evidence_id": "ev_bf3e5b4dad4595e0736e7d05",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bf3e5b4dad4595e0736e7d05"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5497f07a06be10833f7e4e81caa641d86ed30274a9085dba6a4500bdbac586c8",
+        "response_sha256": "d19e32e4bdd40f834881c64deeae34f21d55d980b3a5d5d33a3d86849b48fba2",
+        "started_at": "2026-09-28T10:39:31.554057+00:00",
+        "completed_at": "2026-09-28T10:39:32.325214+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 76,
+        "end_char": 253
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bf3e5b4dad4595e0736e7d05.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bf3e5b4dad4595e0736e7d05.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3125e57780dcd47deb96f12f",
+      "text": "Causes of IDA relate either to blood loss or iron malabsorption.",
+      "evidence_id": "ev_bf3e5b4dad4595e0736e7d05",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bf3e5b4dad4595e0736e7d05"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5497f07a06be10833f7e4e81caa641d86ed30274a9085dba6a4500bdbac586c8",
+        "response_sha256": "d19e32e4bdd40f834881c64deeae34f21d55d980b3a5d5d33a3d86849b48fba2",
+        "started_at": "2026-09-28T10:39:31.554057+00:00",
+        "completed_at": "2026-09-28T10:39:32.325214+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 254,
+        "end_char": 318
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bf3e5b4dad4595e0736e7d05.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bf3e5b4dad4595e0736e7d05.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_533a247573d4b9f53df7ad0a",
+      "text": "After confirmation with laboratory tests, gastrointestinal evaluation is almost always indicated to exclude gastrointestinal malignancy.",
+      "evidence_id": "ev_bf3e5b4dad4595e0736e7d05",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bf3e5b4dad4595e0736e7d05"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5497f07a06be10833f7e4e81caa641d86ed30274a9085dba6a4500bdbac586c8",
+        "response_sha256": "d19e32e4bdd40f834881c64deeae34f21d55d980b3a5d5d33a3d86849b48fba2",
+        "started_at": "2026-09-28T10:39:31.554057+00:00",
+        "completed_at": "2026-09-28T10:39:32.325214+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 319,
+        "end_char": 455
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bf3e5b4dad4595e0736e7d05.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bf3e5b4dad4595e0736e7d05.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_db7dc1879daef0007846f5fc",
+      "text": "Specific patient groups such as premenopausal women, patients with low-normal ferritin and iron-deficient patients without anaemia may need an individualized approach.",
+      "evidence_id": "ev_bf3e5b4dad4595e0736e7d05",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bf3e5b4dad4595e0736e7d05"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5497f07a06be10833f7e4e81caa641d86ed30274a9085dba6a4500bdbac586c8",
+        "response_sha256": "d19e32e4bdd40f834881c64deeae34f21d55d980b3a5d5d33a3d86849b48fba2",
+        "started_at": "2026-09-28T10:39:31.554057+00:00",
+        "completed_at": "2026-09-28T10:39:32.325214+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 456,
+        "end_char": 623
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bf3e5b4dad4595e0736e7d05.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bf3e5b4dad4595e0736e7d05.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0058bc72d8e5f3c0bffcc8bd",
+      "text": "A small proportion of patients have recurrent or persistent IDA despite negative standard endoscopies.",
+      "evidence_id": "ev_bf3e5b4dad4595e0736e7d05",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bf3e5b4dad4595e0736e7d05"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5497f07a06be10833f7e4e81caa641d86ed30274a9085dba6a4500bdbac586c8",
+        "response_sha256": "d19e32e4bdd40f834881c64deeae34f21d55d980b3a5d5d33a3d86849b48fba2",
+        "started_at": "2026-09-28T10:39:31.554057+00:00",
+        "completed_at": "2026-09-28T10:39:32.325214+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 624,
+        "end_char": 726
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bf3e5b4dad4595e0736e7d05.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bf3e5b4dad4595e0736e7d05.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1028032d88d004574dda6c41",
+      "text": "These patients with obscure gastrointestinal bleeding usually require evaluation of the small bowel with capsule endoscopy or double balloon enteroscopy.",
+      "evidence_id": "ev_bf3e5b4dad4595e0736e7d05",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bf3e5b4dad4595e0736e7d05"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5497f07a06be10833f7e4e81caa641d86ed30274a9085dba6a4500bdbac586c8",
+        "response_sha256": "d19e32e4bdd40f834881c64deeae34f21d55d980b3a5d5d33a3d86849b48fba2",
+        "started_at": "2026-09-28T10:39:31.554057+00:00",
+        "completed_at": "2026-09-28T10:39:32.325214+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 727,
+        "end_char": 880
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bf3e5b4dad4595e0736e7d05.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bf3e5b4dad4595e0736e7d05.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b7ffe080fa81eb36a5852c2a",
+      "text": "Treatment should involve prompt iron replacement plus diagnostic steps directed towards correcting the underlying cause of IDA.",
+      "evidence_id": "ev_bf3e5b4dad4595e0736e7d05",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bf3e5b4dad4595e0736e7d05"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5497f07a06be10833f7e4e81caa641d86ed30274a9085dba6a4500bdbac586c8",
+        "response_sha256": "d19e32e4bdd40f834881c64deeae34f21d55d980b3a5d5d33a3d86849b48fba2",
+        "started_at": "2026-09-28T10:39:31.554057+00:00",
+        "completed_at": "2026-09-28T10:39:32.325214+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 881,
+        "end_char": 1008
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bf3e5b4dad4595e0736e7d05.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bf3e5b4dad4595e0736e7d05.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_34951b021bc593dfe30523d9",
+      "text": "Oral iron replacement is cheap and effective, but parenteral (intravenous) therapy may be required due to intolerance, noncompliance or treatment failure with oral therapy.",
+      "evidence_id": "ev_bf3e5b4dad4595e0736e7d05",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_bf3e5b4dad4595e0736e7d05"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-233_104-e2e-validation20_seed42_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "5497f07a06be10833f7e4e81caa641d86ed30274a9085dba6a4500bdbac586c8",
+        "response_sha256": "d19e32e4bdd40f834881c64deeae34f21d55d980b3a5d5d33a3d86849b48fba2",
+        "started_at": "2026-09-28T10:39:31.554057+00:00",
+        "completed_at": "2026-09-28T10:39:32.325214+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1009,
+        "end_char": 1181
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_bf3e5b4dad4595e0736e7d05.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_bf3e5b4dad4595e0736e7d05.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_a42130196aeb3afc2338155f",
+      "text": "In a 29-year-old woman the following parameters are found in the course of a routine blood test: Hb 11.5 g/dL, MCV 70 fl, MCH 28 pg, Ferritin 10 ng/mL, leukocytes 5,200/mm3, platelets 335,000/mm3.",
+      "evidence_id": null,
+      "clinical_case_id": "233_104",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:30.842436+00:00",
+        "completed_at": "2026-10-03T19:30:31.233891+00:00",
+        "elapsed_seconds": 0.391,
+        "input_sha256": "a8a55d346358e9fc505815097a5694b32f89620a0ae1a85b47ad80606aba7bbd",
+        "response_sha256": "f2261843240774c0f279c7411fb46f1dd424b32b2d0dcb5a8d26090a49027daf",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 196
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_1e867fb6cdc937e93bfd09a1",
+      "text": "Physical examination is normal.",
+      "evidence_id": null,
+      "clinical_case_id": "233_104",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:30.842436+00:00",
+        "completed_at": "2026-10-03T19:30:31.233891+00:00",
+        "elapsed_seconds": 0.391,
+        "input_sha256": "a8a55d346358e9fc505815097a5694b32f89620a0ae1a85b47ad80606aba7bbd",
+        "response_sha256": "f2261843240774c0f279c7411fb46f1dd424b32b2d0dcb5a8d26090a49027daf",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 197,
+        "end_char": 228
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

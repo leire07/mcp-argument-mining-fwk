@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "casimedicos-121_114-e2e-validation20_seed42_20260928",
+  "run_kind": "segmentation",
+  "dataset_version": "HiTZ/casimedicos-arg:en",
+  "dataset_name": null,
+  "dataset_split": null,
+  "evaluation_reference": "unannotated",
+  "gold_version": null,
+  "random_seed": 42,
+  "timestamp": "2026-09-28T10:37:57.969525+00:00",
+  "input_kind": {
+    "segmentation": "raw_evidence"
+  },
+  "modules": {
+    "segmentation": {
+      "module_id": "DSG",
+      "stage": "segmentation",
+      "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "segmenter-01",
+      "endpoint_status": "operational",
+      "endpoint_checked_at": "2026-09-10",
+      "version": "public-service-unreported",
+      "model": "spacy/en_core_web_sm@3.7.1",
+      "model_revision": null,
+      "repository": "https://github.com/arg-tech/default_segmenter",
+      "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+      "config": {}
+    }
+  },
+  "pair_generation": null,
+  "outputs": {
+    "argument_spans": "argument_spans.json",
+    "l_nodes": "l_nodes.json",
+    "evidence": "evidence.json",
+    "module_runs": "module_runs.json",
+    "raw": "segmentation/raw/"
+  },
+  "status": "completed",
+  "error": null,
+  "hardware": {},
+  "container": {},
+  "execution_seconds": null
+}

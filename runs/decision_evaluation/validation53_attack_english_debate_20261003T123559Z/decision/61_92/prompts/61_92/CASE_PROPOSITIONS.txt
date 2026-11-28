@@ -1,0 +1,43 @@
+CLINICAL CASE:
+A 30-year-old man suffers fall from a standing height of 2 meters.
+On arrival at the ER, he is cyo, catheterized with clear urine.
+He shows swelling of the left heel, as well as mild tingling in the anterior aspect of the right thigh and scrotum, and dysesthesia in both feet.
+The patient says goodbye to the stretcher-bearer with a handshake, with a simultaneous pat on the shoulder.
+Rotation of the MMII on the stretcher grasped by the ankles is painless and compression of the pelvis is asymptomatic.
+
+QUESTION:
+Next:
+
+OPTIONS:
+1- We will sit him on the stretcher to be able to explore the cervical spine.
+2- We will refer to Rx to perform lower extremities study.
+3- Palpate the abdomen and rotate it en bloc to palpate the thoracolumbar spine.
+4- Place a cervical collar and refer to radiology for cervical spine and lower extremity imaging.
+5- We will request an abdominal echo.
+
+CONDITION: CASE_PROPOSITIONS
+ADDITIONAL MATERIAL:
+PROPOSITIONS:
+[P001] proposition_id=cl_426ce352b53c53a7f778b41f; text=Among the study sample, 151 (1.7%) had important C-spine injury.
+[P002] proposition_id=cl_7eac77887276049eb816f697; text=The resultant model and final Canadian C-Spine Rule comprises 3 main questions: (1) is there any high-risk factor present that mandates radiography (ie, age >/=65 years, dangerous mechanism, or paresthesias in extremities)?
+[P003] proposition_id=cl_64745a9aaeba1387e04a10ad; text=(2) is there any low-risk factor present that allows safe assessment of range of motion (ie, simple rear-end motor vehicle collision, sitting position in ED, ambulatory at any time since injury, delayed onset of neck pain, or absence of midline C-spine tenderness)?
+[P004] proposition_id=cl_a6a10b2d741cc59a93a755e4; text=and (3) is the patient able to actively rotate neck 45 degrees to the left and right?
+[P005] proposition_id=cl_687d04b7316009b047e02255; text=By cross-validation, this rule had 100% sensitivity (95% confidence interval
+[P006] proposition_id=cl_f441d49a8ed3640593385c9e; text=[CI], 98%-100%) and 42.5% specificity (95% CI, 40%-44%) for identifying 151 clinically important C-spine injuries.
+[P007] proposition_id=cl_c7798d17cd4fc31946994072; text=The potential radiography ordering rate would be 58.2%.
+[P008] proposition_id=cl_96d4d0b610806a819d1aa75e; text=We included 15 studies of modest methodologic quality.
+[P009] proposition_id=cl_c82f617c2541ecee84811a9b; text=For the Canadian C-spine rule, sensitivity ranged from 0.90 to 1.00 and specificity ranged from 0.01 to 0.77.
+[P010] proposition_id=cl_7c7e9aecef08fae778f8301a; text=For NEXUS, sensitivity ranged from 0.83 to 1.00 and specificity ranged from 0.02 to 0.46.
+[P011] proposition_id=cl_7382c20d3b34c9ccc6ae4223; text=One study directly compared the accuracy of these 2 rules using the same cohort and found that the Canadian C-spine rule had better accuracy.
+[P012] proposition_id=cl_44dac7ea9ea62f11bd72171d; text=For both rules, a negative test was more informative for reducing the probability of a clinically important cervical spine injury.
+[P013] proposition_id=cl_abe84bd3ea32af5197b35670; text=35 articles comprising 70000 patients for NEXUS and 33000 patients for CCR were included in this review.
+[P014] proposition_id=cl_76165ec54e1a22b69e594b0c; text=NEXUS and CCR were evaluated to have a sensitivity of 0.94 (95% confidence interval (CI): 0.88 to 0.98) and 1.00 (95% CI: 0.98 to 1.00) in the detection of any CSI and 0.95 (95% CI: 0.89 to 0.98) and 1.00 (95% CI: 0.95 to 1.00) in the detection of clinically important CSI.
+[P015] proposition_id=cl_3a63a10dc98c5f32e3262d48; text=The area under the curve (AUC) of NEXUS and CCR was 0.85 and 0.97 for any CSI and 0.78 (95% CI: 0.74 to 0.81) and 0.94 (95% CI: 0.91 to 0.96) for clinically important CSI.
+[P016] proposition_id=cl_76bdd80692a800a0650227c8; text=We have derived the Canadian C-Spine Rule, a highly sensitive decision rule for use of C-spine radiography in alert and stable trauma patients.
+[P017] proposition_id=cl_a498ca38246e5b4e79298fbe; text=If prospectively validated in other cohorts, this rule has the potential to significantly reduce practice variation and inefficiency in ED use of C-spine radiography.
+[P018] proposition_id=cl_e7200a86c5894f32c3a50f6c; text=There is uncertainty about the optimal approach to screen for clinically important cervical spine (C-spine) injury following blunt trauma.
+[P019] proposition_id=cl_f6fee257d8d3378ae2fbe9a2; text=We conducted a systematic review to investigate the diagnostic accuracy of the Canadian C-spine rule and the National Emergency X-Radiography Utilization Study (NEXUS) criteria, 2 rules that are available to assist emergency physicians to assess the need for cervical spine imaging.
+[P020] proposition_id=cl_d018fc6fc1e8e255a5dfd97c; text=Our study demonstrates that both NEXUS and CCR can be used in ruling out patients with low risk of CSI, and CCR was shown to have superior performance.
+[P021] proposition_id=cl_ab6814ee9df2b9426216f586; text=Even though these tools have low specificity, their application can still greatly reduce the number of radiographic imaging performed in emergency departments.
+
+Select the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.

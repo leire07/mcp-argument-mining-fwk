@@ -1,0 +1,390 @@
+{
+  "fatal_errors": [
+    {
+      "case_id": "254_89",
+      "stage": "packaging_after_empty_argument_mining",
+      "condition": null,
+      "error_type": "missing_argument_mining_module_runs",
+      "fatal": true,
+      "error": "Retrieval returned zero EvidenceRecords; frozen argument mining produced empty outputs without segmentation/module_runs.json, so packaging failed.",
+      "run_dir": "runs/254_89/validation55_frozen_20260928"
+    },
+    {
+      "case_id": "337_31",
+      "stage": "argument_mining_output_finalization",
+      "condition": null,
+      "error_type": "execution_interrupted_missing_module_runs",
+      "fatal": true,
+      "error": "Execution was interrupted before required segmentation/propositionalisation module_runs.json files and packaged run_summary.json were written; no retry was performed.",
+      "run_dir": "runs/337_31/validation55_frozen_20260928"
+    }
+  ],
+  "partial_pipeline_errors": [
+    {
+      "case_id": "320_142",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "literature_agent",
+      "error_type": "external_http_503",
+      "error": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28CPPD+versus+gout+allopurinol+urate+lowering+therapy+review%29+AND+PUB_TYPE%3Areview&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+      "run_dir": "runs/320_142/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "16_131",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "external_http_503",
+      "error": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22cutaneous+porphyria+photosensitive+blistering+disorders%22+AND+PUB_TYPE%3Aguideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+      "run_dir": "runs/16_131/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "16_131",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "external_http_503",
+      "error": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22porphyria+cutanea+tarda%22+AND+TITLE_ABS%3A%28diagnosis+OR+clinical+features+OR+hepatitis+C+OR+alcohol%29+AND+PUB_TYPE%3Aguideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+      "run_dir": "runs/16_131/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "16_131",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/16_131/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "91_35",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "external_http_503",
+      "error": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28fecal+incontinence+guideline+sphincteroplasty+biofeedback+obstetric+injury%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+      "run_dir": "runs/91_35/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "91_35",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "literature_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/91_35/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "87_54",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/87_54/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "299_104",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "external_http_503",
+      "error": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22skin+and+soft+tissue+infections%22+AND+TITLE_ABS%3Anecrotizing+AND+PUB_TYPE%3Apractice_guideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+      "run_dir": "runs/299_104/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "299_104",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "external_http_503",
+      "error": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22necrotizing+fasciitis%22+AND+PUB_TYPE%3Aguideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+      "run_dir": "runs/299_104/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "299_104",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/299_104/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "460_174",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "external_http_503",
+      "error": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%28adhesive+capsulitis+OR+frozen+shoulder%29+AND+TITLE_ABS%3A%28active+passive+range+of+motion%29+AND+PUB_TYPE%3Aguideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+      "run_dir": "runs/460_174/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "460_174",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "external_http_503",
+      "error": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%28shoulder+pain+stiffness+differential+diagnosis%29+AND+PUB_TYPE%3Aguideline%29+AND+%28PUB_TYPE%3A%22Guideline%22+OR+PUB_TYPE%3A%22Practice+Guideline%22%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+      "run_dir": "runs/460_174/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "460_174",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/460_174/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "235_107",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "literature_agent",
+      "error_type": "external_http_503",
+      "error": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22severe+aplastic+anemia%22+AND+TITLE_ABS%3A%28allogeneic+transplantation+OR+stem+cell+transplantation%29+AND+TITLE_ABS%3A%28immunosuppressive+therapy%29+AND+TITLE_ABS%3A%28older+adults+OR+elderly%29&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+      "run_dir": "runs/235_107/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "235_107",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "literature_agent",
+      "error_type": "external_http_503",
+      "error": "Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22severe+aplastic+anemia%22+AND+TITLE_ABS%3A%28elderly+OR+older+adults%29+AND+TITLE_ABS%3A%28antithymocyte+globulin+OR+ATG%29+AND+TITLE_ABS%3Acyclosporine+AND+TITLE_ABS%3Aoutcomes&format=json&resultType=core&pageSize=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+      "run_dir": "runs/235_107/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "615_118",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "external_http_500",
+      "error": "Server error '500 ' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12991895/fullTextXML'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500",
+      "run_dir": "runs/615_118/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "50_160",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/50_160/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "555_51",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "external_http_500",
+      "error": "Server error '500 ' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3722580/fullTextXML'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500",
+      "run_dir": "runs/555_51/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "531_58",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "literature_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/531_58/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "61_92",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/61_92/validation20_seed42_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "597_180",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/597_180/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "74_63",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/74_63/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "114_96",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/114_96/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "577_105",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "external_http_500",
+      "error": "Server error '500 ' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4139434/fullTextXML'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500",
+      "run_dir": "runs/577_105/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "274_73",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "literature_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/274_73/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "504_87",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/504_87/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "333_90",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/333_90/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "13_150",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/13_150/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "326_173",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/326_173/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "266_138",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/266_138/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "484_175",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/484_175/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "231_180",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/231_180/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "456_200",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/456_200/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "390_188",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/390_188/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "93_31",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "literature_agent",
+      "error_type": "external_http_500",
+      "error": "Server error '500 ' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8564770/fullTextXML'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500",
+      "run_dir": "runs/93_31/validation55_frozen_20260928",
+      "fatal": false
+    },
+    {
+      "case_id": "159_111",
+      "stage": "retrieval",
+      "condition": null,
+      "agent": "guideline_agent",
+      "error_type": "agent_no_evidence_assessment",
+      "error": "El agente terminó sin valorar fragmentos; revisar sus búsquedas y salida",
+      "run_dir": "runs/159_111/validation55_frozen_20260928",
+      "fatal": false
+    }
+  ],
+  "partial_error_counts_by_type": {
+    "external_http_503": 10,
+    "agent_no_evidence_assessment": 22,
+    "external_http_500": 4
+  },
+  "decision_agent_errors": []
+}

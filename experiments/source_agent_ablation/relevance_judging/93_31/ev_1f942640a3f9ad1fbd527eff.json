@@ -1,0 +1,14 @@
+{
+  "case_id": "93_31",
+  "evidence_id": "ev_1f942640a3f9ad1fbd527eff",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 17-year-old boy with Crohn's disease with colonic involvement of 2 years of evolution, in maintenance treatment with azathioprine, consults for the appearance for 5 days of subcutaneous purplish red, hot, painful, bilateral, pretibial localization nodules, associated with an increase in the number of stools and abdominal pain.\n\nClinical question:\nThe most appropriate approach in this case is:\n\nEvidence passage:\nThe inflammatory bowel diseases (IBDs) are systemic conditions that affect not only the gastrointestinal tract but also other parts of the body. The presence of extraintestinal manifestations can significantly impact the quality of life in IBD patients. Peripheral arthritis, episcleritis, and erythema nodosum are frequently associated with active intestinal inflammation and often improve with standard treatment targeting intestinal inflammation. In contrast, anterior uveitis, ankylosing spondylitis, and primary sclerosing cholangitis typically occur independently of disease flares. The incidence of these conditions in individuals with IBD can reach up to 50% of patients over the course of their lifetime. In addition, some advanced therapies utilized for the treatment of IBD potentially result in side effects that may resemble extraintestinal manifestations. This review provides a thorough analysis of the pathophysiology and treatment of extraintestinal manifestations associated with Crohn's disease and ulcerative colitis.\n",
+  "prompt_sha256": "83b935f706501432286a235d9db3186197a9f72d05977d8468928eb17fcb7a7e",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRUMALa2tg8wUjly15lfOUYtdxaV",
+  "timestamp": "2026-10-07T19:21:10.834042+00:00",
+  "elapsed_seconds": 0.863,
+  "gold_opened": false
+}

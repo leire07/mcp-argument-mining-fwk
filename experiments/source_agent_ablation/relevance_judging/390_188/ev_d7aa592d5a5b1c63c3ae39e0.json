@@ -1,0 +1,14 @@
+{
+  "case_id": "390_188",
+  "evidence_id": "ev_d7aa592d5a5b1c63c3ae39e0",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nAn 80-year-old man is brought to the ER by the police to find him at night, on the street, several blocks from his home, somewhat lost.\nHe tells the ER doctor \"I feel fine, I was walking and I got lost\".\nThe examination, by systems, is anodyne.\nWhen asked about his medication, he does not remember.\nHis history includes glipizide, atenolol and acenocoumarol.\nShe has been to the ER 3 times in the last three months for \"dizziness\", low back pain and an INR of 5.\nShe reports independence in basic and instrumental activities of daily living.\nThere is no evidence of family or close friends.\nSeveral references from the social work in the area indicate that she refuses medical or nursing aids or visits.\nIn the physical examination, only temperature of 37.7, BMI of 16, BP of 160/90, HR of 90 and SO2 of 99% stand out.\nHe has global loss of muscle mass.\nHe is dressed in his robe and smells of urine.\nHe refuses to answer Minimental's questions.\nLaboratory tests include 13,000 leukocytes, blood glucose 300, glycosylated hemoglobin 11%, INR 0.9, urine over 50 leukocytes/field, nitrites+ and urine culture > 100,000 Gram negative bacilli.\nHe is admitted to the hospital, receives antibiotics, insulin and restarts acenocoumarol with good evolution.\nHe is stable and wants to go home.\nThe ward nurse says he is unable to self-administer insulin.\n\nClinical question:\nWhich of the following is the next step in determining the patient's safety at home?\n\nEvidence passage:\nremaining significant even after accounting for emotional symptoms. While anxiety and depression are important concurrent factors requiring clinical attention, the fundamental role of cognitive decision-making capacity suggests that interventions targeting judgment enhancement should be considered as a primary approach in suicide prevention efforts for this population. Further research is needed to develop and validate interventions specifically targeting judgment enhancement while concurrently managing emotional symptoms in the context of dementia care.\n",
+  "prompt_sha256": "b5bf04ce6a2d32e8b319bb845b3154cb2641d3496412d4529ce4bf3a6057c804",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "NOT_RELEVANT",
+  "parsed_label": "NOT_RELEVANT",
+  "provider_response_id": "chatcmpl-EWRU8Lfb3LgJwV2DMeOgmTAnWb92C",
+  "timestamp": "2026-10-07T19:20:57.697768+00:00",
+  "elapsed_seconds": 1.92,
+  "gold_opened": false
+}

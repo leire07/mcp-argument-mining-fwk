@@ -1,0 +1,35 @@
+CLINICAL CASE:
+A 46-year-old male parenteral drug user came to the emergency department with fever with chills, mental confusion, diffuse myalgias and intense pain in the left hand of 24 hours of evolution without clear local phlogosis signs.
+She does not refer any traumatic history.
+Examination revealed: temperature 38.9°C, 120 beats per minute, respiratory rate 30/min, blood pressure 90/54 mm Hg.
+Laboratory tests showed leukocytosis with left deviation (25,000 leukocytes/mm3, 80% neutrophils); increased creatinine (1.6 mg/dL) and CK (138 U/L).
+
+QUESTION:
+Among the following, which is the most likely diagnosis:
+
+OPTIONS:
+1- Streptococcal necrotizing fasciitis.
+2- Gangrene due to Clostridium spp.
+3- Mycobacterial cellulitis.
+4- Erysipelas.
+
+CONDITION: CASE_PROPOSITIONS
+ADDITIONAL MATERIAL:
+CLINICAL PROPOSITIONS:
+[CP001] proposition_id=cp_62100e50b45b0624448daafa; text=A 46-year-old male parenteral drug user came to the emergency department with fever with chills, mental confusion, diffuse myalgias and intense pain in the left hand of 24 hours of evolution without clear local phlogosis signs.
+[CP002] proposition_id=cp_96cb79004d694b445308bf2e; text=She does not refer any traumatic history.
+[CP003] proposition_id=cp_4c3acbec611f9598c26394fc; text=Examination revealed: temperature 38.9°C, 120 beats per minute, respiratory rate 30/min, blood pressure 90/54 mm
+[CP004] proposition_id=cp_6018a07eb0db4dba0fbcbe26; text=Hg.
+Laboratory tests showed leukocytosis with left deviation (25,000 leukocytes/mm3, 80% neutrophils); increased creatinine (1.6 mg/dL) and CK (138 U/L).
+
+EXTERNAL PROPOSITIONS:
+[EP001] proposition_id=cl_7c29b27e57f7a149782c6ca0; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Necrotizing fasciitis (NF) is a rare complication of varicella zoster (chicken pox) infection.
+[EP002] proposition_id=cl_8aebae37cb88785ccd20cec1; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Its diagnosis can be delayed or missed, which increases mortality and morbidity, because it initially presents similarly to cellulitis.
+[EP003] proposition_id=cl_8ce0e33dec5695cd098efc7a; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=We present the case of a 5-year-old boy who presented with a swollen leg, the difficulties in the diagnosis of NF, and a review of the literature.
+[EP004] proposition_id=cl_56f966ef9b97d850dd9e089e; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Necrotizing fasciitis complicating varicella zoster in children is associated with 3.4% mortality, although this rises to 13.6% in streptococcal toxic shock syndrome.
+[EP005] proposition_id=cl_1346414b05694aebaf70ce67; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Seventy-one percent of cases are confirmed as being caused by group A β-hemolytic Streptococcus.
+[EP006] proposition_id=cl_6c1dddcef9092185f32b7376; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=The association of NF with chicken pox is discussed along with the difficulties in diagnosis and treatment options.
+[EP007] proposition_id=cl_5cea4576f55ccb94870227e6; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Necrotizing fasciitis is a surgical emergency and should be considered by all emergency department acute care practitioners in cases of varicella in which fever is enduring and swelling or pain is disproportionate.
+[EP008] proposition_id=cl_4e4142a0dc55a4da5f7e0ae9; evidence_id=ev_a0f50cfe1350aaf99d8433f5; text=Because of the difficulty in diagnosis, senior opinion should be sought early.
+
+Select the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4.

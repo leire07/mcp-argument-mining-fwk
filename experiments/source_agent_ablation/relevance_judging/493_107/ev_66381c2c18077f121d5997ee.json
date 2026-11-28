@@ -1,0 +1,14 @@
+{
+  "case_id": "493_107",
+  "evidence_id": "ev_66381c2c18077f121d5997ee",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nAn 18-year-old patient comes to the emergency department with epistaxis of several days' evolution, with no personal or family history of interest.\nOn examination he is afebrile, multiple ecchymoses are observed, no splenomegaly is palpable.\nLaboratory tests: leukocytes 7.2 x103/μL, Hb 12.3 g/dL, platelets 6.0 x103/μL.\nThrombocytopenia is confirmed in the smear, where platelets of increased size are observed.\nCoagulation and biochemistry studies are normal.\n\nClinical question:\nWhat do you consider the most probable diagnosis?\n\nEvidence passage:\nL. pneumophila can lead to complement-mediated destruction of platelets resulting in ITP. Antibodies against L. pneumophila can also cross-react with the enzyme ADAMTS13, inhibiting its function and resulting in TTP and HUS. Additionally, L. pneumophila can infect vascular endothelial cells causing their death and stimulating release of von Willebrand factor (vWF) multimers into the bloodstream, promoting thrombosis and platelet consumption.\n",
+  "prompt_sha256": "88fdece50d216754cc2ca17093cdddb37aa498538c723d7a26aa0db0eaf0a6f6",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "NOT_RELEVANT",
+  "parsed_label": "NOT_RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRaakjkRjrKktQToegHmnoIvXeg",
+  "timestamp": "2026-10-07T19:18:19.256218+00:00",
+  "elapsed_seconds": 0.87,
+  "gold_opened": false
+}

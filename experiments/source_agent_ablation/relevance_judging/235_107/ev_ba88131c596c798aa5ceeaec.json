@@ -1,0 +1,14 @@
+{
+  "case_id": "235_107",
+  "evidence_id": "ev_ba88131c596c798aa5ceeaec",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.\n\nClinical question:\nWhat would be the fundamental therapeutic approach?\n\nEvidence passage:\nAcquired aplastic anemia (AA) is a rare, life-threatening bone marrow failure (BMF) disorder that affects patients of all ages and is caused by lymphocyte destruction of early hematopoietic cells. Diagnosis of AA requires a comprehensive approach with prompt evaluation for inherited and secondary causes of bone marrow aplasia, while providing aggressive supportive care. The choice of frontline therapy is determined by a number of factors including AA severity, age of the patient, donor availability, and access to optimal therapies. For newly diagnosed severe aplastic anemia, bone marrow transplant should be pursued in all pediatric patients and in younger adult patients when a matched sibling donor is available. Frontline therapy in older adult patients and in all patients lacking a matched sibling donor involves immunosuppressive therapy (IST) with horse antithymocyte globulin and cyclosporine A. Recent improvements in upfront therapy include encouraging results with closely matched unrelated donor transplants in younger patients and the emerging benefits of eltrombopag combined with initial IST, with randomized studies underway. In the refractory setting, several therapeutic options exist, with improving outcomes of matched unrelated donor and haploidentical bone marrow transplantation as well as the addition of eltrombopag to the non-transplant AA armamentarium. With the recent appreciation of frequent clonal hematopoiesis in AA patients and with the growing use of next-generation sequencing in the clinic, utmost caution should be exercised in interpreting the significance of somatic mutations in AA. Future longitudinal studies of large numbers of patients are needed to determine the prognostic significance of somatic mutations and to guide optimal surveillance and\n",
+  "prompt_sha256": "0b198d6200f9c6c7b5c68c5e4e3b08a8ec5913ea4a6bc6376631fb2a75a23d8f",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQhIeB0EOuuaAlNCFXqBmXjUrCY",
+  "timestamp": "2026-10-07T19:17:24.166264+00:00",
+  "elapsed_seconds": 0.797,
+  "gold_opened": false
+}

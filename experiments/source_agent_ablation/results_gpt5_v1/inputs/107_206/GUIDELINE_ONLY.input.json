@@ -1,0 +1,27 @@
+{
+  "ablation_condition": "GUIDELINE_ONLY",
+  "decision_input": {
+    "case_id": "107_206",
+    "clinical_case": "An 8-year-old girl (index case) is clinically diagnosed as having neurofibromatosis type 1 (NF1) or Von Recklinghausen's disease with multiple neurofibromas, café-au-lait spots, and Lisch nodules.\nHer father (not diagnosed with NF1) died in a traffic accident at the age of 38 years.\nOn examination, the mother presents two café-au-lait spots and attends the genetic counseling consultation with her new partner where a preimplantation genetic diagnosis (PGD) is proposed.",
+    "question": "Is PGD indicated in this case?",
+    "options": [
+      "1- Yes, as the mother has 2 café-au-lait spots, she is a carrier and PGD is indicated with these data.",
+      "2- It is indicated after detection of the causative mutation in the index case and eventually in his mother.",
+      "3- It is not indicated because NF1 responds to mutations in the neurofibromin gene (17q11.2), with recessive inheritance.",
+      "4- No, two café-au-lait spots are not diagnostic and your new partner is very unlikely to be a carrier (NF1 is a rare disease).",
+      "5- With these data, PGD is indicated, consisting of selecting embryos in vitro, to implant in the maternal uterus those without the mutation."
+    ],
+    "condition": "CASE_EVIDENCE",
+    "condition_context": "EXTERNAL EVIDENCE:\n[E001] evidence_id=ev_3051fc1824f709459acd49e0\nTitle: Preimplantation Genetic Testing: ACOG Committee Opinion, Number 799.\nPassage: Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus. Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used. Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible. Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities. Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients. It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed. Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders. An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy. The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic\nSource: europe_pmc; document_id=PMID:32080053; url=https://europepmc.org/article/MED/32080053",
+    "input_artifacts": {
+      "case": "f0b1b7a2f4760ff2b0a4210cd519245c2c6b52de3294f0df73776c477e33c74e",
+      "frozen_evidence_file": "39be575ac33358ac34d5193dbe201ba561c6135fc2cf2c85fb8974864ae76457",
+      "evidence_subset": "aecaaa39d49fcca3e70b33724f284d95a27375f463b6bc42e83474e9856ab040"
+    }
+  },
+  "num_evidence_records": 1,
+  "included_evidence_ids": [
+    "ev_3051fc1824f709459acd49e0"
+  ],
+  "frozen_evidence_path": "runs/107_206/case_centred_final_v1/03_evidence_records.json"
+}

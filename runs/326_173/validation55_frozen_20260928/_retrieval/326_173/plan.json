@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "High-voltage electrical burn injury to the hand/upper extremity",
+    "Acute vascular compromise after electrical burn: pallor and absent radial/ulnar pulses",
+    "Flexion contracture suggesting compartment syndrome/eschar constriction",
+    "Emergency surgical decompression measures in burn-related ischemia",
+    "Role of escharotomy/fasciotomy versus pressure monitoring or regional block"
+  ],
+  "rationale": "The question asks for the urgent invasive intervention in a patient with high-voltage electrical burn and signs of acute ischemia/compartment compromise of the hand. Evidence is needed from burn and trauma guidelines plus clinical literature on indications for emergent escharotomy/fasciotomy in electrical injuries with absent pulses and contracture. Both guideline and literature searches are complementary because guidelines provide recommended emergency management thresholds, while studies/reviews clarify presentation and operative indications in electrical hand burns.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations for emergency management of high-voltage electrical burns with vascular compromise or compartment syndrome of the extremity, including indications for escharotomy or fasciotomy.",
+      "queries": [
+        "electrical burn extremity vascular compromise escharotomy guideline",
+        "burn hand absent pulse escharotomy fasciotomy recommendations",
+        "high voltage electrical injury compartment syndrome burn surgery guideline",
+        "circumferential burn ischemia absent pulses emergency escharotomy"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and clinical studies on acute compartment syndrome and ischemia in electrical burns of the upper extremity, focusing on emergency decompression procedures and outcomes.",
+      "queries": [
+        "high voltage electrical burn hand compartment syndrome escharotomy",
+        "electrical injury upper extremity absent pulses fasciotomy review",
+        "burn-induced compartment syndrome hand ischemia emergency decompression",
+        "electrical burn vascular compromise extremity management review"
+      ]
+    }
+  ]
+}

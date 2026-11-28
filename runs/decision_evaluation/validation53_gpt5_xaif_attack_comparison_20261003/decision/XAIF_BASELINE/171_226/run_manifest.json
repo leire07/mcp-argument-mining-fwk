@@ -1,0 +1,38 @@
+{
+  "run_id": "gpt5-xaif-attack-comparison-xaif_baseline-171_226",
+  "timestamp": "2026-10-03T17:48:38.850730+00:00",
+  "model": "gpt-5",
+  "parameters": {
+    "temperature": 0.0,
+    "structured_output": true
+  },
+  "conditions": [
+    "CASE_XAIF"
+  ],
+  "cases": [
+    {
+      "case_id": "171_226",
+      "run_dir": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\171_226\\validation55_frozen_20260928"
+    }
+  ],
+  "gold_loaded_after_predictions": true,
+  "all_prompt_audits_passed": true,
+  "prompt_audits": [
+    {
+      "case_id": "171_226",
+      "condition": "CASE_XAIF",
+      "forbidden_fields_found": [],
+      "forbidden_markers_found": [],
+      "options_present": true,
+      "evidence_present": false,
+      "propositions_present": false,
+      "argument_graph_present": true,
+      "passed": true,
+      "details": {
+        "expected_evidence": false,
+        "expected_propositions": false,
+        "expected_argument_graph": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "320_142",
+  "evidence_id": "ev_a52fed9064dda42a299ccb29",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 40-year-old man, with no history of interest, presents with acute arthritis of the right knee of 5 days of evolution as well as fever up to 37.7°C.\nHe has no history of trauma.\nHe presented with joint effusion, warmth on palpation and functional limitation due to pain.\nDiagnostic arthrocentesis was performed and showed 30000 cels/microliter with predominance of neutrophils.\nPolarized light examination revealed rhomboidal and cylindrical crystals with weakly positive birefringence.\nOn plain radiograph of the knee, radiodense deposits are found in the external meniscus of the knee.\n\nClinical question:\nMark the FALSE answer:\n\nEvidence passage:\nA retrospective study included patients diagnosed with concomitant septic and crystal-induced arthritis confirmed by positive bacterial culture and intracellular crystals in synovial fluid of the same joint, from January 1, 2015, to July 31 ,2024.\n",
+  "prompt_sha256": "45f2228e5cd30767d6c56b5e991f2c2f5c22e666962c79c0c2329735179f8109",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQ5CTvRk755DRD9gGKBPKuQB4Tl",
+  "timestamp": "2026-10-07T19:16:45.891282+00:00",
+  "elapsed_seconds": 0.717,
+  "gold_opened": false
+}

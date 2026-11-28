@@ -1,0 +1,14 @@
+{
+  "case_id": "175_53",
+  "evidence_id": "ev_22eb7d0866712ab05544682f",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n71-year-old male, retired waiter, non-smoker, who consults for nocturnal snoring.\nThe patient has a body mass index of 31.5 kg/m2 and reports mild postprandial daytime sleepiness (Epworth Sleepiness Scale of 3) with no other relevant symptoms, signs or clinical history.\nThe apnea-hypopnea index obtained in the polysomnography was 18.\n\nClinical question:\nWith these data, what is the most appropriate measure to adopt in this patient?\n\nEvidence passage:\nTherapy with CPAP plus usual care, as compared with usual care alone, did not prevent cardiovascular events in patients with moderate-to-severe obstructive sleep apnea and established cardiovascular disease. (Funded by the National Health and Medical Research Council of Australia and others; SAVE ClinicalTrials.gov number, NCT00738179 ; Australian New Zealand Clinical Trials Registry number, ACTRN12608000409370 .).\n",
+  "prompt_sha256": "e3692532b9941dc260b7af5cf15a231cb3e97fefde4eea0537710e9b75758bd1",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRSHSi24jLUHarI0WMzecAOXbESQ",
+  "timestamp": "2026-10-07T19:19:02.350229+00:00",
+  "elapsed_seconds": 0.893,
+  "gold_opened": false
+}

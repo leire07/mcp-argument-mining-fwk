@@ -1,0 +1,14 @@
+{
+  "case_id": "615_118",
+  "evidence_id": "ev_533549d8ba31bc123b566a03",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 41-year-old male consults for gonalgia of several days' evolution.\nDuring the examination, the Thessaly test is performed (pain with internal and external rotation movements with the knee flexed), which is positive.\n\nClinical question:\nWhich of the following lesions is more probable?\n\nEvidence passage:\nThe Thessaly test had a sensitivity of 0.66, a specificity of 0.39 and a diagnostic accuracy of 54% when utilised by primary care clinicians. This compared with a sensitivity of 0.62, a specificity of 0.55 and diagnostic accuracy of 59% when used by musculoskeletal clinicians. The diagnostics accuracy of the other tests when used by primary care clinicians was 54% for McMurray's test, 53% for Apley's test, 54% for the joint line tenderness test and 55% for clinical history. For primary care clinicians, age and past history of osteoarthritis were both significant predictors of MRI diagnosis of meniscal tears. For musculoskeletal clinicians age and a positive diagnosis of meniscal tears on clinical history taking were significant predictors of MRI diagnosis. No physical tests were significant predictors of MRI diagnosis in our multivariate models. The specificity of MRI diagnosis was tested in subgroup of patients who went on to have a knee arthroscopy and was found to be low [0.53 (95% confidence interval 0.28 to 0.77)], although the sensitivity was 1.0.\n",
+  "prompt_sha256": "c55b5a165789a4f99343504df272319e26433e785d9cf6b13de2b435a7d42b43",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQlgKE3BJRP4y2erLxbrETND9I1",
+  "timestamp": "2026-10-07T19:17:28.280381+00:00",
+  "elapsed_seconds": 0.727,
+  "gold_opened": false
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "555_51",
+  "evidence_id": "ev_e2b90a798d449bf6452131a4",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\n55-year-old woman with type 1 diabetes diagnosed at age 15 years who refers nausea and abdominal distention, especially after meals.\nEvaluation is consistent with diabetic gastroparesis.\n\nClinical question:\nWhich of the following medications would be the most appropriate treatment to improve her symptoms:\n\nEvidence passage:\nTwo hundred and five subjects were randomized to receive placebo (n = 103) or MNS (n = 102). Overall, the MNS group did not experience a significant reduction in symptoms compared with the placebo group from baseline to Week 4 (P = .881). However, subjects with moderate-to-severe symptoms at baseline had a significant treatment effect from Weeks 1 to 3 (P < .05) and experienced a significant reduction in nausea and upper abdominal pain for all 4 weeks versus placebo (P < .05). Treatment-emergent adverse events were primarily mild to moderate with headache and abdominal pain reported most frequently.\n",
+  "prompt_sha256": "158e37aef78130cc335c0e66ce8bc3436ad98ac7a37262b9d859d3f02e164c79",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "NOT_RELEVANT",
+  "parsed_label": "NOT_RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRAYZkVwthq3XSqh3Fnp6xHHMH4",
+  "timestamp": "2026-10-07T19:17:54.361819+00:00",
+  "elapsed_seconds": 2.591,
+  "gold_opened": false
+}

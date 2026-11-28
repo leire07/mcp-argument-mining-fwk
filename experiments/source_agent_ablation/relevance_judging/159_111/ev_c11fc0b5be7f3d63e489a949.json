@@ -1,0 +1,14 @@
+{
+  "case_id": "159_111",
+  "evidence_id": "ev_c11fc0b5be7f3d63e489a949",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 45-year-old male patient with a history of uric lithiasis with repeated expulsive nephritic colic for 25 years, comes to the ED referring palpitations and intense right lumbar pain since 2 hours before.\nUrinalysis showed a pH of 5.5 and leukocyturia without proteinuria.\nThe ECG confirms a previously unknown atrial fibrillation.\nBlood biochemistry shows a creatinine of 0.9mg/dl, a calcium of 11mg/dl and an LDH of 950 U/l.\n\nClinical question:\nWhat is the most useful diagnostic maneuver to perform?\n\nEvidence passage:\nin 3, renal carcinoma, digitalis intoxication, and suspected endocarditis in one patient each, and an acute abdomen in 3. Time from admission to definitive CT diagnosis ranged from 24 hours to 6 days. Three patients were treated with intravenous heparin and another with a combination of i.v. heparin and renal intra-arterial urokinase infusion with, in the latter case, no recovery of function of the affected kidney. With the exception of this one patient (with a contralateral contracted kidney) who required maintenance dialysis, in all other cases serum creatinine levels remained unchanged or reverted to the baseline mean of 1.1 mg/dl (0.9-1.2). Conclusions Acute renal infarction is not as rare as previously assumed. The entity is often misdiagnosed. Unilateral flank pain in a patient with an increased risk for thromboembolism should raise the suspicion of renal infarction. In such a setting, hematuria, leucocytosis and an elevated LDH level are strongly supportive of the diagnosis.\n",
+  "prompt_sha256": "77257a8bfa8822e0f60182497520728abcb0ada19ea74a036c398cc50ed3bcc2",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRUST1eev7CsFDlsHgasf4vC0rWG",
+  "timestamp": "2026-10-07T19:21:17.610824+00:00",
+  "elapsed_seconds": 0.996,
+  "gold_opened": false
+}

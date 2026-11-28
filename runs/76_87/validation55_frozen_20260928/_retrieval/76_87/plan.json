@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Severe hyperglycemia with altered mental status in an older adult with type 2 diabetes",
+    "Dehydration, hypotension, polyuria and polydipsia suggesting hyperosmolar state",
+    "Possible precipitating infection (fever, dysuria, leukocytosis)",
+    "Differential diagnosis between hyperosmolar hyperglycemic state and diabetic ketoacidosis",
+    "Renal dysfunction associated with hyperglycemic emergency"
+  ],
+  "rationale": "The question asks for the most likely diagnosis in a classic hyperglycemic emergency presentation. Evidence from clinical guidelines and reviews is complementary: guidelines define diagnostic criteria for hyperosmolar hyperglycemic state versus diabetic ketoacidosis, while reviews and primary literature describe distinguishing clinical and laboratory features in older adults with type 2 diabetes and infection-triggered presentations.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify diagnostic criteria and distinguishing features of hyperosmolar hyperglycemic state versus diabetic ketoacidosis in adults with severe hyperglycemia and altered consciousness.",
+      "queries": [
+        "hyperosmolar hyperglycemic state diagnostic criteria guideline",
+        "ADA guideline hyperosmolar hyperglycemic state vs diabetic ketoacidosis",
+        "adult hyperglycemic crises diagnosis HHS DKA guideline",
+        "Endocrine Society hyperglycemic emergencies guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews or studies describing clinical presentation, precipitating factors, and differentiation of hyperosmolar hyperglycemic state from diabetic ketoacidosis in elderly patients with type 2 diabetes.",
+      "queries": [
+        "hyperosmolar hyperglycemic state clinical features review",
+        "HHS versus diabetic ketoacidosis elderly type 2 diabetes",
+        "infection precipitating hyperosmolar hyperglycemic state review",
+        "altered mental status severe hyperglycemia hyperosmolar state review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "235_107",
+  "evidence_id": "ev_1101526cba44b2357cda6b45",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.\n\nClinical question:\nWhat would be the fundamental therapeutic approach?\n\nEvidence passage:\nAcquired aplastic anemia (AA) is an immune-mediated bone marrow (BM) failure where marrow disruption is driven by a cytotoxic T-cell-mediated autoimmune attack against hematopoietic stem cells. The key diagnostic challenge in children, but also in adults, is to exclude the possible underlying congenital condition and myelodysplasia. The choice of treatment options, either allogeneic hematopoietic cell transplantation (alloHCT) or immunosuppressive therapy (IST), depends on the patient's age, comorbidities, and access to a suitable donor and effective therapeutic agents. Since 2022, horse antithymocyte globulin (hATG) has been available again in Europe and is recommended for IST as a more effective option than rabbit ATG. Therefore, an update on immunosuppressive strategies is warranted. Despite an improved response to the new immunosuppression protocols with hATG and eltrombopag, some patients are not cured or remain at risk of aplasia relapse or clonal evolution and require postponed alloHCT. The transplantation field has evolved, becoming safer and more accessible. Upfront alloHCT from unrelated donors is becoming a tempting option. With the use of posttransplant cyclophosphamide, haploidentical HCT offers promising outcomes also in AA. In this paper, we present the state of the art in the management of severe AA for pediatric and adult patients based on the available guidelines and recently published studies.\n",
+  "prompt_sha256": "515754d7fa5127fc166deb47835b107d9bfa2dc71f5e269e7136aa3b0370238b",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQgbPMFU11QwSCdOYy4AzRn1eph",
+  "timestamp": "2026-10-07T19:17:23.363829+00:00",
+  "elapsed_seconds": 1.022,
+  "gold_opened": false
+}

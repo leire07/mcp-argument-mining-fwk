@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "235_107",
+    "condition": "CASE_ONLY",
+    "predicted_answer": "2- Study of siblings and if any of them is HLA compatible, allogeneic transplantation of hematopoietic progenitors.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_ONLY",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-235_107",
+    "timestamp": "2026-10-03T17:32:07.647659+00:00",
+    "prompt_sha256": "f9cdd51565fb4cfc261e42388d4530ae2ac4e127b9e6d6d8e16ef3e5c22fd73c",
+    "input_hashes": {
+      "case": "7905c1802e9328a3d2ff65093b736a2323367014a380d4c2afb0073df689f0f1"
+    },
+    "provider_response_id": "chatcmpl-EUxsd1go95PldyRzlhW20ap6gvF5D"
+  },
+  {
+    "case_id": "235_107",
+    "condition": "CASE_EVIDENCE",
+    "predicted_answer": "3- Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_EVIDENCE",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-235_107",
+    "timestamp": "2026-10-03T17:32:08.615412+00:00",
+    "prompt_sha256": "10548a0601fc2748866645a1b23711b9b65cd92aac37e2e0b252200facd56c9b",
+    "input_hashes": {
+      "case": "7905c1802e9328a3d2ff65093b736a2323367014a380d4c2afb0073df689f0f1",
+      "evidence": "a565b30a1d2c6ea9737bcb54f2aadc92280dd2d1a75cb722839f38aa62baf43f"
+    },
+    "provider_response_id": "chatcmpl-EUxseAZn6BlQwq98g5A09G5iZZhqa"
+  },
+  {
+    "case_id": "235_107",
+    "condition": "CASE_PROPOSITIONS",
+    "predicted_answer": "2- Study of siblings and if any of them is HLA compatible, allogeneic transplantation of hematopoietic progenitors.",
+    "predicted_option": "2",
+    "reasoning_source": "CASE_PROPOSITIONS",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-235_107",
+    "timestamp": "2026-10-03T17:32:09.232259+00:00",
+    "prompt_sha256": "1e15f4de2b2d7b0678e49bbdecc229c1b4b2e432cb05789be7baa2142650e5e5",
+    "input_hashes": {
+      "case": "7905c1802e9328a3d2ff65093b736a2323367014a380d4c2afb0073df689f0f1",
+      "propositions": "a4e215da421831cac842f82bedf8e8edcf390ac109f0db83c5e59804e42ca9a7"
+    },
+    "provider_response_id": "chatcmpl-EUxsfPfAFi1xE6TtJH6wQkYmkQTw4"
+  },
+  {
+    "case_id": "235_107",
+    "condition": "CASE_XAIF",
+    "predicted_answer": "3- Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin.",
+    "predicted_option": "3",
+    "reasoning_source": "CASE_XAIF",
+    "model": "gpt-4.1-mini",
+    "run_id": "decision-attack-augmented-235_107",
+    "timestamp": "2026-10-03T17:32:11.283334+00:00",
+    "prompt_sha256": "82510c6e745cc8e9ec38775e10cb61d33e554d6d9d26196faf928f29bce056bc",
+    "input_hashes": {
+      "case": "7905c1802e9328a3d2ff65093b736a2323367014a380d4c2afb0073df689f0f1",
+      "xaif": "e2f3e7deb090386375a72cbbf8233602cc6a7a90a481200c2ce6d484098ff981",
+      "provenance": "4f079d6234a6fa41b6b6899d4a327ac1f863615fc26bdb0178e247eb304228ae"
+    },
+    "provider_response_id": "chatcmpl-EUxsfJo4CZV0cjBeNtvqSEMnaRmoG"
+  }
+]

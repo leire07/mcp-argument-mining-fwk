@@ -1,0 +1,19 @@
+{
+  "case_id": "456_200",
+  "created_at": "2026-10-03T15:15:18.431647+00:00",
+  "source_run": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\runs\\456_200\\validation55_frozen_20260928",
+  "source_xaif_sha256": "173cc4782388700768b0ae075c830e678cb5dcc1eb73aa0b46d945330df78e6c",
+  "augmented_xaif_sha256": "173cc4782388700768b0ae075c830e678cb5dcc1eb73aa0b46d945330df78e6c",
+  "candidate_generation": "frozen within_passage_all_ordered_pairs",
+  "candidate_count": 174,
+  "model": "raruidol/ArgumentMining-EN-ARI-Debate",
+  "model_revision": "56f9c3dd394fac5168f56ba21c531aa6f4011a06",
+  "input_contract": "tokenizer(source_text, target_text)",
+  "direction": "source_text -> target_text",
+  "fusion_rule": "replace SARIM NONE with ATTACK only when detector predicts ATTACK",
+  "support_overridden": false,
+  "existing_relations_removed": false,
+  "injected_attack_count": 0,
+  "injected_relations": [],
+  "gold_read": false
+}

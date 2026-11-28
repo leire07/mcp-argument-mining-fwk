@@ -1,0 +1,795 @@
+{
+  "schema_version": "1.1",
+  "count": 22,
+  "external_count": 19,
+  "clinical_count": 3,
+  "spans": [
+    {
+      "span_id": "sp_ab31192727a63ff0cd5c5f4c",
+      "text": "Preimplantation genetic testing comprises a group of genetic assays used to evaluate embryos before transfer to the uterus.",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3051fc1824f709459acd49e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "64a7b268d8a2d72d71434d5a84e49b46e839c61006fa79c1f44f6e0fc36c9abe",
+        "response_sha256": "5a3a31f7d3ab183a9bd97b2c6d5f5a887ebda97849f3c6c6ce431eff6da93164",
+        "started_at": "2026-09-28T13:22:52.030702+00:00",
+        "completed_at": "2026-09-28T13:22:52.986686+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 123
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3051fc1824f709459acd49e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_21dbe0f843e6d23b9dd277c5",
+      "text": "Preimplantation genetic testing-monogenic is targeted to single gene disorders, and preimplantation genetic testing-aneuploidy is a broader test that screens for aneuploidy in all chromosomes, including the 22 pairs of autosomes and the sex chromosomes X and Y. To test embryos that are at risk for chromosome gains and losses related to parental structural chromosomal abnormalities (eg, translocations, inversions, deletions, and insertions), preimplantation genetic testing-structural rearrangements is used.",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3051fc1824f709459acd49e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "64a7b268d8a2d72d71434d5a84e49b46e839c61006fa79c1f44f6e0fc36c9abe",
+        "response_sha256": "5a3a31f7d3ab183a9bd97b2c6d5f5a887ebda97849f3c6c6ce431eff6da93164",
+        "started_at": "2026-09-28T13:22:52.030702+00:00",
+        "completed_at": "2026-09-28T13:22:52.986686+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 124,
+        "end_char": 635
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3051fc1824f709459acd49e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_beb47c867edbe9d920b2f81e",
+      "text": "Independent of the preimplantation genetic testing modality employed, false-positive and false-negative results are possible.",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3051fc1824f709459acd49e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "64a7b268d8a2d72d71434d5a84e49b46e839c61006fa79c1f44f6e0fc36c9abe",
+        "response_sha256": "5a3a31f7d3ab183a9bd97b2c6d5f5a887ebda97849f3c6c6ce431eff6da93164",
+        "started_at": "2026-09-28T13:22:52.030702+00:00",
+        "completed_at": "2026-09-28T13:22:52.986686+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 636,
+        "end_char": 761
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3051fc1824f709459acd49e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2325c1d31a88af58ebaff59e",
+      "text": "Patients and health care providers should be aware that a \"normal\" or negative preimplantation genetic test result is not a guarantee of a newborn without genetic abnormalities.",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3051fc1824f709459acd49e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "64a7b268d8a2d72d71434d5a84e49b46e839c61006fa79c1f44f6e0fc36c9abe",
+        "response_sha256": "5a3a31f7d3ab183a9bd97b2c6d5f5a887ebda97849f3c6c6ce431eff6da93164",
+        "started_at": "2026-09-28T13:22:52.030702+00:00",
+        "completed_at": "2026-09-28T13:22:52.986686+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 762,
+        "end_char": 939
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3051fc1824f709459acd49e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_36ce08fc8253cabf8878ff83",
+      "text": "Traditional diagnostic testing or screening for aneuploidy should be offered to all patients who have had preimplantation genetic testing-aneuploidy, in accordance with recommendations for all pregnant patients.",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3051fc1824f709459acd49e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "64a7b268d8a2d72d71434d5a84e49b46e839c61006fa79c1f44f6e0fc36c9abe",
+        "response_sha256": "5a3a31f7d3ab183a9bd97b2c6d5f5a887ebda97849f3c6c6ce431eff6da93164",
+        "started_at": "2026-09-28T13:22:52.030702+00:00",
+        "completed_at": "2026-09-28T13:22:52.986686+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 940,
+        "end_char": 1151
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3051fc1824f709459acd49e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_266eefbed6153b836f74bb0b",
+      "text": "It is especially important to offer diagnostic testing or screening for aneuploidy after preimplantation genetic testing-monogenic or preimplantation genetic testing-structural rearrangements if concurrent preimplantation genetic testing-aneuploidy is not performed.",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3051fc1824f709459acd49e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "64a7b268d8a2d72d71434d5a84e49b46e839c61006fa79c1f44f6e0fc36c9abe",
+        "response_sha256": "5a3a31f7d3ab183a9bd97b2c6d5f5a887ebda97849f3c6c6ce431eff6da93164",
+        "started_at": "2026-09-28T13:22:52.030702+00:00",
+        "completed_at": "2026-09-28T13:22:52.986686+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1152,
+        "end_char": 1418
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3051fc1824f709459acd49e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_547cca8fd0ce9a7642f16b71",
+      "text": "Many limitations exist to preimplantation genetic testing and include challenges in detecting microdeletions and microduplications, de novo variants, and imprinting disorders.",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3051fc1824f709459acd49e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "64a7b268d8a2d72d71434d5a84e49b46e839c61006fa79c1f44f6e0fc36c9abe",
+        "response_sha256": "5a3a31f7d3ab183a9bd97b2c6d5f5a887ebda97849f3c6c6ce431eff6da93164",
+        "started_at": "2026-09-28T13:22:52.030702+00:00",
+        "completed_at": "2026-09-28T13:22:52.986686+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1419,
+        "end_char": 1594
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3051fc1824f709459acd49e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_bf8749554e719e1d5149c6d6",
+      "text": "An emerging problem has been detection of mosaicism during preimplantation genetic testing-aneuploidy.",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3051fc1824f709459acd49e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "64a7b268d8a2d72d71434d5a84e49b46e839c61006fa79c1f44f6e0fc36c9abe",
+        "response_sha256": "5a3a31f7d3ab183a9bd97b2c6d5f5a887ebda97849f3c6c6ce431eff6da93164",
+        "started_at": "2026-09-28T13:22:52.030702+00:00",
+        "completed_at": "2026-09-28T13:22:52.986686+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1595,
+        "end_char": 1697
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3051fc1824f709459acd49e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ff56928d8896223c93c75578",
+      "text": "The clinical utility of preimplantation genetic testing-monogenic and preimplantation genetic",
+      "evidence_id": "ev_3051fc1824f709459acd49e0",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_3051fc1824f709459acd49e0"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "64a7b268d8a2d72d71434d5a84e49b46e839c61006fa79c1f44f6e0fc36c9abe",
+        "response_sha256": "5a3a31f7d3ab183a9bd97b2c6d5f5a887ebda97849f3c6c6ce431eff6da93164",
+        "started_at": "2026-09-28T13:22:52.030702+00:00",
+        "completed_at": "2026-09-28T13:22:52.986686+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1698,
+        "end_char": 1791
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_3051fc1824f709459acd49e0.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_3051fc1824f709459acd49e0.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0fad0481c532d9f602a5272b",
+      "text": "Preimplantation genetic testing for monogenic conditions (PGT-M) with in vitro fertilization (IVF) is a reproductive technology that reduces the chance of passing down known genetic variants to future children.",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_79a0c32ac2c808eaa5e94b19"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a4fc81acdafd31967f7f8f9b204d18b3d6b8b842323ea4fd71690f3fa0a795de",
+        "response_sha256": "bb512c5f56e13f9f53e23e8cc3ac1a9d458d4347abd5a306e2d1efa0676677b1",
+        "started_at": "2026-09-28T13:22:52.994109+00:00",
+        "completed_at": "2026-09-28T13:22:53.826683+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 210
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_79a0c32ac2c808eaa5e94b19.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_09f50661a42849d9c0b67efd",
+      "text": "While prior research has explored reproductive decision-making for individuals with neurofibromatosis Type 1 (NF1), few studies describe the factors that influence their choices to pursue or not pursue IVF with PGT-M. Adults with NF1 in the United States who had received reproductive counseling around IVF with PGT-M were recruited from the Children's Tumor Foundation NF Registry.",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_79a0c32ac2c808eaa5e94b19"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a4fc81acdafd31967f7f8f9b204d18b3d6b8b842323ea4fd71690f3fa0a795de",
+        "response_sha256": "bb512c5f56e13f9f53e23e8cc3ac1a9d458d4347abd5a306e2d1efa0676677b1",
+        "started_at": "2026-09-28T13:22:52.994109+00:00",
+        "completed_at": "2026-09-28T13:22:53.826683+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 211,
+        "end_char": 593
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_79a0c32ac2c808eaa5e94b19.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6ae74fb680cdd20b3922af43",
+      "text": "We conducted virtual semi-structured qualitative interviews that assessed participants' reproductive choices and lived experiences in the context of NF1.",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_79a0c32ac2c808eaa5e94b19"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a4fc81acdafd31967f7f8f9b204d18b3d6b8b842323ea4fd71690f3fa0a795de",
+        "response_sha256": "bb512c5f56e13f9f53e23e8cc3ac1a9d458d4347abd5a306e2d1efa0676677b1",
+        "started_at": "2026-09-28T13:22:52.994109+00:00",
+        "completed_at": "2026-09-28T13:22:53.826683+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 594,
+        "end_char": 747
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_79a0c32ac2c808eaa5e94b19.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ed07958d7f4e764be9a485e5",
+      "text": "Transcripts were de-identified, coded, and thematically analyzed using the Framework Method.",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_79a0c32ac2c808eaa5e94b19"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a4fc81acdafd31967f7f8f9b204d18b3d6b8b842323ea4fd71690f3fa0a795de",
+        "response_sha256": "bb512c5f56e13f9f53e23e8cc3ac1a9d458d4347abd5a306e2d1efa0676677b1",
+        "started_at": "2026-09-28T13:22:52.994109+00:00",
+        "completed_at": "2026-09-28T13:22:53.826683+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 748,
+        "end_char": 840
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_79a0c32ac2c808eaa5e94b19.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_fbc467b2f56c699081d28fc5",
+      "text": "Coding matrices were created to synthesize data and generate themes.",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_79a0c32ac2c808eaa5e94b19"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a4fc81acdafd31967f7f8f9b204d18b3d6b8b842323ea4fd71690f3fa0a795de",
+        "response_sha256": "bb512c5f56e13f9f53e23e8cc3ac1a9d458d4347abd5a306e2d1efa0676677b1",
+        "started_at": "2026-09-28T13:22:52.994109+00:00",
+        "completed_at": "2026-09-28T13:22:53.826683+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 841,
+        "end_char": 909
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_79a0c32ac2c808eaa5e94b19.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5cc12f38b59e909c66d2017a",
+      "text": "We interviewed 20 individuals with NF1: 12 who pursued and 8 who did not pursue IVF with PGT-M. Four key themes emerged around reproductive decision-making: (1) Personal values and preferences, (2) Practical considerations, (3) Input from others, and (4) Retrospective feelings and future considerations.",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_79a0c32ac2c808eaa5e94b19"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a4fc81acdafd31967f7f8f9b204d18b3d6b8b842323ea4fd71690f3fa0a795de",
+        "response_sha256": "bb512c5f56e13f9f53e23e8cc3ac1a9d458d4347abd5a306e2d1efa0676677b1",
+        "started_at": "2026-09-28T13:22:52.994109+00:00",
+        "completed_at": "2026-09-28T13:22:53.826683+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 910,
+        "end_char": 1214
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_79a0c32ac2c808eaa5e94b19.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ed4833cde09410a727ca9299",
+      "text": "The choice of whether to pursue IVF with PGT-M for NF1 is a personal and nuanced decision affected by the emotional, financial, and time commitments of IVF with PGT-M. During counseling, clinicians should consider a patient's family history of NF1 and address the clinical variability of NF1 to facilitate reproductive decision-making.",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_79a0c32ac2c808eaa5e94b19"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a4fc81acdafd31967f7f8f9b204d18b3d6b8b842323ea4fd71690f3fa0a795de",
+        "response_sha256": "bb512c5f56e13f9f53e23e8cc3ac1a9d458d4347abd5a306e2d1efa0676677b1",
+        "started_at": "2026-09-28T13:22:52.994109+00:00",
+        "completed_at": "2026-09-28T13:22:53.826683+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1215,
+        "end_char": 1550
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_79a0c32ac2c808eaa5e94b19.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d6da350d6018b2c21dedf9ea",
+      "text": "Many participants reported increased neurofibroma growth during IVF or pregnancy and expressed concerns about undergoing IVF or carrying future pregnancies due to this perceived risk.",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_79a0c32ac2c808eaa5e94b19"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a4fc81acdafd31967f7f8f9b204d18b3d6b8b842323ea4fd71690f3fa0a795de",
+        "response_sha256": "bb512c5f56e13f9f53e23e8cc3ac1a9d458d4347abd5a306e2d1efa0676677b1",
+        "started_at": "2026-09-28T13:22:52.994109+00:00",
+        "completed_at": "2026-09-28T13:22:53.826683+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1551,
+        "end_char": 1734
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_79a0c32ac2c808eaa5e94b19.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b3f4676d5b843583c4bf8ca8",
+      "text": "Future research should address these concerns to improve",
+      "evidence_id": "ev_79a0c32ac2c808eaa5e94b19",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_79a0c32ac2c808eaa5e94b19"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "a4fc81acdafd31967f7f8f9b204d18b3d6b8b842323ea4fd71690f3fa0a795de",
+        "response_sha256": "bb512c5f56e13f9f53e23e8cc3ac1a9d458d4347abd5a306e2d1efa0676677b1",
+        "started_at": "2026-09-28T13:22:52.994109+00:00",
+        "completed_at": "2026-09-28T13:22:53.826683+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1735,
+        "end_char": 1791
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_79a0c32ac2c808eaa5e94b19.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_79a0c32ac2c808eaa5e94b19.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_eccf42e8f14fc67fb4ca2793",
+      "text": "reproductive counseling for individuals with NF1.",
+      "evidence_id": "ev_35a4d531e28bcf9c60f1407b",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_35a4d531e28bcf9c60f1407b"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-107_206-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "2e5e25983679b0f1f73424b59e8ca1f6d8ce8bcce97b82788f49a7f894772580",
+        "response_sha256": "2e5e25983679b0f1f73424b59e8ca1f6d8ce8bcce97b82788f49a7f894772580",
+        "started_at": "2026-09-28T13:22:53.829683+00:00",
+        "completed_at": "2026-09-28T13:22:54.438278+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 49
+      },
+      "l_node_id": "0",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_35a4d531e28bcf9c60f1407b.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_35a4d531e28bcf9c60f1407b.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_2cb3a2b679768ed28aa7e9ca",
+      "text": "An 8-year-old girl (index case) is clinically diagnosed as having neurofibromatosis type 1 (NF1) or Von Recklinghausen's disease with multiple neurofibromas, café-au-lait spots, and Lisch nodules.",
+      "evidence_id": null,
+      "clinical_case_id": "107_206",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:36:28.288313+00:00",
+        "completed_at": "2026-10-03T19:36:28.587033+00:00",
+        "elapsed_seconds": 0.299,
+        "input_sha256": "ba7a829d60516652f0db8a2eeb73bd74fb713f0bd80db97516e356d00c4c7d65",
+        "response_sha256": "9b254b2a09ce6ef93d603abde01fa1b686ea5bc07fd09d7e95ad8472cc8381a0",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 196
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_83feeb55837675abff270d73",
+      "text": "Her father (not diagnosed with NF1) died in a traffic accident at the age of 38 years.",
+      "evidence_id": null,
+      "clinical_case_id": "107_206",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:36:28.288313+00:00",
+        "completed_at": "2026-10-03T19:36:28.587033+00:00",
+        "elapsed_seconds": 0.299,
+        "input_sha256": "ba7a829d60516652f0db8a2eeb73bd74fb713f0bd80db97516e356d00c4c7d65",
+        "response_sha256": "9b254b2a09ce6ef93d603abde01fa1b686ea5bc07fd09d7e95ad8472cc8381a0",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 197,
+        "end_char": 283
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_3f19bb118046dde5b565990e",
+      "text": "On examination, the mother presents two café-au-lait spots and attends the genetic counseling consultation with her new partner where a preimplantation genetic diagnosis (PGD) is proposed.",
+      "evidence_id": null,
+      "clinical_case_id": "107_206",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:36:28.288313+00:00",
+        "completed_at": "2026-10-03T19:36:28.587033+00:00",
+        "elapsed_seconds": 0.299,
+        "input_sha256": "ba7a829d60516652f0db8a2eeb73bd74fb713f0bd80db97516e356d00c4c7d65",
+        "response_sha256": "9b254b2a09ce6ef93d603abde01fa1b686ea5bc07fd09d7e95ad8472cc8381a0",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 284,
+        "end_char": 472
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

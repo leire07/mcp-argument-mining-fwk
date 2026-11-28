@@ -1,0 +1,27 @@
+{
+  "ablation_condition": "GUIDELINE_ONLY",
+  "decision_input": {
+    "case_id": "615_118",
+    "clinical_case": "A 41-year-old male consults for gonalgia of several days' evolution.\nDuring the examination, the Thessaly test is performed (pain with internal and external rotation movements with the knee flexed), which is positive.",
+    "question": "Which of the following lesions is more probable?",
+    "options": [
+      "1- Meniscal injury.",
+      "2- Injury due to rupture of the anterior cruciate ligament.",
+      "3- Injury due to rupture of the posterior cruciate ligament.",
+      "4- Injury due to degenerative arthropathy."
+    ],
+    "condition": "CASE_EVIDENCE",
+    "condition_context": "EXTERNAL EVIDENCE:\n[E001] evidence_id=ev_715a50434a3eb4c466b00064\nTitle: [2024 American Academy of Orthopaedic Surgeons (AAOS) Clinical Practice Guideline: An interpretation of the diagnosis and management of acute isolated meniscal injury].\nPassage: Acute isolated meniscal injury is a common sports-related knee injury in clinical practice. In June 2024, the American Academy of Orthopaedic Surgeons (AAOS) released the latest Clinical Practice Guideline for the Management of Acute Isolated Meniscal Pathology. Based on rigorous evidence-based methodology, the guideline provides systematic recommendations regarding physical examination, imaging evaluation, and both non-operative and operative management strategies, classifying these recommendations according to the strength of evidence. This article aims to interpret the key points in the diagnosis and management of acute isolated meniscal injury, to inform clinical practice and guide future research.\nSource: pubmed; document_id=PMID:41839548; url=https://pubmed.ncbi.nlm.nih.gov/41839548/\n\n[E002] evidence_id=ev_fe23423517adcd164e6f31fa\nTitle: Academy of Orthopaedic Surgeons Clinical Practice Guideline Summary: Management of Acute Isolated Meniscal Pathology.\nPassage: Acute Isolated Meniscal Pathology Evidence-Based Clinical Practice Guideline is based on a systematic review of published studies for the treatment of acute isolated meniscal pathology. This guideline contains three recommendations and six options to assist orthopaedic surgeons and all qualified physicians managing patients with acute meniscal pathology based on the best current available evidence. It is also intended to serve as an information resource for professional healthcare practitioners and developers of practice guidelines and recommendations. In addition to providing pragmatic practice recommendations, this guideline also highlights gaps in the literature and informs areas for future research and quality measure development.\nSource: pubmed; document_id=PMID:40674138; url=https://pubmed.ncbi.nlm.nih.gov/40674138/",
+    "input_artifacts": {
+      "case": "597420521a5356f1381648533e0b50cb7ccb0a3a5cb4388a92b91363adeacb3e",
+      "frozen_evidence_file": "927af2e705499dcb064f5de8735c32318ab464b2b54d74e58c9a394a7d6b1629",
+      "evidence_subset": "44a8ea388ff8c79e0ff6cb25695ee6cae465d33389224b995d6d8b93386469a4"
+    }
+  },
+  "num_evidence_records": 2,
+  "included_evidence_ids": [
+    "ev_715a50434a3eb4c466b00064",
+    "ev_fe23423517adcd164e6f31fa"
+  ],
+  "frozen_evidence_path": "runs/615_118/case_centred_final_v1/03_evidence_records.json"
+}

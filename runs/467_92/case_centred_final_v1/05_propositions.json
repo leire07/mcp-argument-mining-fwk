@@ -1,0 +1,1359 @@
+{
+  "schema_version": "1.1",
+  "count": 17,
+  "external_count": 14,
+  "clinical_count": 3,
+  "propositions": [
+    {
+      "proposition_id": "cl_784916326ec43b0da698661d",
+      "text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders.",
+      "type": null,
+      "source_span_id": "sp_a4cdebd713084238e1e934fe",
+      "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+      "l_node_id": "1",
+      "i_node_id": "8",
+      "provenance": {
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "passage_text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 148,
+          "text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders."
+        },
+        "document": {
+          "document_id": "PMID:42650912",
+          "title": "Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42650912",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.3390/diagnostics16162509",
+          "pmid": "42650912",
+          "pmcid": "PMC13510788"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42650912",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión narrativa sobre trastornos del plexo lumbar e injurias iatrogénicas. Útil para contextualizar localización femoral/lumbar con debilidad de flexión de cadera y extensión de rodilla y síntomas sensitivos anteriores de muslo. Limitación: no se centra específicamente en neuropatía femoral posginecológica ni compara de forma detallada con meralgia parestésica u otras mononeuropatías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "422c5d6ba9108169bab8813c855c735893a4c39a9714476c6893a61c5184dc5e",
+        "response_sha256": "0a6546d0e80e308b44680940124b2ac495ed96fbf22942cdb9c02529ba00f02e",
+        "started_at": "2026-09-28T10:42:01.860811+00:00",
+        "completed_at": "2026-09-28T10:42:02.380802+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1a42ab75b769f624a52f6d2a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1a42ab75b769f624a52f6d2a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_a4cdebd713084238e1e934fe",
+        "text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders.",
+        "start_char": 0,
+        "end_char": 148,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_f24da215ccc4f3a677f531d7",
+      "text": "However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus.",
+      "type": null,
+      "source_span_id": "sp_cd93d31cdec8eebe44cd212c",
+      "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+      "l_node_id": "2",
+      "i_node_id": "10",
+      "provenance": {
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "passage_text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "source_span": {
+          "start_char": 149,
+          "end_char": 274,
+          "text": "However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus."
+        },
+        "document": {
+          "document_id": "PMID:42650912",
+          "title": "Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42650912",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.3390/diagnostics16162509",
+          "pmid": "42650912",
+          "pmcid": "PMC13510788"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42650912",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión narrativa sobre trastornos del plexo lumbar e injurias iatrogénicas. Útil para contextualizar localización femoral/lumbar con debilidad de flexión de cadera y extensión de rodilla y síntomas sensitivos anteriores de muslo. Limitación: no se centra específicamente en neuropatía femoral posginecológica ni compara de forma detallada con meralgia parestésica u otras mononeuropatías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "422c5d6ba9108169bab8813c855c735893a4c39a9714476c6893a61c5184dc5e",
+        "response_sha256": "0a6546d0e80e308b44680940124b2ac495ed96fbf22942cdb9c02529ba00f02e",
+        "started_at": "2026-09-28T10:42:01.860811+00:00",
+        "completed_at": "2026-09-28T10:42:02.380802+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1a42ab75b769f624a52f6d2a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1a42ab75b769f624a52f6d2a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_cd93d31cdec8eebe44cd212c",
+        "text": "However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus.",
+        "start_char": 149,
+        "end_char": 274,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_188f0384c16ccec042f67be0",
+      "text": "These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management.",
+      "type": null,
+      "source_span_id": "sp_dc76cbef57ec029a7e2afb59",
+      "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+      "l_node_id": "3",
+      "i_node_id": "12",
+      "provenance": {
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "passage_text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "source_span": {
+          "start_char": 275,
+          "end_char": 411,
+          "text": "These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management."
+        },
+        "document": {
+          "document_id": "PMID:42650912",
+          "title": "Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42650912",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.3390/diagnostics16162509",
+          "pmid": "42650912",
+          "pmcid": "PMC13510788"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42650912",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión narrativa sobre trastornos del plexo lumbar e injurias iatrogénicas. Útil para contextualizar localización femoral/lumbar con debilidad de flexión de cadera y extensión de rodilla y síntomas sensitivos anteriores de muslo. Limitación: no se centra específicamente en neuropatía femoral posginecológica ni compara de forma detallada con meralgia parestésica u otras mononeuropatías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "422c5d6ba9108169bab8813c855c735893a4c39a9714476c6893a61c5184dc5e",
+        "response_sha256": "0a6546d0e80e308b44680940124b2ac495ed96fbf22942cdb9c02529ba00f02e",
+        "started_at": "2026-09-28T10:42:01.860811+00:00",
+        "completed_at": "2026-09-28T10:42:02.380802+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1a42ab75b769f624a52f6d2a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1a42ab75b769f624a52f6d2a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_dc76cbef57ec029a7e2afb59",
+        "text": "These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management.",
+        "start_char": 275,
+        "end_char": 411,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_cd4920d44433c110bca78ea1",
+      "text": "The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions.",
+      "type": null,
+      "source_span_id": "sp_87cbb64723efc81e301def1d",
+      "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+      "l_node_id": "4",
+      "i_node_id": "14",
+      "provenance": {
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "passage_text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "source_span": {
+          "start_char": 412,
+          "end_char": 664,
+          "text": "The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions."
+        },
+        "document": {
+          "document_id": "PMID:42650912",
+          "title": "Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42650912",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.3390/diagnostics16162509",
+          "pmid": "42650912",
+          "pmcid": "PMC13510788"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42650912",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión narrativa sobre trastornos del plexo lumbar e injurias iatrogénicas. Útil para contextualizar localización femoral/lumbar con debilidad de flexión de cadera y extensión de rodilla y síntomas sensitivos anteriores de muslo. Limitación: no se centra específicamente en neuropatía femoral posginecológica ni compara de forma detallada con meralgia parestésica u otras mononeuropatías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "422c5d6ba9108169bab8813c855c735893a4c39a9714476c6893a61c5184dc5e",
+        "response_sha256": "0a6546d0e80e308b44680940124b2ac495ed96fbf22942cdb9c02529ba00f02e",
+        "started_at": "2026-09-28T10:42:01.860811+00:00",
+        "completed_at": "2026-09-28T10:42:02.380802+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1a42ab75b769f624a52f6d2a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1a42ab75b769f624a52f6d2a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_87cbb64723efc81e301def1d",
+        "text": "The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions.",
+        "start_char": 412,
+        "end_char": 664,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_74f368149bf51354fbc4f7c4",
+      "text": "A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives.",
+      "type": null,
+      "source_span_id": "sp_a37ce8996a37c7950b77423a",
+      "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+      "l_node_id": "5",
+      "i_node_id": "16",
+      "provenance": {
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "passage_text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "source_span": {
+          "start_char": 665,
+          "end_char": 988,
+          "text": "A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives."
+        },
+        "document": {
+          "document_id": "PMID:42650912",
+          "title": "Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42650912",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.3390/diagnostics16162509",
+          "pmid": "42650912",
+          "pmcid": "PMC13510788"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42650912",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión narrativa sobre trastornos del plexo lumbar e injurias iatrogénicas. Útil para contextualizar localización femoral/lumbar con debilidad de flexión de cadera y extensión de rodilla y síntomas sensitivos anteriores de muslo. Limitación: no se centra específicamente en neuropatía femoral posginecológica ni compara de forma detallada con meralgia parestésica u otras mononeuropatías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "422c5d6ba9108169bab8813c855c735893a4c39a9714476c6893a61c5184dc5e",
+        "response_sha256": "0a6546d0e80e308b44680940124b2ac495ed96fbf22942cdb9c02529ba00f02e",
+        "started_at": "2026-09-28T10:42:01.860811+00:00",
+        "completed_at": "2026-09-28T10:42:02.380802+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1a42ab75b769f624a52f6d2a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1a42ab75b769f624a52f6d2a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_a37ce8996a37c7950b77423a",
+        "text": "A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives.",
+        "start_char": 665,
+        "end_char": 988,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_08d5e8855e938ef112a4c878",
+      "text": "The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries.",
+      "type": null,
+      "source_span_id": "sp_93b3054794b7da7a765f47f9",
+      "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+      "l_node_id": "6",
+      "i_node_id": "18",
+      "provenance": {
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "passage_text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "source_span": {
+          "start_char": 989,
+          "end_char": 1222,
+          "text": "The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries."
+        },
+        "document": {
+          "document_id": "PMID:42650912",
+          "title": "Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42650912",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.3390/diagnostics16162509",
+          "pmid": "42650912",
+          "pmcid": "PMC13510788"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42650912",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión narrativa sobre trastornos del plexo lumbar e injurias iatrogénicas. Útil para contextualizar localización femoral/lumbar con debilidad de flexión de cadera y extensión de rodilla y síntomas sensitivos anteriores de muslo. Limitación: no se centra específicamente en neuropatía femoral posginecológica ni compara de forma detallada con meralgia parestésica u otras mononeuropatías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "422c5d6ba9108169bab8813c855c735893a4c39a9714476c6893a61c5184dc5e",
+        "response_sha256": "0a6546d0e80e308b44680940124b2ac495ed96fbf22942cdb9c02529ba00f02e",
+        "started_at": "2026-09-28T10:42:01.860811+00:00",
+        "completed_at": "2026-09-28T10:42:02.380802+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1a42ab75b769f624a52f6d2a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1a42ab75b769f624a52f6d2a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_93b3054794b7da7a765f47f9",
+        "text": "The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries.",
+        "start_char": 989,
+        "end_char": 1222,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_f501a44f11092cc3654b38b5",
+      "text": "Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures.",
+      "type": null,
+      "source_span_id": "sp_e60273c430b92e65d569323d",
+      "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+      "l_node_id": "7",
+      "i_node_id": "20",
+      "provenance": {
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "passage_text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "source_span": {
+          "start_char": 1223,
+          "end_char": 1501,
+          "text": "Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures."
+        },
+        "document": {
+          "document_id": "PMID:42650912",
+          "title": "Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42650912",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.3390/diagnostics16162509",
+          "pmid": "42650912",
+          "pmcid": "PMC13510788"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42650912",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión narrativa sobre trastornos del plexo lumbar e injurias iatrogénicas. Útil para contextualizar localización femoral/lumbar con debilidad de flexión de cadera y extensión de rodilla y síntomas sensitivos anteriores de muslo. Limitación: no se centra específicamente en neuropatía femoral posginecológica ni compara de forma detallada con meralgia parestésica u otras mononeuropatías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "422c5d6ba9108169bab8813c855c735893a4c39a9714476c6893a61c5184dc5e",
+        "response_sha256": "0a6546d0e80e308b44680940124b2ac495ed96fbf22942cdb9c02529ba00f02e",
+        "started_at": "2026-09-28T10:42:01.860811+00:00",
+        "completed_at": "2026-09-28T10:42:02.380802+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1a42ab75b769f624a52f6d2a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1a42ab75b769f624a52f6d2a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_e60273c430b92e65d569323d",
+        "text": "Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures.",
+        "start_char": 1223,
+        "end_char": 1501,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_f12fb7bd2731d34be582344c",
+      "text": "Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+      "type": null,
+      "source_span_id": "sp_c765d8c627846a08b1863cab",
+      "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+      "l_node_id": "8",
+      "i_node_id": "22",
+      "provenance": {
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "passage_text": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "source_span": {
+          "start_char": 1502,
+          "end_char": 1687,
+          "text": "Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain."
+        },
+        "document": {
+          "document_id": "PMID:42650912",
+          "title": "Lumbar Plexus Disorders Presenting as Low Back Pain: A Narrative Review of a Practical Diagnostic Imaging Approach.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/42650912",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.3390/diagnostics16162509",
+          "pmid": "42650912",
+          "pmcid": "PMC13510788"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/42650912",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión narrativa sobre trastornos del plexo lumbar e injurias iatrogénicas. Útil para contextualizar localización femoral/lumbar con debilidad de flexión de cadera y extensión de rodilla y síntomas sensitivos anteriores de muslo. Limitación: no se centra específicamente en neuropatía femoral posginecológica ni compara de forma detallada con meralgia parestésica u otras mononeuropatías."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "422c5d6ba9108169bab8813c855c735893a4c39a9714476c6893a61c5184dc5e",
+        "response_sha256": "0a6546d0e80e308b44680940124b2ac495ed96fbf22942cdb9c02529ba00f02e",
+        "started_at": "2026-09-28T10:42:01.860811+00:00",
+        "completed_at": "2026-09-28T10:42:02.380802+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_1a42ab75b769f624a52f6d2a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_1a42ab75b769f624a52f6d2a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_c765d8c627846a08b1863cab",
+        "text": "Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "start_char": 1502,
+        "end_char": 1687,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_1a42ab75b769f624a52f6d2a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_d5b303b61a9223a62b91a718",
+      "text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery.",
+      "type": null,
+      "source_span_id": "sp_7c0241b71be4c7814e1eee3b",
+      "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+      "l_node_id": "1",
+      "i_node_id": "6",
+      "provenance": {
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "passage_text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.",
+        "source_span": {
+          "start_char": 0,
+          "end_char": 190,
+          "text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery."
+        },
+        "document": {
+          "document_id": "PMID:41869114",
+          "title": "A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/41869114",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.103887",
+          "pmid": "41869114",
+          "pmcid": "PMC13005168"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/41869114",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de lesiones nerviosas periféricas perioperatorias. Describe patrones clínicos de neuropatías de extremidad inferior relacionadas con posicionamiento quirúrgico y utilidad del examen neurológico/electrodiagnóstico para localización. Limitación: el resumen menciona más frecuentemente nervio femorocutáneo lateral, ciático y fibular; la información específica de nervio femoral es limitada en el fragmento recuperado."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "3f81fd50240e1a2ecfba9424874053c1f1465cdff36e5d652480eb8876c25297",
+        "response_sha256": "d84eeb5d187b553df83f09b2b669fdc1f58f45beeb46709e99efba14eb5b13e1",
+        "started_at": "2026-09-28T10:42:02.388802+00:00",
+        "completed_at": "2026-09-28T10:42:02.919240+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_7c0241b71be4c7814e1eee3b",
+        "text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery.",
+        "start_char": 0,
+        "end_char": 190,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_2c8c9e8723ef525e81105c42",
+      "text": "This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations.",
+      "type": null,
+      "source_span_id": "sp_4c54ad309a88d235d1a6b71b",
+      "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+      "l_node_id": "2",
+      "i_node_id": "8",
+      "provenance": {
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "passage_text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.",
+        "source_span": {
+          "start_char": 191,
+          "end_char": 394,
+          "text": "This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations."
+        },
+        "document": {
+          "document_id": "PMID:41869114",
+          "title": "A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/41869114",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.103887",
+          "pmid": "41869114",
+          "pmcid": "PMC13005168"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/41869114",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de lesiones nerviosas periféricas perioperatorias. Describe patrones clínicos de neuropatías de extremidad inferior relacionadas con posicionamiento quirúrgico y utilidad del examen neurológico/electrodiagnóstico para localización. Limitación: el resumen menciona más frecuentemente nervio femorocutáneo lateral, ciático y fibular; la información específica de nervio femoral es limitada en el fragmento recuperado."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "3f81fd50240e1a2ecfba9424874053c1f1465cdff36e5d652480eb8876c25297",
+        "response_sha256": "d84eeb5d187b553df83f09b2b669fdc1f58f45beeb46709e99efba14eb5b13e1",
+        "started_at": "2026-09-28T10:42:02.388802+00:00",
+        "completed_at": "2026-09-28T10:42:02.919240+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_4c54ad309a88d235d1a6b71b",
+        "text": "This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations.",
+        "start_char": 191,
+        "end_char": 394,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_386f366ece572d6ed5e8430c",
+      "text": "Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve.",
+      "type": null,
+      "source_span_id": "sp_9f4d1ba632231efd7ea6b0ee",
+      "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+      "l_node_id": "3",
+      "i_node_id": "10",
+      "provenance": {
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "passage_text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.",
+        "source_span": {
+          "start_char": 395,
+          "end_char": 488,
+          "text": "Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve."
+        },
+        "document": {
+          "document_id": "PMID:41869114",
+          "title": "A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/41869114",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.103887",
+          "pmid": "41869114",
+          "pmcid": "PMC13005168"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/41869114",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de lesiones nerviosas periféricas perioperatorias. Describe patrones clínicos de neuropatías de extremidad inferior relacionadas con posicionamiento quirúrgico y utilidad del examen neurológico/electrodiagnóstico para localización. Limitación: el resumen menciona más frecuentemente nervio femorocutáneo lateral, ciático y fibular; la información específica de nervio femoral es limitada en el fragmento recuperado."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "3f81fd50240e1a2ecfba9424874053c1f1465cdff36e5d652480eb8876c25297",
+        "response_sha256": "d84eeb5d187b553df83f09b2b669fdc1f58f45beeb46709e99efba14eb5b13e1",
+        "started_at": "2026-09-28T10:42:02.388802+00:00",
+        "completed_at": "2026-09-28T10:42:02.919240+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_9f4d1ba632231efd7ea6b0ee",
+        "text": "Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve.",
+        "start_char": 395,
+        "end_char": 488,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_2836ce15f12a7a3a9f1a0c71",
+      "text": "In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning.",
+      "type": null,
+      "source_span_id": "sp_9537a9aa852856f05a9cc7b6",
+      "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+      "l_node_id": "4",
+      "i_node_id": "12",
+      "provenance": {
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "passage_text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.",
+        "source_span": {
+          "start_char": 489,
+          "end_char": 672,
+          "text": "In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning."
+        },
+        "document": {
+          "document_id": "PMID:41869114",
+          "title": "A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/41869114",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.103887",
+          "pmid": "41869114",
+          "pmcid": "PMC13005168"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/41869114",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de lesiones nerviosas periféricas perioperatorias. Describe patrones clínicos de neuropatías de extremidad inferior relacionadas con posicionamiento quirúrgico y utilidad del examen neurológico/electrodiagnóstico para localización. Limitación: el resumen menciona más frecuentemente nervio femorocutáneo lateral, ciático y fibular; la información específica de nervio femoral es limitada en el fragmento recuperado."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "3f81fd50240e1a2ecfba9424874053c1f1465cdff36e5d652480eb8876c25297",
+        "response_sha256": "d84eeb5d187b553df83f09b2b669fdc1f58f45beeb46709e99efba14eb5b13e1",
+        "started_at": "2026-09-28T10:42:02.388802+00:00",
+        "completed_at": "2026-09-28T10:42:02.919240+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_9537a9aa852856f05a9cc7b6",
+        "text": "In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning.",
+        "start_char": 489,
+        "end_char": 672,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_ab91157705632d9d208b50c3",
+      "text": "Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning.",
+      "type": null,
+      "source_span_id": "sp_f03fe44813fe30339a18adea",
+      "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+      "l_node_id": "5",
+      "i_node_id": "14",
+      "provenance": {
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "passage_text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.",
+        "source_span": {
+          "start_char": 673,
+          "end_char": 860,
+          "text": "Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning."
+        },
+        "document": {
+          "document_id": "PMID:41869114",
+          "title": "A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/41869114",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.103887",
+          "pmid": "41869114",
+          "pmcid": "PMC13005168"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/41869114",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de lesiones nerviosas periféricas perioperatorias. Describe patrones clínicos de neuropatías de extremidad inferior relacionadas con posicionamiento quirúrgico y utilidad del examen neurológico/electrodiagnóstico para localización. Limitación: el resumen menciona más frecuentemente nervio femorocutáneo lateral, ciático y fibular; la información específica de nervio femoral es limitada en el fragmento recuperado."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "3f81fd50240e1a2ecfba9424874053c1f1465cdff36e5d652480eb8876c25297",
+        "response_sha256": "d84eeb5d187b553df83f09b2b669fdc1f58f45beeb46709e99efba14eb5b13e1",
+        "started_at": "2026-09-28T10:42:02.388802+00:00",
+        "completed_at": "2026-09-28T10:42:02.919240+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_f03fe44813fe30339a18adea",
+        "text": "Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning.",
+        "start_char": 673,
+        "end_char": 860,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cl_de9339807902aa30ed9af036",
+      "text": "From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.",
+      "type": null,
+      "source_span_id": "sp_0abbc1112e1b7a52f905e3a0",
+      "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+      "l_node_id": "6",
+      "i_node_id": "16",
+      "provenance": {
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "passage_text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.",
+        "source_span": {
+          "start_char": 861,
+          "end_char": 1146,
+          "text": "From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time."
+        },
+        "document": {
+          "document_id": "PMID:41869114",
+          "title": "A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications.",
+          "source": "europe_pmc",
+          "source_type": "literature",
+          "url": "https://europepmc.org/article/MED/41869114",
+          "content_type": "abstract",
+          "section": "Abstract",
+          "publication_year": "2026",
+          "publication_types": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "doi": "10.7759/cureus.103887",
+          "pmid": "41869114",
+          "pmcid": "PMC13005168"
+        },
+        "retrieval_provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "postoperative femoral nerve injury hip flexion weakness differential diagnosis",
+            "source": "europe_pmc",
+            "url": "https://europepmc.org/article/MED/41869114",
+            "retrieved_at": "2026-09-28T10:41:29.733354+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/5af57804caf94636bc8b9f757761c8ea.json"
+          }
+        ],
+        "upstream_assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Revisión de lesiones nerviosas periféricas perioperatorias. Describe patrones clínicos de neuropatías de extremidad inferior relacionadas con posicionamiento quirúrgico y utilidad del examen neurológico/electrodiagnóstico para localización. Limitación: el resumen menciona más frecuentemente nervio femorocutáneo lateral, ciático y fibular; la información específica de nervio femoral es limitada en el fragmento recuperado."
+          }
+        ]
+      },
+      "backend": {
+        "experiment_id": "casimedicos-467_92-e2e-validation20_seed42_20260928",
+        "stage": "propositionalisation",
+        "module_id": "SPG",
+        "module_version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {},
+        "input_sha256": "3f81fd50240e1a2ecfba9424874053c1f1465cdff36e5d652480eb8876c25297",
+        "response_sha256": "d84eeb5d187b553df83f09b2b669fdc1f58f45beeb46709e99efba14eb5b13e1",
+        "started_at": "2026-09-28T10:42:02.388802+00:00",
+        "completed_at": "2026-09-28T10:42:02.919240+00:00",
+        "attempts": 1
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_argument_mining/propositionalisation/propositionalisation/inputs/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "raw_backend_output": "_argument_mining/propositionalisation/propositionalisation/raw/ev_7fdd2e4a3fa86f2b69f2fd7a.json",
+      "origin_type": "external_evidence",
+      "source_span": {
+        "span_id": "sp_0abbc1112e1b7a52f905e3a0",
+        "text": "From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.",
+        "start_char": 861,
+        "end_char": 1146,
+        "origin_type": "external_evidence",
+        "evidence_id": "ev_7fdd2e4a3fa86f2b69f2fd7a",
+        "clinical_case_id": null
+      }
+    },
+    {
+      "proposition_id": "cp_b48c071009d852a85c357800",
+      "text": "A woman presenting with difficulty walking after gynecologic surgery.",
+      "type": null,
+      "source_span_id": "csp_469920a791fedc35fb01674a",
+      "evidence_id": null,
+      "clinical_case_id": "467_92",
+      "origin_type": "clinical_case",
+      "source_span": {
+        "span_id": "csp_469920a791fedc35fb01674a",
+        "text": "A woman presenting with difficulty walking after gynecologic surgery.",
+        "start_char": 0,
+        "end_char": 69,
+        "origin_type": "clinical_case",
+        "clinical_case_id": "467_92",
+        "evidence_id": null
+      },
+      "l_node_id": "1",
+      "i_node_id": "3",
+      "backend": {
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:46.971901+00:00",
+        "completed_at": "2026-10-03T19:30:47.282856+00:00",
+        "elapsed_seconds": 0.311,
+        "input_sha256": "160200aa063bfa528ef9ba80e35ef058a398a8aaa5762cd6e4bcf2a1b3ac9c5b",
+        "response_sha256": "f49a1e3ebe9232fa259ba9bf19d89de23bb6e36857c5e777bd15200ac14b5212",
+        "module_id": "SPG",
+        "model": null
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_clinical/SPG.input.json",
+      "raw_backend_output": "_clinical/SPG.response.json"
+    },
+    {
+      "proposition_id": "cp_c842764a049900926b1cbced",
+      "text": "She has mild thigh pain and leg failure on support.",
+      "type": null,
+      "source_span_id": "csp_b8abefebddcedfd5090137c8",
+      "evidence_id": null,
+      "clinical_case_id": "467_92",
+      "origin_type": "clinical_case",
+      "source_span": {
+        "span_id": "csp_b8abefebddcedfd5090137c8",
+        "text": "She has mild thigh pain and leg failure on support.",
+        "start_char": 70,
+        "end_char": 121,
+        "origin_type": "clinical_case",
+        "clinical_case_id": "467_92",
+        "evidence_id": null
+      },
+      "l_node_id": "2",
+      "i_node_id": "5",
+      "backend": {
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:46.971901+00:00",
+        "completed_at": "2026-10-03T19:30:47.282856+00:00",
+        "elapsed_seconds": 0.311,
+        "input_sha256": "160200aa063bfa528ef9ba80e35ef058a398a8aaa5762cd6e4bcf2a1b3ac9c5b",
+        "response_sha256": "f49a1e3ebe9232fa259ba9bf19d89de23bb6e36857c5e777bd15200ac14b5212",
+        "module_id": "SPG",
+        "model": null
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_clinical/SPG.input.json",
+      "raw_backend_output": "_clinical/SPG.response.json"
+    },
+    {
+      "proposition_id": "cp_72a083984cf3303608d920c7",
+      "text": "On examination she has weakness in hip flexion and knee extension, and dysesthesias in the anterior aspect of the thigh.",
+      "type": null,
+      "source_span_id": "csp_afaacc7af65a0fcffdac6562",
+      "evidence_id": null,
+      "clinical_case_id": "467_92",
+      "origin_type": "clinical_case",
+      "source_span": {
+        "span_id": "csp_afaacc7af65a0fcffdac6562",
+        "text": "On examination she has weakness in hip flexion and knee extension, and dysesthesias in the anterior aspect of the thigh.",
+        "start_char": 122,
+        "end_char": 242,
+        "origin_type": "clinical_case",
+        "clinical_case_id": "467_92",
+        "evidence_id": null
+      },
+      "l_node_id": "3",
+      "i_node_id": "7",
+      "backend": {
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:30:46.971901+00:00",
+        "completed_at": "2026-10-03T19:30:47.282856+00:00",
+        "elapsed_seconds": 0.311,
+        "input_sha256": "160200aa063bfa528ef9ba80e35ef058a398a8aaa5762cd6e4bcf2a1b3ac9c5b",
+        "response_sha256": "f49a1e3ebe9232fa259ba9bf19d89de23bb6e36857c5e777bd15200ac14b5212",
+        "module_id": "SPG",
+        "model": null
+      },
+      "confidence": null,
+      "quality_flags": [],
+      "raw_backend_input": "_clinical/SPG.input.json",
+      "raw_backend_output": "_clinical/SPG.response.json"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Obstructive sleep apnea in an older adult",
+    "Moderate OSA severity (AHI 18)",
+    "Minimal daytime sleepiness/low Epworth score",
+    "Obesity/overweight as modifiable risk factor",
+    "Choice of initial management: lifestyle measures vs CPAP vs surgery or other therapies"
+  ],
+  "rationale": "The key clinical issue is determining first-line management for moderate obstructive sleep apnea with limited symptoms. Current guideline recommendations are central to establish indications for CPAP, conservative measures, surgery, oxygen therapy, or non-invasive ventilation. Complementary literature searches may help clarify benefits of CPAP in minimally symptomatic moderate OSA and comparative effectiveness of conservative management.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations for initial treatment of moderate obstructive sleep apnea in adults, especially in patients with low daytime sleepiness and obesity.",
+      "queries": [
+        "adult obstructive sleep apnea guideline CPAP indications moderate OSA low sleepiness",
+        "AASM guideline treatment obstructive sleep apnea adults CPAP conservative measures",
+        "NICE guideline obstructive sleep apnoea syndrome management CPAP mild symptoms",
+        "European Respiratory Society guideline moderate obstructive sleep apnea treatment lifestyle CPAP"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve evidence comparing CPAP, lifestyle/conservative measures, surgery, oxygen therapy, and noninvasive ventilation in minimally symptomatic moderate OSA.",
+      "queries": [
+        "moderate obstructive sleep apnea minimal symptoms CPAP randomized trial",
+        "CPAP versus conservative treatment moderate OSA Epworth low",
+        "uvulopalatopharyngoplasty compared with CPAP obstructive sleep apnea review",
+        "oxygen therapy or noninvasive ventilation in obstructive sleep apnea without hypoventilation"
+      ]
+    }
+  ]
+}

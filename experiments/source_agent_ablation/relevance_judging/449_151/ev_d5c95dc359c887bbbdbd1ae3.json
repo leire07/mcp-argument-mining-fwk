@@ -1,0 +1,14 @@
+{
+  "case_id": "449_151",
+  "evidence_id": "ev_d5c95dc359c887bbbdbd1ae3",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 13-year-old boy presents with subacute headache and diplopia.\nNeurologic examination shows vertical gaze palsy and MRI shows a contrast-enhancing lesion in the pineal region obstructing the aqueduct of Sylvius.\n\nClinical question:\nThe most likely diagnosis is:\n\nEvidence passage:\nPineal cysts (PCs) are common findings on (Magnetic resonance Imaging) MRI, often incidental in females and asymptomatic throughout life. Rare complications, like pineal apoplexy with acute hydrocephalus, require differential diagnosis and urgent intervention. We report a 19-year-old male with a progressive headache and visual decline. MRI showed a 2.3 cm pineal cyst with hemorrhagic features (apoplexy) causing hydrocephalus. He underwent endoscopic third ventriculostomy and microsurgical resection, both successful. Postoperatively, symptoms resolved completely. Though often benign, complicated PCs can be life-threatening. This case highlights their management, aiding understanding of etiologies, differential diagnoses, and treatments, enhancing medical knowledge.\n",
+  "prompt_sha256": "dfa680a13a108291a9f11b3204a0034020e5e58b8f823ea14018b2569cdb2d1e",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRRh1c6qfgIeBdCryAkPdcJorM6G",
+  "timestamp": "2026-10-07T19:18:25.833072+00:00",
+  "elapsed_seconds": 0.696,
+  "gold_opened": false
+}

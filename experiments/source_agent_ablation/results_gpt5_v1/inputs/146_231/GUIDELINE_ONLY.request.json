@@ -1,0 +1,40 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 7-month-old infant comes to the emergency department referred by his pediatrician for suspected Kawasaki disease.\nHe reports a fever of up to 39.5ºC of 5 days evolution that does not subside despite treatment with amoxicillin prescribed 72 hours ago for suspected acute pharyngotonsillitis.\nDuring the last 24 hours he has had erythematous and pruritic exanthema of cephalocaudal evolution and during the last few days his parents have noticed a cough and intense conjunctivitis.\nNo rhinorrhea was reported.\nClinical examination showed subcrepitant in both lung bases without tachypnea or signs of respiratory distress.\nOn oropharyngeal examination there are whitish spots in the jugal mucosa.\n\nQUESTION:\nWhat is the most probable diagnosis?\n\nOPTIONS:\n1- Kawasaki disease.\n2- Scarlet fever.\n3- Allergic reaction to amoxicillin.\n4- Infectious mononucleosis.\n5- Measles.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

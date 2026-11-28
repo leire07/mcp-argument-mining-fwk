@@ -1,0 +1,32 @@
+{
+  "clinical_aspects": [
+    "Adult with anxious and depressive symptoms after identifiable psychosocial stressor (bereavement after sibling death)",
+    "Symptom duration around 10 months with moderate functional impairment",
+    "No prior psychiatric history",
+    "Need for differential diagnosis among adjustment disorder, major depressive disorder, dysthymia/persistent depressive disorder, bipolar II disorder, and cyclothymia",
+    "Cross-cultural context may influence grief expression and diagnostic assessment"
+  ],
+  "rationale": "The question is a diagnostic differential focused on DSM/ICD criteria and distinguishing adjustment disorder from depressive and bipolar spectrum disorders in the context of bereavement-related symptoms. Current diagnostic guidelines are important, and complementary literature may clarify duration thresholds, grief-related presentations, and differential diagnosis criteria.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Retrieve diagnostic criteria and guideline recommendations for adjustment disorder and differential diagnosis versus major depressive disorder, persistent depressive disorder, bipolar II disorder, cyclothymia, and normal/prolonged grief reactions.",
+      "queries": [
+        "DSM-5 adjustment disorder differential diagnosis bereavement major depressive disorder",
+        "ICD-11 adjustment disorder diagnostic criteria grief related symptoms",
+        "NICE depression guideline bereavement adjustment disorder differential",
+        "APA guideline depressive disorders bipolar II cyclothymia diagnostic criteria"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews or comparative studies addressing bereavement-related depressive/anxious symptoms and how to distinguish adjustment disorder from mood disorders in adults.",
+      "queries": [
+        "adjustment disorder versus major depressive disorder bereavement review",
+        "bereavement related depression differential diagnosis adjustment disorder adult",
+        "systematic review adjustment disorder diagnostic validity depressive symptoms",
+        "cross cultural grief reactions adjustment disorder depression review"
+      ]
+    }
+  ]
+}

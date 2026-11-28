@@ -1,0 +1,40 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a clinical multiple-choice decision component. Use only the supplied material. Choose exactly one listed option. Do not provide hidden reasoning or additional prose."
+    },
+    {
+      "role": "user",
+      "content": "CLINICAL CASE:\nA 30-year-old man suffers fall from a standing height of 2 meters.\nOn arrival at the ER, he is cyo, catheterized with clear urine.\nHe shows swelling of the left heel, as well as mild tingling in the anterior aspect of the right thigh and scrotum, and dysesthesia in both feet.\nThe patient says goodbye to the stretcher-bearer with a handshake, with a simultaneous pat on the shoulder.\nRotation of the MMII on the stretcher grasped by the ankles is painless and compression of the pelvis is asymptomatic.\n\nQUESTION:\nNext:\n\nOPTIONS:\n1- We will sit him on the stretcher to be able to explore the cervical spine.\n2- We will refer to Rx to perform lower extremities study.\n3- Palpate the abdomen and rotate it en bloc to palpate the thoracolumbar spine.\n4- Place a cervical collar and refer to radiology for cervical spine and lower extremity imaging.\n5- We will request an abdominal echo.\n\nCONDITION: CASE_EVIDENCE\nADDITIONAL MATERIAL:\nEXTERNAL EVIDENCE:\n\nSelect the single best option. Return only a JSON object with predicted_option set to one of: 1, 2, 3, 4, 5.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ClinicalDecisionChoice",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "predicted_option": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        },
+        "required": [
+          "predicted_option"
+        ]
+      }
+    }
+  }
+}

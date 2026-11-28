@@ -1,0 +1,183 @@
+{
+  "case_id": "466_91",
+  "timestamp": "validation55_frozen_20260928",
+  "configuration": {
+    "retrieval": {
+      "model": "gpt-5",
+      "llm_timeout": 120,
+      "max_llm_calls": 24,
+      "max_search_calls": 4,
+      "max_fetch_calls": 2,
+      "results_per_search": 5,
+      "top_k": 10,
+      "http_timeout": 30
+    },
+    "argument_mining": {
+      "segmentation": {
+        "module_id": "DSG",
+        "stage": "segmentation",
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "endpoint_status": "operational",
+        "endpoint_checked_at": "2026-09-10",
+        "version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {}
+      },
+      "propositionalisation": {
+        "module_id": "SPG",
+        "stage": "propositionalisation",
+        "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "propositionUnitizer-01",
+        "endpoint_status": "operational",
+        "endpoint_checked_at": "2026-09-10",
+        "version": "public-service-unreported",
+        "model": null,
+        "model_revision": null,
+        "repository": "https://github.com/arg-tech/proposition-unitizer",
+        "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+        "config": {}
+      },
+      "relation_identification": {
+        "module_id": "SARIM",
+        "stage": "relation_identification",
+        "endpoint": "http://amfws-rp.arg.tech/somaye",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "somaye",
+        "endpoint_status": "operational",
+        "endpoint_checked_at": "2026-09-10",
+        "version": "public-service-unreported",
+        "model": "app/svm_pipeline.joblib",
+        "model_revision": null,
+        "repository": "https://github.com/arg-tech/AMF-RP",
+        "repository_commit": "2582534f512c02a5497d924ea142d9b81e9460e4",
+        "config": {}
+      }
+    },
+    "candidate_generation": {
+      "strategy": "within_passage",
+      "thresholds": {},
+      "version": "1"
+    }
+  },
+  "backends": {
+    "retrieval_model": "gpt-5",
+    "segmentation": {
+      "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+      "stage": "segmentation",
+      "module_id": "DSG",
+      "module_version": "public-service-unreported",
+      "model": "spacy/en_core_web_sm@3.7.1",
+      "model_revision": null,
+      "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "segmenter-01",
+      "repository": "https://github.com/arg-tech/default_segmenter",
+      "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+      "config": {},
+      "input_sha256": "3385da168419727ca6b2a71069aa3ef12afa13e0f56563f13979da809a265340",
+      "response_sha256": "b488f616eba13e2cf8db2e0117c25273d8b6e40ffbcc09c2dd3ca617f33b130a",
+      "started_at": "2026-09-28T12:53:38.212394+00:00",
+      "completed_at": "2026-09-28T12:53:38.952022+00:00",
+      "attempts": 1
+    },
+    "propositionalisation": {
+      "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+      "stage": "propositionalisation",
+      "module_id": "SPG",
+      "module_version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {},
+      "input_sha256": "ad2b56bd7d16e6c6c469b78fb2d65c31858ed0d341e16cc19016564b28c23101",
+      "response_sha256": "cde121dd4373c46d493dd27af357b5cb4a98908bb5933605877e39aaa5acf1f6",
+      "started_at": "2026-09-28T12:53:43.936010+00:00",
+      "completed_at": "2026-09-28T12:53:44.528812+00:00",
+      "attempts": 1
+    },
+    "relation_identification": {
+      "experiment_id": "casimedicos-466_91-e2e-validation55_frozen_20260928",
+      "stage": "relation_identification",
+      "module_id": "SARIM",
+      "module_version": "public-service-unreported",
+      "model": "app/svm_pipeline.joblib",
+      "model_revision": null,
+      "endpoint": "http://amfws-rp.arg.tech/somaye",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "somaye",
+      "repository": "https://github.com/arg-tech/AMF-RP",
+      "repository_commit": "2582534f512c02a5497d924ea142d9b81e9460e4",
+      "config": {},
+      "input_sha256": "cde121dd4373c46d493dd27af357b5cb4a98908bb5933605877e39aaa5acf1f6",
+      "response_sha256": "01b93c077e2ad7bb908d6a6891225ad87d48fc482515aab47e6262ad7cd651eb",
+      "started_at": "2026-09-28T12:53:48.584367+00:00",
+      "completed_at": "2026-09-28T12:53:49.092835+00:00",
+      "attempts": 1
+    }
+  },
+  "n_retrieved_passages": 51,
+  "n_evidence_records": 9,
+  "n_spans": 48,
+  "n_propositions": 48,
+  "n_candidate_pairs": 334,
+  "n_support": 141,
+  "n_attack": 26,
+  "n_none": 167,
+  "n_xaif_nodes": 311,
+  "n_xaif_edges": 430,
+  "runtime": {
+    "retrieval_seconds": 55.141,
+    "segmentation": {
+      "wall_seconds": 5.69643,
+      "sum_request_seconds": 5.64464,
+      "calls": 9
+    },
+    "propositionalisation": {
+      "wall_seconds": 4.610003,
+      "sum_request_seconds": 4.558962,
+      "calls": 9
+    },
+    "relation_identification": {
+      "wall_seconds": 3.861466,
+      "sum_request_seconds": 3.804847,
+      "calls": 8
+    }
+  },
+  "checks": {
+    "A_all_propositions_have_valid_span": true,
+    "B_all_spans_have_valid_evidence_record": true,
+    "C_evidence_source_provenance_preserved": true,
+    "all_propositions_have_span_provenance": true,
+    "all_external_propositions_have_evidence_provenance": true,
+    "D_all_relation_endpoints_exist": true,
+    "all_xaif_edges_have_valid_endpoints": true,
+    "E_xaif_ra_ca_exactly_match_predicted_relations": true,
+    "F_gold_answer_not_sent_to_pipeline": true,
+    "gold_answer_exposed_to_pipeline": false
+  },
+  "warnings": [
+    "SARIM is experimental for this domain; NONE denotes absence of an explicit returned edge for an ordered candidate, including reverse directions removed by the backend."
+  ],
+  "errors": [],
+  "source_artifacts_sha256": {
+    "case": "8796cd2ad684f68463d2f7b12918fda71c325aa606c629f3412173b0bd982ff3",
+    "retrieval_evidence": "97e347c79ba3bf2da96c85f2f647773e79acef15d4929ca609950833f88c3dba",
+    "argument_manifest": "3bf2bc62b5bfd95f43a5b41c3292537e95e5614c1e46d65645370753e54386b7"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ablation_condition": "GUIDELINE_ONLY",
+  "decision_input": {
+    "case_id": "577_105",
+    "clinical_case": "A 45-year-old male brought to the consultation by his relatives for a one-year history of memory loss, which has progressed to the point of needing help with some activities of daily living.\nHe has a history of migraines and some episode of self-limited neurological focality for which he has never consulted.\nThe neuropsychological examination is compatible with an initial dementia and the brain MRI shows a severe leukoencephalopathy.",
+    "question": "Which test should be ordered?",
+    "options": [
+      "1- Lumbar puncture to analyze amyloid and tau protein in CSF.",
+      "2- Genetic study for presenilin 1 (PSEN1).",
+      "3- Genetic study for NOTCH3.",
+      "4- Genetic study for progranulin."
+    ],
+    "condition": "CASE_EVIDENCE",
+    "condition_context": "EXTERNAL EVIDENCE:\n[E001] evidence_id=ev_c27d413684959bc02626403c\nTitle: Diagnostic criteria for vascular cognitive disorders: a VASCOG statement.\nPassage: Background Several sets of diagnostic criteria have been published for vascular dementia since the 1960s. The continuing ambiguity in vascular dementia definition warrants a critical reexamination. Methods Participants at a special symposium of the International Society for Vascular Behavioral and Cognitive Disorders (VASCOG) in 2009 critiqued the current criteria. They drafted a proposal for a new set of criteria, later reviewed through multiple drafts by the group, including additional experts and the members of the Neurocognitive Disorders Work Group of the fifth revision of Diagnostic and Statistical Manual (DSM-5) Task Force. Results Cognitive disorders of vascular etiology are a heterogeneous group of disorders with diverse pathologies and clinical manifestations, discussed broadly under the rubric of vascular cognitive disorders (VCD). The continuum of vascular cognitive impairment is recognized by the categories of Mild Vascular Cognitive Disorder, and Vascular Dementia or Major Vascular Cognitive Disorder. Diagnostic thresholds are defined. Clinical and neuroimaging criteria are proposed for establishing vascular etiology. Subtypes of VCD are described, and the frequent cooccurrence of Alzheimer disease pathology emphasized. Conclusions The proposed criteria for VCD provide a coherent approach to the diagnosis of this diverse group of disorders, with a view to stimulating clinical and pathologic validation studies. These criteria can be harmonized with the DSM-5 criteria such that an international consensus on the criteria for VCD may be achieved.\nSource: europe_pmc; document_id=PMID:24632990; url=https://europepmc.org/article/MED/24632990",
+    "input_artifacts": {
+      "case": "bf4b85a9caf628a0b5ce60d57d67b8bbd5ca6823ad8952b1fcec3d39a6415dc5",
+      "frozen_evidence_file": "cce59ff3e0068327af65b5d18d687459ef1486fb8c2f54f4fd603f668642832e",
+      "evidence_subset": "6601879ab4a96d03449b6494e136c6878f9424c5cac96dd040cc7e2f9002215d"
+    }
+  },
+  "num_evidence_records": 1,
+  "included_evidence_ids": [
+    "ev_c27d413684959bc02626403c"
+  ],
+  "frozen_evidence_path": "runs/577_105/case_centred_final_v1/03_evidence_records.json"
+}

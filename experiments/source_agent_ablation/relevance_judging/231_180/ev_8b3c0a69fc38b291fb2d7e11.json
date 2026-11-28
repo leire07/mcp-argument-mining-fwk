@@ -1,0 +1,14 @@
+{
+  "case_id": "231_180",
+  "evidence_id": "ev_8b3c0a69fc38b291fb2d7e11",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 1-month-old infant comes to the hospital emergency department referred by his pediatrician for jaundice.\nHe reports jaundice for 10 days and it has been increasing.\nThe blood test showed a total bilirubin of 7mg/dl with an indirect bilirubin of 1.5mg/dl.\n\nClinical question:\nThe most probable cause, among the following, of this jaundice is:\n\nEvidence passage:\nConjugated hyperbilirubinaemia in an infant indicates neonatal liver disease. This neonatal hepatitis syndrome has numerous possible causes, classified as infective, anatomic/structural, metabolic, genetic, neoplastic, vascular, toxic, immune and idiopathic. Any infant who is jaundiced at 2-4 weeks old needs to have the serum conjugated bilirubin measured, even if he/she looks otherwise well. If conjugated hyperbilirubinaemia is present, a methodical and comprehensive diagnostic investigation should be performed. Early diagnosis is critical for the best outcome. In particular, palliative surgery for extrahepatic biliary atresia has the best chance of success if performed before the infant is 8 weeks old. Definitive treatments available for many causes of neonatal hepatitis syndrome should be started as soon as possible. Alternatively, liver transplantation may be life saving. Supportive care, especially with attention to nutritional needs, is important for all infants with neonatal hepatitis syndrome.\n",
+  "prompt_sha256": "73707e8dc9ef74e1be3d9bb5bdccdc79836f8cb270cf387b4dce340d5f350e99",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRTXtStlrWQzJExb5ntBxWvao1Zw",
+  "timestamp": "2026-10-07T19:20:19.692418+00:00",
+  "elapsed_seconds": 0.767,
+  "gold_opened": false
+}

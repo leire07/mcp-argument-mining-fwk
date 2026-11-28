@@ -1,0 +1,14 @@
+{
+  "case_id": "460_174",
+  "evidence_id": "ev_613fd7432b4c32aa6cee18ca",
+  "prompt": "Given the clinical case and clinical question, determine whether the\nfollowing evidence passage contains information that is potentially\nuseful for answering or reasoning about the clinical question.\n\nJudge the passage itself. Do not determine whether the final answer is\ncorrect and do not require the passage to directly state an answer.\n\nReturn exactly one label:\n\nRELEVANT\nNOT_RELEVANT\n\nInput:\n\nClinical case:\nA 60-year-old, insulin-dependent diabetic woman presents with right-sided, nocturnal-predominant omalgia of several weeks' duration.\nShe does not report any trauma.\nPhysical examination shows active and passive limitation of all the arcs of movement of the shoulder.\n\nClinical question:\nWhich clinical picture do you suspect as the first diagnostic possibility?\n\nEvidence passage:\nAdhesive capsulitis is characterized by a progressive and painful loss of shoulder motion of unknown etiology. Previous studies have found the prevalence of adhesive capsulitis to be slightly greater than 2% in the general population. However, the relationship between adhesive capsulitis and diabetes mellitus (DM) is well documented, with the incidence of adhesive capsulitis being two to four times higher in diabetics than in the general population. It affects about 20% of people with diabetes and has been described as the most disabling of the common musculoskeletal manifestations of diabetes.\n",
+  "prompt_sha256": "36390366188775284aa4390cb2a05da72850b919b07a70a38204bbf9d8c7ad8b",
+  "model": "gpt-5",
+  "temperature": 0.0,
+  "raw_response": "RELEVANT",
+  "parsed_label": "RELEVANT",
+  "provider_response_id": "chatcmpl-EWRQZ0IoNpQT1sya11aMa7dWMcbyw",
+  "timestamp": "2026-10-07T19:17:16.358107+00:00",
+  "elapsed_seconds": 0.926,
+  "gold_opened": false
+}

@@ -1,0 +1,92 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": 0,
+        "text": "L. pneumophila can lead to complement-mediated destruction of platelets resulting in ITP.",
+        "type": "L"
+      },
+      {
+        "nodeID": 1,
+        "text": "Antibodies against L. pneumophila can also cross-react with the enzyme ADAMTS13, inhibiting its function and resulting in TTP and HUS.",
+        "type": "L"
+      },
+      {
+        "nodeID": 2,
+        "text": "Additionally, L. pneumophila can infect vascular endothelial cells causing their death and stimulating release of von Willebrand factor (vWF) multimers into the bloodstream, promoting thrombosis and platelet consumption.",
+        "type": "L"
+      },
+      {
+        "nodeID": 3,
+        "text": "L. pneumophila can lead to complement-mediated destruction of platelets resulting in ITP.",
+        "type": "I"
+      },
+      {
+        "nodeID": 4,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 5,
+        "text": "Antibodies against L. pneumophila can also cross-react with the enzyme ADAMTS13, inhibiting its function and resulting in TTP and HUS.",
+        "type": "I"
+      },
+      {
+        "nodeID": 6,
+        "text": "Default Illocuting",
+        "type": "YA"
+      },
+      {
+        "nodeID": 7,
+        "text": "Additionally, L. pneumophila can infect vascular endothelial cells causing their death and stimulating release of von Willebrand factor (vWF) multimers into the bloodstream, promoting thrombosis and platelet consumption.",
+        "type": "I"
+      },
+      {
+        "nodeID": 8,
+        "text": "Default Illocuting",
+        "type": "YA"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": 0,
+        "fromID": 0,
+        "toID": 4
+      },
+      {
+        "edgeID": 1,
+        "fromID": 4,
+        "toID": 3
+      },
+      {
+        "edgeID": 2,
+        "fromID": 1,
+        "toID": 6
+      },
+      {
+        "edgeID": 3,
+        "fromID": 6,
+        "toID": 5
+      },
+      {
+        "edgeID": 4,
+        "fromID": 2,
+        "toID": 8
+      },
+      {
+        "edgeID": 5,
+        "fromID": 8,
+        "toID": 7
+      }
+    ],
+    "locutions": [],
+    "participants": [],
+    "schemefulfillments": null,
+    "descriptorfulfillments": null
+  },
+  "dialog": false,
+  "ova": [],
+  "text": {
+    "txt": "L. pneumophila can lead to complement-mediated destruction of platelets resulting in ITP.\nAntibodies against L. pneumophila can also cross-react with the enzyme ADAMTS13, inhibiting its function and resulting in TTP and HUS.\nAdditionally, L. pneumophila can infect vascular endothelial cells causing their death and stimulating release of von Willebrand factor (vWF) multimers into the bloodstream, promoting thrombosis and platelet consumption."
+  }
+}

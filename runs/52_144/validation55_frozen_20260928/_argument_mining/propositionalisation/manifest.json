@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "casimedicos-52_144-e2e-validation55_frozen_20260928",
+  "run_kind": "propositionalisation",
+  "dataset_version": "HiTZ/casimedicos-arg:en",
+  "dataset_name": null,
+  "dataset_split": null,
+  "evaluation_reference": "unannotated",
+  "gold_version": null,
+  "random_seed": 42,
+  "timestamp": "2026-09-28T12:34:45.373719+00:00",
+  "input_kind": {
+    "propositionalisation": "predicted"
+  },
+  "modules": {
+    "propositionalisation": {
+      "module_id": "SPG",
+      "stage": "propositionalisation",
+      "endpoint": "http://default-proposition-unitiser.amfws.arg.tech/propositionUnitizer-01",
+      "backend_type": "ws",
+      "backend_id": "argtech_public",
+      "route": "propositionUnitizer-01",
+      "endpoint_status": "operational",
+      "endpoint_checked_at": "2026-09-10",
+      "version": "public-service-unreported",
+      "model": null,
+      "model_revision": null,
+      "repository": "https://github.com/arg-tech/proposition-unitizer",
+      "repository_commit": "ff12ab1041ab98a49e50c11e9230a28b5a5efbe4",
+      "config": {}
+    }
+  },
+  "pair_generation": null,
+  "outputs": {
+    "claims": "claims.json",
+    "i_nodes": "i_nodes.json",
+    "evidence": "evidence.json",
+    "provenance_map": "provenance_map.json",
+    "module_runs": "module_runs.json",
+    "raw": "propositionalisation/raw/"
+  },
+  "status": "completed",
+  "error": null,
+  "hardware": {},
+  "container": {},
+  "execution_seconds": null
+}

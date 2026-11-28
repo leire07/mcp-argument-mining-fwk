@@ -1,0 +1,31 @@
+{
+  "clinical_aspects": [
+    "Diabetic gastroparesis in a patient with long-standing type 1 diabetes",
+    "Pharmacologic management of gastroparesis symptoms (nausea, postprandial fullness, abdominal distention)",
+    "Role of prokinetic therapy versus antiemetics or unrelated gastrointestinal medications",
+    "Evidence and guideline recommendations for metoclopramide in diabetic gastroparesis"
+  ],
+  "rationale": "The question asks for the most appropriate medication for symptomatic diabetic gastroparesis. Current clinical guidelines and evidence reviews are needed to identify recommended first-line pharmacologic therapy and distinguish prokinetic agents from symptomatic antiemetics or unrelated agents. Both guideline and literature searches are complementary: guidelines provide recommendations, while literature supports efficacy and safety of metoclopramide and alternative agents.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations for pharmacologic treatment of diabetic gastroparesis, particularly the role of metoclopramide.",
+      "queries": [
+        "diabetic gastroparesis guideline metoclopramide",
+        "gastroparesis clinical practice guideline prokinetic therapy",
+        "American College of Gastroenterology gastroparesis metoclopramide",
+        "diabetic gastroparesis treatment recommendations"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and clinical studies evaluating efficacy and safety of metoclopramide and other symptomatic medications in diabetic gastroparesis.",
+      "queries": [
+        "metoclopramide diabetic gastroparesis randomized trial",
+        "diabetic gastroparesis prokinetic agents review",
+        "gastroparesis treatment metoclopramide efficacy nausea bloating",
+        "systematic review diabetic gastroparesis pharmacologic treatment"
+      ]
+    }
+  ]
+}

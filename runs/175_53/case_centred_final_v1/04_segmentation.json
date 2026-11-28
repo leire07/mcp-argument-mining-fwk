@@ -1,0 +1,2904 @@
+{
+  "schema_version": "1.1",
+  "count": 79,
+  "external_count": 76,
+  "clinical_count": 3,
+  "spans": [
+    {
+      "span_id": "sp_773a10a3260fb8c781665404",
+      "text": "Therapy with CPAP plus usual care, as compared with usual care alone, did not prevent cardiovascular events in patients with moderate-to-severe obstructive sleep apnea and established cardiovascular disease.",
+      "evidence_id": "ev_22eb7d0866712ab05544682f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_22eb7d0866712ab05544682f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "249fc4d680b86e73896e55dfdda8920519f090d75ed7405098f2d62b54c3d309",
+        "response_sha256": "bbd4cb971c0a4c55eba6f672296588bcf316668f62b439e076ca5008179fe203",
+        "started_at": "2026-09-28T12:39:47.906856+00:00",
+        "completed_at": "2026-09-28T12:39:48.810731+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 207
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_22eb7d0866712ab05544682f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_22eb7d0866712ab05544682f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c120e2e0b72b453b8cf61ce1",
+      "text": "(Funded by the National Health and Medical Research Council of Australia and others; SAVE ClinicalTrials.gov number, NCT00738179 ; Australian New Zealand Clinical Trials Registry number, ACTRN12608000409370 .).",
+      "evidence_id": "ev_22eb7d0866712ab05544682f",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_22eb7d0866712ab05544682f"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "249fc4d680b86e73896e55dfdda8920519f090d75ed7405098f2d62b54c3d309",
+        "response_sha256": "bbd4cb971c0a4c55eba6f672296588bcf316668f62b439e076ca5008179fe203",
+        "started_at": "2026-09-28T12:39:47.906856+00:00",
+        "completed_at": "2026-09-28T12:39:48.810731+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 208,
+        "end_char": 418
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_22eb7d0866712ab05544682f.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_22eb7d0866712ab05544682f.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d14fbbb742a6bfcd790d6e50",
+      "text": "Most of the participants were men who had moderate-to-severe obstructive sleep apnea and minimal sleepiness.",
+      "evidence_id": "ev_a097ced9b2ba6e1d9537b1b7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a097ced9b2ba6e1d9537b1b7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0532ea39380cbaf6e64cca60287bf6062d16003bf3ae3e6fb9d4a981b98784b2",
+        "response_sha256": "982917fa8e447f75691a4a3c6bdc96bf6e56ee265d2181c273940ef1a7fca73a",
+        "started_at": "2026-09-28T12:39:48.820243+00:00",
+        "completed_at": "2026-09-28T12:39:49.625217+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 108
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a097ced9b2ba6e1d9537b1b7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a097ced9b2ba6e1d9537b1b7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_979af51b742f1d7308b4c256",
+      "text": "In the CPAP group, the mean duration of adherence to CPAP therapy was 3.3 hours per night, and the mean apnea-hypopnea index (the number of apnea or hypopnea events per hour of recording) decreased from 29.0 events per hour at baseline to 3.7 events per hour during follow-up.",
+      "evidence_id": "ev_a097ced9b2ba6e1d9537b1b7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a097ced9b2ba6e1d9537b1b7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0532ea39380cbaf6e64cca60287bf6062d16003bf3ae3e6fb9d4a981b98784b2",
+        "response_sha256": "982917fa8e447f75691a4a3c6bdc96bf6e56ee265d2181c273940ef1a7fca73a",
+        "started_at": "2026-09-28T12:39:48.820243+00:00",
+        "completed_at": "2026-09-28T12:39:49.625217+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 109,
+        "end_char": 385
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a097ced9b2ba6e1d9537b1b7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a097ced9b2ba6e1d9537b1b7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c9682fbc0bf7a03bf963bdc6",
+      "text": "After a mean follow-up of 3.7 years, a primary end-point event had occurred in 229 participants in the CPAP group (17.0%) and in 207 participants in the usual-care group (15.4%) (hazard ratio with CPAP, 1.10; 95% confidence interval, 0.91 to 1.32; P=0.34).",
+      "evidence_id": "ev_a097ced9b2ba6e1d9537b1b7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a097ced9b2ba6e1d9537b1b7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0532ea39380cbaf6e64cca60287bf6062d16003bf3ae3e6fb9d4a981b98784b2",
+        "response_sha256": "982917fa8e447f75691a4a3c6bdc96bf6e56ee265d2181c273940ef1a7fca73a",
+        "started_at": "2026-09-28T12:39:48.820243+00:00",
+        "completed_at": "2026-09-28T12:39:49.625217+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 386,
+        "end_char": 642
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a097ced9b2ba6e1d9537b1b7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a097ced9b2ba6e1d9537b1b7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b02d0b1e7af3a8bbaf2cdfd5",
+      "text": "No significant effect on any individual or other composite cardiovascular end point was observed.",
+      "evidence_id": "ev_a097ced9b2ba6e1d9537b1b7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a097ced9b2ba6e1d9537b1b7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0532ea39380cbaf6e64cca60287bf6062d16003bf3ae3e6fb9d4a981b98784b2",
+        "response_sha256": "982917fa8e447f75691a4a3c6bdc96bf6e56ee265d2181c273940ef1a7fca73a",
+        "started_at": "2026-09-28T12:39:48.820243+00:00",
+        "completed_at": "2026-09-28T12:39:49.625217+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 643,
+        "end_char": 740
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a097ced9b2ba6e1d9537b1b7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a097ced9b2ba6e1d9537b1b7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c1c3105fdc6b7b612f9dd883",
+      "text": "CPAP significantly reduced snoring and daytime sleepiness and improved health-related quality of life and mood.",
+      "evidence_id": "ev_a097ced9b2ba6e1d9537b1b7",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a097ced9b2ba6e1d9537b1b7"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "0532ea39380cbaf6e64cca60287bf6062d16003bf3ae3e6fb9d4a981b98784b2",
+        "response_sha256": "982917fa8e447f75691a4a3c6bdc96bf6e56ee265d2181c273940ef1a7fca73a",
+        "started_at": "2026-09-28T12:39:48.820243+00:00",
+        "completed_at": "2026-09-28T12:39:49.625217+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 741,
+        "end_char": 852
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a097ced9b2ba6e1d9537b1b7.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a097ced9b2ba6e1d9537b1b7.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_afda91b91deec64ca146db74",
+      "text": "clinicians should follow under most circumstances.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 50
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a55710f0b703e23134e8e6b6",
+      "text": "A CONDITIONAL recommendation (ie, \"We suggest…\") reflects a lower degree of certainty regarding the outcome and appropriateness of the patient-care strategy for all patients.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 51,
+        "end_char": 225
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d5df6fea3c5f8bde4f9ad4f2",
+      "text": "The ultimate judgment regarding any specific care must be made by the treating clinician and the patient, taking into consideration the individual circumstances of the patient, available treatment options, and resources.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 226,
+        "end_char": 446
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f48812063fab1640d7b83684",
+      "text": "(1) We recommend that clinicians use PAP, compared to no therapy, to treat OSA in adults with excessive sleepiness.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 447,
+        "end_char": 562
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8e319679d3c0e6c96cb121d3",
+      "text": "(STRONG)",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 563,
+        "end_char": 571
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_825d0b6a2d98e999c1dbc13b",
+      "text": "(2) We suggest that clinicians use PAP, compared to no therapy, to treat OSA in adults with impaired sleep-related quality of life.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 572,
+        "end_char": 703
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_911ab6bcfea5b1dcd68197fa",
+      "text": "(CONDITIONAL) (3) We suggest that clinicians use PAP, compared to no therapy, to treat OSA in adults with comorbid hypertension.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 704,
+        "end_char": 832
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e92b207737366d531b224839",
+      "text": "(CONDITIONAL) (4) We recommend that PAP therapy be initiated using either APAP at home or in-laboratory PAP titration in adults with OSA and no significant comorbidities.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 833,
+        "end_char": 1003
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a55e802642d3114ec0760316",
+      "text": "(STRONG)",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1004,
+        "end_char": 1012
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2afd30f23637d4805d72f463",
+      "text": "(5) We recommend that clinicians use either CPAP or APAP for ongoing treatment of OSA in adults.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1013,
+        "end_char": 1109
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5cc88fc00e18195386efa070",
+      "text": "(STRONG)",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1110,
+        "end_char": 1118
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a3c60858a71dc7b2c653dc6a",
+      "text": "(6) We suggest that clinicians use CPAP or APAP over BPAP in the routine treatment of OSA in adults.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1119,
+        "end_char": 1219
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_686edf75dbc47d3f4d737011",
+      "text": "(CONDITIONAL) (7) We recommend that educational interventions be given with initiation of PAP therapy in adults with OSA.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1220,
+        "end_char": 1341
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_773cbb7e511a144c2143504a",
+      "text": "(STRONG)",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1342,
+        "end_char": 1350
+      },
+      "l_node_id": "14",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_08abcbe6f01271843c136f81",
+      "text": "(8) We suggest that behavioral and/or troubleshooting interventions be given during the initial period of PAP therapy in adults with OSA.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1351,
+        "end_char": 1488
+      },
+      "l_node_id": "15",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_202a50764a3cc90e0208381b",
+      "text": "(CONDITIONAL) (9) We suggest that clinicians use telemonitoring-guided interventions during the initial period of PAP therapy in adults with OSA.",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1489,
+        "end_char": 1634
+      },
+      "l_node_id": "16",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_27f946e1fddf9eb55e74e2ad",
+      "text": "(CONDITIONAL).",
+      "evidence_id": "ev_7b29249312ed37feab868753",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_7b29249312ed37feab868753"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "4d6ed13f94a2328a221652895b1ece7e7baf5e9fdee6d9c142233218351f42c0",
+        "response_sha256": "59f8d856d8e7d54eba5671177898f25fed1d289463e18060621fab254df9dcab",
+        "started_at": "2026-09-28T12:39:49.629224+00:00",
+        "completed_at": "2026-09-28T12:39:50.342077+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1635,
+        "end_char": 1649
+      },
+      "l_node_id": "17",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_7b29249312ed37feab868753.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_7b29249312ed37feab868753.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_35f47e2da252f66eaf077728",
+      "text": "There are now a small number of trials assessing different surgical techniques with inactive and active control treatments.",
+      "evidence_id": "ev_a78390c5b87efaa300870d90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a78390c5b87efaa300870d90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ed22646e0156a78ae2ad8733511e8505d5fe2708d19698251c8aa79d1a8f63de",
+        "response_sha256": "52cf9890dd75b4d8cd93027c081e8af8dde2e0545b18d6ab8b445b261f7e9521",
+        "started_at": "2026-09-28T12:39:50.353435+00:00",
+        "completed_at": "2026-09-28T12:39:50.947040+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 123
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a78390c5b87efaa300870d90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a78390c5b87efaa300870d90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1e7a3951eeb82c406268394a",
+      "text": "The studies assembled in the review do not provide evidence to support the use of surgery in sleep apnoea/hypopnoea syndrome, as overall significant benefit has not been demonstrated.",
+      "evidence_id": "ev_a78390c5b87efaa300870d90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a78390c5b87efaa300870d90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ed22646e0156a78ae2ad8733511e8505d5fe2708d19698251c8aa79d1a8f63de",
+        "response_sha256": "52cf9890dd75b4d8cd93027c081e8af8dde2e0545b18d6ab8b445b261f7e9521",
+        "started_at": "2026-09-28T12:39:50.353435+00:00",
+        "completed_at": "2026-09-28T12:39:50.947040+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 124,
+        "end_char": 307
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a78390c5b87efaa300870d90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a78390c5b87efaa300870d90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2fb5eb711ad4541146fdf949",
+      "text": "The participants recruited to the studies had mixed levels of AHI, but tended to suffer from moderate daytime sleepiness where this was measured.",
+      "evidence_id": "ev_a78390c5b87efaa300870d90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a78390c5b87efaa300870d90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ed22646e0156a78ae2ad8733511e8505d5fe2708d19698251c8aa79d1a8f63de",
+        "response_sha256": "52cf9890dd75b4d8cd93027c081e8af8dde2e0545b18d6ab8b445b261f7e9521",
+        "started_at": "2026-09-28T12:39:50.353435+00:00",
+        "completed_at": "2026-09-28T12:39:50.947040+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 308,
+        "end_char": 453
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a78390c5b87efaa300870d90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a78390c5b87efaa300870d90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_abca99bdd7122fbfa28b1cb4",
+      "text": "Short-term outcomes are unlikely to consistently identify suitable candidates for surgery.",
+      "evidence_id": "ev_a78390c5b87efaa300870d90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a78390c5b87efaa300870d90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ed22646e0156a78ae2ad8733511e8505d5fe2708d19698251c8aa79d1a8f63de",
+        "response_sha256": "52cf9890dd75b4d8cd93027c081e8af8dde2e0545b18d6ab8b445b261f7e9521",
+        "started_at": "2026-09-28T12:39:50.353435+00:00",
+        "completed_at": "2026-09-28T12:39:50.947040+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 454,
+        "end_char": 544
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a78390c5b87efaa300870d90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a78390c5b87efaa300870d90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a6396b3a268e8d279bab96f1",
+      "text": "Long-term follow-up of patients who undergo surgical correction of upper airway obstruction is required.",
+      "evidence_id": "ev_a78390c5b87efaa300870d90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a78390c5b87efaa300870d90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ed22646e0156a78ae2ad8733511e8505d5fe2708d19698251c8aa79d1a8f63de",
+        "response_sha256": "52cf9890dd75b4d8cd93027c081e8af8dde2e0545b18d6ab8b445b261f7e9521",
+        "started_at": "2026-09-28T12:39:50.353435+00:00",
+        "completed_at": "2026-09-28T12:39:50.947040+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 545,
+        "end_char": 649
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a78390c5b87efaa300870d90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a78390c5b87efaa300870d90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_7312f34be0efe494a16aa122",
+      "text": "This would help to determine whether surgery is a curative intervention, or whether there is a tendency for the signs and symptoms of sleep apnoea to re-assert themselves, prompting patients to seek further treatment for sleep apnoea.",
+      "evidence_id": "ev_a78390c5b87efaa300870d90",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_a78390c5b87efaa300870d90"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "ed22646e0156a78ae2ad8733511e8505d5fe2708d19698251c8aa79d1a8f63de",
+        "response_sha256": "52cf9890dd75b4d8cd93027c081e8af8dde2e0545b18d6ab8b445b261f7e9521",
+        "started_at": "2026-09-28T12:39:50.353435+00:00",
+        "completed_at": "2026-09-28T12:39:50.947040+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 650,
+        "end_char": 884
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_a78390c5b87efaa300870d90.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_a78390c5b87efaa300870d90.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e008e00fddebfa86ac938e96",
+      "text": "Obesity hypoventilation syndrome (OHS) is defined as a combination of obesity (body mass index ≥30 kg·m-2), daytime hypercapnia (arterial carbon dioxide tension ≥45 mmHg) and sleep disordered breathing, after ruling out other disorders that may cause alveolar hypoventilation.",
+      "evidence_id": "ev_0440671a93f7d10d627ad9fd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0440671a93f7d10d627ad9fd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3148bf419b7a2a76c14caf644a762208edec5e6b32bb0cf5e06411cb06bfd42b",
+        "response_sha256": "c8c165a2d9facc72ed2467d12cc1c16824c2b972477c7ae460a763fddba10100",
+        "started_at": "2026-09-28T12:39:50.952065+00:00",
+        "completed_at": "2026-09-28T12:39:51.623218+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 276
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0440671a93f7d10d627ad9fd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0440671a93f7d10d627ad9fd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3bbaab29b9e305dec2fafc8d",
+      "text": "OHS prevalence has been estimated to be ∼0.4% of the adult population.",
+      "evidence_id": "ev_0440671a93f7d10d627ad9fd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0440671a93f7d10d627ad9fd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3148bf419b7a2a76c14caf644a762208edec5e6b32bb0cf5e06411cb06bfd42b",
+        "response_sha256": "c8c165a2d9facc72ed2467d12cc1c16824c2b972477c7ae460a763fddba10100",
+        "started_at": "2026-09-28T12:39:50.952065+00:00",
+        "completed_at": "2026-09-28T12:39:51.623218+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 277,
+        "end_char": 347
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0440671a93f7d10d627ad9fd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0440671a93f7d10d627ad9fd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2a53a3e1c3b2e348980c28da",
+      "text": "OHS is typically diagnosed during an episode of acute-on-chronic hypercapnic respiratory failure or when symptoms lead to pulmonary or sleep consultation in stable conditions.",
+      "evidence_id": "ev_0440671a93f7d10d627ad9fd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0440671a93f7d10d627ad9fd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3148bf419b7a2a76c14caf644a762208edec5e6b32bb0cf5e06411cb06bfd42b",
+        "response_sha256": "c8c165a2d9facc72ed2467d12cc1c16824c2b972477c7ae460a763fddba10100",
+        "started_at": "2026-09-28T12:39:50.952065+00:00",
+        "completed_at": "2026-09-28T12:39:51.623218+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 348,
+        "end_char": 523
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0440671a93f7d10d627ad9fd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0440671a93f7d10d627ad9fd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a51500b653399ed3a617ef4f",
+      "text": "The diagnosis is firmly established after arterial blood gases and a sleep study.",
+      "evidence_id": "ev_0440671a93f7d10d627ad9fd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0440671a93f7d10d627ad9fd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3148bf419b7a2a76c14caf644a762208edec5e6b32bb0cf5e06411cb06bfd42b",
+        "response_sha256": "c8c165a2d9facc72ed2467d12cc1c16824c2b972477c7ae460a763fddba10100",
+        "started_at": "2026-09-28T12:39:50.952065+00:00",
+        "completed_at": "2026-09-28T12:39:51.623218+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 524,
+        "end_char": 605
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0440671a93f7d10d627ad9fd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0440671a93f7d10d627ad9fd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f24548c5351dc4f1e713197a",
+      "text": "The presence of daytime hypercapnia is explained by several co-existing mechanisms such as obesity-related changes in the respiratory system, alterations in respiratory drive and breathing abnormalities during sleep.",
+      "evidence_id": "ev_0440671a93f7d10d627ad9fd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0440671a93f7d10d627ad9fd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3148bf419b7a2a76c14caf644a762208edec5e6b32bb0cf5e06411cb06bfd42b",
+        "response_sha256": "c8c165a2d9facc72ed2467d12cc1c16824c2b972477c7ae460a763fddba10100",
+        "started_at": "2026-09-28T12:39:50.952065+00:00",
+        "completed_at": "2026-09-28T12:39:51.623218+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 606,
+        "end_char": 822
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0440671a93f7d10d627ad9fd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0440671a93f7d10d627ad9fd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_4f9e99cea5041eafef8c29f3",
+      "text": "The most frequent comorbidities are metabolic and cardiovascular, mainly heart failure, coronary disease and pulmonary hypertension.",
+      "evidence_id": "ev_0440671a93f7d10d627ad9fd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0440671a93f7d10d627ad9fd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3148bf419b7a2a76c14caf644a762208edec5e6b32bb0cf5e06411cb06bfd42b",
+        "response_sha256": "c8c165a2d9facc72ed2467d12cc1c16824c2b972477c7ae460a763fddba10100",
+        "started_at": "2026-09-28T12:39:50.952065+00:00",
+        "completed_at": "2026-09-28T12:39:51.623218+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 823,
+        "end_char": 955
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0440671a93f7d10d627ad9fd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0440671a93f7d10d627ad9fd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d8ec8e54bf93f5d8913646e7",
+      "text": "Both continuous positive airway pressure (CPAP) and noninvasive ventilation (NIV) improve clinical symptoms, quality of life, gas exchange, and sleep disordered breathing.",
+      "evidence_id": "ev_0440671a93f7d10d627ad9fd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0440671a93f7d10d627ad9fd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3148bf419b7a2a76c14caf644a762208edec5e6b32bb0cf5e06411cb06bfd42b",
+        "response_sha256": "c8c165a2d9facc72ed2467d12cc1c16824c2b972477c7ae460a763fddba10100",
+        "started_at": "2026-09-28T12:39:50.952065+00:00",
+        "completed_at": "2026-09-28T12:39:51.623218+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 956,
+        "end_char": 1127
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0440671a93f7d10d627ad9fd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0440671a93f7d10d627ad9fd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b7750741c3390762e50d3827",
+      "text": "CPAP is considered the first-line treatment modality for OHS phenotype with concomitant severe obstructive sleep apnoea, whereas NIV is preferred in the minority of OHS patients with hypoventilation during sleep with no or milder forms of obstructive sleep apnoea (approximately <30% of OHS patients).",
+      "evidence_id": "ev_0440671a93f7d10d627ad9fd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0440671a93f7d10d627ad9fd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3148bf419b7a2a76c14caf644a762208edec5e6b32bb0cf5e06411cb06bfd42b",
+        "response_sha256": "c8c165a2d9facc72ed2467d12cc1c16824c2b972477c7ae460a763fddba10100",
+        "started_at": "2026-09-28T12:39:50.952065+00:00",
+        "completed_at": "2026-09-28T12:39:51.623218+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1128,
+        "end_char": 1429
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0440671a93f7d10d627ad9fd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0440671a93f7d10d627ad9fd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8a62a25b326ffe3329f68984",
+      "text": "Acute-on-chronic hypercapnic respiratory failure is habitually treated with NIV.",
+      "evidence_id": "ev_0440671a93f7d10d627ad9fd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0440671a93f7d10d627ad9fd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3148bf419b7a2a76c14caf644a762208edec5e6b32bb0cf5e06411cb06bfd42b",
+        "response_sha256": "c8c165a2d9facc72ed2467d12cc1c16824c2b972477c7ae460a763fddba10100",
+        "started_at": "2026-09-28T12:39:50.952065+00:00",
+        "completed_at": "2026-09-28T12:39:51.623218+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1430,
+        "end_char": 1510
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0440671a93f7d10d627ad9fd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0440671a93f7d10d627ad9fd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_55fd1aa42c775c9bdfb7869d",
+      "text": "Appropriate management of comorbidities including medications and rehabilitation programmes are key issues for improving prognosis.",
+      "evidence_id": "ev_0440671a93f7d10d627ad9fd",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_0440671a93f7d10d627ad9fd"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "3148bf419b7a2a76c14caf644a762208edec5e6b32bb0cf5e06411cb06bfd42b",
+        "response_sha256": "c8c165a2d9facc72ed2467d12cc1c16824c2b972477c7ae460a763fddba10100",
+        "started_at": "2026-09-28T12:39:50.952065+00:00",
+        "completed_at": "2026-09-28T12:39:51.623218+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1511,
+        "end_char": 1642
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_0440671a93f7d10d627ad9fd.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_0440671a93f7d10d627ad9fd.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_d6a717ba99cc112784526ebb",
+      "text": "Introduction This guideline establishes clinical practice recommendations for positive airway pressure (PAP) treatment of obstructive sleep apnea (OSA) in adults and is intended for use in conjunction with other American Academy of Sleep Medicine (AASM) guidelines in the evaluation and treatment of sleep-disordered breathing in adults.",
+      "evidence_id": "ev_26700ecfedddbccd74b211f6",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_26700ecfedddbccd74b211f6"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "03088ddaad0e446d367355b3122c579a3a01c98206f25faafd6ca785e387ef32",
+        "response_sha256": "c6dc1965a4784ed25aef608a2dba338c4def62555d37601f48423cde39127587",
+        "started_at": "2026-09-28T12:39:51.631923+00:00",
+        "completed_at": "2026-09-28T12:39:52.220306+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 337
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_26700ecfedddbccd74b211f6.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_26700ecfedddbccd74b211f6.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a27c08b2df4afd419a32296e",
+      "text": "Methods The AASM commissioned a task force of experts in sleep medicine.",
+      "evidence_id": "ev_26700ecfedddbccd74b211f6",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_26700ecfedddbccd74b211f6"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "03088ddaad0e446d367355b3122c579a3a01c98206f25faafd6ca785e387ef32",
+        "response_sha256": "c6dc1965a4784ed25aef608a2dba338c4def62555d37601f48423cde39127587",
+        "started_at": "2026-09-28T12:39:51.631923+00:00",
+        "completed_at": "2026-09-28T12:39:52.220306+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 338,
+        "end_char": 410
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_26700ecfedddbccd74b211f6.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_26700ecfedddbccd74b211f6.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_12ff4e27062a688477a06bcd",
+      "text": "A systematic review was conducted to identify studies, and the Grading of Recommendations Assessment, Development and Evaluation (GRADE) process was used to assess the evidence.",
+      "evidence_id": "ev_26700ecfedddbccd74b211f6",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_26700ecfedddbccd74b211f6"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "03088ddaad0e446d367355b3122c579a3a01c98206f25faafd6ca785e387ef32",
+        "response_sha256": "c6dc1965a4784ed25aef608a2dba338c4def62555d37601f48423cde39127587",
+        "started_at": "2026-09-28T12:39:51.631923+00:00",
+        "completed_at": "2026-09-28T12:39:52.220306+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 411,
+        "end_char": 588
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_26700ecfedddbccd74b211f6.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_26700ecfedddbccd74b211f6.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1f739f44cfd3966cc5303532",
+      "text": "The task force developed recommendations and assigned strengths based on the quality of evidence, the balance of clinically significant benefits and harms, patient values and preferences, and resource use.",
+      "evidence_id": "ev_26700ecfedddbccd74b211f6",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_26700ecfedddbccd74b211f6"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "03088ddaad0e446d367355b3122c579a3a01c98206f25faafd6ca785e387ef32",
+        "response_sha256": "c6dc1965a4784ed25aef608a2dba338c4def62555d37601f48423cde39127587",
+        "started_at": "2026-09-28T12:39:51.631923+00:00",
+        "completed_at": "2026-09-28T12:39:52.220306+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 589,
+        "end_char": 794
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_26700ecfedddbccd74b211f6.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_26700ecfedddbccd74b211f6.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_f70337153ac160a464860b90",
+      "text": "In addition, the task force adopted recommendations from prior guidelines as \"good practice statements\" that establish the basis for appropriate and effective treatment of OSA.",
+      "evidence_id": "ev_26700ecfedddbccd74b211f6",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_26700ecfedddbccd74b211f6"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "03088ddaad0e446d367355b3122c579a3a01c98206f25faafd6ca785e387ef32",
+        "response_sha256": "c6dc1965a4784ed25aef608a2dba338c4def62555d37601f48423cde39127587",
+        "started_at": "2026-09-28T12:39:51.631923+00:00",
+        "completed_at": "2026-09-28T12:39:52.220306+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 795,
+        "end_char": 971
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_26700ecfedddbccd74b211f6.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_26700ecfedddbccd74b211f6.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_65b3b83e6313e6d479439ec6",
+      "text": "The AASM Board of Directors approved the final recommendations.",
+      "evidence_id": "ev_26700ecfedddbccd74b211f6",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_26700ecfedddbccd74b211f6"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "03088ddaad0e446d367355b3122c579a3a01c98206f25faafd6ca785e387ef32",
+        "response_sha256": "c6dc1965a4784ed25aef608a2dba338c4def62555d37601f48423cde39127587",
+        "started_at": "2026-09-28T12:39:51.631923+00:00",
+        "completed_at": "2026-09-28T12:39:52.220306+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 972,
+        "end_char": 1035
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_26700ecfedddbccd74b211f6.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_26700ecfedddbccd74b211f6.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8d79b281c6cfc1e7f17aa491",
+      "text": "Good practice statements The following good practice statements are based on expert consensus, and their implementation is necessary for appropriate and effective management of patients with OSA treated with positive airway pressure: (1) Treatment of OSA with PAP therapy should be based on a diagnosis of OSA established using objective sleep apnea testing.",
+      "evidence_id": "ev_26700ecfedddbccd74b211f6",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_26700ecfedddbccd74b211f6"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "03088ddaad0e446d367355b3122c579a3a01c98206f25faafd6ca785e387ef32",
+        "response_sha256": "c6dc1965a4784ed25aef608a2dba338c4def62555d37601f48423cde39127587",
+        "started_at": "2026-09-28T12:39:51.631923+00:00",
+        "completed_at": "2026-09-28T12:39:52.220306+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1036,
+        "end_char": 1394
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_26700ecfedddbccd74b211f6.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_26700ecfedddbccd74b211f6.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ae01539d3e67d108aa221b2a",
+      "text": "(2) Adequate follow-up, including troubleshooting and monitoring of objective efficacy and usage data to ensure adequate treatment and adherence, should occur following PAP therapy initiation and during treatment of OSA.",
+      "evidence_id": "ev_26700ecfedddbccd74b211f6",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_26700ecfedddbccd74b211f6"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "03088ddaad0e446d367355b3122c579a3a01c98206f25faafd6ca785e387ef32",
+        "response_sha256": "c6dc1965a4784ed25aef608a2dba338c4def62555d37601f48423cde39127587",
+        "started_at": "2026-09-28T12:39:51.631923+00:00",
+        "completed_at": "2026-09-28T12:39:52.220306+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1395,
+        "end_char": 1615
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_26700ecfedddbccd74b211f6.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_26700ecfedddbccd74b211f6.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_03cb478803db24dd1caf7b5a",
+      "text": "Recommendations The following recommendations are intended as a guide for clinicians using PAP to treat OSA in adults.",
+      "evidence_id": "ev_26700ecfedddbccd74b211f6",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_26700ecfedddbccd74b211f6"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "03088ddaad0e446d367355b3122c579a3a01c98206f25faafd6ca785e387ef32",
+        "response_sha256": "c6dc1965a4784ed25aef608a2dba338c4def62555d37601f48423cde39127587",
+        "started_at": "2026-09-28T12:39:51.631923+00:00",
+        "completed_at": "2026-09-28T12:39:52.220306+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1616,
+        "end_char": 1734
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_26700ecfedddbccd74b211f6.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_26700ecfedddbccd74b211f6.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_1b7eb1d34d5c19a4ae541efa",
+      "text": "A STRONG (ie, \"We recommend…\") recommendation is one",
+      "evidence_id": "ev_26700ecfedddbccd74b211f6",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_26700ecfedddbccd74b211f6"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "03088ddaad0e446d367355b3122c579a3a01c98206f25faafd6ca785e387ef32",
+        "response_sha256": "c6dc1965a4784ed25aef608a2dba338c4def62555d37601f48423cde39127587",
+        "started_at": "2026-09-28T12:39:51.631923+00:00",
+        "completed_at": "2026-09-28T12:39:52.220306+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1735,
+        "end_char": 1787
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_26700ecfedddbccd74b211f6.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_26700ecfedddbccd74b211f6.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_5a4aa7868f1dc913334538f3",
+      "text": "that",
+      "evidence_id": "ev_26700ecfedddbccd74b211f6",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_26700ecfedddbccd74b211f6"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "03088ddaad0e446d367355b3122c579a3a01c98206f25faafd6ca785e387ef32",
+        "response_sha256": "c6dc1965a4784ed25aef608a2dba338c4def62555d37601f48423cde39127587",
+        "started_at": "2026-09-28T12:39:51.631923+00:00",
+        "completed_at": "2026-09-28T12:39:52.220306+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1788,
+        "end_char": 1792
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_26700ecfedddbccd74b211f6.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_26700ecfedddbccd74b211f6.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e58d3b9db360c61ad4cdeae4",
+      "text": "In the 2005 update for this review eight studies (412 participants) of mixed quality met the inclusion criteria.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 112
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e3f4cbf9ce8494ba562c41ee",
+      "text": "Data from seven studies were eligible for assessment in the review.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 113,
+        "end_char": 180
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_9d534da3c4400a8ab95ff655",
+      "text": "No data could be pooled.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 181,
+        "end_char": 205
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_273b97b02f8c87d3ccee1b23",
+      "text": "Uvulopalatopharyngoplasty (UPPP) versus conservative management (one trial): An un validated symptom score showed intermittent significant differences over a 12-month follow-up period.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 206,
+        "end_char": 390
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8fd7da1614dccdd3fb925a19",
+      "text": "No differences in Polysomnography (PSG) outcomes were reported.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 391,
+        "end_char": 454
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_0c6e686489d224143f4c4df1",
+      "text": "Laser-assisted uvulopalatoplasty (LAUP) versus conservative management/placebo (two trials): One study recruited mixed a population, and separate data could not be obtained for this trial.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 455,
+        "end_char": 643
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_12a0cea7171a41d6ecf09b35",
+      "text": "In the other study no significant differences in Epworth scores or quality of life reported.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 644,
+        "end_char": 736
+      },
+      "l_node_id": "7",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_2255cae2f9a52a3964f34309",
+      "text": "A significant difference in favour of LAUP was reported in terms of apnoea hypopnoea index (AHI) and frequency and intensity of snoring.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 737,
+        "end_char": 873
+      },
+      "l_node_id": "8",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ddd5e379823a52d04c63e83a",
+      "text": "UPPP versus oral appliance (OA) (one trial): AHI was significantly lower with OA therapy than with UPPP.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 874,
+        "end_char": 978
+      },
+      "l_node_id": "9",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_96b53e826e5df61bc3698477",
+      "text": "No significant differences were observed in quality of life.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 979,
+        "end_char": 1039
+      },
+      "l_node_id": "10",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a50bf4d8f17b1b254100f68a",
+      "text": "UPPP versus lateral pharyngoplasty (lateral PP) (one trial):",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1040,
+        "end_char": 1100
+      },
+      "l_node_id": "11",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_780d84a13fc7926979c874db",
+      "text": "No significant difference in Epworth scores, but a greater reduction in AHI with lateral PP was reported.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1101,
+        "end_char": 1206
+      },
+      "l_node_id": "12",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_caca37b72f97574a7029b713",
+      "text": "Tongue advancement (mandibular osteotomy)",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1207,
+        "end_char": 1248
+      },
+      "l_node_id": "13",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_8f1f428aedf4fa1b65bedba2",
+      "text": "PPP versus tongue suspension + PPP (one trial): There was a significant reduction in symptoms in both groups, but no significant difference between the two surgery types.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1251,
+        "end_char": 1421
+      },
+      "l_node_id": "14",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3ecb12620170e9438e9d6f08",
+      "text": "Complications reported with all surgical techniques included nasal regurgitation, pain and bleeding.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1422,
+        "end_char": 1522
+      },
+      "l_node_id": "15",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_48f7d395f74ccab929582069",
+      "text": "These did not persist in the long term.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1523,
+        "end_char": 1562
+      },
+      "l_node_id": "16",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a9f96eb52d7d485bfa9a27af",
+      "text": "An additional study assessed the effects of four different techniques.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1563,
+        "end_char": 1633
+      },
+      "l_node_id": "17",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_a4d35325731fc91209349f99",
+      "text": "No data were available on between group comparisons.",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1634,
+        "end_char": 1686
+      },
+      "l_node_id": "18",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_ea7ff5832c483140b1504c41",
+      "text": "Multilevel temperature-controlled radiofrequency tissue ablation (TCRFTA) versus sham placebo and CPAP (one",
+      "evidence_id": "ev_65e1035387d4db00d8cbc423",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_65e1035387d4db00d8cbc423"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "66fdcb9d345d27b859659f858c0163e7b3416d402373b0f48a46cd1d25dbaf23",
+        "response_sha256": "2460e87aacbb8d114ab1458f1f81552d5429a5e4c2669b076cac9a48c38b5e35",
+        "started_at": "2026-09-28T12:39:52.227267+00:00",
+        "completed_at": "2026-09-28T12:39:52.887507+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1687,
+        "end_char": 1794
+      },
+      "l_node_id": "19",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_65e1035387d4db00d8cbc423.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_65e1035387d4db00d8cbc423.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_3bcfc57a780ec01bbbc6d325",
+      "text": "OSA is the most common form of sleep-disordered breathing and is highly prevalent and grossly underdiagnosed.",
+      "evidence_id": "ev_1f5ec316ecf6f8393f80b7fc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1f5ec316ecf6f8393f80b7fc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b8730e4924d1682167b6fd9fb6bed5b560a4d1ff873c2d048414495a202514d7",
+        "response_sha256": "9cc1247362962f3aef21fa8acdd92f11829a09c1942fe54031248ec73e254771",
+        "started_at": "2026-09-28T12:39:52.891504+00:00",
+        "completed_at": "2026-09-28T12:39:53.552938+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 109
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_c6c9613877e82d9f7813765e",
+      "text": "Recent studies suggest that prevalence rates in patients with neurologic disorders including epilepsy and stroke exceed general population estimates.",
+      "evidence_id": "ev_1f5ec316ecf6f8393f80b7fc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1f5ec316ecf6f8393f80b7fc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b8730e4924d1682167b6fd9fb6bed5b560a4d1ff873c2d048414495a202514d7",
+        "response_sha256": "9cc1247362962f3aef21fa8acdd92f11829a09c1942fe54031248ec73e254771",
+        "started_at": "2026-09-28T12:39:52.891504+00:00",
+        "completed_at": "2026-09-28T12:39:53.552938+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 110,
+        "end_char": 259
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_6f9290320d8e9ee7c74dd654",
+      "text": "The physiologic changes that occur in OSA are vast and involve complex mechanisms that play a role in the pathogenesis of cardiovascular and metabolic disorders and, although largely unproven, likely impact brain health and disease progression in neurologic patients.",
+      "evidence_id": "ev_1f5ec316ecf6f8393f80b7fc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1f5ec316ecf6f8393f80b7fc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b8730e4924d1682167b6fd9fb6bed5b560a4d1ff873c2d048414495a202514d7",
+        "response_sha256": "9cc1247362962f3aef21fa8acdd92f11829a09c1942fe54031248ec73e254771",
+        "started_at": "2026-09-28T12:39:52.891504+00:00",
+        "completed_at": "2026-09-28T12:39:53.552938+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 260,
+        "end_char": 527
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_b67ffbdc7385a2ca606ba96d",
+      "text": "A tailored sleep history and examination as well as validated screening instruments are effective in identifying patients with sleep-disordered breathing, although sleep testing is necessary for diagnostic confirmation.",
+      "evidence_id": "ev_1f5ec316ecf6f8393f80b7fc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1f5ec316ecf6f8393f80b7fc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b8730e4924d1682167b6fd9fb6bed5b560a4d1ff873c2d048414495a202514d7",
+        "response_sha256": "9cc1247362962f3aef21fa8acdd92f11829a09c1942fe54031248ec73e254771",
+        "started_at": "2026-09-28T12:39:52.891504+00:00",
+        "completed_at": "2026-09-28T12:39:53.552938+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 528,
+        "end_char": 747
+      },
+      "l_node_id": "4",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_54bb4fa7f8ecd12b1b428e79",
+      "text": "While continuous positive airway pressure therapy and other forms of noninvasive positive pressure ventilation remain gold standard treatments, newer therapies, including mandibular advancement, oral appliance devices, and hypoglossal nerve stimulation, have become available.",
+      "evidence_id": "ev_1f5ec316ecf6f8393f80b7fc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1f5ec316ecf6f8393f80b7fc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b8730e4924d1682167b6fd9fb6bed5b560a4d1ff873c2d048414495a202514d7",
+        "response_sha256": "9cc1247362962f3aef21fa8acdd92f11829a09c1942fe54031248ec73e254771",
+        "started_at": "2026-09-28T12:39:52.891504+00:00",
+        "completed_at": "2026-09-28T12:39:53.552938+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 748,
+        "end_char": 1024
+      },
+      "l_node_id": "5",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "sp_e55ba32174bc933a67b2464d",
+      "text": "Emerging evidence of the beneficial effects of treatment of sleep-disordered breathing on neurologic outcomes underscores the importance of sleep education and awareness for neurologic providers.",
+      "evidence_id": "ev_1f5ec316ecf6f8393f80b7fc",
+      "source_origin": {
+        "evidence_record": "03_evidence_records.json",
+        "retrieval_result_id": "ev_1f5ec316ecf6f8393f80b7fc"
+      },
+      "backend": {
+        "experiment_id": "casimedicos-175_53-e2e-validation55_frozen_20260928",
+        "stage": "segmentation",
+        "module_id": "DSG",
+        "module_version": "public-service-unreported",
+        "model": "spacy/en_core_web_sm@3.7.1",
+        "model_revision": null,
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "backend_type": "ws",
+        "backend_id": "argtech_public",
+        "route": "segmenter-01",
+        "repository": "https://github.com/arg-tech/default_segmenter",
+        "repository_commit": "fd9d9657f4820d7c6bb20a7697a61017b454e627",
+        "config": {},
+        "input_sha256": "b8730e4924d1682167b6fd9fb6bed5b560a4d1ff873c2d048414495a202514d7",
+        "response_sha256": "9cc1247362962f3aef21fa8acdd92f11829a09c1942fe54031248ec73e254771",
+        "started_at": "2026-09-28T12:39:52.891504+00:00",
+        "completed_at": "2026-09-28T12:39:53.552938+00:00",
+        "attempts": 1
+      },
+      "offsets": {
+        "start_char": 1025,
+        "end_char": 1220
+      },
+      "l_node_id": "6",
+      "raw_backend_input": "_argument_mining/segmentation/segmentation/inputs/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "raw_backend_output": "_argument_mining/segmentation/segmentation/raw/ev_1f5ec316ecf6f8393f80b7fc.json",
+      "origin_type": "external_evidence"
+    },
+    {
+      "span_id": "csp_52c802ab7147981f3d1a0974",
+      "text": "71-year-old male, retired waiter, non-smoker, who consults for nocturnal snoring.",
+      "evidence_id": null,
+      "clinical_case_id": "175_53",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:34:07.747468+00:00",
+        "completed_at": "2026-10-03T19:34:08.378895+00:00",
+        "elapsed_seconds": 0.631,
+        "input_sha256": "6dd4bf89b06a757356bef3be690c2dfaef0ab0455f6018b29ff2b39f317056a6",
+        "response_sha256": "e6ed94d0d61b3be01080055ae0a3ac2ff62284adad220bfde02d38aaf5214af9",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 0,
+        "end_char": 81
+      },
+      "l_node_id": "1",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_c60973e8a868d80694ad28e7",
+      "text": "The patient has a body mass index of 31.5 kg/m2 and reports mild postprandial daytime sleepiness (Epworth Sleepiness Scale of 3) with no other relevant symptoms, signs or clinical history.",
+      "evidence_id": null,
+      "clinical_case_id": "175_53",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:34:07.747468+00:00",
+        "completed_at": "2026-10-03T19:34:08.378895+00:00",
+        "elapsed_seconds": 0.631,
+        "input_sha256": "6dd4bf89b06a757356bef3be690c2dfaef0ab0455f6018b29ff2b39f317056a6",
+        "response_sha256": "e6ed94d0d61b3be01080055ae0a3ac2ff62284adad220bfde02d38aaf5214af9",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 82,
+        "end_char": 270
+      },
+      "l_node_id": "2",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    },
+    {
+      "span_id": "csp_6b036abc03d158c4a7699733",
+      "text": "The apnea-hypopnea index obtained in the polysomnography was 18.",
+      "evidence_id": null,
+      "clinical_case_id": "175_53",
+      "origin_type": "clinical_case",
+      "source_origin": {
+        "clinical_case": "00_input.json#/clinical_case"
+      },
+      "backend": {
+        "endpoint": "http://default-segmenter.amfws.arg.tech/segmenter-01",
+        "attempts": 1,
+        "started_at": "2026-10-03T19:34:07.747468+00:00",
+        "completed_at": "2026-10-03T19:34:08.378895+00:00",
+        "elapsed_seconds": 0.631,
+        "input_sha256": "6dd4bf89b06a757356bef3be690c2dfaef0ab0455f6018b29ff2b39f317056a6",
+        "response_sha256": "e6ed94d0d61b3be01080055ae0a3ac2ff62284adad220bfde02d38aaf5214af9",
+        "module_id": "DSG",
+        "model": "spacy/en_core_web_sm@3.7.1"
+      },
+      "offsets": {
+        "start_char": 271,
+        "end_char": 335
+      },
+      "l_node_id": "3",
+      "raw_backend_input": "_clinical/DSG.input.json",
+      "raw_backend_output": "_clinical/DSG.response.json"
+    }
+  ]
+}

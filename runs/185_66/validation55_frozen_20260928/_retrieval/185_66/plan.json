@@ -1,0 +1,33 @@
+{
+  "clinical_aspects": [
+    "Elderly patient with prior bowel resection and probable malabsorption",
+    "Bone pain and fragility fracture",
+    "Hypocalcemia, hypophosphatemia, elevated alkaline phosphatase",
+    "Microcytic anemia and low-normal albumin suggesting nutritional deficiency",
+    "Radiolucent bands perpendicular to cortex (Looser zones/pseudofractures)",
+    "Differential diagnosis among osteomalacia, osteoporosis, Paget disease, osteitis fibrosa, and metastatic disease"
+  ],
+  "rationale": "The key issue is identifying the diagnosis associated with malabsorption, biochemical abnormalities, and characteristic radiographic findings. Literature sources are most useful to confirm the diagnostic significance of Looser zones/pseudofractures and the classic laboratory pattern of osteomalacia, while guideline sources can provide established diagnostic criteria and differential diagnosis recommendations for metabolic bone disease.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Retrieve clinical guidelines or authoritative recommendations on diagnosis of osteomalacia and differentiation from other metabolic bone diseases in adults.",
+      "queries": [
+        "osteomalacia diagnosis guideline adults pseudofractures hypocalcemia elevated alkaline phosphatase",
+        "metabolic bone disease guideline osteomalacia differential diagnosis osteoporosis Paget disease",
+        "vitamin D deficiency osteomalacia clinical practice guideline radiographic findings",
+        "adult osteomalacia evaluation malabsorption guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and primary literature describing classic clinical, biochemical, and radiographic features of osteomalacia, especially Looser zones and malabsorption-related disease after bowel resection.",
+      "queries": [
+        "osteomalacia Looser zones pseudofractures review",
+        "malabsorption bowel resection osteomalacia case review",
+        "osteomalacia biochemical findings hypophosphatemia elevated alkaline phosphatase review",
+        "radiolucent bands perpendicular cortex femur osteomalacia"
+      ]
+    }
+  ]
+}

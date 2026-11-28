@@ -1,0 +1,31 @@
+{
+  "clinical_aspects": [
+    "Severe soft tissue infection with disproportionate pain and systemic toxicity",
+    "Differential diagnosis between necrotizing fasciitis, clostridial myonecrosis/gas gangrene, erysipelas, and atypical mycobacterial skin infection",
+    "Risk factors including parenteral drug use and septic shock presentation",
+    "Early clinical signs of necrotizing soft tissue infection without marked local inflammatory findings"
+  ],
+  "rationale": "The question requires distinguishing among infectious soft tissue syndromes based on early clinical presentation and risk factors. Guideline evidence is useful for defining diagnostic criteria and characteristic features of necrotizing soft tissue infections, while primary literature and reviews can clarify differentiating clinical findings between streptococcal necrotizing fasciitis, clostridial gangrene, erysipelas, and mycobacterial cellulitis.",
+  "tasks": [
+    {
+      "agent": "guideline_agent",
+      "objective": "Identify guideline recommendations and diagnostic features for necrotizing soft tissue infections, especially streptococcal necrotizing fasciitis and clostridial myonecrosis, including early clinical presentation and differentiation from cellulitis/erysipelas.",
+      "queries": [
+        "necrotizing soft tissue infection guideline streptococcal necrotizing fasciitis diagnosis",
+        "IDSA skin and soft tissue infection guideline necrotizing fasciitis clostridial myonecrosis",
+        "necrotizing fasciitis early signs severe pain systemic toxicity guideline",
+        "clostridial myonecrosis gas gangrene clinical features guideline"
+      ]
+    },
+    {
+      "agent": "literature_agent",
+      "objective": "Retrieve reviews and comparative clinical studies describing distinguishing clinical characteristics of streptococcal necrotizing fasciitis versus clostridial gangrene, erysipelas, and atypical mycobacterial cellulitis in adults.",
+      "queries": [
+        "streptococcal necrotizing fasciitis clinical features disproportionate pain review",
+        "clostridial gas gangrene versus necrotizing fasciitis clinical differentiation",
+        "erysipelas compared with necrotizing fasciitis clinical signs review",
+        "atypical mycobacterial skin infection cellulitis presentation review"
+      ]
+    }
+  ]
+}

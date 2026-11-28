@@ -1,0 +1,1813 @@
+{
+  "schema_version": "1.0",
+  "case_id": "615_118",
+  "source_run": "C:/Users/leire/Escritorio/AAMAS/2027/FWK-MAS/runs/615_118/validation20_seed42_20260928/_retrieval/615_118",
+  "tool_events_raw": [
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "Thessaly test diagnostic accuracy meniscal tear",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "args": {
+        "query": "systematic review Thessaly test knee examination meniscal lesions",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 1.1719999999995707,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"systematic review Thessaly test knee examination meniscal lesions\",\n  \"raw_files\": [\n    \"raw/53bb3ae96a764c40acfe204fcc1f9350.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "seconds": 1.530999999999949,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [\n    {\n      \"evidence_id\": \"ev_7bf3cd08432fb0267dbb423e\",\n      \"document_id\": \"PMID:26243431\",\n      \"title\": \"Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.\",\n      \"passage_text\": \"Reliable non-invasive diagnosis of meniscal tears is difficult. Magnetic resonance imaging (MRI) is often used but is expensive and incidental findings are problematic. There are a number of physical examination tests for the diagnosis of meniscal tears that are simple, cheap and non-invasive.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/26243431/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"BACKGROUND\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Controlled Clinical Trial\",\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.3310/hta19620\",\n      \"pmid\": \"26243431\",\n      \"pmcid\": \"PMC4780912\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_055ab51bff752e064f9bc622\",\n      \"document_id\": \"PMID:26243431\",\n      \"title\": \"Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.\",\n      \"passage_text\": \"To determine the diagnostic accuracy of the Thessaly test and to determine if the Thessaly test (alone or in combination with other physical tests) can obviate the need for further investigation by MRI or arthroscopy for patients with a suspected meniscal tear.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/26243431/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"OBJECTIVES\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Controlled Clinical Trial\",\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.3310/hta19620\",\n      \"pmid\": \"26243431\",\n      \"pmcid\": \"PMC4780912\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_609611b6ddd3dbe52418c65f\",\n      \"document_id\": \"PMID:26243431\",\n      \"title\": \"Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.\",\n      \"passage_text\": \"Single-centre prospective diagnostic accuracy study.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/26243431/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"DESIGN\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Controlled Clinical Trial\",\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.3310/hta19620\",\n      \"pmid\": \"26243431\",\n      \"pmcid\": \"PMC4780912\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_fe7ca46fb5cc6d320b776f4d\",\n      \"document_id\": \"PMID:26243431\",\n      \"title\": \"Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.\",\n      \"passage_text\": \"Although the study was performed in a secondary care setting, it was designed to replicate the results that would have been achieved in a primary care setting.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/26243431/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"SETTING\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Controlled Clinical Trial\",\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.3310/hta19620\",\n      \"pmid\": \"26243431\",\n      \"pmcid\": \"PMC4780912\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_23fc2e8cb64fb282071d32aa\",\n      \"document_id\": \"PMID:26243431\",\n      \"title\": \"Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.\",\n      \"passage_text\": \"Two cohorts of patients were recruited: patients with knee pathology (n = 292) and a control cohort with no knee pathology (n = 75).\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/26243431/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"PARTICIPANTS\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Controlled Clinical Trial\",\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.3310/hta19620\",\n      \"pmid\": \"26243431\",\n      \"pmcid\": \"PMC4780912\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_9a52b7ccbf79d8ad840ac018\",\n      \"document_id\": \"PMID:26243431\",\n      \"title\": \"Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.\",\n      \"passage_text\": \"Sensitivity, specificity and diagnostic accuracy of the Thessaly test in determining the presence of meniscal tears.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/26243431/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"MAIN OUTCOME MEASURES\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Controlled Clinical Trial\",\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.3310/hta19620\",\n      \"pmid\": \"26243431\",\n      \"pmcid\": \"PMC4780912\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_a317cb3bc01103e053f31051\",\n      \"document_id\": \"PMID:26243431\",\n      \"title\": \"Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.\",\n      \"passage_text\": \"Participants were assessed by both a primary care clinician and a musculoskeletal clinician. Both clinicians performed the Thessaly test, McMurray's test, Apley's test, joint line tenderness test and took a standardised clinical history from the patient.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/26243431/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"METHODS\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Controlled Clinical Trial\",\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.3310/hta19620\",\n      \"pmid\": \"26243431\",\n      \"pmcid\": \"PMC4780912\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_533549d8ba31bc123b566a03\",\n      \"document_id\": \"PMID:26243431\",\n      \"title\": \"Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.\",\n      \"passage_text\": \"The Thessaly test had a sensitivity of 0.66, a specificity of 0.39 and a diagnostic accuracy of 54% when utilised by primary care clinicians. This compared with a sensitivity of 0.62, a specificity of 0.55 and diagnostic accuracy of 59% when used by musculoskeletal clinicians. The diagnostics accuracy of the other tests when used by primary care clinicians was 54% for McMurray's test, 53% for Apley's test, 54% for the joint line tenderness test and 55% for clinical history. For primary care clinicians, age and past history of osteoarthritis were both significant predictors of MRI diagnosis of meniscal tears. For musculoskeletal clinicians age and a positive diagnosis of meniscal tears on clinical history taking were significant predictors of MRI diagnosis. No physical tests were significant predictors of MRI diagnosis in our multivariate models. The specificity of MRI diagnosis was tested in subgroup of patients who went on to have a knee arthroscopy and was found to be low [0.53 (95% confidence interval 0.28 to 0.77)], although the sensitivity was 1.0.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/26243431/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"RESULTS\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Controlled Clinical Trial\",\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.3310/hta19620\",\n      \"pmid\": \"26243431\",\n      \"pmcid\": \"PMC4780912\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_18c0b8cfd4925ae0c17545da\",\n      \"document_id\": \"PMID:26243431\",\n      \"title\": \"Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.\",\n      \"passage_text\": \"The Thessaly test was no better at diagnosing meniscal tears than other established physical tests. The sensitivity, specificity and diagnostic accuracy of all physical tests was too low to be of routine clinical value as an alternative to MRI. Caution needs to be exercised in the indiscriminate use of MRI scanning in the identification of meniscal tears in the diagnosis of the painful knee, due to the low specificity seen in the presence of concomitant knee pathology. Further research is required to determine the true diagnostic accuracy and cost-effectiveness of MRI for the detection of meniscal tears.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/26243431/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"CONCLUSIONS\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Controlled Clinical Trial\",\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.3310/hta19620\",\n      \"pmid\": \"26243431\",\n      \"pmcid\": \"PMC4780912\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_36d1a3aef1cb73b0098f1471\",\n      \"document_id\": \"PMID:26243431\",\n      \"title\": \"Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.\",\n      \"passage_text\": \"Current Controlled Trial ISRCTN43527822.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/26243431/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"TRIAL REGISTRATION\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Controlled Clinical Trial\",\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.3310/hta19620\",\n      \"pmid\": \"26243431\",\n      \"pmcid\": \"PMC4780912\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_aa49161f585abc70338addf4\",\n      \"document_id\": \"PMID:26243431\",\n      \"title\": \"Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.\",\n      \"passage_text\": \"The National Institute for Health Research Health Technology Assessment programme.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/26243431/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"FUNDING\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Controlled Clinical Trial\",\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\"\n      ],\n      \"doi\": \"10.3310/hta19620\",\n      \"pmid\": \"26243431\",\n      \"pmcid\": \"PMC4780912\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_fe76a8743812f74309d944cd\",\n      \"document_id\": \"PMID:25420009\",\n      \"title\": \"Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.\",\n      \"passage_text\": \"Diagnostic accuracy study.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25420009/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"STUDY DESIGN\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Validation Study\"\n      ],\n      \"doi\": \"10.2519/jospt.2015.5215\",\n      \"pmid\": \"25420009\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_e81d7f58a29043d06e6773c2\",\n      \"document_id\": \"PMID:25420009\",\n      \"title\": \"Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.\",\n      \"passage_text\": \"To evaluate the diagnostic accuracy of the Thessaly test compared with an arthroscopic examination in patients with suspected meniscal tears.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25420009/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"OBJECTIVE\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Validation Study\"\n      ],\n      \"doi\": \"10.2519/jospt.2015.5215\",\n      \"pmid\": \"25420009\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_7f8337179d1a708352c7fb40\",\n      \"document_id\": \"PMID:25420009\",\n      \"title\": \"Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.\",\n      \"passage_text\": \"The Thessaly test was introduced to improve the diagnostic accuracy of the clinical examination in detecting meniscal tears. This test appears to be a valuable alternative to other meniscal clinical tests usually performed, but additional diagnostic accuracy data are required.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25420009/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"BACKGROUND\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Validation Study\"\n      ],\n      \"doi\": \"10.2519/jospt.2015.5215\",\n      \"pmid\": \"25420009\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_4f69bcb2de1f8c3f8b16917d\",\n      \"document_id\": \"PMID:25420009\",\n      \"title\": \"Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.\",\n      \"passage_text\": \"Patients with suspected meniscal tears, referred to a hospital for arthroscopic surgery, were eligible. The Thessaly test alone and the combination of the Thessaly and McMurray tests were considered as index tests, and arthroscopy was used as the reference test. Experienced physical therapists performed the Thessaly test at 20° of flexion and the McMurray test for both knees. The physical therapist was blinded to patient information, the affected knee, and the results from possible earlier diagnostic imaging. An orthopaedic surgeon blinded to the clinical test results from the physical therapist performed the arthroscopic examination.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25420009/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"METHODS\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Validation Study\"\n      ],\n      \"doi\": \"10.2519/jospt.2015.5215\",\n      \"pmid\": \"25420009\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_793f76fdfbf1b165f9a7ad4d\",\n      \"document_id\": \"PMID:25420009\",\n      \"title\": \"Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.\",\n      \"passage_text\": \"A total of 593 patients were included, of whom 493 (83%) had a meniscal tear, as determined by the arthroscopic examination. The Thessaly test had a sensitivity of 64% (95% confidence interval [CI]: 60%, 68%), specificity of 53% (95% CI: 43%, 63%), positive predictive value of 87% (95% CI: 83%, 90%), negative predictive value of 23% (95% CI: 18%, 29%), and positive and negative likelihood ratios of 1.37 (95% CI: 1.10, 1.70) and 0.68 (95% CI: 0.59, 0.78), respectively. The combination of positive Thessaly and McMurray tests showed a sensitivity of 53% and specificity of 62%.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25420009/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"RESULTS\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Validation Study\"\n      ],\n      \"doi\": \"10.2519/jospt.2015.5215\",\n      \"pmid\": \"25420009\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_d651e944932e558f48439861\",\n      \"document_id\": \"PMID:25420009\",\n      \"title\": \"Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.\",\n      \"passage_text\": \"The results of the Thessaly test alone or combined with the McMurray test do not seem useful to determine the presence or absence of meniscal tears.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25420009/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"CONCLUSION\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Validation Study\"\n      ],\n      \"doi\": \"10.2519/jospt.2015.5215\",\n      \"pmid\": \"25420009\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_feff6468b53f5b058a68a220\",\n      \"document_id\": \"PMID:25420009\",\n      \"title\": \"Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.\",\n      \"passage_text\": \"Diagnosis, level 2b.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/25420009/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"LEVEL OF EVIDENCE\",\n      \"publication_year\": \"2015\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Research Support, Non-U.S. Gov't\",\n        \"Validation Study\"\n      ],\n      \"doi\": \"10.2519/jospt.2015.5215\",\n      \"pmid\": \"25420009\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_6cb6cf0fcd6dc9698a3eb540\",\n      \"document_id\": \"PMID:40557851\",\n      \"title\": \"Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.\",\n      \"passage_text\": \"Background and purpose - We aimed to evaluate the diagnostic accuracy of 6 clinical tests for meniscal tears comparing them with MRI and arthroscopy in a cross-sectional study.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/40557851/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"UNLABELLED\",\n      \"publication_year\": \"2025\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Comparative Study\"\n      ],\n      \"doi\": \"10.2340/17453674.2025.43906\",\n      \"pmid\": \"40557851\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_c24c2e7da18d49a33a674bf8\",\n      \"document_id\": \"PMID:40557851\",\n      \"title\": \"Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.\",\n      \"passage_text\": \"255 patients (20-45 years) with knee trauma were examined by 2 orthopedic surgeons blinded to the patient's history, MRI result, and the first clinical examination. The clinical tests (Joint Line Tenderness, McMurray, Apley, Thessaly, Ege, and Hyper-flexion) were conducted between 5 and 7 days post-injury (T1) and 4-5 weeks post-injury (T2). Diagnostic accuracy was determined based on MRI and arthroscopic findings, evaluating sensitivity, specificity, and predictive values.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/40557851/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"METHODS\",\n      \"publication_year\": \"2025\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Comparative Study\"\n      ],\n      \"doi\": \"10.2340/17453674.2025.43906\",\n      \"pmid\": \"40557851\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_69aa47c9485418ca931c51c7\",\n      \"document_id\": \"PMID:40557851\",\n      \"title\": \"Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.\",\n      \"passage_text\": \"Arthroscopy confirmed 188 meniscal tears. The McMurray demonstrated the most balanced performance, with sensitivity of 91% at T1 to 80% at T2 with specificity increase from 55% to 79% showing the highest positive predictive value (PPV) of 92% at T2. Combining McMurray and Apley yielded the best accuracy minimizing false positive. McMurray and Hyper-flexion were more sensitive to medial chondropathy; Thessaly, Ege, and Hyper-flexion were more influenced by anterior knee pain.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/40557851/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"RESULTS\",\n      \"publication_year\": \"2025\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Comparative Study\"\n      ],\n      \"doi\": \"10.2340/17453674.2025.43906\",\n      \"pmid\": \"40557851\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_c00b97e446cfe42445842c6e\",\n      \"document_id\": \"PMID:40557851\",\n      \"title\": \"Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.\",\n      \"passage_text\": \"No single clinical test was sufficiently reliable for independent diagnosis, reinforcing the need for MRI confirmation and further refinement of clinical evaluation strategies.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/40557851/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"CONCLUSION\",\n      \"publication_year\": \"2025\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Comparative Study\"\n      ],\n      \"doi\": \"10.2340/17453674.2025.43906\",\n      \"pmid\": \"40557851\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 3,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_aaca7f48f545c9a08538f352\",\n      \"document_id\": \"PMID:15866956\",\n      \"title\": \"Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.\",\n      \"passage_text\": \"Clinical tests used for the detection of meniscal tears in the knee do not present acceptable diagnostic sensitivity and specificity values. Diagnostic accuracy is improved by arthroscopic evaluation or magnetic resonance imaging studies. The objective of this study was to evaluate the diagnostic accuracy of a new dynamic clinical examination test for the detection of meniscal tears.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/15866956/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"BACKGROUND\",\n      \"publication_year\": \"2005\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.2106/JBJS.D.02338\",\n      \"pmid\": \"15866956\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_2af3a64572613a55503be757\",\n      \"document_id\": \"PMID:15866956\",\n      \"title\": \"Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.\",\n      \"passage_text\": \"Two hundred and thirteen symptomatic patients with knee injuries who were examined clinically, had magnetic resonance imaging studies performed, and underwent arthroscopic surgery and 197 asymptomatic volunteers who were examined clinically and had magnetic resonance imaging studies done of their normal knees were included in this study. For clinical examination, the medial and lateral joint-line tenderness test, the McMurray test, the Apley compression and distraction test, the Thessaly test at 5 degrees of knee flexion, and the Thessaly test at 20 degrees of knee flexion were used. For all clinical tests, the sensitivity, specificity, false-positive, false-negative, and diagnostic accuracy rates were calculated and compared with the arthroscopic and magnetic resonance imaging data for the test subjects and the magnetic resonance imaging data for the control population.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/15866956/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"METHODS\",\n      \"publication_year\": \"2005\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.2106/JBJS.D.02338\",\n      \"pmid\": \"15866956\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_43bbcd5274bd4ef1ac18a44e\",\n      \"document_id\": \"PMID:15866956\",\n      \"title\": \"Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.\",\n      \"passage_text\": \"The Thessaly test at 20 degrees of knee flexion had a high diagnostic accuracy rate of 94% in the detection of tears of the medial meniscus and 96% in the detection of tears of the lateral meniscus, and it had a low rate of false-positive and false-negative recordings. Other traditional clinical examination tests, with the exception of joint-line tenderness, which presented a diagnostic accuracy rate of 89% in the detection of lateral meniscal tears, showed inferior rates.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/15866956/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"RESULTS\",\n      \"publication_year\": \"2005\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.2106/JBJS.D.02338\",\n      \"pmid\": \"15866956\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_6056d2ff842912c77311ad2f\",\n      \"document_id\": \"PMID:15866956\",\n      \"title\": \"Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.\",\n      \"passage_text\": \"The Thessaly test at 20 degrees of knee flexion can be used effectively as a first-line clinical screening test for meniscal tears, reducing the need for and the cost of modern magnetic resonance imaging methods.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/15866956/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"CONCLUSIONS\",\n      \"publication_year\": \"2005\",\n      \"publication_types\": [\n        \"Journal Article\"\n      ],\n      \"doi\": \"10.2106/JBJS.D.02338\",\n      \"pmid\": \"15866956\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 4,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_aaa120bcf125c24988b31798\",\n      \"document_id\": \"PMID:19751979\",\n      \"title\": \"Validation of the Thessaly test for detecting meniscal tears in anterior cruciate deficient knees.\",\n      \"passage_text\": \"Meniscal injuries are frequently associated with anterior cruciate ligament (ACL) tears. Clinical tests that are useful for detecting meniscal tears may not be valid in this setting. The Thessaly test, a newly described dynamic clinical examination, has been shown to have a very high diagnostic accuracy for detecting meniscal tears. This study evaluates the accuracy of the Thessaly test in patients with combined ACL and meniscus injuries. We examined eighty patients with ACL deficiency for meniscal injuries using the Thessaly test (at 20 degrees of knee flexion), the lateral and medial joint line tenderness tests, and the McMurray test. Examiners were blinded to the MRI report on the conditions of the menisci. All patients underwent arthroscopic ACL reconstruction during which the menisci were evaluated by direct vision and probing. During the Thessaly test, six patients developed severe pain and could not complete the test. Sensitivity, specificity, likelihood ratios and predictive values were calculated for all tests. The Thessaly test had a sensitivity of 79%, specificity of 40%, positive predictive value of 56%, negative predictive value of 66%, positive likelihood ratio of 1.33, negative likelihood ratio of 0.51%, and overall accuracy of 60%. We concluded that the Thesally test has a low specificity in patients with combined ACL and meniscal injuries and can not be recommended as a diagnostic test in this setting.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"literature\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/19751979/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2010\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Validation Study\"\n      ],\n      \"doi\": \"10.1016/j.knee.2009.08.007\",\n      \"pmid\": \"19751979\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n      \"retrieved_at\": \"2026-09-28T10:59:23.846816+00:00\",\n      \"source_rank\": 5,\n      \"raw_file\": \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n    }\n  ],\n  \"hit_count\": 14,\n  \"query\": \"Thessaly test diagnostic accuracy meniscal tear\",\n  \"raw_files\": [\n    \"raw/33b8180210ea473f814e4d7f43d98c0f.json\",\n    \"raw/f11728c3ec294a8bba45418abd6ec7fe.xml\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "args": {
+        "evidence_ids": [
+          "ev_533549d8ba31bc123b566a03",
+          "ev_18c0b8cfd4925ae0c17545da",
+          "ev_793f76fdfbf1b165f9a7ad4d",
+          "ev_d651e944932e558f48439861",
+          "ev_43bbcd5274bd4ef1ac18a44e",
+          "ev_6056d2ff842912c77311ad2f",
+          "ev_aaa120bcf125c24988b31798",
+          "ev_69aa47c9485418ca931c51c7"
+        ],
+        "relevance_scores": [
+          3,
+          3,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2
+        ],
+        "reasons": [
+          "Estudio prospectivo sobre precisión diagnóstica del test de Thessaly para desgarro meniscal. Aporta sensibilidad y especificidad moderadas y señala que antecedentes de osteoartrosis influyen en el diagnóstico. Limitación: usa MRI como referencia principal y población de atención secundaria.",
+          "Conclusión directa de que el test de Thessaly no supera otras maniobras para diagnosticar lesiones meniscales. Relevante para interpretar el valor clínico de un test positivo. Limitación: no compara específicamente con lesiones de LCA/LCP.",
+          "Estudio con artroscopia como referencia que cuantifica sensibilidad y especificidad del test de Thessaly para lesiones meniscales. Relevante para valorar asociación entre test positivo y lesión meniscal. Limitación: pacientes ya seleccionados para cirugía, posible sesgo de espectro.",
+          "Conclusión de que el test solo o combinado con McMurray no determina con utilidad presencia o ausencia de lesión meniscal. Relación parcial porque cuestiona la exactitud diagnóstica más que el diferencial clínico.",
+          "Estudio original del test de Thessaly mostrando alta exactitud para desgarros meniscales a 20 grados de flexión. Relevante porque el caso describe precisamente dolor con rotación en flexión. Limitación: resultados iniciales probablemente optimistas frente a validaciones posteriores.",
+          "Conclusión del estudio original que propone el test como cribado de lesiones meniscales. Aplicabilidad parcial debido a discrepancias con estudios de validación posteriores.",
+          "Validación del test en rodillas con deficiencia de LCA. Muestra baja especificidad cuando coexisten lesiones del LCA y menisco, útil para diferenciar entre lesión meniscal aislada y contexto de LCA. Limitación: no evalúa LCP ni artropatía degenerativa.",
+          "Estudio reciente que indica que el test de Thessaly puede verse influido por dolor anterior de rodilla y condropatía, relevante para diferenciar lesiones meniscales de otras causas degenerativas o dolorosas. Limitación: evidencia reciente y no específicamente centrada en osteoartrosis."
+        ]
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "literature_agent",
+      "tool": "assess_evidence",
+      "seconds": 0.032000000000152795,
+      "response": {
+        "recorded": 8
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "guideline meniscal tear physical examination Thessaly test",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.48399999999946886,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(guideline meniscal tear physical examination Thessaly test) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/e4ec87e619064ea9a62b5ebe00ecba98.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "meniscal lesion diagnosis physical examination Thessaly Practice Guideline[pt]",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.4219999999995707,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(meniscal lesion diagnosis physical examination Thessaly Practice Guideline[pt]) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/f3aca576d9a348ce93c332691ea0afdf.json\"\n  ],\n  \"warnings\": {\n    \"phrasesignored\": [],\n    \"quotedphrasesnotfound\": [],\n    \"outputmessages\": [\n      \"No items found.\"\n    ]\n  }\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "TITLE_ABS:(meniscal tear physical examination Thessaly) AND PUB_TYPE:(guideline OR practice guideline)",
+        "source": "europe_pmc",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 7.764999999999418,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"hit_count\": 0,\n  \"query\": \"(TITLE_ABS:(meniscal tear physical examination Thessaly) AND PUB_TYPE:(guideline OR practice guideline)) AND (PUB_TYPE:\\\"Guideline\\\" OR PUB_TYPE:\\\"Practice Guideline\\\")\",\n  \"raw_files\": [\n    \"raw/6e0a0be837344fbfb639848c06890418.json\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "args": {
+        "query": "acute isolated meniscal pathology clinical practice guideline",
+        "source": "pubmed",
+        "limit": 5
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "seconds": 0.8119999999998981,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [\n    {\n      \"evidence_id\": \"ev_fe23423517adcd164e6f31fa\",\n      \"document_id\": \"PMID:40674138\",\n      \"title\": \"Academy of Orthopaedic Surgeons Clinical Practice Guideline Summary: Management of Acute Isolated Meniscal Pathology.\",\n      \"passage_text\": \"Acute Isolated Meniscal Pathology Evidence-Based Clinical Practice Guideline is based on a systematic review of published studies for the treatment of acute isolated meniscal pathology. This guideline contains three recommendations and six options to assist orthopaedic surgeons and all qualified physicians managing patients with acute meniscal pathology based on the best current available evidence. It is also intended to serve as an information resource for professional healthcare practitioners and developers of practice guidelines and recommendations. In addition to providing pragmatic practice recommendations, this guideline also highlights gaps in the literature and informs areas for future research and quality measure development.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"guideline\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/40674138/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2025\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Practice Guideline\"\n      ],\n      \"doi\": \"10.5435/JAAOS-D-25-00135\",\n      \"pmid\": \"40674138\",\n      \"pmcid\": \"\",\n      \"retrieval_query\": \"(acute isolated meniscal pathology clinical practice guideline) AND (Guideline[pt] OR Practice Guideline[pt])\",\n      \"retrieved_at\": \"2026-09-28T11:00:34.514108+00:00\",\n      \"source_rank\": 1,\n      \"raw_file\": \"raw/6e8e58d6b4f04bc3b719f1d13ad6e44e.xml\"\n    },\n    {\n      \"evidence_id\": \"ev_715a50434a3eb4c466b00064\",\n      \"document_id\": \"PMID:41839548\",\n      \"title\": \"[2024 American Academy of Orthopaedic Surgeons (AAOS) Clinical Practice Guideline: An interpretation of the diagnosis and management of acute isolated meniscal injury].\",\n      \"passage_text\": \"Acute isolated meniscal injury is a common sports-related knee injury in clinical practice. In June 2024, the American Academy of Orthopaedic Surgeons (AAOS) released the latest Clinical Practice Guideline for the Management of Acute Isolated Meniscal Pathology. Based on rigorous evidence-based methodology, the guideline provides systematic recommendations regarding physical examination, imaging evaluation, and both non-operative and operative management strategies, classifying these recommendations according to the strength of evidence. This article aims to interpret the key points in the diagnosis and management of acute isolated meniscal injury, to inform clinical practice and guide future research.\",\n      \"source\": \"pubmed\",\n      \"source_type\": \"guideline\",\n      \"url\": \"https://pubmed.ncbi.nlm.nih.gov/41839548/\",\n      \"content_type\": \"abstract\",\n      \"section\": \"Abstract\",\n      \"publication_year\": \"2026\",\n      \"publication_types\": [\n        \"Journal Article\",\n        \"Practice Guideline\",\n        \"English Abstract\"\n      ],\n      \"doi\": \"10.7507/1002-1892.202601059\",\n      \"pmid\": \"41839548\",\n      \"pmcid\": \"PMC12991895\",\n      \"retrieval_query\": \"(acute isolated meniscal pathology clinical practice guideline) AND (Guideline[pt] OR Practice Guideline[pt])\",\n      \"retrieved_at\": \"2026-09-28T11:00:34.514108+00:00\",\n      \"source_rank\": 2,\n      \"raw_file\": \"raw/6e8e58d6b4f04bc3b719f1d13ad6e44e.xml\"\n    }\n  ],\n  \"hit_count\": 2,\n  \"query\": \"(acute isolated meniscal pathology clinical practice guideline) AND (Guideline[pt] OR Practice Guideline[pt])\",\n  \"raw_files\": [\n    \"raw/016bf460203c41e3ada6d6c6d6dfffd1.json\",\n    \"raw/6e8e58d6b4f04bc3b719f1d13ad6e44e.xml\"\n  ],\n  \"note\": \"Se devuelven fragmentos de resúmenes disponibles; no todos los registros tienen resumen.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "fetch_full_text",
+      "args": {
+        "document_id": "PMID:41839548",
+        "query": "physical examination Thessaly meniscal injury"
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "fetch_full_text",
+      "seconds": 55.39099999999962,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"passages\": [],\n  \"error\": \"Server error '500 ' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12991895/fullTextXML'\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500\",\n  \"document_id\": \"PMID:41839548\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "phase": "request",
+      "agent": "guideline_agent",
+      "tool": "assess_evidence",
+      "args": {
+        "evidence_ids": [
+          "ev_fe23423517adcd164e6f31fa",
+          "ev_715a50434a3eb4c466b00064"
+        ],
+        "relevance_scores": [
+          2,
+          3
+        ],
+        "reasons": [
+          "Guía AAOS sobre patología meniscal aguda aislada. El fragmento confirma que existe una guía basada en evidencia para manejo de lesiones meniscales, pero el resumen no detalla pruebas específicas de exploración física ni el test de Thessaly. Aplicabilidad indirecta a la pregunta diagnóstica.",
+          "Interpretación de la guía AAOS 2024 para lesión meniscal aguda aislada. El resumen menciona explícitamente recomendaciones sobre exploración física e imagen en lesión meniscal. Relevante para contextualizar que el test de Thessaly se usa dentro de la evaluación física de sospecha meniscal, aunque el fragmento recuperado no aporta rendimiento diagnóstico concreto ni comparación con lesiones ligamentarias."
+        ]
+      }
+    },
+    {
+      "phase": "response",
+      "agent": "guideline_agent",
+      "tool": "assess_evidence",
+      "seconds": 0.0,
+      "response": {
+        "recorded": 2
+      }
+    }
+  ],
+  "results_before_selection": [
+    {
+      "retrieval_result_id": "ev_7bf3cd08432fb0267dbb423e",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+      "passage": "Reliable non-invasive diagnosis of meniscal tears is difficult. Magnetic resonance imaging (MRI) is often used but is expensive and incidental findings are problematic. There are a number of physical examination tests for the diagnosis of meniscal tears that are simple, cheap and non-invasive.",
+      "document_id": "PMID:26243431",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+      "pmid": "26243431",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_7bf3cd08432fb0267dbb423e",
+        "document_id": "PMID:26243431",
+        "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+        "passage_text": "Reliable non-invasive diagnosis of meniscal tears is difficult. Magnetic resonance imaging (MRI) is often used but is expensive and incidental findings are problematic. There are a number of physical examination tests for the diagnosis of meniscal tears that are simple, cheap and non-invasive.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+        "content_type": "abstract",
+        "section": "BACKGROUND",
+        "publication_year": "2015",
+        "publication_types": [
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.3310/hta19620",
+        "pmid": "26243431",
+        "pmcid": "PMC4780912",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_055ab51bff752e064f9bc622",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+      "passage": "To determine the diagnostic accuracy of the Thessaly test and to determine if the Thessaly test (alone or in combination with other physical tests) can obviate the need for further investigation by MRI or arthroscopy for patients with a suspected meniscal tear.",
+      "document_id": "PMID:26243431",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+      "pmid": "26243431",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_055ab51bff752e064f9bc622",
+        "document_id": "PMID:26243431",
+        "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+        "passage_text": "To determine the diagnostic accuracy of the Thessaly test and to determine if the Thessaly test (alone or in combination with other physical tests) can obviate the need for further investigation by MRI or arthroscopy for patients with a suspected meniscal tear.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+        "content_type": "abstract",
+        "section": "OBJECTIVES",
+        "publication_year": "2015",
+        "publication_types": [
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.3310/hta19620",
+        "pmid": "26243431",
+        "pmcid": "PMC4780912",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_609611b6ddd3dbe52418c65f",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+      "passage": "Single-centre prospective diagnostic accuracy study.",
+      "document_id": "PMID:26243431",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+      "pmid": "26243431",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_609611b6ddd3dbe52418c65f",
+        "document_id": "PMID:26243431",
+        "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+        "passage_text": "Single-centre prospective diagnostic accuracy study.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+        "content_type": "abstract",
+        "section": "DESIGN",
+        "publication_year": "2015",
+        "publication_types": [
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.3310/hta19620",
+        "pmid": "26243431",
+        "pmcid": "PMC4780912",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_fe7ca46fb5cc6d320b776f4d",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+      "passage": "Although the study was performed in a secondary care setting, it was designed to replicate the results that would have been achieved in a primary care setting.",
+      "document_id": "PMID:26243431",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+      "pmid": "26243431",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_fe7ca46fb5cc6d320b776f4d",
+        "document_id": "PMID:26243431",
+        "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+        "passage_text": "Although the study was performed in a secondary care setting, it was designed to replicate the results that would have been achieved in a primary care setting.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+        "content_type": "abstract",
+        "section": "SETTING",
+        "publication_year": "2015",
+        "publication_types": [
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.3310/hta19620",
+        "pmid": "26243431",
+        "pmcid": "PMC4780912",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_23fc2e8cb64fb282071d32aa",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+      "passage": "Two cohorts of patients were recruited: patients with knee pathology (n = 292) and a control cohort with no knee pathology (n = 75).",
+      "document_id": "PMID:26243431",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+      "pmid": "26243431",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_23fc2e8cb64fb282071d32aa",
+        "document_id": "PMID:26243431",
+        "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+        "passage_text": "Two cohorts of patients were recruited: patients with knee pathology (n = 292) and a control cohort with no knee pathology (n = 75).",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+        "content_type": "abstract",
+        "section": "PARTICIPANTS",
+        "publication_year": "2015",
+        "publication_types": [
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.3310/hta19620",
+        "pmid": "26243431",
+        "pmcid": "PMC4780912",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_9a52b7ccbf79d8ad840ac018",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+      "passage": "Sensitivity, specificity and diagnostic accuracy of the Thessaly test in determining the presence of meniscal tears.",
+      "document_id": "PMID:26243431",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+      "pmid": "26243431",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_9a52b7ccbf79d8ad840ac018",
+        "document_id": "PMID:26243431",
+        "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+        "passage_text": "Sensitivity, specificity and diagnostic accuracy of the Thessaly test in determining the presence of meniscal tears.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+        "content_type": "abstract",
+        "section": "MAIN OUTCOME MEASURES",
+        "publication_year": "2015",
+        "publication_types": [
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.3310/hta19620",
+        "pmid": "26243431",
+        "pmcid": "PMC4780912",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_a317cb3bc01103e053f31051",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+      "passage": "Participants were assessed by both a primary care clinician and a musculoskeletal clinician. Both clinicians performed the Thessaly test, McMurray's test, Apley's test, joint line tenderness test and took a standardised clinical history from the patient.",
+      "document_id": "PMID:26243431",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+      "pmid": "26243431",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_a317cb3bc01103e053f31051",
+        "document_id": "PMID:26243431",
+        "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+        "passage_text": "Participants were assessed by both a primary care clinician and a musculoskeletal clinician. Both clinicians performed the Thessaly test, McMurray's test, Apley's test, joint line tenderness test and took a standardised clinical history from the patient.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+        "content_type": "abstract",
+        "section": "METHODS",
+        "publication_year": "2015",
+        "publication_types": [
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.3310/hta19620",
+        "pmid": "26243431",
+        "pmcid": "PMC4780912",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_533549d8ba31bc123b566a03",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+      "passage": "The Thessaly test had a sensitivity of 0.66, a specificity of 0.39 and a diagnostic accuracy of 54% when utilised by primary care clinicians. This compared with a sensitivity of 0.62, a specificity of 0.55 and diagnostic accuracy of 59% when used by musculoskeletal clinicians. The diagnostics accuracy of the other tests when used by primary care clinicians was 54% for McMurray's test, 53% for Apley's test, 54% for the joint line tenderness test and 55% for clinical history. For primary care clinicians, age and past history of osteoarthritis were both significant predictors of MRI diagnosis of meniscal tears. For musculoskeletal clinicians age and a positive diagnosis of meniscal tears on clinical history taking were significant predictors of MRI diagnosis. No physical tests were significant predictors of MRI diagnosis in our multivariate models. The specificity of MRI diagnosis was tested in subgroup of patients who went on to have a knee arthroscopy and was found to be low [0.53 (95% confidence interval 0.28 to 0.77)], although the sensitivity was 1.0.",
+      "document_id": "PMID:26243431",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+      "pmid": "26243431",
+      "rank": 1,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_533549d8ba31bc123b566a03",
+        "document_id": "PMID:26243431",
+        "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+        "passage_text": "The Thessaly test had a sensitivity of 0.66, a specificity of 0.39 and a diagnostic accuracy of 54% when utilised by primary care clinicians. This compared with a sensitivity of 0.62, a specificity of 0.55 and diagnostic accuracy of 59% when used by musculoskeletal clinicians. The diagnostics accuracy of the other tests when used by primary care clinicians was 54% for McMurray's test, 53% for Apley's test, 54% for the joint line tenderness test and 55% for clinical history. For primary care clinicians, age and past history of osteoarthritis were both significant predictors of MRI diagnosis of meniscal tears. For musculoskeletal clinicians age and a positive diagnosis of meniscal tears on clinical history taking were significant predictors of MRI diagnosis. No physical tests were significant predictors of MRI diagnosis in our multivariate models. The specificity of MRI diagnosis was tested in subgroup of patients who went on to have a knee arthroscopy and was found to be low [0.53 (95% confidence interval 0.28 to 0.77)], although the sensitivity was 1.0.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2015",
+        "publication_types": [
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.3310/hta19620",
+        "pmid": "26243431",
+        "pmcid": "PMC4780912",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio prospectivo sobre precisión diagnóstica del test de Thessaly para desgarro meniscal. Aporta sensibilidad y especificidad moderadas y señala que antecedentes de osteoartrosis influyen en el diagnóstico. Limitación: usa MRI como referencia principal y población de atención secundaria."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_18c0b8cfd4925ae0c17545da",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+      "passage": "The Thessaly test was no better at diagnosing meniscal tears than other established physical tests. The sensitivity, specificity and diagnostic accuracy of all physical tests was too low to be of routine clinical value as an alternative to MRI. Caution needs to be exercised in the indiscriminate use of MRI scanning in the identification of meniscal tears in the diagnosis of the painful knee, due to the low specificity seen in the presence of concomitant knee pathology. Further research is required to determine the true diagnostic accuracy and cost-effectiveness of MRI for the detection of meniscal tears.",
+      "document_id": "PMID:26243431",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+      "pmid": "26243431",
+      "rank": 1,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_18c0b8cfd4925ae0c17545da",
+        "document_id": "PMID:26243431",
+        "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+        "passage_text": "The Thessaly test was no better at diagnosing meniscal tears than other established physical tests. The sensitivity, specificity and diagnostic accuracy of all physical tests was too low to be of routine clinical value as an alternative to MRI. Caution needs to be exercised in the indiscriminate use of MRI scanning in the identification of meniscal tears in the diagnosis of the painful knee, due to the low specificity seen in the presence of concomitant knee pathology. Further research is required to determine the true diagnostic accuracy and cost-effectiveness of MRI for the detection of meniscal tears.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+        "content_type": "abstract",
+        "section": "CONCLUSIONS",
+        "publication_year": "2015",
+        "publication_types": [
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.3310/hta19620",
+        "pmid": "26243431",
+        "pmcid": "PMC4780912",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Conclusión directa de que el test de Thessaly no supera otras maniobras para diagnosticar lesiones meniscales. Relevante para interpretar el valor clínico de un test positivo. Limitación: no compara específicamente con lesiones de LCA/LCP."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_36d1a3aef1cb73b0098f1471",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+      "passage": "Current Controlled Trial ISRCTN43527822.",
+      "document_id": "PMID:26243431",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+      "pmid": "26243431",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_36d1a3aef1cb73b0098f1471",
+        "document_id": "PMID:26243431",
+        "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+        "passage_text": "Current Controlled Trial ISRCTN43527822.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+        "content_type": "abstract",
+        "section": "TRIAL REGISTRATION",
+        "publication_year": "2015",
+        "publication_types": [
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.3310/hta19620",
+        "pmid": "26243431",
+        "pmcid": "PMC4780912",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_aa49161f585abc70338addf4",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+      "passage": "The National Institute for Health Research Health Technology Assessment programme.",
+      "document_id": "PMID:26243431",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+      "pmid": "26243431",
+      "rank": 1,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_aa49161f585abc70338addf4",
+        "document_id": "PMID:26243431",
+        "title": "Diagnostic accuracy of the Thessaly test, standardised clinical history and other clinical examination tests (Apley's, McMurray's and joint line tenderness) for meniscal tears in comparison with magnetic resonance imaging diagnosis.",
+        "passage_text": "The National Institute for Health Research Health Technology Assessment programme.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+        "content_type": "abstract",
+        "section": "FUNDING",
+        "publication_year": "2015",
+        "publication_types": [
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "doi": "10.3310/hta19620",
+        "pmid": "26243431",
+        "pmcid": "PMC4780912",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26243431/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_fe76a8743812f74309d944cd",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+      "passage": "Diagnostic accuracy study.",
+      "document_id": "PMID:25420009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+      "pmid": "25420009",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_fe76a8743812f74309d944cd",
+        "document_id": "PMID:25420009",
+        "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+        "passage_text": "Diagnostic accuracy study.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+        "content_type": "abstract",
+        "section": "STUDY DESIGN",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Validation Study"
+        ],
+        "doi": "10.2519/jospt.2015.5215",
+        "pmid": "25420009",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_e81d7f58a29043d06e6773c2",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+      "passage": "To evaluate the diagnostic accuracy of the Thessaly test compared with an arthroscopic examination in patients with suspected meniscal tears.",
+      "document_id": "PMID:25420009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+      "pmid": "25420009",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_e81d7f58a29043d06e6773c2",
+        "document_id": "PMID:25420009",
+        "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+        "passage_text": "To evaluate the diagnostic accuracy of the Thessaly test compared with an arthroscopic examination in patients with suspected meniscal tears.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+        "content_type": "abstract",
+        "section": "OBJECTIVE",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Validation Study"
+        ],
+        "doi": "10.2519/jospt.2015.5215",
+        "pmid": "25420009",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_7f8337179d1a708352c7fb40",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+      "passage": "The Thessaly test was introduced to improve the diagnostic accuracy of the clinical examination in detecting meniscal tears. This test appears to be a valuable alternative to other meniscal clinical tests usually performed, but additional diagnostic accuracy data are required.",
+      "document_id": "PMID:25420009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+      "pmid": "25420009",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_7f8337179d1a708352c7fb40",
+        "document_id": "PMID:25420009",
+        "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+        "passage_text": "The Thessaly test was introduced to improve the diagnostic accuracy of the clinical examination in detecting meniscal tears. This test appears to be a valuable alternative to other meniscal clinical tests usually performed, but additional diagnostic accuracy data are required.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+        "content_type": "abstract",
+        "section": "BACKGROUND",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Validation Study"
+        ],
+        "doi": "10.2519/jospt.2015.5215",
+        "pmid": "25420009",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_4f69bcb2de1f8c3f8b16917d",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+      "passage": "Patients with suspected meniscal tears, referred to a hospital for arthroscopic surgery, were eligible. The Thessaly test alone and the combination of the Thessaly and McMurray tests were considered as index tests, and arthroscopy was used as the reference test. Experienced physical therapists performed the Thessaly test at 20° of flexion and the McMurray test for both knees. The physical therapist was blinded to patient information, the affected knee, and the results from possible earlier diagnostic imaging. An orthopaedic surgeon blinded to the clinical test results from the physical therapist performed the arthroscopic examination.",
+      "document_id": "PMID:25420009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+      "pmid": "25420009",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_4f69bcb2de1f8c3f8b16917d",
+        "document_id": "PMID:25420009",
+        "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+        "passage_text": "Patients with suspected meniscal tears, referred to a hospital for arthroscopic surgery, were eligible. The Thessaly test alone and the combination of the Thessaly and McMurray tests were considered as index tests, and arthroscopy was used as the reference test. Experienced physical therapists performed the Thessaly test at 20° of flexion and the McMurray test for both knees. The physical therapist was blinded to patient information, the affected knee, and the results from possible earlier diagnostic imaging. An orthopaedic surgeon blinded to the clinical test results from the physical therapist performed the arthroscopic examination.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+        "content_type": "abstract",
+        "section": "METHODS",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Validation Study"
+        ],
+        "doi": "10.2519/jospt.2015.5215",
+        "pmid": "25420009",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_793f76fdfbf1b165f9a7ad4d",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+      "passage": "A total of 593 patients were included, of whom 493 (83%) had a meniscal tear, as determined by the arthroscopic examination. The Thessaly test had a sensitivity of 64% (95% confidence interval [CI]: 60%, 68%), specificity of 53% (95% CI: 43%, 63%), positive predictive value of 87% (95% CI: 83%, 90%), negative predictive value of 23% (95% CI: 18%, 29%), and positive and negative likelihood ratios of 1.37 (95% CI: 1.10, 1.70) and 0.68 (95% CI: 0.59, 0.78), respectively. The combination of positive Thessaly and McMurray tests showed a sensitivity of 53% and specificity of 62%.",
+      "document_id": "PMID:25420009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+      "pmid": "25420009",
+      "rank": 2,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_793f76fdfbf1b165f9a7ad4d",
+        "document_id": "PMID:25420009",
+        "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+        "passage_text": "A total of 593 patients were included, of whom 493 (83%) had a meniscal tear, as determined by the arthroscopic examination. The Thessaly test had a sensitivity of 64% (95% confidence interval [CI]: 60%, 68%), specificity of 53% (95% CI: 43%, 63%), positive predictive value of 87% (95% CI: 83%, 90%), negative predictive value of 23% (95% CI: 18%, 29%), and positive and negative likelihood ratios of 1.37 (95% CI: 1.10, 1.70) and 0.68 (95% CI: 0.59, 0.78), respectively. The combination of positive Thessaly and McMurray tests showed a sensitivity of 53% and specificity of 62%.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Validation Study"
+        ],
+        "doi": "10.2519/jospt.2015.5215",
+        "pmid": "25420009",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio con artroscopia como referencia que cuantifica sensibilidad y especificidad del test de Thessaly para lesiones meniscales. Relevante para valorar asociación entre test positivo y lesión meniscal. Limitación: pacientes ya seleccionados para cirugía, posible sesgo de espectro."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_d651e944932e558f48439861",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+      "passage": "The results of the Thessaly test alone or combined with the McMurray test do not seem useful to determine the presence or absence of meniscal tears.",
+      "document_id": "PMID:25420009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+      "pmid": "25420009",
+      "rank": 2,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_d651e944932e558f48439861",
+        "document_id": "PMID:25420009",
+        "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+        "passage_text": "The results of the Thessaly test alone or combined with the McMurray test do not seem useful to determine the presence or absence of meniscal tears.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+        "content_type": "abstract",
+        "section": "CONCLUSION",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Validation Study"
+        ],
+        "doi": "10.2519/jospt.2015.5215",
+        "pmid": "25420009",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Conclusión de que el test solo o combinado con McMurray no determina con utilidad presencia o ausencia de lesión meniscal. Relación parcial porque cuestiona la exactitud diagnóstica más que el diferencial clínico."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_feff6468b53f5b058a68a220",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+      "passage": "Diagnosis, level 2b.",
+      "document_id": "PMID:25420009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+      "pmid": "25420009",
+      "rank": 2,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_feff6468b53f5b058a68a220",
+        "document_id": "PMID:25420009",
+        "title": "Validity of the Thessaly test in evaluating meniscal tears compared with arthroscopy: a diagnostic accuracy study.",
+        "passage_text": "Diagnosis, level 2b.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+        "content_type": "abstract",
+        "section": "LEVEL OF EVIDENCE",
+        "publication_year": "2015",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Validation Study"
+        ],
+        "doi": "10.2519/jospt.2015.5215",
+        "pmid": "25420009",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_6cb6cf0fcd6dc9698a3eb540",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.",
+      "passage": "Background and purpose - We aimed to evaluate the diagnostic accuracy of 6 clinical tests for meniscal tears comparing them with MRI and arthroscopy in a cross-sectional study.",
+      "document_id": "PMID:40557851",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+      "pmid": "40557851",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_6cb6cf0fcd6dc9698a3eb540",
+        "document_id": "PMID:40557851",
+        "title": "Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.",
+        "passage_text": "Background and purpose - We aimed to evaluate the diagnostic accuracy of 6 clinical tests for meniscal tears comparing them with MRI and arthroscopy in a cross-sectional study.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+        "content_type": "abstract",
+        "section": "UNLABELLED",
+        "publication_year": "2025",
+        "publication_types": [
+          "Journal Article",
+          "Comparative Study"
+        ],
+        "doi": "10.2340/17453674.2025.43906",
+        "pmid": "40557851",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_c24c2e7da18d49a33a674bf8",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.",
+      "passage": "255 patients (20-45 years) with knee trauma were examined by 2 orthopedic surgeons blinded to the patient's history, MRI result, and the first clinical examination. The clinical tests (Joint Line Tenderness, McMurray, Apley, Thessaly, Ege, and Hyper-flexion) were conducted between 5 and 7 days post-injury (T1) and 4-5 weeks post-injury (T2). Diagnostic accuracy was determined based on MRI and arthroscopic findings, evaluating sensitivity, specificity, and predictive values.",
+      "document_id": "PMID:40557851",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+      "pmid": "40557851",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_c24c2e7da18d49a33a674bf8",
+        "document_id": "PMID:40557851",
+        "title": "Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.",
+        "passage_text": "255 patients (20-45 years) with knee trauma were examined by 2 orthopedic surgeons blinded to the patient's history, MRI result, and the first clinical examination. The clinical tests (Joint Line Tenderness, McMurray, Apley, Thessaly, Ege, and Hyper-flexion) were conducted between 5 and 7 days post-injury (T1) and 4-5 weeks post-injury (T2). Diagnostic accuracy was determined based on MRI and arthroscopic findings, evaluating sensitivity, specificity, and predictive values.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+        "content_type": "abstract",
+        "section": "METHODS",
+        "publication_year": "2025",
+        "publication_types": [
+          "Journal Article",
+          "Comparative Study"
+        ],
+        "doi": "10.2340/17453674.2025.43906",
+        "pmid": "40557851",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_69aa47c9485418ca931c51c7",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.",
+      "passage": "Arthroscopy confirmed 188 meniscal tears. The McMurray demonstrated the most balanced performance, with sensitivity of 91% at T1 to 80% at T2 with specificity increase from 55% to 79% showing the highest positive predictive value (PPV) of 92% at T2. Combining McMurray and Apley yielded the best accuracy minimizing false positive. McMurray and Hyper-flexion were more sensitive to medial chondropathy; Thessaly, Ege, and Hyper-flexion were more influenced by anterior knee pain.",
+      "document_id": "PMID:40557851",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+      "pmid": "40557851",
+      "rank": 3,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_69aa47c9485418ca931c51c7",
+        "document_id": "PMID:40557851",
+        "title": "Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.",
+        "passage_text": "Arthroscopy confirmed 188 meniscal tears. The McMurray demonstrated the most balanced performance, with sensitivity of 91% at T1 to 80% at T2 with specificity increase from 55% to 79% showing the highest positive predictive value (PPV) of 92% at T2. Combining McMurray and Apley yielded the best accuracy minimizing false positive. McMurray and Hyper-flexion were more sensitive to medial chondropathy; Thessaly, Ege, and Hyper-flexion were more influenced by anterior knee pain.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2025",
+        "publication_types": [
+          "Journal Article",
+          "Comparative Study"
+        ],
+        "doi": "10.2340/17453674.2025.43906",
+        "pmid": "40557851",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Estudio reciente que indica que el test de Thessaly puede verse influido por dolor anterior de rodilla y condropatía, relevante para diferenciar lesiones meniscales de otras causas degenerativas o dolorosas. Limitación: evidencia reciente y no específicamente centrada en osteoartrosis."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_c00b97e446cfe42445842c6e",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.",
+      "passage": "No single clinical test was sufficiently reliable for independent diagnosis, reinforcing the need for MRI confirmation and further refinement of clinical evaluation strategies.",
+      "document_id": "PMID:40557851",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+      "pmid": "40557851",
+      "rank": 3,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_c00b97e446cfe42445842c6e",
+        "document_id": "PMID:40557851",
+        "title": "Clinical reliability of 6 meniscal tests: a diagnostic accuracy study of 255 patients.",
+        "passage_text": "No single clinical test was sufficiently reliable for independent diagnosis, reinforcing the need for MRI confirmation and further refinement of clinical evaluation strategies.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+        "content_type": "abstract",
+        "section": "CONCLUSION",
+        "publication_year": "2025",
+        "publication_types": [
+          "Journal Article",
+          "Comparative Study"
+        ],
+        "doi": "10.2340/17453674.2025.43906",
+        "pmid": "40557851",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 3,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40557851/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 3,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_aaca7f48f545c9a08538f352",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.",
+      "passage": "Clinical tests used for the detection of meniscal tears in the knee do not present acceptable diagnostic sensitivity and specificity values. Diagnostic accuracy is improved by arthroscopic evaluation or magnetic resonance imaging studies. The objective of this study was to evaluate the diagnostic accuracy of a new dynamic clinical examination test for the detection of meniscal tears.",
+      "document_id": "PMID:15866956",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+      "pmid": "15866956",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_aaca7f48f545c9a08538f352",
+        "document_id": "PMID:15866956",
+        "title": "Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.",
+        "passage_text": "Clinical tests used for the detection of meniscal tears in the knee do not present acceptable diagnostic sensitivity and specificity values. Diagnostic accuracy is improved by arthroscopic evaluation or magnetic resonance imaging studies. The objective of this study was to evaluate the diagnostic accuracy of a new dynamic clinical examination test for the detection of meniscal tears.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+        "content_type": "abstract",
+        "section": "BACKGROUND",
+        "publication_year": "2005",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.2106/JBJS.D.02338",
+        "pmid": "15866956",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_2af3a64572613a55503be757",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.",
+      "passage": "Two hundred and thirteen symptomatic patients with knee injuries who were examined clinically, had magnetic resonance imaging studies performed, and underwent arthroscopic surgery and 197 asymptomatic volunteers who were examined clinically and had magnetic resonance imaging studies done of their normal knees were included in this study. For clinical examination, the medial and lateral joint-line tenderness test, the McMurray test, the Apley compression and distraction test, the Thessaly test at 5 degrees of knee flexion, and the Thessaly test at 20 degrees of knee flexion were used. For all clinical tests, the sensitivity, specificity, false-positive, false-negative, and diagnostic accuracy rates were calculated and compared with the arthroscopic and magnetic resonance imaging data for the test subjects and the magnetic resonance imaging data for the control population.",
+      "document_id": "PMID:15866956",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+      "pmid": "15866956",
+      "rank": 4,
+      "score": null,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_2af3a64572613a55503be757",
+        "document_id": "PMID:15866956",
+        "title": "Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.",
+        "passage_text": "Two hundred and thirteen symptomatic patients with knee injuries who were examined clinically, had magnetic resonance imaging studies performed, and underwent arthroscopic surgery and 197 asymptomatic volunteers who were examined clinically and had magnetic resonance imaging studies done of their normal knees were included in this study. For clinical examination, the medial and lateral joint-line tenderness test, the McMurray test, the Apley compression and distraction test, the Thessaly test at 5 degrees of knee flexion, and the Thessaly test at 20 degrees of knee flexion were used. For all clinical tests, the sensitivity, specificity, false-positive, false-negative, and diagnostic accuracy rates were calculated and compared with the arthroscopic and magnetic resonance imaging data for the test subjects and the magnetic resonance imaging data for the control population.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+        "content_type": "abstract",
+        "section": "METHODS",
+        "publication_year": "2005",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.2106/JBJS.D.02338",
+        "pmid": "15866956",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": []
+      }
+    },
+    {
+      "retrieval_result_id": "ev_43bbcd5274bd4ef1ac18a44e",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.",
+      "passage": "The Thessaly test at 20 degrees of knee flexion had a high diagnostic accuracy rate of 94% in the detection of tears of the medial meniscus and 96% in the detection of tears of the lateral meniscus, and it had a low rate of false-positive and false-negative recordings. Other traditional clinical examination tests, with the exception of joint-line tenderness, which presented a diagnostic accuracy rate of 89% in the detection of lateral meniscal tears, showed inferior rates.",
+      "document_id": "PMID:15866956",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+      "pmid": "15866956",
+      "rank": 4,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_43bbcd5274bd4ef1ac18a44e",
+        "document_id": "PMID:15866956",
+        "title": "Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.",
+        "passage_text": "The Thessaly test at 20 degrees of knee flexion had a high diagnostic accuracy rate of 94% in the detection of tears of the medial meniscus and 96% in the detection of tears of the lateral meniscus, and it had a low rate of false-positive and false-negative recordings. Other traditional clinical examination tests, with the exception of joint-line tenderness, which presented a diagnostic accuracy rate of 89% in the detection of lateral meniscal tears, showed inferior rates.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+        "content_type": "abstract",
+        "section": "RESULTS",
+        "publication_year": "2005",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.2106/JBJS.D.02338",
+        "pmid": "15866956",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Estudio original del test de Thessaly mostrando alta exactitud para desgarros meniscales a 20 grados de flexión. Relevante porque el caso describe precisamente dolor con rotación en flexión. Limitación: resultados iniciales probablemente optimistas frente a validaciones posteriores."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_6056d2ff842912c77311ad2f",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.",
+      "passage": "The Thessaly test at 20 degrees of knee flexion can be used effectively as a first-line clinical screening test for meniscal tears, reducing the need for and the cost of modern magnetic resonance imaging methods.",
+      "document_id": "PMID:15866956",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+      "pmid": "15866956",
+      "rank": 4,
+      "score": 2,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_6056d2ff842912c77311ad2f",
+        "document_id": "PMID:15866956",
+        "title": "Diagnostic accuracy of a new clinical test (the Thessaly test) for early detection of meniscal tears.",
+        "passage_text": "The Thessaly test at 20 degrees of knee flexion can be used effectively as a first-line clinical screening test for meniscal tears, reducing the need for and the cost of modern magnetic resonance imaging methods.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+        "content_type": "abstract",
+        "section": "CONCLUSIONS",
+        "publication_year": "2005",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.2106/JBJS.D.02338",
+        "pmid": "15866956",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 4,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15866956/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 4,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 2,
+            "reason": "Conclusión del estudio original que propone el test como cribado de lesiones meniscales. Aplicabilidad parcial debido a discrepancias con estudios de validación posteriores."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_aaa120bcf125c24988b31798",
+      "agent": "literature_agent",
+      "tool": "search_literature",
+      "query": "Thessaly test diagnostic accuracy meniscal tear",
+      "source": "pubmed",
+      "title": "Validation of the Thessaly test for detecting meniscal tears in anterior cruciate deficient knees.",
+      "passage": "Meniscal injuries are frequently associated with anterior cruciate ligament (ACL) tears. Clinical tests that are useful for detecting meniscal tears may not be valid in this setting. The Thessaly test, a newly described dynamic clinical examination, has been shown to have a very high diagnostic accuracy for detecting meniscal tears. This study evaluates the accuracy of the Thessaly test in patients with combined ACL and meniscus injuries. We examined eighty patients with ACL deficiency for meniscal injuries using the Thessaly test (at 20 degrees of knee flexion), the lateral and medial joint line tenderness tests, and the McMurray test. Examiners were blinded to the MRI report on the conditions of the menisci. All patients underwent arthroscopic ACL reconstruction during which the menisci were evaluated by direct vision and probing. During the Thessaly test, six patients developed severe pain and could not complete the test. Sensitivity, specificity, likelihood ratios and predictive values were calculated for all tests. The Thessaly test had a sensitivity of 79%, specificity of 40%, positive predictive value of 56%, negative predictive value of 66%, positive likelihood ratio of 1.33, negative likelihood ratio of 0.51%, and overall accuracy of 60%. We concluded that the Thesally test has a low specificity in patients with combined ACL and meniscal injuries and can not be recommended as a diagnostic test in this setting.",
+      "document_id": "PMID:19751979",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19751979/",
+      "pmid": "19751979",
+      "rank": 5,
+      "score": 3,
+      "raw_source_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_aaa120bcf125c24988b31798",
+        "document_id": "PMID:19751979",
+        "title": "Validation of the Thessaly test for detecting meniscal tears in anterior cruciate deficient knees.",
+        "passage_text": "Meniscal injuries are frequently associated with anterior cruciate ligament (ACL) tears. Clinical tests that are useful for detecting meniscal tears may not be valid in this setting. The Thessaly test, a newly described dynamic clinical examination, has been shown to have a very high diagnostic accuracy for detecting meniscal tears. This study evaluates the accuracy of the Thessaly test in patients with combined ACL and meniscus injuries. We examined eighty patients with ACL deficiency for meniscal injuries using the Thessaly test (at 20 degrees of knee flexion), the lateral and medial joint line tenderness tests, and the McMurray test. Examiners were blinded to the MRI report on the conditions of the menisci. All patients underwent arthroscopic ACL reconstruction during which the menisci were evaluated by direct vision and probing. During the Thessaly test, six patients developed severe pain and could not complete the test. Sensitivity, specificity, likelihood ratios and predictive values were calculated for all tests. The Thessaly test had a sensitivity of 79%, specificity of 40%, positive predictive value of 56%, negative predictive value of 66%, positive likelihood ratio of 1.33, negative likelihood ratio of 0.51%, and overall accuracy of 60%. We concluded that the Thesally test has a low specificity in patients with combined ACL and meniscal injuries and can not be recommended as a diagnostic test in this setting.",
+        "source": "pubmed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19751979/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2010",
+        "publication_types": [
+          "Journal Article",
+          "Validation Study"
+        ],
+        "doi": "10.1016/j.knee.2009.08.007",
+        "pmid": "19751979",
+        "pmcid": "",
+        "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+        "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+        "source_rank": 5,
+        "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml",
+        "provenance": [
+          {
+            "retrieved_by": "literature_agent",
+            "tool": "search_literature",
+            "retrieval_query": "Thessaly test diagnostic accuracy meniscal tear",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19751979/",
+            "retrieved_at": "2026-09-28T10:59:23.846816+00:00",
+            "source_rank": 5,
+            "raw_file": "agents/literature_agent/raw/f11728c3ec294a8bba45418abd6ec7fe.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "literature_agent",
+            "relevance_score": 3,
+            "reason": "Validación del test en rodillas con deficiencia de LCA. Muestra baja especificidad cuando coexisten lesiones del LCA y menisco, útil para diferenciar entre lesión meniscal aislada y contexto de LCA. Limitación: no evalúa LCP ni artropatía degenerativa."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_fe23423517adcd164e6f31fa",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "query": "(acute isolated meniscal pathology clinical practice guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+      "source": "pubmed",
+      "title": "Academy of Orthopaedic Surgeons Clinical Practice Guideline Summary: Management of Acute Isolated Meniscal Pathology.",
+      "passage": "Acute Isolated Meniscal Pathology Evidence-Based Clinical Practice Guideline is based on a systematic review of published studies for the treatment of acute isolated meniscal pathology. This guideline contains three recommendations and six options to assist orthopaedic surgeons and all qualified physicians managing patients with acute meniscal pathology based on the best current available evidence. It is also intended to serve as an information resource for professional healthcare practitioners and developers of practice guidelines and recommendations. In addition to providing pragmatic practice recommendations, this guideline also highlights gaps in the literature and informs areas for future research and quality measure development.",
+      "document_id": "PMID:40674138",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40674138/",
+      "pmid": "40674138",
+      "rank": 1,
+      "score": 2,
+      "raw_source_file": "agents/guideline_agent/raw/6e8e58d6b4f04bc3b719f1d13ad6e44e.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_fe23423517adcd164e6f31fa",
+        "document_id": "PMID:40674138",
+        "title": "Academy of Orthopaedic Surgeons Clinical Practice Guideline Summary: Management of Acute Isolated Meniscal Pathology.",
+        "passage_text": "Acute Isolated Meniscal Pathology Evidence-Based Clinical Practice Guideline is based on a systematic review of published studies for the treatment of acute isolated meniscal pathology. This guideline contains three recommendations and six options to assist orthopaedic surgeons and all qualified physicians managing patients with acute meniscal pathology based on the best current available evidence. It is also intended to serve as an information resource for professional healthcare practitioners and developers of practice guidelines and recommendations. In addition to providing pragmatic practice recommendations, this guideline also highlights gaps in the literature and informs areas for future research and quality measure development.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40674138/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2025",
+        "publication_types": [
+          "Journal Article",
+          "Practice Guideline"
+        ],
+        "doi": "10.5435/JAAOS-D-25-00135",
+        "pmid": "40674138",
+        "pmcid": "",
+        "retrieval_query": "(acute isolated meniscal pathology clinical practice guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+        "retrieved_at": "2026-09-28T11:00:34.514108+00:00",
+        "source_rank": 1,
+        "raw_file": "agents/guideline_agent/raw/6e8e58d6b4f04bc3b719f1d13ad6e44e.xml",
+        "provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(acute isolated meniscal pathology clinical practice guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40674138/",
+            "retrieved_at": "2026-09-28T11:00:34.514108+00:00",
+            "source_rank": 1,
+            "raw_file": "agents/guideline_agent/raw/6e8e58d6b4f04bc3b719f1d13ad6e44e.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 2,
+            "reason": "Guía AAOS sobre patología meniscal aguda aislada. El fragmento confirma que existe una guía basada en evidencia para manejo de lesiones meniscales, pero el resumen no detalla pruebas específicas de exploración física ni el test de Thessaly. Aplicabilidad indirecta a la pregunta diagnóstica."
+          }
+        ]
+      }
+    },
+    {
+      "retrieval_result_id": "ev_715a50434a3eb4c466b00064",
+      "agent": "guideline_agent",
+      "tool": "search_guidelines",
+      "query": "(acute isolated meniscal pathology clinical practice guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+      "source": "pubmed",
+      "title": "[2024 American Academy of Orthopaedic Surgeons (AAOS) Clinical Practice Guideline: An interpretation of the diagnosis and management of acute isolated meniscal injury].",
+      "passage": "Acute isolated meniscal injury is a common sports-related knee injury in clinical practice. In June 2024, the American Academy of Orthopaedic Surgeons (AAOS) released the latest Clinical Practice Guideline for the Management of Acute Isolated Meniscal Pathology. Based on rigorous evidence-based methodology, the guideline provides systematic recommendations regarding physical examination, imaging evaluation, and both non-operative and operative management strategies, classifying these recommendations according to the strength of evidence. This article aims to interpret the key points in the diagnosis and management of acute isolated meniscal injury, to inform clinical practice and guide future research.",
+      "document_id": "PMID:41839548",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41839548/",
+      "pmid": "41839548",
+      "rank": 2,
+      "score": 3,
+      "raw_source_file": "agents/guideline_agent/raw/6e8e58d6b4f04bc3b719f1d13ad6e44e.xml",
+      "raw_metadata": {
+        "evidence_id": "ev_715a50434a3eb4c466b00064",
+        "document_id": "PMID:41839548",
+        "title": "[2024 American Academy of Orthopaedic Surgeons (AAOS) Clinical Practice Guideline: An interpretation of the diagnosis and management of acute isolated meniscal injury].",
+        "passage_text": "Acute isolated meniscal injury is a common sports-related knee injury in clinical practice. In June 2024, the American Academy of Orthopaedic Surgeons (AAOS) released the latest Clinical Practice Guideline for the Management of Acute Isolated Meniscal Pathology. Based on rigorous evidence-based methodology, the guideline provides systematic recommendations regarding physical examination, imaging evaluation, and both non-operative and operative management strategies, classifying these recommendations according to the strength of evidence. This article aims to interpret the key points in the diagnosis and management of acute isolated meniscal injury, to inform clinical practice and guide future research.",
+        "source": "pubmed",
+        "source_type": "guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41839548/",
+        "content_type": "abstract",
+        "section": "Abstract",
+        "publication_year": "2026",
+        "publication_types": [
+          "Journal Article",
+          "Practice Guideline",
+          "English Abstract"
+        ],
+        "doi": "10.7507/1002-1892.202601059",
+        "pmid": "41839548",
+        "pmcid": "PMC12991895",
+        "retrieval_query": "(acute isolated meniscal pathology clinical practice guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+        "retrieved_at": "2026-09-28T11:00:34.514108+00:00",
+        "source_rank": 2,
+        "raw_file": "agents/guideline_agent/raw/6e8e58d6b4f04bc3b719f1d13ad6e44e.xml",
+        "provenance": [
+          {
+            "retrieved_by": "guideline_agent",
+            "tool": "search_guidelines",
+            "retrieval_query": "(acute isolated meniscal pathology clinical practice guideline) AND (Guideline[pt] OR Practice Guideline[pt])",
+            "source": "pubmed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41839548/",
+            "retrieved_at": "2026-09-28T11:00:34.514108+00:00",
+            "source_rank": 2,
+            "raw_file": "agents/guideline_agent/raw/6e8e58d6b4f04bc3b719f1d13ad6e44e.xml"
+          }
+        ],
+        "assessments": [
+          {
+            "agent": "guideline_agent",
+            "relevance_score": 3,
+            "reason": "Interpretación de la guía AAOS 2024 para lesión meniscal aguda aislada. El resumen menciona explícitamente recomendaciones sobre exploración física e imagen en lesión meniscal. Relevante para contextualizar que el test de Thessaly se usa dentro de la evaluación física de sospecha meniscal, aunque el fragmento recuperado no aporta rendimiento diagnóstico concreto ni comparación con lesiones ligamentarias."
+          }
+        ]
+      }
+    }
+  ],
+  "result_count": 29,
+  "selection_rule": "max_agent_relevance_then_source_rank; uncalibrated LLM scores"
+}
