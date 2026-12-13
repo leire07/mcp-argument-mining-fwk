@@ -1,0 +1,427 @@
+{
+  "batch_index": 36,
+  "call_id": "bbcee38e6efef04f4e968cad",
+  "completed_at": "2026-11-29T16:17:57.539788+00:00",
+  "cost": null,
+  "model": "gpt-5",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": [
+    {
+      "actions": {
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {},
+        "state_delta": {
+          "stance_output": {
+            "decisions": [
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_ce67a15cd6f4cf500440842c",
+                "options": [
+                  {
+                    "justification": "The claim discusses hair loss studies in women and does not address indications for gynecological examination.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim discusses hair loss studies and does not mention fecal occult blood testing.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim concerns the population studied in hair loss research and does not discuss digestive tract imaging.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss hemoglobinopathies or hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention hemolysis or Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_7235583458b3fe42e701f407",
+                "options": [
+                  {
+                    "justification": "The claim discusses a possible relationship between iron deficiency and hair loss but not gynecological evaluation.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not address gastrointestinal bleeding tests such as fecal occult blood testing.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss radiologic evaluation of the digestive tract.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention hemoglobin electrophoresis or thalassemia evaluation.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss autoimmune hemolysis or Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_1e5cdb5ef78f03de7d93cb41",
+                "options": [
+                  {
+                    "justification": "The claim concerns screening for iron deficiency in patients with hair loss and not gynecological examination.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss fecal occult blood testing.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention radiologic digestive tract studies.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not address hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_73b82c83a3fb5f2d0689c6de",
+                "options": [
+                  {
+                    "justification": "The claim discusses iron supplementation in hair loss patients and not gynecological examination.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not address fecal occult blood testing.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss digestive tract imaging.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "NO_APLICA",
+                "claim_id": "cl_df2ad900cef83e7ad1bfabc5",
+                "options": [
+                  {
+                    "justification": "The claim fragment is incomplete and provides no information about gynecological examination.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim fragment is incomplete and provides no information about fecal occult blood testing.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim fragment is incomplete and provides no information about digestive tract radiologic studies.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim fragment is incomplete and provides no information about hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim fragment is incomplete and provides no information about Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "author": "ijcai_stance_agent",
+      "content": {
+        "parts": [
+          {
+            "text": "{\"decisions\":[{\"claim_id\":\"cl_ce67a15cd6f4cf500440842c\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses hair loss studies in women and does not address indications for gynecological examination.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim discusses hair loss studies and does not mention fecal occult blood testing.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim concerns the population studied in hair loss research and does not discuss digestive tract imaging.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss hemoglobinopathies or hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention hemolysis or Coombs testing.\"}]},{\"claim_id\":\"cl_7235583458b3fe42e701f407\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses a possible relationship between iron deficiency and hair loss but not gynecological evaluation.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim does not address gastrointestinal bleeding tests such as fecal occult blood testing.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss radiologic evaluation of the digestive tract.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not mention hemoglobin electrophoresis or thalassemia evaluation.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss autoimmune hemolysis or Coombs testing.\"}]},{\"claim_id\":\"cl_1e5cdb5ef78f03de7d93cb41\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim concerns screening for iron deficiency in patients with hair loss and not gynecological examination.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss fecal occult blood testing.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim does not mention radiologic digestive tract studies.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not address hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention Coombs testing.\"}]},{\"claim_id\":\"cl_73b82c83a3fb5f2d0689c6de\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses iron supplementation in hair loss patients and not gynecological examination.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim does not address fecal occult blood testing.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss digestive tract imaging.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not mention hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss Coombs testing.\"}]},{\"claim_id\":\"cl_df2ad900cef83e7ad1bfabc5\",\"applicability\":\"NO_APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim fragment is incomplete and provides no information about gynecological examination.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim fragment is incomplete and provides no information about fecal occult blood testing.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim fragment is incomplete and provides no information about digestive tract radiologic studies.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim fragment is incomplete and provides no information about hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim fragment is incomplete and provides no information about Coombs testing.\"}]}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finish_reason": "STOP",
+      "id": "56fdcd73-3429-4210-8e53-9eb259a6c594",
+      "invocation_id": "e-971a8098-b90c-4824-89d0-6a546302a0d8",
+      "model_version": "gpt-5",
+      "node_info": {
+        "path": "ijcai_stance_agent@1"
+      },
+      "partial": false,
+      "timestamp": 1795969069.8893273,
+      "usage_metadata": {
+        "cached_content_token_count": 2688,
+        "candidates_token_count": 860,
+        "prompt_token_count": 2734,
+        "total_token_count": 3594
+      }
+    }
+  ],
+  "rendered_request_sha256": "f32b5addc9551c50dfb513cb9f73b1b3d8c7b98d48e77af6aa704d282b594a72",
+  "request": {
+    "case_id": "233_104",
+    "claims": [
+      {
+        "claim_id": "cl_ce67a15cd6f4cf500440842c",
+        "claim_text": "Almost all have addressed women exclusively and have focused on noncicatricial hair loss.",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. <<<CLAIM>>>Almost all have addressed women exclusively and have focused on noncicatricial hair loss.<<<END_CLAIM>>> Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      },
+      {
+        "claim_id": "cl_7235583458b3fe42e701f407",
+        "claim_text": "Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not.",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. <<<CLAIM>>>Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not.<<<END_CLAIM>>> Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      },
+      {
+        "claim_id": "cl_1e5cdb5ef78f03de7d93cb41",
+        "claim_text": "Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss.",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. <<<CLAIM>>>Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss.<<<END_CLAIM>>> In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      },
+      {
+        "claim_id": "cl_73b82c83a3fb5f2d0689c6de",
+        "claim_text": "In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia.",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. <<<CLAIM>>>In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia.<<<END_CLAIM>>> The decision to do either should"
+      },
+      {
+        "claim_id": "cl_df2ad900cef83e7ad1bfabc5",
+        "claim_text": "The decision to do either should",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. <<<CLAIM>>>The decision to do either should<<<END_CLAIM>>>"
+      }
+    ],
+    "clinical_case": "In a 29-year-old woman the following parameters are found in the course of a routine blood test: Hb 11.5 g/dL, MCV 70 fl, MCH 28 pg, Ferritin 10 ng/mL, leukocytes 5,200/mm3, platelets 335,000/mm3.\nPhysical examination is normal.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Gynecological examination."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Fecal occult blood test."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Radiological study of the digestive tract."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemoglobin electrophoresis."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Cooms test."
+      }
+    ],
+    "question": "The most indicated examination in this situation is:"
+  },
+  "sanitized_error": null,
+  "started_at": "2026-11-29T16:17:49.884226+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "cached_content_token_count": 2688,
+    "candidates_token_count": 860,
+    "prompt_token_count": 2734,
+    "total_token_count": 3594
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_ce67a15cd6f4cf500440842c",
+        "options": [
+          {
+            "justification": "The claim discusses hair loss studies in women and does not address indications for gynecological examination.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim discusses hair loss studies and does not mention fecal occult blood testing.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim concerns the population studied in hair loss research and does not discuss digestive tract imaging.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss hemoglobinopathies or hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention hemolysis or Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_7235583458b3fe42e701f407",
+        "options": [
+          {
+            "justification": "The claim discusses a possible relationship between iron deficiency and hair loss but not gynecological evaluation.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not address gastrointestinal bleeding tests such as fecal occult blood testing.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss radiologic evaluation of the digestive tract.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention hemoglobin electrophoresis or thalassemia evaluation.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss autoimmune hemolysis or Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_1e5cdb5ef78f03de7d93cb41",
+        "options": [
+          {
+            "justification": "The claim concerns screening for iron deficiency in patients with hair loss and not gynecological examination.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss fecal occult blood testing.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention radiologic digestive tract studies.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not address hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_73b82c83a3fb5f2d0689c6de",
+        "options": [
+          {
+            "justification": "The claim discusses iron supplementation in hair loss patients and not gynecological examination.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not address fecal occult blood testing.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss digestive tract imaging.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_df2ad900cef83e7ad1bfabc5",
+        "options": [
+          {
+            "justification": "The claim fragment is incomplete and provides no information about gynecological examination.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim fragment is incomplete and provides no information about fecal occult blood testing.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim fragment is incomplete and provides no information about digestive tract radiologic studies.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim fragment is incomplete and provides no information about hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim fragment is incomplete and provides no information about Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

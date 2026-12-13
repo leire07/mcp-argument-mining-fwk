@@ -1,0 +1,23 @@
+{
+  "archive_status": "recovered_metadata_after_overwrite",
+  "batch_index": 2,
+  "call_id": "2c2b0586936a1450e3cde1ea",
+  "model": "gpt-5",
+  "pair_count": 8,
+  "raw_response": null,
+  "raw_response_recovery": "The original failed-attempt event payload was overwritten before archival and cannot be recovered intact.",
+  "request_reused_from": "../calls/2c2b0586936a1450e3cde1ea.json",
+  "sanitized_error": {
+    "message": "cl_5cea4576f55ccb94870227e6: justification must be one sentence",
+    "type": "ValueError"
+  },
+  "started_at": "2026-11-29T16:13:26.862078+00:00",
+  "status": "failed",
+  "usage": {
+    "cached_content_token_count": 1152,
+    "candidates_token_count": 494,
+    "prompt_token_count": 1432,
+    "thoughts_token_count": 128,
+    "total_token_count": 1926
+  }
+}

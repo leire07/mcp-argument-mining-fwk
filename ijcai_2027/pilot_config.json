@@ -1,0 +1,32 @@
+{
+  "protocol": "Piloto E-B: protocolo de anotacion y encargo tecnico",
+  "protocol_version": "2",
+  "protocol_date": "2026-11-28",
+  "seed": 42,
+  "max_pairs_per_call": 25,
+  "sample_external_per_case": 5,
+  "reannotation_external": 12,
+  "negative_cues": [
+    "not recommended",
+    "contraindicated",
+    "should not",
+    "avoid"
+  ],
+  "cases": [
+    {"case_id": "299_104", "options": 4, "external": 8, "clinical": 4, "pairs": 32},
+    {"case_id": "467_92", "options": 4, "external": 14, "clinical": 3, "pairs": 56},
+    {"case_id": "121_114", "options": 5, "external": 27, "clinical": 4, "pairs": 135},
+    {"case_id": "235_107", "options": 5, "external": 46, "clinical": 1, "pairs": 230},
+    {"case_id": "571_170", "options": 4, "external": 50, "clinical": 3, "pairs": 200},
+    {"case_id": "233_104", "options": 5, "external": 55, "clinical": 2, "pairs": 275}
+  ],
+  "expected": {
+    "external": 200,
+    "clinical": 17,
+    "pairs": 928,
+    "max_calls": 41,
+    "sampled_external": 30,
+    "annotation_rows": 47,
+    "reannotation_rows": 12
+  }
+}

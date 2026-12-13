@@ -1,0 +1,427 @@
+{
+  "batch_index": 20,
+  "call_id": "72c981a4b5b7f8597665a07a",
+  "completed_at": "2026-11-29T16:15:44.227320+00:00",
+  "cost": null,
+  "model": "gpt-5",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": [
+    {
+      "actions": {
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {},
+        "state_delta": {
+          "stance_output": {
+            "decisions": [
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_1eed62cf7a300eb159d7ff78",
+                "options": [
+                  {
+                    "justification": "The claim discusses transplant logistics and alternative donor strategies, not corticosteroid treatment.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim justifies use of related alternative donors and peripheral blood stem cells because access to standard grafts and registries is limited.",
+                    "option_number": 2,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim does not discuss immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not address supportive hemotherapy.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention chemotherapy followed by autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_52ccf9943daf385ad16e93bd",
+                "options": [
+                  {
+                    "justification": "The claim concerns allogeneic transplantation recommendations and not corticosteroid therapy.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim recommends matched sibling allo-HCT only in patients younger than 40 years with severe aplastic anemia.",
+                    "option_number": 2,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim does not discuss immunosuppressive treatment.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not address hemotherapy support.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention chemotherapy or autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_798d9ea8b0a9021446f6f6a7",
+                "options": [
+                  {
+                    "justification": "The claim recommends cyclosporine, ATG, and eltrombopag rather than corticosteroid pulses.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim recommends medical therapy for patients older than 40 years or without an HLA-identical donor.",
+                    "option_number": 2,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim recommends treatment with cyclosporine and horse ATG in older patients or those lacking an HLA-identical donor.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim does not discuss supportive transfusion management.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim recommends immunosuppressive therapy rather than chemotherapy with autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "ATTACK"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_8f532715ecec148f973e916f",
+                "options": [
+                  {
+                    "justification": "The claim concerns transplant indications and not methylprednisolone treatment.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim states that matched sibling allo-HCT may be indicated as first-line therapy in selected patients aged 40-60 years.",
+                    "option_number": 2,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim states that allo-HCT may be indicated when horse ATG and eltrombopag are unavailable.",
+                    "option_number": 3,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim does not discuss hemotherapy support.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention chemotherapy with autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_32fa9963088b07acfe45ac28",
+                "options": [
+                  {
+                    "justification": "The claim discusses haplo-identical allo-HCT after treatment failure, not corticosteroid therapy.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim recommends haplo-identical allo-HCT in the absence of an HLA-matched donor rather than matched sibling transplantation.",
+                    "option_number": 2,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim recommends haplo-identical allo-HCT after failure of immunosuppressive treatments and thrombopoietin agonists.",
+                    "option_number": 3,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim does not address supportive hemotherapy.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention chemotherapy or autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "author": "ijcai_stance_agent",
+      "content": {
+        "parts": [
+          {
+            "text": "{\"decisions\":[{\"claim_id\":\"cl_1eed62cf7a300eb159d7ff78\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses transplant logistics and alternative donor strategies, not corticosteroid treatment.\"},{\"option_number\":2,\"stance\":\"ATTACK\",\"justification\":\"The claim justifies use of related alternative donors and peripheral blood stem cells because access to standard grafts and registries is limited.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not address supportive hemotherapy.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention chemotherapy followed by autologous transplantation.\"}]},{\"claim_id\":\"cl_52ccf9943daf385ad16e93bd\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim concerns allogeneic transplantation recommendations and not corticosteroid therapy.\"},{\"option_number\":2,\"stance\":\"ATTACK\",\"justification\":\"The claim recommends matched sibling allo-HCT only in patients younger than 40 years with severe aplastic anemia.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss immunosuppressive treatment.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not address hemotherapy support.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention chemotherapy or autologous transplantation.\"}]},{\"claim_id\":\"cl_798d9ea8b0a9021446f6f6a7\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim recommends cyclosporine, ATG, and eltrombopag rather than corticosteroid pulses.\"},{\"option_number\":2,\"stance\":\"ATTACK\",\"justification\":\"The claim recommends medical therapy for patients older than 40 years or without an HLA-identical donor.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim recommends treatment with cyclosporine and horse ATG in older patients or those lacking an HLA-identical donor.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss supportive transfusion management.\"},{\"option_number\":5,\"stance\":\"ATTACK\",\"justification\":\"The claim recommends immunosuppressive therapy rather than chemotherapy with autologous transplantation.\"}]},{\"claim_id\":\"cl_8f532715ecec148f973e916f\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim concerns transplant indications and not methylprednisolone treatment.\"},{\"option_number\":2,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that matched sibling allo-HCT may be indicated as first-line therapy in selected patients aged 40-60 years.\"},{\"option_number\":3,\"stance\":\"ATTACK\",\"justification\":\"The claim states that allo-HCT may be indicated when horse ATG and eltrombopag are unavailable.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss hemotherapy support.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention chemotherapy with autologous transplantation.\"}]},{\"claim_id\":\"cl_32fa9963088b07acfe45ac28\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses haplo-identical allo-HCT after treatment failure, not corticosteroid therapy.\"},{\"option_number\":2,\"stance\":\"ATTACK\",\"justification\":\"The claim recommends haplo-identical allo-HCT in the absence of an HLA-matched donor rather than matched sibling transplantation.\"},{\"option_number\":3,\"stance\":\"ATTACK\",\"justification\":\"The claim recommends haplo-identical allo-HCT after failure of immunosuppressive treatments and thrombopoietin agonists.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not address supportive hemotherapy.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention chemotherapy or autologous transplantation.\"}]}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finish_reason": "STOP",
+      "id": "521e9b00-74c6-4c67-b2b7-60f899b12e14",
+      "invocation_id": "e-92bdd679-4f58-44ef-9728-a5aa4369c280",
+      "model_version": "gpt-5",
+      "node_info": {
+        "path": "ijcai_stance_agent@1"
+      },
+      "partial": false,
+      "timestamp": 1795968935.9199486,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 929,
+        "prompt_token_count": 2811,
+        "total_token_count": 3740
+      }
+    }
+  ],
+  "rendered_request_sha256": "bc11410d8bf4963dabbf5011722ab50e3a250864ea69c3aad80ded84cf85ebbb",
+  "request": {
+    "case_id": "235_107",
+    "claims": [
+      {
+        "claim_id": "cl_1eed62cf7a300eb159d7ff78",
+        "claim_text": "Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor.",
+        "marked_source_passage": "Management of acquired aplastic anemia (AA) in emerging countries depends on the means of prognostic stratification, treatment and logistics available. During the 13th annual harmonization workshop of the francophone Society of bone marrow transplantation and cellular therapy (SFGM-TC), a designated working group reviewed the literature in order to elaborate unified guidelines for allogeneic hematopoietic cell transplantation (Allo-HCT) in this disease. In terms of practice, the conclusions are as follows; The use of anti-tymocyte globuline (ATG) is mainly from rabbit and very little from horse. <<<CLAIM>>>Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor.<<<END_CLAIM>>> The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA. For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended. If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status. Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended."
+      },
+      {
+        "claim_id": "cl_52ccf9943daf385ad16e93bd",
+        "claim_text": "The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA.",
+        "marked_source_passage": "Management of acquired aplastic anemia (AA) in emerging countries depends on the means of prognostic stratification, treatment and logistics available. During the 13th annual harmonization workshop of the francophone Society of bone marrow transplantation and cellular therapy (SFGM-TC), a designated working group reviewed the literature in order to elaborate unified guidelines for allogeneic hematopoietic cell transplantation (Allo-HCT) in this disease. In terms of practice, the conclusions are as follows; The use of anti-tymocyte globuline (ATG) is mainly from rabbit and very little from horse. Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor. <<<CLAIM>>>The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA.<<<END_CLAIM>>> For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended. If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status. Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended."
+      },
+      {
+        "claim_id": "cl_798d9ea8b0a9021446f6f6a7",
+        "claim_text": "For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended.",
+        "marked_source_passage": "Management of acquired aplastic anemia (AA) in emerging countries depends on the means of prognostic stratification, treatment and logistics available. During the 13th annual harmonization workshop of the francophone Society of bone marrow transplantation and cellular therapy (SFGM-TC), a designated working group reviewed the literature in order to elaborate unified guidelines for allogeneic hematopoietic cell transplantation (Allo-HCT) in this disease. In terms of practice, the conclusions are as follows; The use of anti-tymocyte globuline (ATG) is mainly from rabbit and very little from horse. Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor. The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA. <<<CLAIM>>>For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended.<<<END_CLAIM>>> If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status. Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended."
+      },
+      {
+        "claim_id": "cl_8f532715ecec148f973e916f",
+        "claim_text": "If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status.",
+        "marked_source_passage": "Management of acquired aplastic anemia (AA) in emerging countries depends on the means of prognostic stratification, treatment and logistics available. During the 13th annual harmonization workshop of the francophone Society of bone marrow transplantation and cellular therapy (SFGM-TC), a designated working group reviewed the literature in order to elaborate unified guidelines for allogeneic hematopoietic cell transplantation (Allo-HCT) in this disease. In terms of practice, the conclusions are as follows; The use of anti-tymocyte globuline (ATG) is mainly from rabbit and very little from horse. Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor. The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA. For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended. <<<CLAIM>>>If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status.<<<END_CLAIM>>> Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended."
+      },
+      {
+        "claim_id": "cl_32fa9963088b07acfe45ac28",
+        "claim_text": "Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended.",
+        "marked_source_passage": "Management of acquired aplastic anemia (AA) in emerging countries depends on the means of prognostic stratification, treatment and logistics available. During the 13th annual harmonization workshop of the francophone Society of bone marrow transplantation and cellular therapy (SFGM-TC), a designated working group reviewed the literature in order to elaborate unified guidelines for allogeneic hematopoietic cell transplantation (Allo-HCT) in this disease. In terms of practice, the conclusions are as follows; The use of anti-tymocyte globuline (ATG) is mainly from rabbit and very little from horse. Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor. The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA. For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended. If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status. <<<CLAIM>>>Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended.<<<END_CLAIM>>>"
+      }
+    ],
+    "clinical_case": "A 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Treatment with methylprednisolone at a dose of 1 g/kg/day for 5 days."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Study of siblings and if any of them is HLA compatible, allogeneic transplantation of hematopoietic progenitors."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemotherapy support."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Chemotherapy and if response autologous transplantation of hematopoietic progenitors."
+      }
+    ],
+    "question": "What would be the fundamental therapeutic approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "2026-11-29T16:15:35.915415+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "cached_content_token_count": 0,
+    "candidates_token_count": 929,
+    "prompt_token_count": 2811,
+    "total_token_count": 3740
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_1eed62cf7a300eb159d7ff78",
+        "options": [
+          {
+            "justification": "The claim discusses transplant logistics and alternative donor strategies, not corticosteroid treatment.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim justifies use of related alternative donors and peripheral blood stem cells because access to standard grafts and registries is limited.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim does not discuss immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not address supportive hemotherapy.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention chemotherapy followed by autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_52ccf9943daf385ad16e93bd",
+        "options": [
+          {
+            "justification": "The claim concerns allogeneic transplantation recommendations and not corticosteroid therapy.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim recommends matched sibling allo-HCT only in patients younger than 40 years with severe aplastic anemia.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim does not discuss immunosuppressive treatment.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not address hemotherapy support.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention chemotherapy or autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_798d9ea8b0a9021446f6f6a7",
+        "options": [
+          {
+            "justification": "The claim recommends cyclosporine, ATG, and eltrombopag rather than corticosteroid pulses.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim recommends medical therapy for patients older than 40 years or without an HLA-identical donor.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim recommends treatment with cyclosporine and horse ATG in older patients or those lacking an HLA-identical donor.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim does not discuss supportive transfusion management.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim recommends immunosuppressive therapy rather than chemotherapy with autologous transplantation.",
+            "option_number": 5,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_8f532715ecec148f973e916f",
+        "options": [
+          {
+            "justification": "The claim concerns transplant indications and not methylprednisolone treatment.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim states that matched sibling allo-HCT may be indicated as first-line therapy in selected patients aged 40-60 years.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim states that allo-HCT may be indicated when horse ATG and eltrombopag are unavailable.",
+            "option_number": 3,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim does not discuss hemotherapy support.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention chemotherapy with autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_32fa9963088b07acfe45ac28",
+        "options": [
+          {
+            "justification": "The claim discusses haplo-identical allo-HCT after treatment failure, not corticosteroid therapy.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim recommends haplo-identical allo-HCT in the absence of an HLA-matched donor rather than matched sibling transplantation.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim recommends haplo-identical allo-HCT after failure of immunosuppressive treatments and thrombopoietin agonists.",
+            "option_number": 3,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim does not address supportive hemotherapy.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention chemotherapy or autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

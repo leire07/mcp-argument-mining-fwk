@@ -1,0 +1,391 @@
+{
+  "batch_index": 31,
+  "call_id": "5d7a22cdc950d3f8fb70e920",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_714b5ff94323e5aabc63dec0",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_c621d7af1a84b7ea9c25bf92",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_e6c2bab5dda882fd9fe6cc0d",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_2b4816917cd5005ad167c2e6",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_74ccae84b2d5cca08e126a06",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "6161890e184e807073e8a5d7514a84683f640527dabf4ed587e1134275f8cc4b",
+  "request": {
+    "case_id": "233_104",
+    "claims": [
+      {
+        "claim_id": "cl_714b5ff94323e5aabc63dec0",
+        "claim_text": "Endoscopy revealed a clinically important lesion in 23 (12%) of 186 patients.",
+        "marked_source_passage": "<<<CLAIM>>>Endoscopy revealed a clinically important lesion in 23 (12%) of 186 patients.<<<END_CLAIM>>> An upper gastrointestinal source was identified in 12 patients, most commonly due to gastric cancer (3%) or peptic ulcer disease (3%). A colonic lesion was detected in 11 patients, with colon cancer in six (3%). No patient had a lesion identified in both the upper and lower gastrointestinal tract. Small bowel biopsies and radiography were normal in all patients in whom they were obtained. Independent predictors for having a gastrointestinal lesion identified by endoscopy include a positive fecal occult blood test, a hemoglobin of <10 g/dL, and abdominal symptoms. Long-term follow-up data suggested a favorable prognosis, and iron deficiency anemia resolved with appropriate therapy in nearly all patients."
+      },
+      {
+        "claim_id": "cl_c621d7af1a84b7ea9c25bf92",
+        "claim_text": "An upper gastrointestinal source was identified in 12 patients, most commonly due to gastric cancer (3%) or peptic ulcer disease (3%).",
+        "marked_source_passage": "Endoscopy revealed a clinically important lesion in 23 (12%) of 186 patients. <<<CLAIM>>>An upper gastrointestinal source was identified in 12 patients, most commonly due to gastric cancer (3%) or peptic ulcer disease (3%).<<<END_CLAIM>>> A colonic lesion was detected in 11 patients, with colon cancer in six (3%). No patient had a lesion identified in both the upper and lower gastrointestinal tract. Small bowel biopsies and radiography were normal in all patients in whom they were obtained. Independent predictors for having a gastrointestinal lesion identified by endoscopy include a positive fecal occult blood test, a hemoglobin of <10 g/dL, and abdominal symptoms. Long-term follow-up data suggested a favorable prognosis, and iron deficiency anemia resolved with appropriate therapy in nearly all patients."
+      },
+      {
+        "claim_id": "cl_e6c2bab5dda882fd9fe6cc0d",
+        "claim_text": "A colonic lesion was detected in 11 patients, with colon cancer in six (3%).",
+        "marked_source_passage": "Endoscopy revealed a clinically important lesion in 23 (12%) of 186 patients. An upper gastrointestinal source was identified in 12 patients, most commonly due to gastric cancer (3%) or peptic ulcer disease (3%). <<<CLAIM>>>A colonic lesion was detected in 11 patients, with colon cancer in six (3%).<<<END_CLAIM>>> No patient had a lesion identified in both the upper and lower gastrointestinal tract. Small bowel biopsies and radiography were normal in all patients in whom they were obtained. Independent predictors for having a gastrointestinal lesion identified by endoscopy include a positive fecal occult blood test, a hemoglobin of <10 g/dL, and abdominal symptoms. Long-term follow-up data suggested a favorable prognosis, and iron deficiency anemia resolved with appropriate therapy in nearly all patients."
+      },
+      {
+        "claim_id": "cl_2b4816917cd5005ad167c2e6",
+        "claim_text": "No patient had a lesion identified in both the upper and lower gastrointestinal tract.",
+        "marked_source_passage": "Endoscopy revealed a clinically important lesion in 23 (12%) of 186 patients. An upper gastrointestinal source was identified in 12 patients, most commonly due to gastric cancer (3%) or peptic ulcer disease (3%). A colonic lesion was detected in 11 patients, with colon cancer in six (3%). <<<CLAIM>>>No patient had a lesion identified in both the upper and lower gastrointestinal tract.<<<END_CLAIM>>> Small bowel biopsies and radiography were normal in all patients in whom they were obtained. Independent predictors for having a gastrointestinal lesion identified by endoscopy include a positive fecal occult blood test, a hemoglobin of <10 g/dL, and abdominal symptoms. Long-term follow-up data suggested a favorable prognosis, and iron deficiency anemia resolved with appropriate therapy in nearly all patients."
+      },
+      {
+        "claim_id": "cl_74ccae84b2d5cca08e126a06",
+        "claim_text": "Small bowel biopsies and radiography were normal in all patients in whom they were obtained.",
+        "marked_source_passage": "Endoscopy revealed a clinically important lesion in 23 (12%) of 186 patients. An upper gastrointestinal source was identified in 12 patients, most commonly due to gastric cancer (3%) or peptic ulcer disease (3%). A colonic lesion was detected in 11 patients, with colon cancer in six (3%). No patient had a lesion identified in both the upper and lower gastrointestinal tract. <<<CLAIM>>>Small bowel biopsies and radiography were normal in all patients in whom they were obtained.<<<END_CLAIM>>> Independent predictors for having a gastrointestinal lesion identified by endoscopy include a positive fecal occult blood test, a hemoglobin of <10 g/dL, and abdominal symptoms. Long-term follow-up data suggested a favorable prognosis, and iron deficiency anemia resolved with appropriate therapy in nearly all patients."
+      }
+    ],
+    "clinical_case": "In a 29-year-old woman the following parameters are found in the course of a routine blood test: Hb 11.5 g/dL, MCV 70 fl, MCH 28 pg, Ferritin 10 ng/mL, leukocytes 5,200/mm3, platelets 335,000/mm3.\nPhysical examination is normal.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Gynecological examination."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Fecal occult blood test."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Radiological study of the digestive tract."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemoglobin electrophoresis."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Cooms test."
+      }
+    ],
+    "question": "The most indicated examination in this situation is:"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 126,
+    "prompt_token_count": 725,
+    "total_token_count": 851
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_714b5ff94323e5aabc63dec0",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_c621d7af1a84b7ea9c25bf92",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_e6c2bab5dda882fd9fe6cc0d",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_2b4816917cd5005ad167c2e6",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_74ccae84b2d5cca08e126a06",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "batch_index": 29,
+  "call_id": "5945fff38c8bd426e14e8ce5",
+  "completed_at": "2026-11-29T16:17:05.416631+00:00",
+  "cost": null,
+  "model": "gpt-5",
+  "pair_count": 24,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": [
+    {
+      "actions": {
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {},
+        "state_delta": {
+          "stance_output": {
+            "decisions": [
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_8f100f76c34c2ad365fb3e5d",
+                "options": [
+                  {
+                    "justification": "The claim discusses hypertonic saline algorithms for acute hyponatremia and does not mention Addison's disease or corticosteroids.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim states that intravenous 3% hypertonic saline is the mainstay of the algorithm for acute correction of hyponatremia.",
+                    "option_number": 2,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim presents hypertonic saline as the main treatment rather than initial water restriction.",
+                    "option_number": 3,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim concerns SIADH-related hyponatremia management and does not discuss diabetes insipidus or brain MRI.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_3747fae45fb245b7aaba06fb",
+                "options": [
+                  {
+                    "justification": "The claim refers to sodium correction protocols and not to adrenal insufficiency treatment.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim describes specific infusion rates and management of sodium correction, consistent with hypertonic saline administration.",
+                    "option_number": 2,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim does not discuss water restriction or delayed saline infusion strategies.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim addresses hyponatremia correction and not evaluation for diabetes insipidus.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_dc1f8072683c02fd2bbdac1e",
+                "options": [
+                  {
+                    "justification": "The claim concerns SIADH-induced non-acute hyponatremia and does not mention Addison's disease.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim specifies that algorithm 2 is for mild or moderate non-acute hyponatremia rather than acute aggressive correction.",
+                    "option_number": 2,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim identifies a treatment algorithm for mild or moderate non-acute SIADH-induced hyponatremia.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim frames the condition as SIADH-induced hyponatremia rather than diabetes insipidus.",
+                    "option_number": 4,
+                    "stance": "ATTACK"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_0883663064d86e73dea1719d",
+                "options": [
+                  {
+                    "justification": "The claim discusses SIADH therapies and not corticosteroid treatment for Addison's disease.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim emphasizes fluid restriction and related measures for SIADH rather than immediate hypertonic saline.",
+                    "option_number": 2,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim explicitly includes fluid restriction and related therapies for SIADH-induced hyponatremia.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim describes SIADH management, which contradicts a diagnosis of diabetes insipidus.",
+                    "option_number": 4,
+                    "stance": "ATTACK"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_dde15e9950527a8111dfb7c7",
+                "options": [
+                  {
+                    "justification": "The claim only states that strategies were elaborated for SIADH-induced hyponatremia without mentioning adrenal disease.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not specify hypertonic saline or rapid sodium correction.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim mentions general SIADH treatment strategies without detailing water restriction or saline infusion.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim concerns SIADH-induced hyponatremia and does not discuss diabetes insipidus evaluation.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_7b54300416bf1a4675dd68e3",
+                "options": [
+                  {
+                    "justification": "The claim links paroxetine treatment to hyponatremia and does not mention Addison's disease.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim reports SSRI-associated hyponatremia incidence without discussing hypertonic saline treatment.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim supports SIADH-related hyponatremia occurring after SSRI treatment, which is compatible with conservative SIADH management.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim associates antidepressant treatment with hyponatremia rather than diabetes insipidus.",
+                    "option_number": 4,
+                    "stance": "ATTACK"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "author": "ijcai_stance_agent",
+      "content": {
+        "parts": [
+          {
+            "text": "{\"decisions\":[{\"claim_id\":\"cl_8f100f76c34c2ad365fb3e5d\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses hypertonic saline algorithms for acute hyponatremia and does not mention Addison's disease or corticosteroids.\"},{\"option_number\":2,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that intravenous 3% hypertonic saline is the mainstay of the algorithm for acute correction of hyponatremia.\"},{\"option_number\":3,\"stance\":\"ATTACK\",\"justification\":\"The claim presents hypertonic saline as the main treatment rather than initial water restriction.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim concerns SIADH-related hyponatremia management and does not discuss diabetes insipidus or brain MRI.\"}]},{\"claim_id\":\"cl_3747fae45fb245b7aaba06fb\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim refers to sodium correction protocols and not to adrenal insufficiency treatment.\"},{\"option_number\":2,\"stance\":\"SUPPORT\",\"justification\":\"The claim describes specific infusion rates and management of sodium correction, consistent with hypertonic saline administration.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss water restriction or delayed saline infusion strategies.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim addresses hyponatremia correction and not evaluation for diabetes insipidus.\"}]},{\"claim_id\":\"cl_dc1f8072683c02fd2bbdac1e\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim concerns SIADH-induced non-acute hyponatremia and does not mention Addison's disease.\"},{\"option_number\":2,\"stance\":\"ATTACK\",\"justification\":\"The claim specifies that algorithm 2 is for mild or moderate non-acute hyponatremia rather than acute aggressive correction.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim identifies a treatment algorithm for mild or moderate non-acute SIADH-induced hyponatremia.\"},{\"option_number\":4,\"stance\":\"ATTACK\",\"justification\":\"The claim frames the condition as SIADH-induced hyponatremia rather than diabetes insipidus.\"}]},{\"claim_id\":\"cl_0883663064d86e73dea1719d\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses SIADH therapies and not corticosteroid treatment for Addison's disease.\"},{\"option_number\":2,\"stance\":\"ATTACK\",\"justification\":\"The claim emphasizes fluid restriction and related measures for SIADH rather than immediate hypertonic saline.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim explicitly includes fluid restriction and related therapies for SIADH-induced hyponatremia.\"},{\"option_number\":4,\"stance\":\"ATTACK\",\"justification\":\"The claim describes SIADH management, which contradicts a diagnosis of diabetes insipidus.\"}]},{\"claim_id\":\"cl_dde15e9950527a8111dfb7c7\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim only states that strategies were elaborated for SIADH-induced hyponatremia without mentioning adrenal disease.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim does not specify hypertonic saline or rapid sodium correction.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim mentions general SIADH treatment strategies without detailing water restriction or saline infusion.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim concerns SIADH-induced hyponatremia and does not discuss diabetes insipidus evaluation.\"}]},{\"claim_id\":\"cl_7b54300416bf1a4675dd68e3\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim links paroxetine treatment to hyponatremia and does not mention Addison's disease.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim reports SSRI-associated hyponatremia incidence without discussing hypertonic saline treatment.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim supports SIADH-related hyponatremia occurring after SSRI treatment, which is compatible with conservative SIADH management.\"},{\"option_number\":4,\"stance\":\"ATTACK\",\"justification\":\"The claim associates antidepressant treatment with hyponatremia rather than diabetes insipidus.\"}]}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finish_reason": "STOP",
+      "id": "9e190785-da3c-4771-a64d-401d0ba5e9b9",
+      "invocation_id": "e-7a52ef2f-3ef3-4d6f-9534-3d2ec0cf58e6",
+      "model_version": "gpt-5",
+      "node_info": {
+        "path": "ijcai_stance_agent@1"
+      },
+      "partial": false,
+      "timestamp": 1795969015.69641,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 1024,
+        "prompt_token_count": 3009,
+        "total_token_count": 4033
+      }
+    }
+  ],
+  "rendered_request_sha256": "cb2e9721f4e17b768ab83b3f08ca3f18009331803ebc3a6d26d38399b5ea7b54",
+  "request": {
+    "case_id": "571_170",
+    "claims": [
+      {
+        "claim_id": "cl_8f100f76c34c2ad365fb3e5d",
+        "claim_text": "The mainstay of this algorithm is the iv use of 3% hypertonic saline solution.",
+        "marked_source_passage": "The syndrome of inappropriate antidiuretic hormone secretion (SIADH) is the most frequent cause of hyponatremia in a hospital setting. However, detailed protocols and algorithms for its management are lacking. Our objective was to develop 2 consensus algorithms for the therapy of hyponatremia due to SIADH in hospitalized patients. A multidisciplinary group made up of 2 endocrinologists, 2 nephrologists, 2 internists, and one hospital pharmacist held meetings over the period of a year. The group worked under the auspices of the European Hyponatremia Network and the corresponding Spanish medical societies. Therapeutic proposals were based on widely-accepted recommendations, expert opinion and consensus guidelines, as well as on the authors' personal experience. Two algorithms were developed. Algorithm 1 addresses acute correction of hyponatremia posing as a medical emergency, and is applicable to both severe euvolemic and hypovolemic hyponatremia. <<<CLAIM>>>The mainstay of this algorithm is the iv use of 3% hypertonic saline solution.<<<END_CLAIM>>> Specific infusion rates are proposed, as are steps to avoid or reverse overcorrection of serum sodium levels. Algorithm 2 is directed to the therapy of SIADH-induced mild or moderate, non-acute hyponatremia. It addresses when and how to use fluid restriction, solute, furosemide, and tolvaptan to achieve eunatremia in patients with SIADH. Two complementary strategies were elaborated to treat SIADH-induced hyponatremia in an attempt to increase awareness of its importance, simplify its therapy, and improve prognosis."
+      },
+      {
+        "claim_id": "cl_3747fae45fb245b7aaba06fb",
+        "claim_text": "Specific infusion rates are proposed, as are steps to avoid or reverse overcorrection of serum sodium levels.",
+        "marked_source_passage": "The syndrome of inappropriate antidiuretic hormone secretion (SIADH) is the most frequent cause of hyponatremia in a hospital setting. However, detailed protocols and algorithms for its management are lacking. Our objective was to develop 2 consensus algorithms for the therapy of hyponatremia due to SIADH in hospitalized patients. A multidisciplinary group made up of 2 endocrinologists, 2 nephrologists, 2 internists, and one hospital pharmacist held meetings over the period of a year. The group worked under the auspices of the European Hyponatremia Network and the corresponding Spanish medical societies. Therapeutic proposals were based on widely-accepted recommendations, expert opinion and consensus guidelines, as well as on the authors' personal experience. Two algorithms were developed. Algorithm 1 addresses acute correction of hyponatremia posing as a medical emergency, and is applicable to both severe euvolemic and hypovolemic hyponatremia. The mainstay of this algorithm is the iv use of 3% hypertonic saline solution. <<<CLAIM>>>Specific infusion rates are proposed, as are steps to avoid or reverse overcorrection of serum sodium levels.<<<END_CLAIM>>> Algorithm 2 is directed to the therapy of SIADH-induced mild or moderate, non-acute hyponatremia. It addresses when and how to use fluid restriction, solute, furosemide, and tolvaptan to achieve eunatremia in patients with SIADH. Two complementary strategies were elaborated to treat SIADH-induced hyponatremia in an attempt to increase awareness of its importance, simplify its therapy, and improve prognosis."
+      },
+      {
+        "claim_id": "cl_dc1f8072683c02fd2bbdac1e",
+        "claim_text": "Algorithm 2 is directed to the therapy of SIADH-induced mild or moderate, non-acute hyponatremia.",
+        "marked_source_passage": "The syndrome of inappropriate antidiuretic hormone secretion (SIADH) is the most frequent cause of hyponatremia in a hospital setting. However, detailed protocols and algorithms for its management are lacking. Our objective was to develop 2 consensus algorithms for the therapy of hyponatremia due to SIADH in hospitalized patients. A multidisciplinary group made up of 2 endocrinologists, 2 nephrologists, 2 internists, and one hospital pharmacist held meetings over the period of a year. The group worked under the auspices of the European Hyponatremia Network and the corresponding Spanish medical societies. Therapeutic proposals were based on widely-accepted recommendations, expert opinion and consensus guidelines, as well as on the authors' personal experience. Two algorithms were developed. Algorithm 1 addresses acute correction of hyponatremia posing as a medical emergency, and is applicable to both severe euvolemic and hypovolemic hyponatremia. The mainstay of this algorithm is the iv use of 3% hypertonic saline solution. Specific infusion rates are proposed, as are steps to avoid or reverse overcorrection of serum sodium levels. <<<CLAIM>>>Algorithm 2 is directed to the therapy of SIADH-induced mild or moderate, non-acute hyponatremia.<<<END_CLAIM>>> It addresses when and how to use fluid restriction, solute, furosemide, and tolvaptan to achieve eunatremia in patients with SIADH. Two complementary strategies were elaborated to treat SIADH-induced hyponatremia in an attempt to increase awareness of its importance, simplify its therapy, and improve prognosis."
+      },
+      {
+        "claim_id": "cl_0883663064d86e73dea1719d",
+        "claim_text": "It addresses when and how to use fluid restriction, solute, furosemide, and tolvaptan to achieve eunatremia in patients with SIADH.",
+        "marked_source_passage": "The syndrome of inappropriate antidiuretic hormone secretion (SIADH) is the most frequent cause of hyponatremia in a hospital setting. However, detailed protocols and algorithms for its management are lacking. Our objective was to develop 2 consensus algorithms for the therapy of hyponatremia due to SIADH in hospitalized patients. A multidisciplinary group made up of 2 endocrinologists, 2 nephrologists, 2 internists, and one hospital pharmacist held meetings over the period of a year. The group worked under the auspices of the European Hyponatremia Network and the corresponding Spanish medical societies. Therapeutic proposals were based on widely-accepted recommendations, expert opinion and consensus guidelines, as well as on the authors' personal experience. Two algorithms were developed. Algorithm 1 addresses acute correction of hyponatremia posing as a medical emergency, and is applicable to both severe euvolemic and hypovolemic hyponatremia. The mainstay of this algorithm is the iv use of 3% hypertonic saline solution. Specific infusion rates are proposed, as are steps to avoid or reverse overcorrection of serum sodium levels. Algorithm 2 is directed to the therapy of SIADH-induced mild or moderate, non-acute hyponatremia. <<<CLAIM>>>It addresses when and how to use fluid restriction, solute, furosemide, and tolvaptan to achieve eunatremia in patients with SIADH.<<<END_CLAIM>>> Two complementary strategies were elaborated to treat SIADH-induced hyponatremia in an attempt to increase awareness of its importance, simplify its therapy, and improve prognosis."
+      },
+      {
+        "claim_id": "cl_dde15e9950527a8111dfb7c7",
+        "claim_text": "Two complementary strategies were elaborated to treat SIADH-induced hyponatremia in an attempt to increase awareness of its importance, simplify its therapy, and improve prognosis.",
+        "marked_source_passage": "The syndrome of inappropriate antidiuretic hormone secretion (SIADH) is the most frequent cause of hyponatremia in a hospital setting. However, detailed protocols and algorithms for its management are lacking. Our objective was to develop 2 consensus algorithms for the therapy of hyponatremia due to SIADH in hospitalized patients. A multidisciplinary group made up of 2 endocrinologists, 2 nephrologists, 2 internists, and one hospital pharmacist held meetings over the period of a year. The group worked under the auspices of the European Hyponatremia Network and the corresponding Spanish medical societies. Therapeutic proposals were based on widely-accepted recommendations, expert opinion and consensus guidelines, as well as on the authors' personal experience. Two algorithms were developed. Algorithm 1 addresses acute correction of hyponatremia posing as a medical emergency, and is applicable to both severe euvolemic and hypovolemic hyponatremia. The mainstay of this algorithm is the iv use of 3% hypertonic saline solution. Specific infusion rates are proposed, as are steps to avoid or reverse overcorrection of serum sodium levels. Algorithm 2 is directed to the therapy of SIADH-induced mild or moderate, non-acute hyponatremia. It addresses when and how to use fluid restriction, solute, furosemide, and tolvaptan to achieve eunatremia in patients with SIADH. <<<CLAIM>>>Two complementary strategies were elaborated to treat SIADH-induced hyponatremia in an attempt to increase awareness of its importance, simplify its therapy, and improve prognosis.<<<END_CLAIM>>>"
+      },
+      {
+        "claim_id": "cl_7b54300416bf1a4675dd68e3",
+        "claim_text": "Hyponatremia developed in 9 (12%) of the 75 patients after initiation of paroxetine treatment.",
+        "marked_source_passage": "<<<CLAIM>>>Hyponatremia developed in 9 (12%) of the 75 patients after initiation of paroxetine treatment.<<<END_CLAIM>>> Mean +/- SD time to development of hyponatremia was 9.3 +/- 4.7 days (median, 9 days; range, 1-14 days; n = 8). In the multivariate regression, lower body mass index and lower baseline plasma sodium level (<138 mEq/L) were significant risk factors for the development of hyponatremia in these patients."
+      }
+    ],
+    "clinical_case": "A 75-year-old woman on sertraline treatment who comes to the emergency department with confusional symptoms.\nThere is no evidence of edema and blood pressure is 130/70.\nThe blood test shows Na 126 mEq/l and K 4 mEq/l, natriuria is 45 mEq/l and diuretic intake has been ruled out.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- It is Addison's disease and corticosteroids should be administered immediately."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Administer hypertonic saline to restore natremia as soon as possible."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Indicate water restriction and if natremia does not rise, switch to slow infusion of saline."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Request brain MRI, since it is probably diabetes insipidus."
+      }
+    ],
+    "question": "Which of the following is the most correct approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "2026-11-29T16:16:55.690406+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "cached_content_token_count": 0,
+    "candidates_token_count": 1024,
+    "prompt_token_count": 3009,
+    "total_token_count": 4033
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_8f100f76c34c2ad365fb3e5d",
+        "options": [
+          {
+            "justification": "The claim discusses hypertonic saline algorithms for acute hyponatremia and does not mention Addison's disease or corticosteroids.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim states that intravenous 3% hypertonic saline is the mainstay of the algorithm for acute correction of hyponatremia.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim presents hypertonic saline as the main treatment rather than initial water restriction.",
+            "option_number": 3,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim concerns SIADH-related hyponatremia management and does not discuss diabetes insipidus or brain MRI.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_3747fae45fb245b7aaba06fb",
+        "options": [
+          {
+            "justification": "The claim refers to sodium correction protocols and not to adrenal insufficiency treatment.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim describes specific infusion rates and management of sodium correction, consistent with hypertonic saline administration.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim does not discuss water restriction or delayed saline infusion strategies.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim addresses hyponatremia correction and not evaluation for diabetes insipidus.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_dc1f8072683c02fd2bbdac1e",
+        "options": [
+          {
+            "justification": "The claim concerns SIADH-induced non-acute hyponatremia and does not mention Addison's disease.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim specifies that algorithm 2 is for mild or moderate non-acute hyponatremia rather than acute aggressive correction.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim identifies a treatment algorithm for mild or moderate non-acute SIADH-induced hyponatremia.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim frames the condition as SIADH-induced hyponatremia rather than diabetes insipidus.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_0883663064d86e73dea1719d",
+        "options": [
+          {
+            "justification": "The claim discusses SIADH therapies and not corticosteroid treatment for Addison's disease.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim emphasizes fluid restriction and related measures for SIADH rather than immediate hypertonic saline.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim explicitly includes fluid restriction and related therapies for SIADH-induced hyponatremia.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim describes SIADH management, which contradicts a diagnosis of diabetes insipidus.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_dde15e9950527a8111dfb7c7",
+        "options": [
+          {
+            "justification": "The claim only states that strategies were elaborated for SIADH-induced hyponatremia without mentioning adrenal disease.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not specify hypertonic saline or rapid sodium correction.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim mentions general SIADH treatment strategies without detailing water restriction or saline infusion.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim concerns SIADH-induced hyponatremia and does not discuss diabetes insipidus evaluation.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_7b54300416bf1a4675dd68e3",
+        "options": [
+          {
+            "justification": "The claim links paroxetine treatment to hyponatremia and does not mention Addison's disease.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim reports SSRI-associated hyponatremia incidence without discussing hypertonic saline treatment.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim supports SIADH-related hyponatremia occurring after SSRI treatment, which is compatible with conservative SIADH management.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim associates antidepressant treatment with hyponatremia rather than diabetes insipidus.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "expected": {
+    "annotation_rows": 47,
+    "clinical": 17,
+    "external": 200,
+    "max_calls": 41,
+    "pairs": 928,
+    "reannotation_rows": 12,
+    "sampled_external": 30
+  },
+  "input_sha256": {
+    "121_114": {
+      "00_input.json": "1dd15a6cac9c6beb0af7ec6916fa8b86d12bf214018821c40bbaa478c702e8b9",
+      "03_evidence_records.json": "19f1b5cf74965b5422ebd398271a364cd9378f6b0db720cdcb0bbb1c9b3aa7f3",
+      "04_segmentation.json": "2137a7293fb2c7a9ad57e19396ad0a7e00231dd311a31f4ab442a4e308c53bc1",
+      "05_propositions.json": "6acf1e9460c374dd2d3a5a3e7c4476d4b5386d93470aa0beea629cc7369a9a25"
+    },
+    "233_104": {
+      "00_input.json": "3e3d76e3946ba7dff12c5d49fc5e5ec59130075a4c5afbe3177e17a46d3b1eb8",
+      "03_evidence_records.json": "675fd8b586bffad404487c237ba44689ce0e3137d7a6ccfadcfe7afbb2b8c302",
+      "04_segmentation.json": "0ecaf2062316ce9a6fe0a0abe26aca011c8ffb23f284fa9894cc20786ab5614c",
+      "05_propositions.json": "8cb02fccb4554933d09bc0b417672e41d8f09f960e0966afc83a3ddc3b8e520c"
+    },
+    "235_107": {
+      "00_input.json": "7905c1802e9328a3d2ff65093b736a2323367014a380d4c2afb0073df689f0f1",
+      "03_evidence_records.json": "a565b30a1d2c6ea9737bcb54f2aadc92280dd2d1a75cb722839f38aa62baf43f",
+      "04_segmentation.json": "e0caad2c8b127aa19eeb3d765f9277b5455fedc5b6b77d581de42cfa2b5e40ef",
+      "05_propositions.json": "48d35a627eb57b3b2fa3d7b38bef7bb7d240aa1af65c2da9db5ba3c7281d51bf"
+    },
+    "299_104": {
+      "00_input.json": "b3c80d58427078b1ea31461a52587d661d6114e172fd14776460ab614cf2e444",
+      "03_evidence_records.json": "6f3d6402df046b4c1b3dd314ca83bb93e68738144de2b2c57165c206d26c2789",
+      "04_segmentation.json": "7eb5fe5521f9b6baa61793286ad20a16a16a850fb5006a810bffaf6e4457d2c9",
+      "05_propositions.json": "ec293c6cd711b452142d2b95e5ea8e5e57e59c9f400a3b729561e5f20eb11b4c"
+    },
+    "467_92": {
+      "00_input.json": "f3791a58058a301c722e3ea0429b743486519a491c0d35b286d1f6007e57a796",
+      "03_evidence_records.json": "3924ed653d32e06724b349ef45dd2ca7c8d2b0550ea1127cbd5343ece04b0198",
+      "04_segmentation.json": "7ce6fa5d8b0123e71e711aa8e957ddc81804fd752caede20050a9a2752cba3e7",
+      "05_propositions.json": "d0e64101dbf522ea9aca56b3b93d6d5dc4a276437f452d8661e5411074e9255b"
+    },
+    "571_170": {
+      "00_input.json": "c117577daa9bef8334952cc0ed936b784aa7140f49e8b1f33d24185c1bca8d91",
+      "03_evidence_records.json": "91f82039b9b75b9075721c1e2d113d3c0e36e85a41bf6d1b7ea2dc7fa77f6118",
+      "04_segmentation.json": "21bf58853c39ae4c92ba07c5ff5b021497b201809bcc788b715852a3a093cbf8",
+      "05_propositions.json": "85dcead6d33e1284fbf0bb25afbe3e58f24d10c790499e9b7b72f8910b749833"
+    }
+  },
+  "mode": "real",
+  "model": "gpt-5",
+  "observed": {
+    "archived_failed_attempts": 2,
+    "calls": 41,
+    "failed_calls": 0,
+    "pairs": 928,
+    "provider_attempts": 43,
+    "validated_calls": 41
+  },
+  "prompt_path": "C:\\Users\\leire\\Escritorio\\AAMAS\\2027\\FWK-MAS\\ijcai_2027\\prompts\\stance_v1.md",
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "protocol": "Piloto E-B: protocolo de anotacion y encargo tecnico",
+  "protocol_date": "2026-11-28",
+  "protocol_version": "2"
+}

@@ -1,0 +1,355 @@
+{
+  "agent_counts": {
+    "applicability": {
+      "APLICA": 20,
+      "PARCIAL": 10
+    },
+    "applicability_by_case": {
+      "121_114": {
+        "APLICA": 5
+      },
+      "233_104": {
+        "APLICA": 2,
+        "PARCIAL": 3
+      },
+      "235_107": {
+        "APLICA": 5
+      },
+      "299_104": {
+        "APLICA": 2,
+        "PARCIAL": 3
+      },
+      "467_92": {
+        "APLICA": 4,
+        "PARCIAL": 1
+      },
+      "571_170": {
+        "APLICA": 2,
+        "PARCIAL": 3
+      }
+    },
+    "stance": {
+      "ATTACK": 24,
+      "NONE": 81,
+      "SUPPORT": 30
+    },
+    "stance_by_case": {
+      "121_114": {
+        "ATTACK": 8,
+        "NONE": 12,
+        "SUPPORT": 5
+      },
+      "233_104": {
+        "ATTACK": 4,
+        "NONE": 15,
+        "SUPPORT": 6
+      },
+      "235_107": {
+        "ATTACK": 3,
+        "NONE": 16,
+        "SUPPORT": 6
+      },
+      "299_104": {
+        "ATTACK": 1,
+        "NONE": 17,
+        "SUPPORT": 2
+      },
+      "467_92": {
+        "ATTACK": 2,
+        "NONE": 12,
+        "SUPPORT": 6
+      },
+      "571_170": {
+        "ATTACK": 6,
+        "NONE": 9,
+        "SUPPORT": 5
+      }
+    }
+  },
+  "autonomy": {
+    "clinical": {
+      "autonomy_counts": {
+        "AUTONOMA": 6,
+        "FRAGMENTO": 3,
+        "NECESITA_CONTEXTO": 8
+      },
+      "context_reason_counts": {
+        "NEGACION": 1,
+        "REFERENCIA": 7
+      }
+    },
+    "external": {
+      "autonomy_counts": {
+        "AUTONOMA": 11,
+        "NECESITA_CONTEXTO": 19
+      },
+      "context_reason_counts": {
+        "DATO_INCOMPLETO": 2,
+        "REFERENCIA": 17
+      }
+    }
+  },
+  "confusion_matrices_excluding_no_se": {
+    "applicability_human_rows_agent_columns": {
+      "APLICA": {
+        "APLICA": 4,
+        "NO_APLICA": 0,
+        "PARCIAL": 0
+      },
+      "NO_APLICA": {
+        "APLICA": 2,
+        "NO_APLICA": 0,
+        "PARCIAL": 3
+      },
+      "PARCIAL": {
+        "APLICA": 14,
+        "NO_APLICA": 0,
+        "PARCIAL": 7
+      }
+    },
+    "stance_human_rows_agent_columns": {
+      "ATTACK": {
+        "ATTACK": 5,
+        "NONE": 0,
+        "SUPPORT": 0
+      },
+      "NONE": {
+        "ATTACK": 19,
+        "NONE": 81,
+        "SUPPORT": 27
+      },
+      "SUPPORT": {
+        "ATTACK": 0,
+        "NONE": 0,
+        "SUPPORT": 3
+      }
+    }
+  },
+  "coverage": {
+    "clinical_items": 17,
+    "external_items": 30,
+    "items": 47,
+    "reannotation_items": 12,
+    "stance_pairs": 135
+  },
+  "header": "Piloto diagnóstico dirigido; no es una estimación general de rendimiento.",
+  "human_counts": {
+    "applicability": {
+      "APLICA": 4,
+      "NO_APLICA": 5,
+      "PARCIAL": 21
+    },
+    "applicability_by_case": {
+      "121_114": {
+        "APLICA": 2,
+        "PARCIAL": 3
+      },
+      "233_104": {
+        "APLICA": 1,
+        "NO_APLICA": 1,
+        "PARCIAL": 3
+      },
+      "235_107": {
+        "APLICA": 1,
+        "PARCIAL": 4
+      },
+      "299_104": {
+        "NO_APLICA": 1,
+        "PARCIAL": 4
+      },
+      "467_92": {
+        "NO_APLICA": 3,
+        "PARCIAL": 2
+      },
+      "571_170": {
+        "PARCIAL": 5
+      }
+    },
+    "stance": {
+      "ATTACK": 5,
+      "NONE": 127,
+      "SUPPORT": 3
+    },
+    "stance_by_case": {
+      "121_114": {
+        "ATTACK": 5,
+        "NONE": 18,
+        "SUPPORT": 2
+      },
+      "233_104": {
+        "NONE": 24,
+        "SUPPORT": 1
+      },
+      "235_107": {
+        "NONE": 25
+      },
+      "299_104": {
+        "NONE": 20
+      },
+      "467_92": {
+        "NONE": 20
+      },
+      "571_170": {
+        "NONE": 20
+      }
+    }
+  },
+  "interpretation_limit": "Resultados descriptivos de una muestra dirigida de seis casos; no permiten generalización.",
+  "intra_annotator": {
+    "applicability": {
+      "judgments": 12,
+      "match_rate": 0.5,
+      "matches": 6
+    },
+    "autonomy": {
+      "judgments": 12,
+      "match_rate": 0.6666666666666666,
+      "matches": 8
+    },
+    "discrepancies": [
+      {
+        "first": "NECESITA_CONTEXTO",
+        "item_id": "ext:571_170:cl_3747fae45fb245b7aaba06fb",
+        "judgment": "autonomy",
+        "reannotation": "AUTONOMA"
+      },
+      {
+        "first": "NECESITA_CONTEXTO",
+        "item_id": "ext:467_92:cl_f12fb7bd2731d34be582344c",
+        "judgment": "autonomy",
+        "reannotation": "AUTONOMA"
+      },
+      {
+        "first": "NECESITA_CONTEXTO",
+        "item_id": "ext:235_107:cl_798d9ea8b0a9021446f6f6a7",
+        "judgment": "autonomy",
+        "reannotation": "AUTONOMA"
+      },
+      {
+        "first": "NECESITA_CONTEXTO",
+        "item_id": "ext:235_107:cl_cf95db681b9e73dc3ab2af80",
+        "judgment": "autonomy",
+        "reannotation": "AUTONOMA"
+      },
+      {
+        "first": "PARCIAL",
+        "item_id": "ext:467_92:cl_188f0384c16ccec042f67be0",
+        "judgment": "applicability",
+        "reannotation": "NO_APLICA"
+      },
+      {
+        "first": "PARCIAL",
+        "item_id": "ext:571_170:cl_d6cda37e10b66695200b1d21",
+        "judgment": "applicability",
+        "reannotation": "APLICA"
+      },
+      {
+        "first": "PARCIAL",
+        "item_id": "ext:235_107:cl_78c378accf371313a5b9b68e",
+        "judgment": "applicability",
+        "reannotation": "APLICA"
+      },
+      {
+        "first": "NO_APLICA",
+        "item_id": "ext:467_92:cl_2c8c9e8723ef525e81105c42",
+        "judgment": "applicability",
+        "reannotation": "PARCIAL"
+      },
+      {
+        "first": "PARCIAL",
+        "item_id": "ext:467_92:cl_2836ce15f12a7a3a9f1a0c71",
+        "judgment": "applicability",
+        "reannotation": "APLICA"
+      },
+      {
+        "first": "PARCIAL",
+        "item_id": "ext:571_170:cl_0883663064d86e73dea1719d",
+        "judgment": "applicability",
+        "reannotation": "APLICA"
+      },
+      {
+        "first": "NONE",
+        "item_id": "ext:571_170:cl_d6cda37e10b66695200b1d21:opt1",
+        "judgment": "stance",
+        "reannotation": "ATTACK"
+      },
+      {
+        "first": "NONE",
+        "item_id": "ext:571_170:cl_d6cda37e10b66695200b1d21:opt3",
+        "judgment": "stance",
+        "reannotation": "SUPPORT"
+      },
+      {
+        "first": "NONE",
+        "item_id": "ext:571_170:cl_d6cda37e10b66695200b1d21:opt4",
+        "judgment": "stance",
+        "reannotation": "ATTACK"
+      },
+      {
+        "first": "NONE",
+        "item_id": "ext:235_107:cl_798d9ea8b0a9021446f6f6a7:opt1",
+        "judgment": "stance",
+        "reannotation": "ATTACK"
+      },
+      {
+        "first": "NONE",
+        "item_id": "ext:235_107:cl_798d9ea8b0a9021446f6f6a7:opt2",
+        "judgment": "stance",
+        "reannotation": "ATTACK"
+      },
+      {
+        "first": "NONE",
+        "item_id": "ext:235_107:cl_798d9ea8b0a9021446f6f6a7:opt3",
+        "judgment": "stance",
+        "reannotation": "SUPPORT"
+      },
+      {
+        "first": "NONE",
+        "item_id": "ext:235_107:cl_78c378accf371313a5b9b68e:opt2",
+        "judgment": "stance",
+        "reannotation": "SUPPORT"
+      },
+      {
+        "first": "NONE",
+        "item_id": "ext:235_107:cl_78c378accf371313a5b9b68e:opt3",
+        "judgment": "stance",
+        "reannotation": "ATTACK"
+      },
+      {
+        "first": "NONE",
+        "item_id": "ext:467_92:cl_2836ce15f12a7a3a9f1a0c71:opt2",
+        "judgment": "stance",
+        "reannotation": "SUPPORT"
+      },
+      {
+        "first": "NONE",
+        "item_id": "ext:467_92:cl_2836ce15f12a7a3a9f1a0c71:opt4",
+        "judgment": "stance",
+        "reannotation": "SUPPORT"
+      },
+      {
+        "first": "NONE",
+        "item_id": "ext:571_170:cl_0883663064d86e73dea1719d:opt3",
+        "judgment": "stance",
+        "reannotation": "SUPPORT"
+      }
+    ],
+    "stance": {
+      "judgments": 52,
+      "match_rate": 0.7884615384615384,
+      "matches": 41
+    }
+  },
+  "no_se": {
+    "applicability": {
+      "count": 0,
+      "rate": 0.0,
+      "total": 30
+    },
+    "stance": {
+      "count": 0,
+      "rate": 0.0,
+      "total": 135
+    }
+  }
+}

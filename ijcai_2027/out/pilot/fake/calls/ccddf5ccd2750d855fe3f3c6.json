@@ -1,0 +1,391 @@
+{
+  "batch_index": 35,
+  "call_id": "ccddf5ccd2750d855fe3f3c6",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_d2aaa6ae51f1da89797f693d",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_3d286a0f23759e1945ffa008",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_a76e3ec50602acbbace76848",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_2efbe57020afd25c69b73fa3",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_995d288e75c483dcc69630a9",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "f1ada5acc9fa3ce3964e6755cb9b2b06c8123745eec6c9b6aee0e7547131e188",
+  "request": {
+    "case_id": "233_104",
+    "claims": [
+      {
+        "claim_id": "cl_d2aaa6ae51f1da89797f693d",
+        "claim_text": "However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions.",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. <<<CLAIM>>>However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions.<<<END_CLAIM>>> Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      },
+      {
+        "claim_id": "cl_3d286a0f23759e1945ffa008",
+        "claim_text": "Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation.",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. <<<CLAIM>>>Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation.<<<END_CLAIM>>> The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      },
+      {
+        "claim_id": "cl_a76e3ec50602acbbace76848",
+        "claim_text": "The cause of iron deficiency must be identified.",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. <<<CLAIM>>>The cause of iron deficiency must be identified.<<<END_CLAIM>>> If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      },
+      {
+        "claim_id": "cl_2efbe57020afd25c69b73fa3",
+        "claim_text": "If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer).",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. <<<CLAIM>>>If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer).<<<END_CLAIM>>> Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      },
+      {
+        "claim_id": "cl_995d288e75c483dcc69630a9",
+        "claim_text": "Several studies have examined the relationship between iron deficiency and hair loss.",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). <<<CLAIM>>>Several studies have examined the relationship between iron deficiency and hair loss.<<<END_CLAIM>>> Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      }
+    ],
+    "clinical_case": "In a 29-year-old woman the following parameters are found in the course of a routine blood test: Hb 11.5 g/dL, MCV 70 fl, MCH 28 pg, Ferritin 10 ng/mL, leukocytes 5,200/mm3, platelets 335,000/mm3.\nPhysical examination is normal.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Gynecological examination."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Fecal occult blood test."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Radiological study of the digestive tract."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemoglobin electrophoresis."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Cooms test."
+      }
+    ],
+    "question": "The most indicated examination in this situation is:"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 126,
+    "prompt_token_count": 1399,
+    "total_token_count": 1525
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_d2aaa6ae51f1da89797f693d",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_3d286a0f23759e1945ffa008",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_a76e3ec50602acbbace76848",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_2efbe57020afd25c69b73fa3",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_995d288e75c483dcc69630a9",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

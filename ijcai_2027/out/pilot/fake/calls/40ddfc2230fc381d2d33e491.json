@@ -1,0 +1,394 @@
+{
+  "batch_index": 22,
+  "call_id": "40ddfc2230fc381d2d33e491",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 24,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_f81b029c3aa5465cde17f1c5",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_4c1e57bf0fb6578fb4bec99a",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_b2ec496ad5b774a88e884bf6",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_d6cda37e10b66695200b1d21",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_cb63e922f405e047d6f83a3d",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_0ae4dd2f2cdf0daf16324474",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "1cae700e090de87a85617cc81370115df49494be9eafc33b6c12c453355423a1",
+  "request": {
+    "case_id": "571_170",
+    "claims": [
+      {
+        "claim_id": "cl_f81b029c3aa5465cde17f1c5",
+        "claim_text": "Selective serotonin reuptake inhibitors have gained widespread use in the treatment of depression.",
+        "marked_source_passage": "<<<CLAIM>>>Selective serotonin reuptake inhibitors have gained widespread use in the treatment of depression.<<<END_CLAIM>>> A 78-year-old woman became hyponatremic 3 days after being treated with sertraline and was subsequently diagnosed with the syndrome of inappropriate antidiuretic hormone (SIADH). She became symptomatic, but experienced rapid resolution of the laboratory and clinical abnormalities associated with SIADH on discontinuing sertraline and receiving fluid restriction, hypertonic saline, and demeclocycline. Several mechanisms may relate SIADH and vasopressin release to serotonin."
+      },
+      {
+        "claim_id": "cl_4c1e57bf0fb6578fb4bec99a",
+        "claim_text": "A 78-year-old woman became hyponatremic 3 days after being treated with sertraline and was subsequently diagnosed with the syndrome of inappropriate antidiuretic hormone (SIADH).",
+        "marked_source_passage": "Selective serotonin reuptake inhibitors have gained widespread use in the treatment of depression. <<<CLAIM>>>A 78-year-old woman became hyponatremic 3 days after being treated with sertraline and was subsequently diagnosed with the syndrome of inappropriate antidiuretic hormone (SIADH).<<<END_CLAIM>>> She became symptomatic, but experienced rapid resolution of the laboratory and clinical abnormalities associated with SIADH on discontinuing sertraline and receiving fluid restriction, hypertonic saline, and demeclocycline. Several mechanisms may relate SIADH and vasopressin release to serotonin."
+      },
+      {
+        "claim_id": "cl_b2ec496ad5b774a88e884bf6",
+        "claim_text": "She became symptomatic, but experienced rapid resolution of the laboratory and clinical abnormalities associated with SIADH on discontinuing sertraline and receiving fluid restriction, hypertonic saline, and demeclocycline.",
+        "marked_source_passage": "Selective serotonin reuptake inhibitors have gained widespread use in the treatment of depression. A 78-year-old woman became hyponatremic 3 days after being treated with sertraline and was subsequently diagnosed with the syndrome of inappropriate antidiuretic hormone (SIADH). <<<CLAIM>>>She became symptomatic, but experienced rapid resolution of the laboratory and clinical abnormalities associated with SIADH on discontinuing sertraline and receiving fluid restriction, hypertonic saline, and demeclocycline.<<<END_CLAIM>>> Several mechanisms may relate SIADH and vasopressin release to serotonin."
+      },
+      {
+        "claim_id": "cl_d6cda37e10b66695200b1d21",
+        "claim_text": "Several mechanisms may relate SIADH and vasopressin release to serotonin.",
+        "marked_source_passage": "Selective serotonin reuptake inhibitors have gained widespread use in the treatment of depression. A 78-year-old woman became hyponatremic 3 days after being treated with sertraline and was subsequently diagnosed with the syndrome of inappropriate antidiuretic hormone (SIADH). She became symptomatic, but experienced rapid resolution of the laboratory and clinical abnormalities associated with SIADH on discontinuing sertraline and receiving fluid restriction, hypertonic saline, and demeclocycline. <<<CLAIM>>>Several mechanisms may relate SIADH and vasopressin release to serotonin.<<<END_CLAIM>>>"
+      },
+      {
+        "claim_id": "cl_cb63e922f405e047d6f83a3d",
+        "claim_text": "Hyponatraemia, defined as a serum sodium concentration <135 mmol/l, is the most common disorder of body fluid and electrolyte balance encountered in clinical practice.",
+        "marked_source_passage": "<<<CLAIM>>>Hyponatraemia, defined as a serum sodium concentration <135 mmol/l, is the most common disorder of body fluid and electrolyte balance encountered in clinical practice.<<<END_CLAIM>>> It can lead to a wide spectrum of clinical symptoms, from subtle to severe or even life threatening, and is associated with increased mortality, morbidity and length of hospital stay in patients presenting with a range of conditions. Despite this, the management of patients remains problematic. The prevalence of hyponatraemia in widely different conditions and the fact that hyponatraemia is managed by clinicians with a broad variety of backgrounds have fostered diverse institution- and speciality-based approaches to diagnosis and treatment. To obtain a common and holistic view, the European Society of Intensive Care Medicine (ESICM), the European Society of Endocrinology (ESE) and the European Renal Association - European Dialysis and Transplant Association (ERA-EDTA), represented by European Renal Best Practice (ERBP), have developed the Clinical Practice Guideline on the diagnostic approach and treatment of hyponatraemia as a joint venture of three societies representing specialists with a natural interest in hyponatraemia. In addition to a rigorous approach to methodology and evaluation, we were keen to ensure that the document focused on patient-important outcomes and included utility for clinicians involved in everyday practice."
+      },
+      {
+        "claim_id": "cl_0ae4dd2f2cdf0daf16324474",
+        "claim_text": "It can lead to a wide spectrum of clinical symptoms, from subtle to severe or even life threatening, and is associated with increased mortality, morbidity and length of hospital stay in patients presenting with a range of conditions.",
+        "marked_source_passage": "Hyponatraemia, defined as a serum sodium concentration <135 mmol/l, is the most common disorder of body fluid and electrolyte balance encountered in clinical practice. <<<CLAIM>>>It can lead to a wide spectrum of clinical symptoms, from subtle to severe or even life threatening, and is associated with increased mortality, morbidity and length of hospital stay in patients presenting with a range of conditions.<<<END_CLAIM>>> Despite this, the management of patients remains problematic. The prevalence of hyponatraemia in widely different conditions and the fact that hyponatraemia is managed by clinicians with a broad variety of backgrounds have fostered diverse institution- and speciality-based approaches to diagnosis and treatment. To obtain a common and holistic view, the European Society of Intensive Care Medicine (ESICM), the European Society of Endocrinology (ESE) and the European Renal Association - European Dialysis and Transplant Association (ERA-EDTA), represented by European Renal Best Practice (ERBP), have developed the Clinical Practice Guideline on the diagnostic approach and treatment of hyponatraemia as a joint venture of three societies representing specialists with a natural interest in hyponatraemia. In addition to a rigorous approach to methodology and evaluation, we were keen to ensure that the document focused on patient-important outcomes and included utility for clinicians involved in everyday practice."
+      }
+    ],
+    "clinical_case": "A 75-year-old woman on sertraline treatment who comes to the emergency department with confusional symptoms.\nThere is no evidence of edema and blood pressure is 130/70.\nThe blood test shows Na 126 mEq/l and K 4 mEq/l, natriuria is 45 mEq/l and diuretic intake has been ruled out.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- It is Addison's disease and corticosteroids should be administered immediately."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Administer hypertonic saline to restore natremia as soon as possible."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Indicate water restriction and if natremia does not rise, switch to slow infusion of saline."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Request brain MRI, since it is probably diabetes insipidus."
+      }
+    ],
+    "question": "Which of the following is the most correct approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 121,
+    "prompt_token_count": 926,
+    "total_token_count": 1047
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_f81b029c3aa5465cde17f1c5",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_4c1e57bf0fb6578fb4bec99a",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_b2ec496ad5b774a88e884bf6",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_d6cda37e10b66695200b1d21",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_cb63e922f405e047d6f83a3d",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_0ae4dd2f2cdf0daf16324474",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          }
+        ]
+      }
+    ]
+  }
+}

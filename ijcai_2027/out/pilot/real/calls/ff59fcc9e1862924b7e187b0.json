@@ -1,0 +1,427 @@
+{
+  "batch_index": 12,
+  "call_id": "ff59fcc9e1862924b7e187b0",
+  "completed_at": "2026-11-29T16:14:40.187876+00:00",
+  "cost": null,
+  "model": "gpt-5",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": [
+    {
+      "actions": {
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {},
+        "state_delta": {
+          "stance_output": {
+            "decisions": [
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_e20e91874c45a13d8f68021c",
+                "options": [
+                  {
+                    "justification": "The claim describes diagnostic features of aplastic anaemia and does not discuss methylprednisolone treatment.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim discusses diagnosis and exclusion of alternate diagnoses but does not address sibling donor transplantation.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim concerns diagnosis of aplastic anaemia rather than immunosuppressive therapy.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim identifies pancytopenia and hypocellular marrow as hallmarks of aplastic anaemia without mentioning hemotherapy support.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention chemotherapy or autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_9f5cc43064e23411bd220359",
+                "options": [
+                  {
+                    "justification": "The claim concerns molecular cyto-genomics for distinguishing aplastic anaemia subtypes and not methylprednisolone therapy.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim discusses differentiating immune mediated aplastic anaemia from inherited marrow failure syndromes, not allogeneic transplantation.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim refers to diagnostic delineation rather than immunosuppressive treatment.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not address transfusion or hemotherapy support.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss chemotherapy or autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_4942ffec4f7a3c5a054c94dd",
+                "options": [
+                  {
+                    "justification": "The claim states that disease severity, age, and donor availability guide therapy decisions but does not mention methylprednisolone.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim states that availability of an HLA compatible donor is a determinant for therapeutic decisions.",
+                    "option_number": 2,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim states that disease severity and age are determinants for therapeutic decisions, which is relevant to choosing immunosuppressive therapy.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim discusses determinants of therapeutic decisions but not supportive hemotherapy.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention chemotherapy or autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_bcb2a005c9876dcb133dbd94",
+                "options": [
+                  {
+                    "justification": "The claim recommends supportive care measures and does not discuss methylprednisolone.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim concerns supportive care throughout disease course and not allogeneic transplantation.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim addresses supportive care rather than immunosuppressive therapy.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim states that blood and platelet transfusion support remain key throughout the disease course.",
+                    "option_number": 4,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim does not mention chemotherapy or autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_d641284136b320d945cf5461",
+                "options": [
+                  {
+                    "justification": "The claim identifies other therapies as the standard first-line treatment and does not include methylprednisolone monotherapy.",
+                    "option_number": 1,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim states that allogeneic HSCT from a matched sibling donor is a standard first-line treatment.",
+                    "option_number": 2,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim states that horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy is a standard first-line treatment.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim discusses first-line definitive therapies and does not address hemotherapy support.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim identifies immunosuppressive therapy or matched sibling donor HSCT as standard first-line treatment rather than chemotherapy with autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "ATTACK"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "author": "ijcai_stance_agent",
+      "content": {
+        "parts": [
+          {
+            "text": "{\"decisions\":[{\"claim_id\":\"cl_e20e91874c45a13d8f68021c\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim describes diagnostic features of aplastic anaemia and does not discuss methylprednisolone treatment.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim discusses diagnosis and exclusion of alternate diagnoses but does not address sibling donor transplantation.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim concerns diagnosis of aplastic anaemia rather than immunosuppressive therapy.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim identifies pancytopenia and hypocellular marrow as hallmarks of aplastic anaemia without mentioning hemotherapy support.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention chemotherapy or autologous transplantation.\"}]},{\"claim_id\":\"cl_9f5cc43064e23411bd220359\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim concerns molecular cyto-genomics for distinguishing aplastic anaemia subtypes and not methylprednisolone therapy.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim discusses differentiating immune mediated aplastic anaemia from inherited marrow failure syndromes, not allogeneic transplantation.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim refers to diagnostic delineation rather than immunosuppressive treatment.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not address transfusion or hemotherapy support.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss chemotherapy or autologous transplantation.\"}]},{\"claim_id\":\"cl_4942ffec4f7a3c5a054c94dd\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim states that disease severity, age, and donor availability guide therapy decisions but does not mention methylprednisolone.\"},{\"option_number\":2,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that availability of an HLA compatible donor is a determinant for therapeutic decisions.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that disease severity and age are determinants for therapeutic decisions, which is relevant to choosing immunosuppressive therapy.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim discusses determinants of therapeutic decisions but not supportive hemotherapy.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention chemotherapy or autologous transplantation.\"}]},{\"claim_id\":\"cl_bcb2a005c9876dcb133dbd94\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim recommends supportive care measures and does not discuss methylprednisolone.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim concerns supportive care throughout disease course and not allogeneic transplantation.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim addresses supportive care rather than immunosuppressive therapy.\"},{\"option_number\":4,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that blood and platelet transfusion support remain key throughout the disease course.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention chemotherapy or autologous transplantation.\"}]},{\"claim_id\":\"cl_d641284136b320d945cf5461\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"ATTACK\",\"justification\":\"The claim identifies other therapies as the standard first-line treatment and does not include methylprednisolone monotherapy.\"},{\"option_number\":2,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that allogeneic HSCT from a matched sibling donor is a standard first-line treatment.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy is a standard first-line treatment.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim discusses first-line definitive therapies and does not address hemotherapy support.\"},{\"option_number\":5,\"stance\":\"ATTACK\",\"justification\":\"The claim identifies immunosuppressive therapy or matched sibling donor HSCT as standard first-line treatment rather than chemotherapy with autologous transplantation.\"}]}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finish_reason": "STOP",
+      "id": "f6b6b1a1-9f9b-4a63-8bf4-1dff495d5c1d",
+      "invocation_id": "e-aefb319a-6bb6-497c-a4b6-85f2cd0f6ac7",
+      "model_version": "gpt-5",
+      "node_info": {
+        "path": "ijcai_stance_agent@1"
+      },
+      "partial": false,
+      "timestamp": 1795968871.4268622,
+      "usage_metadata": {
+        "cached_content_token_count": 2176,
+        "candidates_token_count": 957,
+        "prompt_token_count": 2550,
+        "total_token_count": 3507
+      }
+    }
+  ],
+  "rendered_request_sha256": "d0ca8b4a672aafc0bf96a8674b6b95f047f8b34bfba7ac62b2095d7e7b076e42",
+  "request": {
+    "case_id": "235_107",
+    "claims": [
+      {
+        "claim_id": "cl_e20e91874c45a13d8f68021c",
+        "claim_text": "Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes.",
+        "marked_source_passage": "<<<CLAIM>>>Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes.<<<END_CLAIM>>> Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF). Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions. Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course. The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor. Unrelated donor HSCT in adults should be considered after lack of response to IST, and up front for young adults with severe infections and a readily available matched unrelated donor. Management of IBMF, AA in pregnancy and in elderly require special attention. In view of the rarity of AA and complexity of management, appropriate discussion in multidisciplinary meetings and involvement of expert centres is strongly recommended to improve patient outcomes."
+      },
+      {
+        "claim_id": "cl_9f5cc43064e23411bd220359",
+        "claim_text": "Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF).",
+        "marked_source_passage": "Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes. <<<CLAIM>>>Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF).<<<END_CLAIM>>> Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions. Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course. The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor. Unrelated donor HSCT in adults should be considered after lack of response to IST, and up front for young adults with severe infections and a readily available matched unrelated donor. Management of IBMF, AA in pregnancy and in elderly require special attention. In view of the rarity of AA and complexity of management, appropriate discussion in multidisciplinary meetings and involvement of expert centres is strongly recommended to improve patient outcomes."
+      },
+      {
+        "claim_id": "cl_4942ffec4f7a3c5a054c94dd",
+        "claim_text": "Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions.",
+        "marked_source_passage": "Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes. Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF). <<<CLAIM>>>Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions.<<<END_CLAIM>>> Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course. The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor. Unrelated donor HSCT in adults should be considered after lack of response to IST, and up front for young adults with severe infections and a readily available matched unrelated donor. Management of IBMF, AA in pregnancy and in elderly require special attention. In view of the rarity of AA and complexity of management, appropriate discussion in multidisciplinary meetings and involvement of expert centres is strongly recommended to improve patient outcomes."
+      },
+      {
+        "claim_id": "cl_bcb2a005c9876dcb133dbd94",
+        "claim_text": "Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course.",
+        "marked_source_passage": "Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes. Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF). Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions. <<<CLAIM>>>Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course.<<<END_CLAIM>>> The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor. Unrelated donor HSCT in adults should be considered after lack of response to IST, and up front for young adults with severe infections and a readily available matched unrelated donor. Management of IBMF, AA in pregnancy and in elderly require special attention. In view of the rarity of AA and complexity of management, appropriate discussion in multidisciplinary meetings and involvement of expert centres is strongly recommended to improve patient outcomes."
+      },
+      {
+        "claim_id": "cl_d641284136b320d945cf5461",
+        "claim_text": "The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor.",
+        "marked_source_passage": "Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes. Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF). Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions. Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course. <<<CLAIM>>>The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor.<<<END_CLAIM>>> Unrelated donor HSCT in adults should be considered after lack of response to IST, and up front for young adults with severe infections and a readily available matched unrelated donor. Management of IBMF, AA in pregnancy and in elderly require special attention. In view of the rarity of AA and complexity of management, appropriate discussion in multidisciplinary meetings and involvement of expert centres is strongly recommended to improve patient outcomes."
+      }
+    ],
+    "clinical_case": "A 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Treatment with methylprednisolone at a dose of 1 g/kg/day for 5 days."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Study of siblings and if any of them is HLA compatible, allogeneic transplantation of hematopoietic progenitors."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemotherapy support."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Chemotherapy and if response autologous transplantation of hematopoietic progenitors."
+      }
+    ],
+    "question": "What would be the fundamental therapeutic approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "2026-11-29T16:14:31.418861+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "cached_content_token_count": 2176,
+    "candidates_token_count": 957,
+    "prompt_token_count": 2550,
+    "total_token_count": 3507
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_e20e91874c45a13d8f68021c",
+        "options": [
+          {
+            "justification": "The claim describes diagnostic features of aplastic anaemia and does not discuss methylprednisolone treatment.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim discusses diagnosis and exclusion of alternate diagnoses but does not address sibling donor transplantation.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim concerns diagnosis of aplastic anaemia rather than immunosuppressive therapy.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim identifies pancytopenia and hypocellular marrow as hallmarks of aplastic anaemia without mentioning hemotherapy support.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention chemotherapy or autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_9f5cc43064e23411bd220359",
+        "options": [
+          {
+            "justification": "The claim concerns molecular cyto-genomics for distinguishing aplastic anaemia subtypes and not methylprednisolone therapy.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim discusses differentiating immune mediated aplastic anaemia from inherited marrow failure syndromes, not allogeneic transplantation.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim refers to diagnostic delineation rather than immunosuppressive treatment.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not address transfusion or hemotherapy support.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss chemotherapy or autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_4942ffec4f7a3c5a054c94dd",
+        "options": [
+          {
+            "justification": "The claim states that disease severity, age, and donor availability guide therapy decisions but does not mention methylprednisolone.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim states that availability of an HLA compatible donor is a determinant for therapeutic decisions.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim states that disease severity and age are determinants for therapeutic decisions, which is relevant to choosing immunosuppressive therapy.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim discusses determinants of therapeutic decisions but not supportive hemotherapy.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention chemotherapy or autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_bcb2a005c9876dcb133dbd94",
+        "options": [
+          {
+            "justification": "The claim recommends supportive care measures and does not discuss methylprednisolone.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim concerns supportive care throughout disease course and not allogeneic transplantation.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim addresses supportive care rather than immunosuppressive therapy.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim states that blood and platelet transfusion support remain key throughout the disease course.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim does not mention chemotherapy or autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_d641284136b320d945cf5461",
+        "options": [
+          {
+            "justification": "The claim identifies other therapies as the standard first-line treatment and does not include methylprednisolone monotherapy.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim states that allogeneic HSCT from a matched sibling donor is a standard first-line treatment.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim states that horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy is a standard first-line treatment.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim discusses first-line definitive therapies and does not address hemotherapy support.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim identifies immunosuppressive therapy or matched sibling donor HSCT as standard first-line treatment rather than chemotherapy with autologous transplantation.",
+            "option_number": 5,
+            "stance": "ATTACK"
+          }
+        ]
+      }
+    ]
+  }
+}

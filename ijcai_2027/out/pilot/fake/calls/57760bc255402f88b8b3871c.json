@@ -1,0 +1,394 @@
+{
+  "batch_index": 25,
+  "call_id": "57760bc255402f88b8b3871c",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 24,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_c3c46307cee928573b165ad5",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_9979df4a844d49132249cd88",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_8b8b8a328731abea4c343ff1",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_3cbac5ade66872160fff4f0c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_7729d9463fdb520cd7561b0f",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_0005df1d5130653cd4c38f27",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "6757ebda77dd035530e8ebed7929caec1b369ed81a08c4222a83c7a85873d552",
+  "request": {
+    "case_id": "571_170",
+    "claims": [
+      {
+        "claim_id": "cl_c3c46307cee928573b165ad5",
+        "claim_text": "It can lead to a wide spectrum of clinical symptoms, from subtle to severe or even life threatening, and is associated with increased mortality, morbidity and length of hospital stay in patients presenting with a range of conditions.",
+        "marked_source_passage": "Hyponatraemia, defined as a serum sodium concentration <135 mmol/l, is the most common disorder of body fluid and electrolyte balance encountered in clinical practice. <<<CLAIM>>>It can lead to a wide spectrum of clinical symptoms, from subtle to severe or even life threatening, and is associated with increased mortality, morbidity and length of hospital stay in patients presenting with a range of conditions.<<<END_CLAIM>>> Despite this, the management of patients remains problematic. The prevalence of hyponatraemia in widely different conditions and the fact that hyponatraemia is managed by clinicians with a broad variety of backgrounds have fostered diverse institution- and speciality-based approaches to diagnosis and treatment. To obtain a common and holistic view, the European Society of Intensive Care Medicine (ESICM), the European Society of Endocrinology (ESE) and the European Renal Association - European Dialysis and Transplant Association (ERA-EDTA), represented by European Renal Best Practice (ERBP), have developed the Clinical Practice Guideline on the diagnostic approach and treatment of hyponatraemia as a joint venture of three societies representing specialists with a natural interest in hyponatraemia. In addition to a rigorous approach to methodology and evaluation, we were keen to ensure that the document focused on patient-important outcomes and included utility for clinicians involved in everyday practice."
+      },
+      {
+        "claim_id": "cl_9979df4a844d49132249cd88",
+        "claim_text": "Despite this, the management of patients remains problematic.",
+        "marked_source_passage": "Hyponatraemia, defined as a serum sodium concentration <135 mmol/l, is the most common disorder of body fluid and electrolyte balance encountered in clinical practice. It can lead to a wide spectrum of clinical symptoms, from subtle to severe or even life threatening, and is associated with increased mortality, morbidity and length of hospital stay in patients presenting with a range of conditions. <<<CLAIM>>>Despite this, the management of patients remains problematic.<<<END_CLAIM>>> The prevalence of hyponatraemia in widely different conditions and the fact that hyponatraemia is managed by clinicians with a broad variety of backgrounds have fostered diverse institution- and speciality-based approaches to diagnosis and treatment. To obtain a common and holistic view, the European Society of Intensive Care Medicine (ESICM), the European Society of Endocrinology (ESE) and the European Renal Association - European Dialysis and Transplant Association (ERA-EDTA), represented by European Renal Best Practice (ERBP), have developed the Clinical Practice Guideline on the diagnostic approach and treatment of hyponatraemia as a joint venture of three societies representing specialists with a natural interest in hyponatraemia. In addition to a rigorous approach to methodology and evaluation, we were keen to ensure that the document focused on patient-important outcomes and included utility for clinicians involved in everyday practice."
+      },
+      {
+        "claim_id": "cl_8b8b8a328731abea4c343ff1",
+        "claim_text": "The prevalence of hyponatraemia in widely different conditions and the fact that hyponatraemia is managed by clinicians with a broad variety of backgrounds have fostered diverse institution- and speciality-based approaches to diagnosis and treatment.",
+        "marked_source_passage": "Hyponatraemia, defined as a serum sodium concentration <135 mmol/l, is the most common disorder of body fluid and electrolyte balance encountered in clinical practice. It can lead to a wide spectrum of clinical symptoms, from subtle to severe or even life threatening, and is associated with increased mortality, morbidity and length of hospital stay in patients presenting with a range of conditions. Despite this, the management of patients remains problematic. <<<CLAIM>>>The prevalence of hyponatraemia in widely different conditions and the fact that hyponatraemia is managed by clinicians with a broad variety of backgrounds have fostered diverse institution- and speciality-based approaches to diagnosis and treatment.<<<END_CLAIM>>> To obtain a common and holistic view, the European Society of Intensive Care Medicine (ESICM), the European Society of Endocrinology (ESE) and the European Renal Association - European Dialysis and Transplant Association (ERA-EDTA), represented by European Renal Best Practice (ERBP), have developed the Clinical Practice Guideline on the diagnostic approach and treatment of hyponatraemia as a joint venture of three societies representing specialists with a natural interest in hyponatraemia. In addition to a rigorous approach to methodology and evaluation, we were keen to ensure that the document focused on patient-important outcomes and included utility for clinicians involved in everyday practice."
+      },
+      {
+        "claim_id": "cl_3cbac5ade66872160fff4f0c",
+        "claim_text": "To obtain a common and holistic view, the European Society of Intensive Care Medicine (ESICM), the European Society of Endocrinology (ESE) and the European Renal Association - European Dialysis and Transplant Association (ERA-EDTA), represented by European Renal Best Practice (ERBP), have developed the Clinical Practice Guideline on the diagnostic approach and treatment of hyponatraemia as a joint venture of three societies representing specialists with a natural interest in hyponatraemia.",
+        "marked_source_passage": "Hyponatraemia, defined as a serum sodium concentration <135 mmol/l, is the most common disorder of body fluid and electrolyte balance encountered in clinical practice. It can lead to a wide spectrum of clinical symptoms, from subtle to severe or even life threatening, and is associated with increased mortality, morbidity and length of hospital stay in patients presenting with a range of conditions. Despite this, the management of patients remains problematic. The prevalence of hyponatraemia in widely different conditions and the fact that hyponatraemia is managed by clinicians with a broad variety of backgrounds have fostered diverse institution- and speciality-based approaches to diagnosis and treatment. <<<CLAIM>>>To obtain a common and holistic view, the European Society of Intensive Care Medicine (ESICM), the European Society of Endocrinology (ESE) and the European Renal Association - European Dialysis and Transplant Association (ERA-EDTA), represented by European Renal Best Practice (ERBP), have developed the Clinical Practice Guideline on the diagnostic approach and treatment of hyponatraemia as a joint venture of three societies representing specialists with a natural interest in hyponatraemia.<<<END_CLAIM>>> In addition to a rigorous approach to methodology and evaluation, we were keen to ensure that the document focused on patient-important outcomes and included utility for clinicians involved in everyday practice."
+      },
+      {
+        "claim_id": "cl_7729d9463fdb520cd7561b0f",
+        "claim_text": "In addition to a rigorous approach to methodology and evaluation, we were keen to ensure that the document focused on patient-important outcomes and included utility for clinicians involved in everyday practice.",
+        "marked_source_passage": "Hyponatraemia, defined as a serum sodium concentration <135 mmol/l, is the most common disorder of body fluid and electrolyte balance encountered in clinical practice. It can lead to a wide spectrum of clinical symptoms, from subtle to severe or even life threatening, and is associated with increased mortality, morbidity and length of hospital stay in patients presenting with a range of conditions. Despite this, the management of patients remains problematic. The prevalence of hyponatraemia in widely different conditions and the fact that hyponatraemia is managed by clinicians with a broad variety of backgrounds have fostered diverse institution- and speciality-based approaches to diagnosis and treatment. To obtain a common and holistic view, the European Society of Intensive Care Medicine (ESICM), the European Society of Endocrinology (ESE) and the European Renal Association - European Dialysis and Transplant Association (ERA-EDTA), represented by European Renal Best Practice (ERBP), have developed the Clinical Practice Guideline on the diagnostic approach and treatment of hyponatraemia as a joint venture of three societies representing specialists with a natural interest in hyponatraemia. <<<CLAIM>>>In addition to a rigorous approach to methodology and evaluation, we were keen to ensure that the document focused on patient-important outcomes and included utility for clinicians involved in everyday practice.<<<END_CLAIM>>>"
+      },
+      {
+        "claim_id": "cl_0005df1d5130653cd4c38f27",
+        "claim_text": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%.",
+        "marked_source_passage": "<<<CLAIM>>>Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%.<<<END_CLAIM>>> Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred."
+      }
+    ],
+    "clinical_case": "A 75-year-old woman on sertraline treatment who comes to the emergency department with confusional symptoms.\nThere is no evidence of edema and blood pressure is 130/70.\nThe blood test shows Na 126 mEq/l and K 4 mEq/l, natriuria is 45 mEq/l and diuretic intake has been ruled out.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- It is Addison's disease and corticosteroids should be administered immediately."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Administer hypertonic saline to restore natremia as soon as possible."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Indicate water restriction and if natremia does not rise, switch to slow infusion of saline."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Request brain MRI, since it is probably diabetes insipidus."
+      }
+    ],
+    "question": "Which of the following is the most correct approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 121,
+    "prompt_token_count": 1475,
+    "total_token_count": 1596
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_c3c46307cee928573b165ad5",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_9979df4a844d49132249cd88",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_8b8b8a328731abea4c343ff1",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_3cbac5ade66872160fff4f0c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_7729d9463fdb520cd7561b0f",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_0005df1d5130653cd4c38f27",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

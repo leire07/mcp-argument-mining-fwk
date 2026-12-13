@@ -1,0 +1,427 @@
+{
+  "batch_index": 17,
+  "call_id": "2cb7b329e4603ac58e48d8fc",
+  "completed_at": "2026-11-29T16:15:20.630267+00:00",
+  "cost": null,
+  "model": "gpt-5",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": [
+    {
+      "actions": {
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {},
+        "state_delta": {
+          "stance_output": {
+            "decisions": [
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_06ddf6ac33bab0b98bf7d6b2",
+                "options": [
+                  {
+                    "justification": "The statement discusses haploidentical hematopoietic cell transplantation outcomes in aplastic anemia and does not mention methylprednisolone treatment.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement says haploidentical hematopoietic cell transplantation offers promising outcomes in aplastic anemia, supporting transplantation approaches.",
+                    "option_number": 2,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The statement focuses on transplantation outcomes and does not discuss cyclosporine or antithymocyte immunoglobulin therapy.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement does not address hemotherapy support measures.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement presents transplantation as a treatment strategy in aplastic anemia and does not mention chemotherapy or autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "ATTACK"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_4f48a9de8c1dec2a920e2ad1",
+                "options": [
+                  {
+                    "justification": "The statement only describes the scope of the paper and gives no information about methylprednisolone therapy.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement only describes the scope of the paper and gives no information about allogeneic transplantation.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement only describes the scope of the paper and gives no information about immunosuppressive therapy.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement only describes the scope of the paper and gives no information about hemotherapy support.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement only describes the scope of the paper and gives no information about chemotherapy or autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_ec12da5af119e4cc28fe460a",
+                "options": [
+                  {
+                    "justification": "The statement describes aplastic anemia pathogenesis and does not mention methylprednisolone treatment.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement defines aplastic anemia but does not discuss sibling donor transplantation.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement defines aplastic anemia but does not discuss immunosuppressive therapy.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement defines aplastic anemia but does not discuss hemotherapy support.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement defines aplastic anemia but does not discuss chemotherapy or autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_97eec8e77a05ae0916a8de57",
+                "options": [
+                  {
+                    "justification": "The statement discusses diagnostic evaluation and supportive care rather than methylprednisolone treatment.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement discusses diagnostic evaluation and supportive care rather than allogeneic transplantation.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement discusses diagnostic evaluation and supportive care rather than immunosuppressive therapy.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement explicitly recommends providing aggressive supportive care in aplastic anemia.",
+                    "option_number": 4,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The statement does not discuss chemotherapy or autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_6b00d28c91239a84ff315080",
+                "options": [
+                  {
+                    "justification": "The statement says therapy choice depends on several factors but does not mention methylprednisolone.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement says therapy choice depends on donor availability and other factors but does not specifically support sibling transplantation.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement discusses factors influencing therapy selection but does not specifically mention cyclosporine or antithymocyte immunoglobulin.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement discusses determinants of frontline therapy selection and does not mention hemotherapy support.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement discusses factors influencing therapy selection and does not mention chemotherapy or autologous transplantation.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "author": "ijcai_stance_agent",
+      "content": {
+        "parts": [
+          {
+            "text": "{\"decisions\":[{\"claim_id\":\"cl_06ddf6ac33bab0b98bf7d6b2\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The statement discusses haploidentical hematopoietic cell transplantation outcomes in aplastic anemia and does not mention methylprednisolone treatment.\"},{\"option_number\":2,\"stance\":\"SUPPORT\",\"justification\":\"The statement says haploidentical hematopoietic cell transplantation offers promising outcomes in aplastic anemia, supporting transplantation approaches.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The statement focuses on transplantation outcomes and does not discuss cyclosporine or antithymocyte immunoglobulin therapy.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The statement does not address hemotherapy support measures.\"},{\"option_number\":5,\"stance\":\"ATTACK\",\"justification\":\"The statement presents transplantation as a treatment strategy in aplastic anemia and does not mention chemotherapy or autologous transplantation.\"}]},{\"claim_id\":\"cl_4f48a9de8c1dec2a920e2ad1\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The statement only describes the scope of the paper and gives no information about methylprednisolone therapy.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The statement only describes the scope of the paper and gives no information about allogeneic transplantation.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The statement only describes the scope of the paper and gives no information about immunosuppressive therapy.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The statement only describes the scope of the paper and gives no information about hemotherapy support.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The statement only describes the scope of the paper and gives no information about chemotherapy or autologous transplantation.\"}]},{\"claim_id\":\"cl_ec12da5af119e4cc28fe460a\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The statement describes aplastic anemia pathogenesis and does not mention methylprednisolone treatment.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The statement defines aplastic anemia but does not discuss sibling donor transplantation.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The statement defines aplastic anemia but does not discuss immunosuppressive therapy.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The statement defines aplastic anemia but does not discuss hemotherapy support.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The statement defines aplastic anemia but does not discuss chemotherapy or autologous transplantation.\"}]},{\"claim_id\":\"cl_97eec8e77a05ae0916a8de57\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The statement discusses diagnostic evaluation and supportive care rather than methylprednisolone treatment.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The statement discusses diagnostic evaluation and supportive care rather than allogeneic transplantation.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The statement discusses diagnostic evaluation and supportive care rather than immunosuppressive therapy.\"},{\"option_number\":4,\"stance\":\"SUPPORT\",\"justification\":\"The statement explicitly recommends providing aggressive supportive care in aplastic anemia.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The statement does not discuss chemotherapy or autologous transplantation.\"}]},{\"claim_id\":\"cl_6b00d28c91239a84ff315080\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The statement says therapy choice depends on several factors but does not mention methylprednisolone.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The statement says therapy choice depends on donor availability and other factors but does not specifically support sibling transplantation.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The statement discusses factors influencing therapy selection but does not specifically mention cyclosporine or antithymocyte immunoglobulin.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The statement discusses determinants of frontline therapy selection and does not mention hemotherapy support.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The statement discusses factors influencing therapy selection and does not mention chemotherapy or autologous transplantation.\"}]}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finish_reason": "STOP",
+      "id": "25c310c5-b84e-401d-a023-0bf94c5cde26",
+      "invocation_id": "e-aa68fe98-026a-4f53-87c5-a06e75da36c8",
+      "model_version": "gpt-5",
+      "node_info": {
+        "path": "ijcai_stance_agent@1"
+      },
+      "partial": false,
+      "timestamp": 1795968913.0501752,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 961,
+        "prompt_token_count": 2725,
+        "total_token_count": 3686
+      }
+    }
+  ],
+  "rendered_request_sha256": "6d6c8e5facf18ff66700c5e1d971eb42d9302ceb3ccc992236a70540e993ad71",
+  "request": {
+    "case_id": "235_107",
+    "claims": [
+      {
+        "claim_id": "cl_06ddf6ac33bab0b98bf7d6b2",
+        "claim_text": "With the use of posttransplant cyclophosphamide, haploidentical HCT offers promising outcomes also in AA.",
+        "marked_source_passage": "Acquired aplastic anemia (AA) is an immune-mediated bone marrow (BM) failure where marrow disruption is driven by a cytotoxic T-cell-mediated autoimmune attack against hematopoietic stem cells. The key diagnostic challenge in children, but also in adults, is to exclude the possible underlying congenital condition and myelodysplasia. The choice of treatment options, either allogeneic hematopoietic cell transplantation (alloHCT) or immunosuppressive therapy (IST), depends on the patient's age, comorbidities, and access to a suitable donor and effective therapeutic agents. Since 2022, horse antithymocyte globulin (hATG) has been available again in Europe and is recommended for IST as a more effective option than rabbit ATG. Therefore, an update on immunosuppressive strategies is warranted. Despite an improved response to the new immunosuppression protocols with hATG and eltrombopag, some patients are not cured or remain at risk of aplasia relapse or clonal evolution and require postponed alloHCT. The transplantation field has evolved, becoming safer and more accessible. Upfront alloHCT from unrelated donors is becoming a tempting option. <<<CLAIM>>>With the use of posttransplant cyclophosphamide, haploidentical HCT offers promising outcomes also in AA.<<<END_CLAIM>>> In this paper, we present the state of the art in the management of severe AA for pediatric and adult patients based on the available guidelines and recently published studies."
+      },
+      {
+        "claim_id": "cl_4f48a9de8c1dec2a920e2ad1",
+        "claim_text": "In this paper, we present the state of the art in the management of severe AA for pediatric and adult patients based on the available guidelines and recently published studies.",
+        "marked_source_passage": "Acquired aplastic anemia (AA) is an immune-mediated bone marrow (BM) failure where marrow disruption is driven by a cytotoxic T-cell-mediated autoimmune attack against hematopoietic stem cells. The key diagnostic challenge in children, but also in adults, is to exclude the possible underlying congenital condition and myelodysplasia. The choice of treatment options, either allogeneic hematopoietic cell transplantation (alloHCT) or immunosuppressive therapy (IST), depends on the patient's age, comorbidities, and access to a suitable donor and effective therapeutic agents. Since 2022, horse antithymocyte globulin (hATG) has been available again in Europe and is recommended for IST as a more effective option than rabbit ATG. Therefore, an update on immunosuppressive strategies is warranted. Despite an improved response to the new immunosuppression protocols with hATG and eltrombopag, some patients are not cured or remain at risk of aplasia relapse or clonal evolution and require postponed alloHCT. The transplantation field has evolved, becoming safer and more accessible. Upfront alloHCT from unrelated donors is becoming a tempting option. With the use of posttransplant cyclophosphamide, haploidentical HCT offers promising outcomes also in AA. <<<CLAIM>>>In this paper, we present the state of the art in the management of severe AA for pediatric and adult patients based on the available guidelines and recently published studies.<<<END_CLAIM>>>"
+      },
+      {
+        "claim_id": "cl_ec12da5af119e4cc28fe460a",
+        "claim_text": "Acquired aplastic anemia (AA) is a rare, life-threatening bone marrow failure (BMF) disorder that affects patients of all ages and is caused by lymphocyte destruction of early hematopoietic cells.",
+        "marked_source_passage": "<<<CLAIM>>>Acquired aplastic anemia (AA) is a rare, life-threatening bone marrow failure (BMF) disorder that affects patients of all ages and is caused by lymphocyte destruction of early hematopoietic cells.<<<END_CLAIM>>> Diagnosis of AA requires a comprehensive approach with prompt evaluation for inherited and secondary causes of bone marrow aplasia, while providing aggressive supportive care. The choice of frontline therapy is determined by a number of factors including AA severity, age of the patient, donor availability, and access to optimal therapies. For newly diagnosed severe aplastic anemia, bone marrow transplant should be pursued in all pediatric patients and in younger adult patients when a matched sibling donor is available. Frontline therapy in older adult patients and in all patients lacking a matched sibling donor involves immunosuppressive therapy (IST) with horse antithymocyte globulin and cyclosporine A. Recent improvements in upfront therapy include encouraging results with closely matched unrelated donor transplants in younger patients and the emerging benefits of eltrombopag combined with initial IST, with randomized studies underway. In the refractory setting, several therapeutic options exist, with improving outcomes of matched unrelated donor and haploidentical bone marrow transplantation as well as the addition of eltrombopag to the non-transplant AA armamentarium. With the recent appreciation of frequent clonal hematopoiesis in AA patients and with the growing use of next-generation sequencing in the clinic, utmost caution should be exercised in interpreting the significance of somatic mutations in AA. Future longitudinal studies of large numbers of patients are needed to determine the prognostic significance of somatic mutations and to guide optimal surveillance and"
+      },
+      {
+        "claim_id": "cl_97eec8e77a05ae0916a8de57",
+        "claim_text": "Diagnosis of AA requires a comprehensive approach with prompt evaluation for inherited and secondary causes of bone marrow aplasia, while providing aggressive supportive care.",
+        "marked_source_passage": "Acquired aplastic anemia (AA) is a rare, life-threatening bone marrow failure (BMF) disorder that affects patients of all ages and is caused by lymphocyte destruction of early hematopoietic cells. <<<CLAIM>>>Diagnosis of AA requires a comprehensive approach with prompt evaluation for inherited and secondary causes of bone marrow aplasia, while providing aggressive supportive care.<<<END_CLAIM>>> The choice of frontline therapy is determined by a number of factors including AA severity, age of the patient, donor availability, and access to optimal therapies. For newly diagnosed severe aplastic anemia, bone marrow transplant should be pursued in all pediatric patients and in younger adult patients when a matched sibling donor is available. Frontline therapy in older adult patients and in all patients lacking a matched sibling donor involves immunosuppressive therapy (IST) with horse antithymocyte globulin and cyclosporine A. Recent improvements in upfront therapy include encouraging results with closely matched unrelated donor transplants in younger patients and the emerging benefits of eltrombopag combined with initial IST, with randomized studies underway. In the refractory setting, several therapeutic options exist, with improving outcomes of matched unrelated donor and haploidentical bone marrow transplantation as well as the addition of eltrombopag to the non-transplant AA armamentarium. With the recent appreciation of frequent clonal hematopoiesis in AA patients and with the growing use of next-generation sequencing in the clinic, utmost caution should be exercised in interpreting the significance of somatic mutations in AA. Future longitudinal studies of large numbers of patients are needed to determine the prognostic significance of somatic mutations and to guide optimal surveillance and"
+      },
+      {
+        "claim_id": "cl_6b00d28c91239a84ff315080",
+        "claim_text": "The choice of frontline therapy is determined by a number of factors including AA severity, age of the patient, donor availability, and access to optimal therapies.",
+        "marked_source_passage": "Acquired aplastic anemia (AA) is a rare, life-threatening bone marrow failure (BMF) disorder that affects patients of all ages and is caused by lymphocyte destruction of early hematopoietic cells. Diagnosis of AA requires a comprehensive approach with prompt evaluation for inherited and secondary causes of bone marrow aplasia, while providing aggressive supportive care. <<<CLAIM>>>The choice of frontline therapy is determined by a number of factors including AA severity, age of the patient, donor availability, and access to optimal therapies.<<<END_CLAIM>>> For newly diagnosed severe aplastic anemia, bone marrow transplant should be pursued in all pediatric patients and in younger adult patients when a matched sibling donor is available. Frontline therapy in older adult patients and in all patients lacking a matched sibling donor involves immunosuppressive therapy (IST) with horse antithymocyte globulin and cyclosporine A. Recent improvements in upfront therapy include encouraging results with closely matched unrelated donor transplants in younger patients and the emerging benefits of eltrombopag combined with initial IST, with randomized studies underway. In the refractory setting, several therapeutic options exist, with improving outcomes of matched unrelated donor and haploidentical bone marrow transplantation as well as the addition of eltrombopag to the non-transplant AA armamentarium. With the recent appreciation of frequent clonal hematopoiesis in AA patients and with the growing use of next-generation sequencing in the clinic, utmost caution should be exercised in interpreting the significance of somatic mutations in AA. Future longitudinal studies of large numbers of patients are needed to determine the prognostic significance of somatic mutations and to guide optimal surveillance and"
+      }
+    ],
+    "clinical_case": "A 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Treatment with methylprednisolone at a dose of 1 g/kg/day for 5 days."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Study of siblings and if any of them is HLA compatible, allogeneic transplantation of hematopoietic progenitors."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemotherapy support."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Chemotherapy and if response autologous transplantation of hematopoietic progenitors."
+      }
+    ],
+    "question": "What would be the fundamental therapeutic approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "2026-11-29T16:15:13.044058+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "cached_content_token_count": 0,
+    "candidates_token_count": 961,
+    "prompt_token_count": 2725,
+    "total_token_count": 3686
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_06ddf6ac33bab0b98bf7d6b2",
+        "options": [
+          {
+            "justification": "The statement discusses haploidentical hematopoietic cell transplantation outcomes in aplastic anemia and does not mention methylprednisolone treatment.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement says haploidentical hematopoietic cell transplantation offers promising outcomes in aplastic anemia, supporting transplantation approaches.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The statement focuses on transplantation outcomes and does not discuss cyclosporine or antithymocyte immunoglobulin therapy.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement does not address hemotherapy support measures.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement presents transplantation as a treatment strategy in aplastic anemia and does not mention chemotherapy or autologous transplantation.",
+            "option_number": 5,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_4f48a9de8c1dec2a920e2ad1",
+        "options": [
+          {
+            "justification": "The statement only describes the scope of the paper and gives no information about methylprednisolone therapy.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement only describes the scope of the paper and gives no information about allogeneic transplantation.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement only describes the scope of the paper and gives no information about immunosuppressive therapy.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement only describes the scope of the paper and gives no information about hemotherapy support.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement only describes the scope of the paper and gives no information about chemotherapy or autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_ec12da5af119e4cc28fe460a",
+        "options": [
+          {
+            "justification": "The statement describes aplastic anemia pathogenesis and does not mention methylprednisolone treatment.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement defines aplastic anemia but does not discuss sibling donor transplantation.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement defines aplastic anemia but does not discuss immunosuppressive therapy.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement defines aplastic anemia but does not discuss hemotherapy support.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement defines aplastic anemia but does not discuss chemotherapy or autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_97eec8e77a05ae0916a8de57",
+        "options": [
+          {
+            "justification": "The statement discusses diagnostic evaluation and supportive care rather than methylprednisolone treatment.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement discusses diagnostic evaluation and supportive care rather than allogeneic transplantation.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement discusses diagnostic evaluation and supportive care rather than immunosuppressive therapy.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement explicitly recommends providing aggressive supportive care in aplastic anemia.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The statement does not discuss chemotherapy or autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_6b00d28c91239a84ff315080",
+        "options": [
+          {
+            "justification": "The statement says therapy choice depends on several factors but does not mention methylprednisolone.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement says therapy choice depends on donor availability and other factors but does not specifically support sibling transplantation.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement discusses factors influencing therapy selection but does not specifically mention cyclosporine or antithymocyte immunoglobulin.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement discusses determinants of frontline therapy selection and does not mention hemotherapy support.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement discusses factors influencing therapy selection and does not mention chemotherapy or autologous transplantation.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

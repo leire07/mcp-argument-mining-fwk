@@ -1,0 +1,427 @@
+{
+  "batch_index": 33,
+  "call_id": "b1d778d267257ef0e9933a55",
+  "completed_at": "2026-11-29T16:17:33.818451+00:00",
+  "cost": null,
+  "model": "gpt-5",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": [
+    {
+      "actions": {
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {},
+        "state_delta": {
+          "stance_output": {
+            "decisions": [
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_6746ea2a693d911ae18f7cc0",
+                "options": [
+                  {
+                    "justification": "The claim discusses repeat endoscopic evaluation for recurrent gastrointestinal bleeding and does not mention gynecological examination.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim concerns repeat EGD and colonoscopy after recurrent bleeding rather than fecal occult blood testing.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim refers to repeat endoscopic procedures and not radiological digestive tract studies.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_4baaea67e18a9b5cd674c00b",
+                "options": [
+                  {
+                    "justification": "The claim discusses capsule endoscopy after negative EGD and colonoscopy, not gynecological evaluation.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim addresses capsule endoscopy for occult gastrointestinal bleeding rather than fecal occult blood testing.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim supports further evaluation of the digestive tract using capsule endoscopy after negative standard studies.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim does not mention hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_d76168203936355237a02e3c",
+                "options": [
+                  {
+                    "justification": "The claim discusses deep enteroscopy for small bowel lesions and not gynecological examination.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim concerns enteroscopy after imaging findings and not fecal occult blood testing.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim supports additional digestive tract investigation for suspected small bowel lesions.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim does not discuss hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_50e30945a62b697621b6eaa5",
+                "options": [
+                  {
+                    "justification": "The claim states that evaluation of a positive fecal occult blood test should begin with colonoscopy rather than gynecological examination.",
+                    "option_number": 1,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim specifically discusses evaluation pathways for patients with positive fecal occult blood tests.",
+                    "option_number": 2,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim states that asymptomatic patients with negative colonoscopy do not require further study unless anemia develops.",
+                    "option_number": 3,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim does not mention hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_f1fb80adfd9300519bd9592c",
+                "options": [
+                  {
+                    "justification": "The claim states that premenopausal women with iron deficiency anemia unexplained by heavy menses should undergo evaluation for occult gastrointestinal bleeding, implying gynecological causes should be considered first.",
+                    "option_number": 1,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim limits gastrointestinal evaluation in premenopausal women to cases where iron deficiency anemia cannot be explained by heavy menses.",
+                    "option_number": 2,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim indicates gastrointestinal evaluation is reserved for premenopausal women whose anemia is not explained by heavy menses.",
+                    "option_number": 3,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim does not discuss hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "author": "ijcai_stance_agent",
+      "content": {
+        "parts": [
+          {
+            "text": "{\"decisions\":[{\"claim_id\":\"cl_6746ea2a693d911ae18f7cc0\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses repeat endoscopic evaluation for recurrent gastrointestinal bleeding and does not mention gynecological examination.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim concerns repeat EGD and colonoscopy after recurrent bleeding rather than fecal occult blood testing.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim refers to repeat endoscopic procedures and not radiological digestive tract studies.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss Coombs testing.\"}]},{\"claim_id\":\"cl_4baaea67e18a9b5cd674c00b\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses capsule endoscopy after negative EGD and colonoscopy, not gynecological evaluation.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim addresses capsule endoscopy for occult gastrointestinal bleeding rather than fecal occult blood testing.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim supports further evaluation of the digestive tract using capsule endoscopy after negative standard studies.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not mention hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention Coombs testing.\"}]},{\"claim_id\":\"cl_d76168203936355237a02e3c\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses deep enteroscopy for small bowel lesions and not gynecological examination.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim concerns enteroscopy after imaging findings and not fecal occult blood testing.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim supports additional digestive tract investigation for suspected small bowel lesions.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss Coombs testing.\"}]},{\"claim_id\":\"cl_50e30945a62b697621b6eaa5\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"ATTACK\",\"justification\":\"The claim states that evaluation of a positive fecal occult blood test should begin with colonoscopy rather than gynecological examination.\"},{\"option_number\":2,\"stance\":\"SUPPORT\",\"justification\":\"The claim specifically discusses evaluation pathways for patients with positive fecal occult blood tests.\"},{\"option_number\":3,\"stance\":\"ATTACK\",\"justification\":\"The claim states that asymptomatic patients with negative colonoscopy do not require further study unless anemia develops.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not mention hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention Coombs testing.\"}]},{\"claim_id\":\"cl_f1fb80adfd9300519bd9592c\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that premenopausal women with iron deficiency anemia unexplained by heavy menses should undergo evaluation for occult gastrointestinal bleeding, implying gynecological causes should be considered first.\"},{\"option_number\":2,\"stance\":\"ATTACK\",\"justification\":\"The claim limits gastrointestinal evaluation in premenopausal women to cases where iron deficiency anemia cannot be explained by heavy menses.\"},{\"option_number\":3,\"stance\":\"ATTACK\",\"justification\":\"The claim indicates gastrointestinal evaluation is reserved for premenopausal women whose anemia is not explained by heavy menses.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss Coombs testing.\"}]}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finish_reason": "STOP",
+      "id": "935498be-d2e2-41a8-a570-0195283b5901",
+      "invocation_id": "e-eddba18f-70d8-4e5a-8a9c-9e3afa46cd35",
+      "model_version": "gpt-5",
+      "node_info": {
+        "path": "ijcai_stance_agent@1"
+      },
+      "partial": false,
+      "timestamp": 1795969045.4398036,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 913,
+        "prompt_token_count": 2573,
+        "total_token_count": 3486
+      }
+    }
+  ],
+  "rendered_request_sha256": "336a5cd957c990ac1a679021def4e1fbd16472b8feb9a9aa64d11edf34dc40a7",
+  "request": {
+    "case_id": "233_104",
+    "claims": [
+      {
+        "claim_id": "cl_6746ea2a693d911ae18f7cc0",
+        "claim_text": "In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings.",
+        "marked_source_passage": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test. A stepwise evaluation will identify the cause of bleeding in the majority of patients. Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients. <<<CLAIM>>>In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings.<<<END_CLAIM>>> If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent. Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography. Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops. All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding. Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation."
+      },
+      {
+        "claim_id": "cl_4baaea67e18a9b5cd674c00b",
+        "claim_text": "If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent.",
+        "marked_source_passage": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test. A stepwise evaluation will identify the cause of bleeding in the majority of patients. Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients. In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings. <<<CLAIM>>>If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent.<<<END_CLAIM>>> Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography. Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops. All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding. Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation."
+      },
+      {
+        "claim_id": "cl_d76168203936355237a02e3c",
+        "claim_text": "Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography.",
+        "marked_source_passage": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test. A stepwise evaluation will identify the cause of bleeding in the majority of patients. Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients. In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings. If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent. <<<CLAIM>>>Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography.<<<END_CLAIM>>> Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops. All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding. Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation."
+      },
+      {
+        "claim_id": "cl_50e30945a62b697621b6eaa5",
+        "claim_text": "Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops.",
+        "marked_source_passage": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test. A stepwise evaluation will identify the cause of bleeding in the majority of patients. Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients. In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings. If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent. Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography. <<<CLAIM>>>Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops.<<<END_CLAIM>>> All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding. Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation."
+      },
+      {
+        "claim_id": "cl_f1fb80adfd9300519bd9592c",
+        "claim_text": "All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding.",
+        "marked_source_passage": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test. A stepwise evaluation will identify the cause of bleeding in the majority of patients. Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients. In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings. If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent. Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography. Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops. <<<CLAIM>>>All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding.<<<END_CLAIM>>> Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation."
+      }
+    ],
+    "clinical_case": "In a 29-year-old woman the following parameters are found in the course of a routine blood test: Hb 11.5 g/dL, MCV 70 fl, MCH 28 pg, Ferritin 10 ng/mL, leukocytes 5,200/mm3, platelets 335,000/mm3.\nPhysical examination is normal.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Gynecological examination."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Fecal occult blood test."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Radiological study of the digestive tract."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemoglobin electrophoresis."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Cooms test."
+      }
+    ],
+    "question": "The most indicated examination in this situation is:"
+  },
+  "sanitized_error": null,
+  "started_at": "2026-11-29T16:17:25.432661+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "cached_content_token_count": 0,
+    "candidates_token_count": 913,
+    "prompt_token_count": 2573,
+    "total_token_count": 3486
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_6746ea2a693d911ae18f7cc0",
+        "options": [
+          {
+            "justification": "The claim discusses repeat endoscopic evaluation for recurrent gastrointestinal bleeding and does not mention gynecological examination.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim concerns repeat EGD and colonoscopy after recurrent bleeding rather than fecal occult blood testing.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim refers to repeat endoscopic procedures and not radiological digestive tract studies.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_4baaea67e18a9b5cd674c00b",
+        "options": [
+          {
+            "justification": "The claim discusses capsule endoscopy after negative EGD and colonoscopy, not gynecological evaluation.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim addresses capsule endoscopy for occult gastrointestinal bleeding rather than fecal occult blood testing.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim supports further evaluation of the digestive tract using capsule endoscopy after negative standard studies.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim does not mention hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_d76168203936355237a02e3c",
+        "options": [
+          {
+            "justification": "The claim discusses deep enteroscopy for small bowel lesions and not gynecological examination.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim concerns enteroscopy after imaging findings and not fecal occult blood testing.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim supports additional digestive tract investigation for suspected small bowel lesions.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim does not discuss hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_50e30945a62b697621b6eaa5",
+        "options": [
+          {
+            "justification": "The claim states that evaluation of a positive fecal occult blood test should begin with colonoscopy rather than gynecological examination.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim specifically discusses evaluation pathways for patients with positive fecal occult blood tests.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim states that asymptomatic patients with negative colonoscopy do not require further study unless anemia develops.",
+            "option_number": 3,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim does not mention hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_f1fb80adfd9300519bd9592c",
+        "options": [
+          {
+            "justification": "The claim states that premenopausal women with iron deficiency anemia unexplained by heavy menses should undergo evaluation for occult gastrointestinal bleeding, implying gynecological causes should be considered first.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim limits gastrointestinal evaluation in premenopausal women to cases where iron deficiency anemia cannot be explained by heavy menses.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim indicates gastrointestinal evaluation is reserved for premenopausal women whose anemia is not explained by heavy menses.",
+            "option_number": 3,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim does not discuss hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

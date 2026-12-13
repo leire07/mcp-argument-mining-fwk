@@ -1,0 +1,202 @@
+{
+  "batch_index": 5,
+  "call_id": "8e75d160cec0da23fb863cd2",
+  "completed_at": "2026-11-29T16:13:48.772515+00:00",
+  "cost": null,
+  "model": "gpt-5",
+  "pair_count": 8,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": [
+    {
+      "actions": {
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {},
+        "state_delta": {
+          "stance_output": {
+            "decisions": [
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_ab91157705632d9d208b50c3",
+                "options": [
+                  {
+                    "justification": "El texto describe el papel general de los estudios electrodiagnósticos en lesiones nerviosas perioperatorias sin mencionar neuropatía femoral.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "El texto describe el uso general de estudios electrodiagnósticos y no aporta criterios específicos sobre meralgia parestésica.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "La afirmación trata la localización y pronóstico de lesiones nerviosas en general sin referirse a neuropatía obturatriz.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "La afirmación menciona lesiones nerviosas perioperatorias de forma general y no apoya ni contradice neuropatía ciática.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_de9339807902aa30ed9af036",
+                "options": [
+                  {
+                    "justification": "La afirmación aborda medidas generales de rehabilitación y detección temprana sin identificar neuropatía femoral.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "El texto describe estrategias generales de rehabilitación y no contiene criterios diagnósticos sobre meralgia parestésica.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "La afirmación se refiere al manejo rehabilitador de lesiones nerviosas perioperatorias en general sin mencionar neuropatía obturatriz.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "El texto trata la detección y rehabilitación de lesiones nerviosas perioperatorias de manera general y no apoya ni excluye neuropatía ciática.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "author": "ijcai_stance_agent",
+      "content": {
+        "parts": [
+          {
+            "text": "{\"decisions\":[{\"claim_id\":\"cl_ab91157705632d9d208b50c3\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"El texto describe el papel general de los estudios electrodiagnósticos en lesiones nerviosas perioperatorias sin mencionar neuropatía femoral.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"El texto describe el uso general de estudios electrodiagnósticos y no aporta criterios específicos sobre meralgia parestésica.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"La afirmación trata la localización y pronóstico de lesiones nerviosas en general sin referirse a neuropatía obturatriz.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"La afirmación menciona lesiones nerviosas perioperatorias de forma general y no apoya ni contradice neuropatía ciática.\"}]},{\"claim_id\":\"cl_de9339807902aa30ed9af036\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"La afirmación aborda medidas generales de rehabilitación y detección temprana sin identificar neuropatía femoral.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"El texto describe estrategias generales de rehabilitación y no contiene criterios diagnósticos sobre meralgia parestésica.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"La afirmación se refiere al manejo rehabilitador de lesiones nerviosas perioperatorias en general sin mencionar neuropatía obturatriz.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"El texto trata la detección y rehabilitación de lesiones nerviosas perioperatorias de manera general y no apoya ni excluye neuropatía ciática.\"}]}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finish_reason": "STOP",
+      "id": "f807e90d-c1b9-4818-bbd8-7353b3717e12",
+      "invocation_id": "e-bd49e12c-7948-4467-919c-46b795f4eab9",
+      "model_version": "gpt-5",
+      "node_info": {
+        "path": "ijcai_stance_agent@1"
+      },
+      "partial": false,
+      "timestamp": 1795968823.8004699,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 394,
+        "prompt_token_count": 1319,
+        "total_token_count": 1713
+      }
+    }
+  ],
+  "rendered_request_sha256": "8442b4dc95dacd90ef1bf5698d00e9ea4c8ccad8f64b0c45f27a817e3913d3a7",
+  "request": {
+    "case_id": "467_92",
+    "claims": [
+      {
+        "claim_id": "cl_ab91157705632d9d208b50c3",
+        "claim_text": "Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning.",
+        "marked_source_passage": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. <<<CLAIM>>>Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning.<<<END_CLAIM>>> From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time."
+      },
+      {
+        "claim_id": "cl_de9339807902aa30ed9af036",
+        "claim_text": "From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.",
+        "marked_source_passage": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. <<<CLAIM>>>From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time.<<<END_CLAIM>>>"
+      }
+    ],
+    "clinical_case": "A woman presenting with difficulty walking after gynecologic surgery.\nShe has mild thigh pain and leg failure on support.\nOn examination she has weakness in hip flexion and knee extension, and dysesthesias in the anterior aspect of the thigh.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Femoral nerve neuropathy."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Meralgia paresthetica of the femoral cutaneous nerve."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Obturator nerve neuropathy."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Neuropathy of the sciatic nerve."
+      }
+    ],
+    "question": "What is the most probable diagnosis of suspicion:"
+  },
+  "sanitized_error": null,
+  "started_at": "2026-11-29T16:13:43.791006+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "cached_content_token_count": 0,
+    "candidates_token_count": 394,
+    "prompt_token_count": 1319,
+    "total_token_count": 1713
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_ab91157705632d9d208b50c3",
+        "options": [
+          {
+            "justification": "El texto describe el papel general de los estudios electrodiagnósticos en lesiones nerviosas perioperatorias sin mencionar neuropatía femoral.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "El texto describe el uso general de estudios electrodiagnósticos y no aporta criterios específicos sobre meralgia parestésica.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "La afirmación trata la localización y pronóstico de lesiones nerviosas en general sin referirse a neuropatía obturatriz.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "La afirmación menciona lesiones nerviosas perioperatorias de forma general y no apoya ni contradice neuropatía ciática.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_de9339807902aa30ed9af036",
+        "options": [
+          {
+            "justification": "La afirmación aborda medidas generales de rehabilitación y detección temprana sin identificar neuropatía femoral.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "El texto describe estrategias generales de rehabilitación y no contiene criterios diagnósticos sobre meralgia parestésica.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "La afirmación se refiere al manejo rehabilitador de lesiones nerviosas perioperatorias en general sin mencionar neuropatía obturatriz.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "El texto trata la detección y rehabilitación de lesiones nerviosas perioperatorias de manera general y no apoya ni excluye neuropatía ciática.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

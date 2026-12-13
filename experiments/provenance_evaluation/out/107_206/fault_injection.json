@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "results": [
+    {
+      "kind": "unit",
+      "fault": "C1_missing_source_artifact",
+      "target_proposition_id": "cp_cf8991edfd459fc03df207e8",
+      "target_span_id": "csp_2cb3a2b679768ed28aa7e9ca",
+      "target_evidence_id": null,
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "FAIL",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C1_invalid_span_id",
+      "target_proposition_id": "cp_cf8991edfd459fc03df207e8",
+      "target_span_id": "csp_2cb3a2b679768ed28aa7e9ca",
+      "target_evidence_id": null,
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "PASS",
+        "integrity": "FAIL",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C1_valid_wrong_span_id",
+      "target_proposition_id": "cp_cf8991edfd459fc03df207e8",
+      "target_span_id": "csp_2cb3a2b679768ed28aa7e9ca",
+      "target_evidence_id": null,
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "PASS",
+        "integrity": "FAIL",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C1_shifted_offsets",
+      "target_proposition_id": "cp_cf8991edfd459fc03df207e8",
+      "target_span_id": "csp_2cb3a2b679768ed28aa7e9ca",
+      "target_evidence_id": null,
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "FAIL",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C1_missing_clinical_case_id",
+      "target_proposition_id": "cp_cf8991edfd459fc03df207e8",
+      "target_span_id": "csp_2cb3a2b679768ed28aa7e9ca",
+      "target_evidence_id": null,
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "PASS",
+        "integrity": "FAIL",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C1_wrong_clinical_case_id",
+      "target_proposition_id": "cp_cf8991edfd459fc03df207e8",
+      "target_span_id": "csp_2cb3a2b679768ed28aa7e9ca",
+      "target_evidence_id": null,
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "FAIL",
+        "integrity": "FAIL",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C2_missing_evidence_id",
+      "target_proposition_id": "cl_4daa60b92aa491204a0accb5",
+      "target_span_id": "sp_ab31192727a63ff0cd5c5f4c",
+      "target_evidence_id": "ev_3051fc1824f709459acd49e0",
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "PASS",
+        "integrity": "FAIL",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C2_invalid_evidence_id",
+      "target_proposition_id": "cl_4daa60b92aa491204a0accb5",
+      "target_span_id": "sp_ab31192727a63ff0cd5c5f4c",
+      "target_evidence_id": "ev_3051fc1824f709459acd49e0",
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "PASS",
+        "integrity": "FAIL",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C2_valid_wrong_evidence_id",
+      "target_proposition_id": "cl_4daa60b92aa491204a0accb5",
+      "target_span_id": "sp_ab31192727a63ff0cd5c5f4c",
+      "target_evidence_id": "ev_3051fc1824f709459acd49e0",
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "PASS",
+        "integrity": "FAIL",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C2_shifted_offsets",
+      "target_proposition_id": "cl_4daa60b92aa491204a0accb5",
+      "target_span_id": "sp_ab31192727a63ff0cd5c5f4c",
+      "target_evidence_id": "ev_3051fc1824f709459acd49e0",
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "FAIL",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C2_missing_document_metadata",
+      "target_proposition_id": "cl_4daa60b92aa491204a0accb5",
+      "target_span_id": "sp_ab31192727a63ff0cd5c5f4c",
+      "target_evidence_id": "ev_3051fc1824f709459acd49e0",
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "FAIL",
+        "integrity": "FAIL",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C2_missing_retrieval_metadata",
+      "target_proposition_id": "cl_4daa60b92aa491204a0accb5",
+      "target_span_id": "sp_ab31192727a63ff0cd5c5f4c",
+      "target_evidence_id": "ev_3051fc1824f709459acd49e0",
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "FAIL",
+        "integrity": "FAIL",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C2_mismatched_passage_text",
+      "target_proposition_id": "cl_4daa60b92aa491204a0accb5",
+      "target_span_id": "sp_ab31192727a63ff0cd5c5f4c",
+      "target_evidence_id": "ev_3051fc1824f709459acd49e0",
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "FAIL",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "unit",
+      "fault": "C2_mismatched_retrieval_query",
+      "target_proposition_id": "cl_4daa60b92aa491204a0accb5",
+      "target_span_id": "sp_ab31192727a63ff0cd5c5f4c",
+      "target_evidence_id": "ev_3051fc1824f709459acd49e0",
+      "detected": true,
+      "baseline_status": {
+        "completeness": "PASS",
+        "integrity": "PASS",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "PASS"
+      },
+      "fault_status": {
+        "completeness": "PASS",
+        "integrity": "FAIL",
+        "textual_reconstruction": "PASS",
+        "complete_traceability": "FAIL"
+      }
+    },
+    {
+      "kind": "relation",
+      "fault": "REL_invalid_target_endpoint",
+      "target_relation_id": "rel_fbd983679e39e8b195241e02",
+      "detected": true,
+      "baseline_status": {
+        "relations_total": 72,
+        "relations_with_both_endpoints_traceable": 72
+      },
+      "fault_status": {
+        "relations_total": 72,
+        "relations_with_both_endpoints_traceable": 71
+      }
+    }
+  ]
+}

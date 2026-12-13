@@ -1,0 +1,394 @@
+{
+  "batch_index": 26,
+  "call_id": "fd4113521418390d96e15d8c",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 24,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_9d4a3e6bbe66b6544ef47916",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_523190a70e1691e61ed748ab",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_0d93cdb7e5105bc0afce559e",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_a2670ee8a5af631592a961f8",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_77a79b4b6c2618e73862899b",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_7b73640e648016d8ea315138",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "0a8c2d7fd7c62a2c597fb70d783cf085c9f354d63ea56757ba6e26d357bc3129",
+  "request": {
+    "case_id": "571_170",
+    "claims": [
+      {
+        "claim_id": "cl_9d4a3e6bbe66b6544ef47916",
+        "claim_text": "Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. <<<CLAIM>>>Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration.<<<END_CLAIM>>> In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred."
+      },
+      {
+        "claim_id": "cl_523190a70e1691e61ed748ab",
+        "claim_text": "In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. <<<CLAIM>>>In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued.<<<END_CLAIM>>> The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred."
+      },
+      {
+        "claim_id": "cl_0d93cdb7e5105bc0afce559e",
+        "claim_text": "The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. <<<CLAIM>>>The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH.<<<END_CLAIM>>> Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred."
+      },
+      {
+        "claim_id": "cl_a2670ee8a5af631592a961f8",
+        "claim_text": "Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. <<<CLAIM>>>Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic.<<<END_CLAIM>>> More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred."
+      },
+      {
+        "claim_id": "cl_77a79b4b6c2618e73862899b",
+        "claim_text": "More severe cases may be treated with higher doses of loop diuretics and hypertonic saline.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. <<<CLAIM>>>More severe cases may be treated with higher doses of loop diuretics and hypertonic saline.<<<END_CLAIM>>> There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred."
+      },
+      {
+        "claim_id": "cl_7b73640e648016d8ea315138",
+        "claim_text": "There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. <<<CLAIM>>>There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class.<<<END_CLAIM>>> In some, but not all, cases hyponatremia recurred."
+      }
+    ],
+    "clinical_case": "A 75-year-old woman on sertraline treatment who comes to the emergency department with confusional symptoms.\nThere is no evidence of edema and blood pressure is 130/70.\nThe blood test shows Na 126 mEq/l and K 4 mEq/l, natriuria is 45 mEq/l and diuretic intake has been ruled out.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- It is Addison's disease and corticosteroids should be administered immediately."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Administer hypertonic saline to restore natremia as soon as possible."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Indicate water restriction and if natremia does not rise, switch to slow infusion of saline."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Request brain MRI, since it is probably diabetes insipidus."
+      }
+    ],
+    "question": "Which of the following is the most correct approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 121,
+    "prompt_token_count": 1161,
+    "total_token_count": 1282
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_9d4a3e6bbe66b6544ef47916",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_523190a70e1691e61ed748ab",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_0d93cdb7e5105bc0afce559e",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_a2670ee8a5af631592a961f8",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_77a79b4b6c2618e73862899b",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_7b73640e648016d8ea315138",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          }
+        ]
+      }
+    ]
+  }
+}

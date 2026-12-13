@@ -1,0 +1,427 @@
+{
+  "batch_index": 34,
+  "call_id": "62d8b540247aec776261825a",
+  "completed_at": "2026-11-29T16:17:41.437497+00:00",
+  "cost": null,
+  "model": "gpt-5",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": [
+    {
+      "actions": {
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {},
+        "state_delta": {
+          "stance_output": {
+            "decisions": [
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_9aabc80929dc524012bd77bd",
+                "options": [
+                  {
+                    "justification": "The claim discusses evaluation after a positive fecal occult blood test, not gynecologic examination in this patient.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim states that a positive fecal occult blood test warrants further evaluation rather than dismissal.",
+                    "option_number": 2,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim does not discuss radiologic digestive tract studies.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_03c5f67922f5bdfb41de9966",
+                "options": [
+                  {
+                    "justification": "The claim describes consequences of iron deficiency but does not address gynecologic examination.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss fecal occult blood testing.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss radiologic digestive tract studies.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_9b10d35f43cd4681c520d36d",
+                "options": [
+                  {
+                    "justification": "The claim states that menstrual blood loss and pregnancy are the most common causes of iron deficiency anemia in premenopausal women.",
+                    "option_number": 1,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim identifies gynecologic causes as the most common causes in premenopausal women rather than gastrointestinal causes.",
+                    "option_number": 2,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim emphasizes menstrual blood loss and pregnancy rather than digestive tract pathology in premenopausal women.",
+                    "option_number": 3,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim does not discuss hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_7e75871ab66eeff55755b3c5",
+                "options": [
+                  {
+                    "justification": "The claim concerns men and postmenopausal women, not this premenopausal woman.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim concerns gastrointestinal blood loss in men and postmenopausal women rather than this patient's population.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim concerns digestive causes in a different population and does not specifically support radiologic studies here.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_8a3805dc108737b8c5a80d51",
+                "options": [
+                  {
+                    "justification": "The claim addresses laboratory diagnosis of iron deficiency but not gynecologic examination.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim discusses hemoglobin and ferritin testing rather than fecal occult blood testing.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss digestive tract imaging.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss hemoglobin electrophoresis.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not discuss Coombs testing.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "author": "ijcai_stance_agent",
+      "content": {
+        "parts": [
+          {
+            "text": "{\"decisions\":[{\"claim_id\":\"cl_9aabc80929dc524012bd77bd\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses evaluation after a positive fecal occult blood test, not gynecologic examination in this patient.\"},{\"option_number\":2,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that a positive fecal occult blood test warrants further evaluation rather than dismissal.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss radiologic digestive tract studies.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not mention hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not mention Coombs testing.\"}]},{\"claim_id\":\"cl_03c5f67922f5bdfb41de9966\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim describes consequences of iron deficiency but does not address gynecologic examination.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss fecal occult blood testing.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss radiologic digestive tract studies.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss Coombs testing.\"}]},{\"claim_id\":\"cl_9b10d35f43cd4681c520d36d\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that menstrual blood loss and pregnancy are the most common causes of iron deficiency anemia in premenopausal women.\"},{\"option_number\":2,\"stance\":\"ATTACK\",\"justification\":\"The claim identifies gynecologic causes as the most common causes in premenopausal women rather than gastrointestinal causes.\"},{\"option_number\":3,\"stance\":\"ATTACK\",\"justification\":\"The claim emphasizes menstrual blood loss and pregnancy rather than digestive tract pathology in premenopausal women.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss Coombs testing.\"}]},{\"claim_id\":\"cl_7e75871ab66eeff55755b3c5\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim concerns men and postmenopausal women, not this premenopausal woman.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim concerns gastrointestinal blood loss in men and postmenopausal women rather than this patient's population.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim concerns digestive causes in a different population and does not specifically support radiologic studies here.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss Coombs testing.\"}]},{\"claim_id\":\"cl_8a3805dc108737b8c5a80d51\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim addresses laboratory diagnosis of iron deficiency but not gynecologic examination.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim discusses hemoglobin and ferritin testing rather than fecal occult blood testing.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss digestive tract imaging.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss hemoglobin electrophoresis.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The claim does not discuss Coombs testing.\"}]}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finish_reason": "STOP",
+      "id": "7e63355e-3936-4a7d-8bee-15fe87f9c5d7",
+      "invocation_id": "e-bda73250-00a1-40cb-9276-3f236e0b5467",
+      "model_version": "gpt-5",
+      "node_info": {
+        "path": "ijcai_stance_agent@1"
+      },
+      "partial": false,
+      "timestamp": 1795969053.8275032,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 859,
+        "prompt_token_count": 2712,
+        "total_token_count": 3571
+      }
+    }
+  ],
+  "rendered_request_sha256": "69d4d35284c366d2143a44a418237d33757a9aa439e6e0009b2fdc534fd08215",
+  "request": {
+    "case_id": "233_104",
+    "claims": [
+      {
+        "claim_id": "cl_9aabc80929dc524012bd77bd",
+        "claim_text": "Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation.",
+        "marked_source_passage": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test. A stepwise evaluation will identify the cause of bleeding in the majority of patients. Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients. In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings. If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent. Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography. Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops. All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding. <<<CLAIM>>>Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation.<<<END_CLAIM>>>"
+      },
+      {
+        "claim_id": "cl_03c5f67922f5bdfb41de9966",
+        "claim_text": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection.",
+        "marked_source_passage": "<<<CLAIM>>>Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection.<<<END_CLAIM>>> In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      },
+      {
+        "claim_id": "cl_9b10d35f43cd4681c520d36d",
+        "claim_text": "In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy.",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. <<<CLAIM>>>In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy.<<<END_CLAIM>>> In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      },
+      {
+        "claim_id": "cl_7e75871ab66eeff55755b3c5",
+        "claim_text": "In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption.",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. <<<CLAIM>>>In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption.<<<END_CLAIM>>> Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency. However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      },
+      {
+        "claim_id": "cl_8a3805dc108737b8c5a80d51",
+        "claim_text": "Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency.",
+        "marked_source_passage": "Iron deficiency is the world's most common nutritional deficiency and is associated with developmental delay, impaired behavior, diminished intellectual performance, and decreased resistance to infection. In premenopausal women, the most common causes of iron deficiency anemia are menstrual blood loss and pregnancy. In men and postmenopausal women, the most common causes of iron deficiency anemia are gastrointestinal blood loss and malabsorption. <<<CLAIM>>>Hemoglobin concentration can be used to screen for iron deficiency, whereas serum ferritin concentration can be used to confirm iron deficiency.<<<END_CLAIM>>> However, the serum ferritin concentration may be elevated in patients with infectious, inflammatory, and neoplastic conditions. Other tests may be needed, such as erythrocyte zinc protoporphyrin concentration, transferrin concentration, serum iron concentration, and transferrin saturation. The cause of iron deficiency must be identified. If the patient is male, postmenopausal female, or has risk factors for blood loss, then the patient should be evaluated for sources of blood loss, especially gastrointestinal (eg, colon cancer). Several studies have examined the relationship between iron deficiency and hair loss. Almost all have addressed women exclusively and have focused on noncicatricial hair loss. Some suggest that iron deficiency may be related to alopecia areata, androgenetic alopecia, telogen effluvium, and diffuse hair loss, while others do not. Currently, there is insufficient evidence to recommend universal screening for iron deficiency in patients with hair loss. In addition, there is insufficient evidence to recommend giving iron supplementation therapy to patients with hair loss and iron deficiency in the absence of iron deficiency anemia. The decision to do either should"
+      }
+    ],
+    "clinical_case": "In a 29-year-old woman the following parameters are found in the course of a routine blood test: Hb 11.5 g/dL, MCV 70 fl, MCH 28 pg, Ferritin 10 ng/mL, leukocytes 5,200/mm3, platelets 335,000/mm3.\nPhysical examination is normal.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Gynecological examination."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Fecal occult blood test."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Radiological study of the digestive tract."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemoglobin electrophoresis."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Cooms test."
+      }
+    ],
+    "question": "The most indicated examination in this situation is:"
+  },
+  "sanitized_error": null,
+  "started_at": "2026-11-29T16:17:33.820457+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "cached_content_token_count": 0,
+    "candidates_token_count": 859,
+    "prompt_token_count": 2712,
+    "total_token_count": 3571
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_9aabc80929dc524012bd77bd",
+        "options": [
+          {
+            "justification": "The claim discusses evaluation after a positive fecal occult blood test, not gynecologic examination in this patient.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim states that a positive fecal occult blood test warrants further evaluation rather than dismissal.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim does not discuss radiologic digestive tract studies.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_03c5f67922f5bdfb41de9966",
+        "options": [
+          {
+            "justification": "The claim describes consequences of iron deficiency but does not address gynecologic examination.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss fecal occult blood testing.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss radiologic digestive tract studies.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_9b10d35f43cd4681c520d36d",
+        "options": [
+          {
+            "justification": "The claim states that menstrual blood loss and pregnancy are the most common causes of iron deficiency anemia in premenopausal women.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim identifies gynecologic causes as the most common causes in premenopausal women rather than gastrointestinal causes.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim emphasizes menstrual blood loss and pregnancy rather than digestive tract pathology in premenopausal women.",
+            "option_number": 3,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim does not discuss hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_7e75871ab66eeff55755b3c5",
+        "options": [
+          {
+            "justification": "The claim concerns men and postmenopausal women, not this premenopausal woman.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim concerns gastrointestinal blood loss in men and postmenopausal women rather than this patient's population.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim concerns digestive causes in a different population and does not specifically support radiologic studies here.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_8a3805dc108737b8c5a80d51",
+        "options": [
+          {
+            "justification": "The claim addresses laboratory diagnosis of iron deficiency but not gynecologic examination.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim discusses hemoglobin and ferritin testing rather than fecal occult blood testing.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss digestive tract imaging.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss hemoglobin electrophoresis.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not discuss Coombs testing.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "batch_index": 9,
+  "call_id": "61f9257fc0833c58f11f6ee4",
+  "completed_at": "2026-11-29T16:19:56.164781+00:00",
+  "cost": null,
+  "model": "gpt-5",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": [
+    {
+      "actions": {
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {},
+        "state_delta": {
+          "stance_output": {
+            "decisions": [
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_ce06c273bc4225792c6fda48",
+                "options": [
+                  {
+                    "justification": "The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Toxoplasma gondii.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Trypanosoma brucei.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Leishmania donovani.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Giardia lamblia.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement describes pathogenic mechanisms of the cardiomyopathy associated with Chagas disease caused by T. cruzi.",
+                    "option_number": 5,
+                    "stance": "SUPPORT"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_331664dfa030b9ffcf582ec3",
+                "options": [
+                  {
+                    "justification": "The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Toxoplasma gondii.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Trypanosoma brucei.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Leishmania donovani.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Giardia lamblia.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement describes mega syndromes as manifestations of the infection discussed as Chagas disease caused by T. cruzi.",
+                    "option_number": 5,
+                    "stance": "SUPPORT"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_355b16d851d2c492158617f0",
+                "options": [
+                  {
+                    "justification": "The statement only says diagnosis and treatment are under investigation and does not mention Toxoplasma gondii.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement only says diagnosis and treatment are under investigation and does not mention Trypanosoma brucei.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement only says diagnosis and treatment are under investigation and does not mention Leishmania donovani.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement only says diagnosis and treatment are under investigation and does not mention Giardia lamblia.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement is a general remark about investigation of the infection and does not provide a reason to choose a specific etiologic agent.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_1f00e5cc641d0f00767b312e",
+                "options": [
+                  {
+                    "justification": "The statement concerns diagnostic techniques for chronic infection and does not mention Toxoplasma gondii.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement concerns diagnostic techniques for chronic infection and does not mention Trypanosoma brucei.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement concerns diagnostic techniques for chronic infection and does not mention Leishmania donovani.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement concerns diagnostic techniques for chronic infection and does not mention Giardia lamblia.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement discusses improved diagnosis of chronic infection but does not provide a reason to select a specific organism.",
+                    "option_number": 5,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_ee24096e6bfb5c8b0647cd5a",
+                "options": [
+                  {
+                    "justification": "The statement concerns exacerbations in immunosuppressed patients and does not mention Toxoplasma gondii.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement concerns exacerbations in immunosuppressed patients and does not mention Trypanosoma brucei.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement concerns exacerbations in immunosuppressed patients and does not mention Leishmania donovani.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement concerns exacerbations in immunosuppressed patients and does not mention Giardia lamblia.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement specifically refers to exacerbations of T. cruzi infection in certain patients.",
+                    "option_number": 5,
+                    "stance": "SUPPORT"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "author": "ijcai_stance_agent",
+      "content": {
+        "parts": [
+          {
+            "text": "{\"decisions\":[{\"claim_id\":\"cl_ce06c273bc4225792c6fda48\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Toxoplasma gondii.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Trypanosoma brucei.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Leishmania donovani.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Giardia lamblia.\"},{\"option_number\":5,\"stance\":\"SUPPORT\",\"justification\":\"The statement describes pathogenic mechanisms of the cardiomyopathy associated with Chagas disease caused by T. cruzi.\"}]},{\"claim_id\":\"cl_331664dfa030b9ffcf582ec3\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Toxoplasma gondii.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Trypanosoma brucei.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Leishmania donovani.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Giardia lamblia.\"},{\"option_number\":5,\"stance\":\"SUPPORT\",\"justification\":\"The statement describes mega syndromes as manifestations of the infection discussed as Chagas disease caused by T. cruzi.\"}]},{\"claim_id\":\"cl_355b16d851d2c492158617f0\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The statement only says diagnosis and treatment are under investigation and does not mention Toxoplasma gondii.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The statement only says diagnosis and treatment are under investigation and does not mention Trypanosoma brucei.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The statement only says diagnosis and treatment are under investigation and does not mention Leishmania donovani.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The statement only says diagnosis and treatment are under investigation and does not mention Giardia lamblia.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The statement is a general remark about investigation of the infection and does not provide a reason to choose a specific etiologic agent.\"}]},{\"claim_id\":\"cl_1f00e5cc641d0f00767b312e\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The statement concerns diagnostic techniques for chronic infection and does not mention Toxoplasma gondii.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The statement concerns diagnostic techniques for chronic infection and does not mention Trypanosoma brucei.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The statement concerns diagnostic techniques for chronic infection and does not mention Leishmania donovani.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The statement concerns diagnostic techniques for chronic infection and does not mention Giardia lamblia.\"},{\"option_number\":5,\"stance\":\"NONE\",\"justification\":\"The statement discusses improved diagnosis of chronic infection but does not provide a reason to select a specific organism.\"}]},{\"claim_id\":\"cl_ee24096e6bfb5c8b0647cd5a\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The statement concerns exacerbations in immunosuppressed patients and does not mention Toxoplasma gondii.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The statement concerns exacerbations in immunosuppressed patients and does not mention Trypanosoma brucei.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The statement concerns exacerbations in immunosuppressed patients and does not mention Leishmania donovani.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The statement concerns exacerbations in immunosuppressed patients and does not mention Giardia lamblia.\"},{\"option_number\":5,\"stance\":\"SUPPORT\",\"justification\":\"The statement specifically refers to exacerbations of T. cruzi infection in certain patients.\"}]}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finish_reason": "STOP",
+      "id": "2a8dd7da-2109-4a60-8d29-05834affa632",
+      "invocation_id": "e-2500acb9-2d34-4bbe-b36c-44aa3c94d4f5",
+      "model_version": "gpt-5",
+      "node_info": {
+        "path": "ijcai_stance_agent@1"
+      },
+      "partial": false,
+      "timestamp": 1795969188.7810657,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 1081,
+        "prompt_token_count": 2686,
+        "thoughts_token_count": 64,
+        "total_token_count": 3767
+      }
+    }
+  ],
+  "rendered_request_sha256": "57ea2231610633f72ab45ad7a0b19229cd4b90661f63a349ab9a49dc21cfa753",
+  "request": {
+    "case_id": "121_114",
+    "claims": [
+      {
+        "claim_id": "cl_ce06c273bc4225792c6fda48",
+        "claim_text": "Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy.",
+        "marked_source_passage": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. <<<CLAIM>>>Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy.<<<END_CLAIM>>> The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS."
+      },
+      {
+        "claim_id": "cl_331664dfa030b9ffcf582ec3",
+        "claim_text": "The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations.",
+        "marked_source_passage": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. <<<CLAIM>>>The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations.<<<END_CLAIM>>> The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS."
+      },
+      {
+        "claim_id": "cl_355b16d851d2c492158617f0",
+        "claim_text": "The diagnosis and treatment of this infection are active areas of investigation.",
+        "marked_source_passage": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. <<<CLAIM>>>The diagnosis and treatment of this infection are active areas of investigation.<<<END_CLAIM>>> New serological and molecular biological techniques have improved the diagnosis of chronic infection. Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS."
+      },
+      {
+        "claim_id": "cl_1f00e5cc641d0f00767b312e",
+        "claim_text": "New serological and molecular biological techniques have improved the diagnosis of chronic infection.",
+        "marked_source_passage": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. <<<CLAIM>>>New serological and molecular biological techniques have improved the diagnosis of chronic infection.<<<END_CLAIM>>> Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS."
+      },
+      {
+        "claim_id": "cl_ee24096e6bfb5c8b0647cd5a",
+        "claim_text": "Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.",
+        "marked_source_passage": "Chagas' disease, caused by Trypanosoma cruzi, is an important cause of morbidity in many countries in Latin America. The important modes of transmission are by the bite of the reduviid bug and blood transfusion. The organism exists in three morphological forms: trypomastigotes, amastigotes, and epimastigotes. The mechanism of transformation and differentiation is currently being explored, and signal transduction pathways of the parasites may be involved in this process. Parasite adherence to and invasion of host cells is a complex process involving complement, phospholipase, penetrin, neuraminidase, and hemolysin. Two clinical forms of the disease are recognized, acute and chronic. During the acute stage pathological damage is related to the presence of the parasite, whereas in the chronic stage few parasites are found. In recent years the roles of tumor necrosis factor, gamma interferon, and the interleukins in the pathogenesis of this infection have been reported. The common manifestations of chronic cardiomyopathy are arrhythmias and thromboembolic events. Autoimmune, neurogenic, and microvascular factors may be important in the pathogenesis of the cardiomyopathy. The gastrointestinal tract is another important target, and \"mega syndromes\" are common manifestations. The diagnosis and treatment of this infection are active areas of investigation. New serological and molecular biological techniques have improved the diagnosis of chronic infection. <<<CLAIM>>>Exacerbations of T. cruzi infection have been reported for patients receiving immuno-suppressive therapy and for those with AIDS.<<<END_CLAIM>>>"
+      }
+    ],
+    "clinical_case": "47-year-old woman.\nNative of Cochabamba (Bolivia), she has been living in Spain for 8 years.\nIn mid 2009 she began to experience palpitations, dyspnea and progressive edema in the lower extremities.\nShe was diagnosed with heart failure secondary to cardiomyopathy due to Chagas disease.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Toxoplasma gondii."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Trypanosoma brucei."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Lehismania donovani."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Giardia lamblia."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Trypanosoma cruzi."
+      }
+    ],
+    "question": "What is the etiological agent of this disease endemic in several Latin American countries?"
+  },
+  "sanitized_error": null,
+  "started_at": "2026-11-29T16:19:48.774025+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "cached_content_token_count": 0,
+    "candidates_token_count": 1081,
+    "prompt_token_count": 2686,
+    "thoughts_token_count": 64,
+    "total_token_count": 3767
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_ce06c273bc4225792c6fda48",
+        "options": [
+          {
+            "justification": "The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Toxoplasma gondii.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Trypanosoma brucei.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Leishmania donovani.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement discusses cardiomyopathy pathogenesis in Chagas disease and does not mention Giardia lamblia.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement describes pathogenic mechanisms of the cardiomyopathy associated with Chagas disease caused by T. cruzi.",
+            "option_number": 5,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_331664dfa030b9ffcf582ec3",
+        "options": [
+          {
+            "justification": "The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Toxoplasma gondii.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Trypanosoma brucei.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Leishmania donovani.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement concerns gastrointestinal manifestations of Chagas disease and does not mention Giardia lamblia.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement describes mega syndromes as manifestations of the infection discussed as Chagas disease caused by T. cruzi.",
+            "option_number": 5,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_355b16d851d2c492158617f0",
+        "options": [
+          {
+            "justification": "The statement only says diagnosis and treatment are under investigation and does not mention Toxoplasma gondii.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement only says diagnosis and treatment are under investigation and does not mention Trypanosoma brucei.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement only says diagnosis and treatment are under investigation and does not mention Leishmania donovani.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement only says diagnosis and treatment are under investigation and does not mention Giardia lamblia.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement is a general remark about investigation of the infection and does not provide a reason to choose a specific etiologic agent.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_1f00e5cc641d0f00767b312e",
+        "options": [
+          {
+            "justification": "The statement concerns diagnostic techniques for chronic infection and does not mention Toxoplasma gondii.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement concerns diagnostic techniques for chronic infection and does not mention Trypanosoma brucei.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement concerns diagnostic techniques for chronic infection and does not mention Leishmania donovani.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement concerns diagnostic techniques for chronic infection and does not mention Giardia lamblia.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement discusses improved diagnosis of chronic infection but does not provide a reason to select a specific organism.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_ee24096e6bfb5c8b0647cd5a",
+        "options": [
+          {
+            "justification": "The statement concerns exacerbations in immunosuppressed patients and does not mention Toxoplasma gondii.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement concerns exacerbations in immunosuppressed patients and does not mention Trypanosoma brucei.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement concerns exacerbations in immunosuppressed patients and does not mention Leishmania donovani.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement concerns exacerbations in immunosuppressed patients and does not mention Giardia lamblia.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement specifically refers to exacerbations of T. cruzi infection in certain patients.",
+            "option_number": 5,
+            "stance": "SUPPORT"
+          }
+        ]
+      }
+    ]
+  }
+}

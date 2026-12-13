@@ -1,0 +1,166 @@
+{
+  "batch_index": 30,
+  "call_id": "b48d21f24be80b9f01edc851",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 8,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_ab16409d55cc57f9b2ffaea9",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_7b1fabcecd38782b766c2036",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "b017a7ed17383c8a6785c26974702583e90794b12c641a4e97248abe66e36037",
+  "request": {
+    "case_id": "571_170",
+    "claims": [
+      {
+        "claim_id": "cl_ab16409d55cc57f9b2ffaea9",
+        "claim_text": "Mean +/- SD time to development of hyponatremia was 9.3 +/- 4.7 days (median, 9 days; range, 1-14 days; n = 8).",
+        "marked_source_passage": "Hyponatremia developed in 9 (12%) of the 75 patients after initiation of paroxetine treatment. <<<CLAIM>>>Mean +/- SD time to development of hyponatremia was 9.3 +/- 4.7 days (median, 9 days; range, 1-14 days; n = 8).<<<END_CLAIM>>> In the multivariate regression, lower body mass index and lower baseline plasma sodium level (<138 mEq/L) were significant risk factors for the development of hyponatremia in these patients."
+      },
+      {
+        "claim_id": "cl_7b1fabcecd38782b766c2036",
+        "claim_text": "In the multivariate regression, lower body mass index and lower baseline plasma sodium level (<138 mEq/L) were significant risk factors for the development of hyponatremia in these patients.",
+        "marked_source_passage": "Hyponatremia developed in 9 (12%) of the 75 patients after initiation of paroxetine treatment. Mean +/- SD time to development of hyponatremia was 9.3 +/- 4.7 days (median, 9 days; range, 1-14 days; n = 8). <<<CLAIM>>>In the multivariate regression, lower body mass index and lower baseline plasma sodium level (<138 mEq/L) were significant risk factors for the development of hyponatremia in these patients.<<<END_CLAIM>>>"
+      }
+    ],
+    "clinical_case": "A 75-year-old woman on sertraline treatment who comes to the emergency department with confusional symptoms.\nThere is no evidence of edema and blood pressure is 130/70.\nThe blood test shows Na 126 mEq/l and K 4 mEq/l, natriuria is 45 mEq/l and diuretic intake has been ruled out.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- It is Addison's disease and corticosteroids should be administered immediately."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Administer hypertonic saline to restore natremia as soon as possible."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Indicate water restriction and if natremia does not rise, switch to slow infusion of saline."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Request brain MRI, since it is probably diabetes insipidus."
+      }
+    ],
+    "question": "Which of the following is the most correct approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 41,
+    "prompt_token_count": 272,
+    "total_token_count": 313
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_ab16409d55cc57f9b2ffaea9",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_7b1fabcecd38782b766c2036",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

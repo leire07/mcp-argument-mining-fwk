@@ -1,0 +1,391 @@
+{
+  "batch_index": 33,
+  "call_id": "501facff373b6a97504aeffe",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_6746ea2a693d911ae18f7cc0",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_4baaea67e18a9b5cd674c00b",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_d76168203936355237a02e3c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_50e30945a62b697621b6eaa5",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_f1fb80adfd9300519bd9592c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "336a5cd957c990ac1a679021def4e1fbd16472b8feb9a9aa64d11edf34dc40a7",
+  "request": {
+    "case_id": "233_104",
+    "claims": [
+      {
+        "claim_id": "cl_6746ea2a693d911ae18f7cc0",
+        "claim_text": "In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings.",
+        "marked_source_passage": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test. A stepwise evaluation will identify the cause of bleeding in the majority of patients. Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients. <<<CLAIM>>>In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings.<<<END_CLAIM>>> If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent. Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography. Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops. All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding. Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation."
+      },
+      {
+        "claim_id": "cl_4baaea67e18a9b5cd674c00b",
+        "claim_text": "If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent.",
+        "marked_source_passage": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test. A stepwise evaluation will identify the cause of bleeding in the majority of patients. Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients. In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings. <<<CLAIM>>>If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent.<<<END_CLAIM>>> Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography. Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops. All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding. Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation."
+      },
+      {
+        "claim_id": "cl_d76168203936355237a02e3c",
+        "claim_text": "Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography.",
+        "marked_source_passage": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test. A stepwise evaluation will identify the cause of bleeding in the majority of patients. Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients. In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings. If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent. <<<CLAIM>>>Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography.<<<END_CLAIM>>> Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops. All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding. Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation."
+      },
+      {
+        "claim_id": "cl_50e30945a62b697621b6eaa5",
+        "claim_text": "Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops.",
+        "marked_source_passage": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test. A stepwise evaluation will identify the cause of bleeding in the majority of patients. Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients. In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings. If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent. Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography. <<<CLAIM>>>Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops.<<<END_CLAIM>>> All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding. Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation."
+      },
+      {
+        "claim_id": "cl_f1fb80adfd9300519bd9592c",
+        "claim_text": "All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding.",
+        "marked_source_passage": "Occult gastrointestinal bleeding is defined as gastrointestinal bleeding that is not visible to the patient or physician, resulting in either a positive fecal occult blood test, or iron deficiency anemia with or without a positive fecal occult blood test. A stepwise evaluation will identify the cause of bleeding in the majority of patients. Esophagogastroduodenoscopy (EGD) and colonoscopy will find the bleeding source in 48 to 71 percent of patients. In patients with recurrent bleeding, repeat EGD and colonoscopy may find missed lesions in 35 percent of those who had negative initial findings. If a cause is not found after EGD and colonoscopy have been performed, capsule endoscopy has a diagnostic yield of 61 to 74 percent. Deep enteroscopy reaches into the mid and distal small bowel to further investigate and treat lesions found during capsule endoscopy or computed tomographic enterography. Evaluation of a patient who has a positive fecal occult blood test without iron deficiency anemia should begin with colonoscopy; asymptomatic patients whose colonoscopic findings are negative do not require further study unless anemia develops. <<<CLAIM>>>All men and postmenopausal women with iron deficiency anemia, and premenopausal women who have iron deficiency anemia that cannot be explained by heavy menses, should be evaluated for occult gastrointestinal bleeding.<<<END_CLAIM>>> Physicians should not attribute a positive fecal occult blood test to low-dose aspirin or anticoagulant medications without further evaluation."
+      }
+    ],
+    "clinical_case": "In a 29-year-old woman the following parameters are found in the course of a routine blood test: Hb 11.5 g/dL, MCV 70 fl, MCH 28 pg, Ferritin 10 ng/mL, leukocytes 5,200/mm3, platelets 335,000/mm3.\nPhysical examination is normal.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Gynecological examination."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Fecal occult blood test."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Radiological study of the digestive tract."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemoglobin electrophoresis."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Cooms test."
+      }
+    ],
+    "question": "The most indicated examination in this situation is:"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 126,
+    "prompt_token_count": 1311,
+    "total_token_count": 1437
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_6746ea2a693d911ae18f7cc0",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_4baaea67e18a9b5cd674c00b",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_d76168203936355237a02e3c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_50e30945a62b697621b6eaa5",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_f1fb80adfd9300519bd9592c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "batch_index": 41,
+  "call_id": "cf64500212e6d802c7c7dc56",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_ea5f2b25ba71171ab148cfc9",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_1ab223b897daee28c7b452fe",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_d262c18c8ca526cb76298da5",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_4b4241ebc3530297c3354463",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_8ed85134d82fb920e21d8ee8",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "a652353b504c629531fdd186ede8e147b22e9ec5cbaef11ad023387fe6942849",
+  "request": {
+    "case_id": "233_104",
+    "claims": [
+      {
+        "claim_id": "cl_ea5f2b25ba71171ab148cfc9",
+        "claim_text": "Specific patient groups such as premenopausal women, patients with low-normal ferritin and iron-deficient patients without anaemia may need an individualized approach.",
+        "marked_source_passage": "Iron deficiency anaemia (IDA) is the most common form of anaemia worldwide. In men and postmenopausal women the commonest cause of IDA is blood loss from lesions in the gastrointestinal tract, making it a common cause of referral to gastroenterologists. Causes of IDA relate either to blood loss or iron malabsorption. After confirmation with laboratory tests, gastrointestinal evaluation is almost always indicated to exclude gastrointestinal malignancy. <<<CLAIM>>>Specific patient groups such as premenopausal women, patients with low-normal ferritin and iron-deficient patients without anaemia may need an individualized approach.<<<END_CLAIM>>> A small proportion of patients have recurrent or persistent IDA despite negative standard endoscopies. These patients with obscure gastrointestinal bleeding usually require evaluation of the small bowel with capsule endoscopy or double balloon enteroscopy. Treatment should involve prompt iron replacement plus diagnostic steps directed towards correcting the underlying cause of IDA. Oral iron replacement is cheap and effective, but parenteral (intravenous) therapy may be required due to intolerance, noncompliance or treatment failure with oral therapy."
+      },
+      {
+        "claim_id": "cl_1ab223b897daee28c7b452fe",
+        "claim_text": "A small proportion of patients have recurrent or persistent IDA despite negative standard endoscopies.",
+        "marked_source_passage": "Iron deficiency anaemia (IDA) is the most common form of anaemia worldwide. In men and postmenopausal women the commonest cause of IDA is blood loss from lesions in the gastrointestinal tract, making it a common cause of referral to gastroenterologists. Causes of IDA relate either to blood loss or iron malabsorption. After confirmation with laboratory tests, gastrointestinal evaluation is almost always indicated to exclude gastrointestinal malignancy. Specific patient groups such as premenopausal women, patients with low-normal ferritin and iron-deficient patients without anaemia may need an individualized approach. <<<CLAIM>>>A small proportion of patients have recurrent or persistent IDA despite negative standard endoscopies.<<<END_CLAIM>>> These patients with obscure gastrointestinal bleeding usually require evaluation of the small bowel with capsule endoscopy or double balloon enteroscopy. Treatment should involve prompt iron replacement plus diagnostic steps directed towards correcting the underlying cause of IDA. Oral iron replacement is cheap and effective, but parenteral (intravenous) therapy may be required due to intolerance, noncompliance or treatment failure with oral therapy."
+      },
+      {
+        "claim_id": "cl_d262c18c8ca526cb76298da5",
+        "claim_text": "These patients with obscure gastrointestinal bleeding usually require evaluation of the small bowel with capsule endoscopy or double balloon enteroscopy.",
+        "marked_source_passage": "Iron deficiency anaemia (IDA) is the most common form of anaemia worldwide. In men and postmenopausal women the commonest cause of IDA is blood loss from lesions in the gastrointestinal tract, making it a common cause of referral to gastroenterologists. Causes of IDA relate either to blood loss or iron malabsorption. After confirmation with laboratory tests, gastrointestinal evaluation is almost always indicated to exclude gastrointestinal malignancy. Specific patient groups such as premenopausal women, patients with low-normal ferritin and iron-deficient patients without anaemia may need an individualized approach. A small proportion of patients have recurrent or persistent IDA despite negative standard endoscopies. <<<CLAIM>>>These patients with obscure gastrointestinal bleeding usually require evaluation of the small bowel with capsule endoscopy or double balloon enteroscopy.<<<END_CLAIM>>> Treatment should involve prompt iron replacement plus diagnostic steps directed towards correcting the underlying cause of IDA. Oral iron replacement is cheap and effective, but parenteral (intravenous) therapy may be required due to intolerance, noncompliance or treatment failure with oral therapy."
+      },
+      {
+        "claim_id": "cl_4b4241ebc3530297c3354463",
+        "claim_text": "Treatment should involve prompt iron replacement plus diagnostic steps directed towards correcting the underlying cause of IDA.",
+        "marked_source_passage": "Iron deficiency anaemia (IDA) is the most common form of anaemia worldwide. In men and postmenopausal women the commonest cause of IDA is blood loss from lesions in the gastrointestinal tract, making it a common cause of referral to gastroenterologists. Causes of IDA relate either to blood loss or iron malabsorption. After confirmation with laboratory tests, gastrointestinal evaluation is almost always indicated to exclude gastrointestinal malignancy. Specific patient groups such as premenopausal women, patients with low-normal ferritin and iron-deficient patients without anaemia may need an individualized approach. A small proportion of patients have recurrent or persistent IDA despite negative standard endoscopies. These patients with obscure gastrointestinal bleeding usually require evaluation of the small bowel with capsule endoscopy or double balloon enteroscopy. <<<CLAIM>>>Treatment should involve prompt iron replacement plus diagnostic steps directed towards correcting the underlying cause of IDA.<<<END_CLAIM>>> Oral iron replacement is cheap and effective, but parenteral (intravenous) therapy may be required due to intolerance, noncompliance or treatment failure with oral therapy."
+      },
+      {
+        "claim_id": "cl_8ed85134d82fb920e21d8ee8",
+        "claim_text": "Oral iron replacement is cheap and effective, but parenteral (intravenous) therapy may be required due to intolerance, noncompliance or treatment failure with oral therapy.",
+        "marked_source_passage": "Iron deficiency anaemia (IDA) is the most common form of anaemia worldwide. In men and postmenopausal women the commonest cause of IDA is blood loss from lesions in the gastrointestinal tract, making it a common cause of referral to gastroenterologists. Causes of IDA relate either to blood loss or iron malabsorption. After confirmation with laboratory tests, gastrointestinal evaluation is almost always indicated to exclude gastrointestinal malignancy. Specific patient groups such as premenopausal women, patients with low-normal ferritin and iron-deficient patients without anaemia may need an individualized approach. A small proportion of patients have recurrent or persistent IDA despite negative standard endoscopies. These patients with obscure gastrointestinal bleeding usually require evaluation of the small bowel with capsule endoscopy or double balloon enteroscopy. Treatment should involve prompt iron replacement plus diagnostic steps directed towards correcting the underlying cause of IDA. <<<CLAIM>>>Oral iron replacement is cheap and effective, but parenteral (intravenous) therapy may be required due to intolerance, noncompliance or treatment failure with oral therapy.<<<END_CLAIM>>>"
+      }
+    ],
+    "clinical_case": "In a 29-year-old woman the following parameters are found in the course of a routine blood test: Hb 11.5 g/dL, MCV 70 fl, MCH 28 pg, Ferritin 10 ng/mL, leukocytes 5,200/mm3, platelets 335,000/mm3.\nPhysical examination is normal.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Gynecological examination."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Fecal occult blood test."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Radiological study of the digestive tract."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemoglobin electrophoresis."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Cooms test."
+      }
+    ],
+    "question": "The most indicated examination in this situation is:"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 126,
+    "prompt_token_count": 955,
+    "total_token_count": 1081
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_ea5f2b25ba71171ab148cfc9",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_1ab223b897daee28c7b452fe",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_d262c18c8ca526cb76298da5",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_4b4241ebc3530297c3354463",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_8ed85134d82fb920e21d8ee8",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

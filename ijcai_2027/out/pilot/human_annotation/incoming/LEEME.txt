@@ -1,0 +1,21 @@
+PILOTO IJCAI E-B — ANOTACIONES HUMANAS
+
+Contiene las dos pasadas originales de la anotadora (archivos CSV exportados desde los libros XLSX), más la lista de discrepancias entre pasadas. Se conservan item_id, nombres exactos de columnas y textos originales.
+
+Archivos:
+- pilot_autonomy_completed.csv: primera pasada, autonomía, 47 filas.
+- pilot_relations_completed.csv: primera pasada, aplicabilidad/postura, 47 filas, 30 externas.
+- pilot_reannotation_autonomy_completed.csv: segunda pasada, autonomía, 12 filas.
+- pilot_reannotation_relations_completed.csv: segunda pasada, aplicabilidad/postura, 12 filas.
+- pilot_discrepancias_entre_pasadas.csv: campos cambiados al comparar por item_id.
+
+Precauciones científicas:
+- No mezclar las dos pasadas ni sustituir automáticamente la primera por la segunda.
+- No usar las predicciones de GPT-5 para resolver las discrepancias humanas.
+- Aún no se ha verificado que transcurrieran >=3 días entre ambas anotaciones.
+- La selección del piloto depende de las predicciones del agente: se trata de un diagnóstico dirigido, NO de una estimación general de precisión o recall.
+- Los 17 items clínicos solo tienen autonomía, no postura.
+- Evaluar las comparaciones de postura por par (item_id, número de opción).
+- Preservar el cegamiento y no utilizar archivos gold_answer.private.json.
+
+Siguiente paso: generar informe de coincidencias agente-humano exclusivamente sobre los items de la primera pasada, acompañado de una revisión separada de consistencia intraanotadora. No definir un gold definitivo hasta resolver ambigüedades.

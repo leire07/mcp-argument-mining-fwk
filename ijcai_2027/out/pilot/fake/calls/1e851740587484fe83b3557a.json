@@ -1,0 +1,391 @@
+{
+  "batch_index": 18,
+  "call_id": "1e851740587484fe83b3557a",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_469ba5d5cab528a4f2141816",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_0614b4427e743ca212d80d61",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_bf645df9235738ff8b214b23",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_972eee87d90223490b1179ed",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_55811484aecbe8dbc6cfd61a",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "SUPPORT"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "980acd045cfb3e8674fcacd3c5562b11f8993c6ad7e5df6d51d707a50e57b264",
+  "request": {
+    "case_id": "235_107",
+    "claims": [
+      {
+        "claim_id": "cl_469ba5d5cab528a4f2141816",
+        "claim_text": "For newly diagnosed severe aplastic anemia, bone marrow transplant should be pursued in all pediatric patients and in younger adult patients when a matched sibling donor is available.",
+        "marked_source_passage": "Acquired aplastic anemia (AA) is a rare, life-threatening bone marrow failure (BMF) disorder that affects patients of all ages and is caused by lymphocyte destruction of early hematopoietic cells. Diagnosis of AA requires a comprehensive approach with prompt evaluation for inherited and secondary causes of bone marrow aplasia, while providing aggressive supportive care. The choice of frontline therapy is determined by a number of factors including AA severity, age of the patient, donor availability, and access to optimal therapies. <<<CLAIM>>>For newly diagnosed severe aplastic anemia, bone marrow transplant should be pursued in all pediatric patients and in younger adult patients when a matched sibling donor is available.<<<END_CLAIM>>> Frontline therapy in older adult patients and in all patients lacking a matched sibling donor involves immunosuppressive therapy (IST) with horse antithymocyte globulin and cyclosporine A. Recent improvements in upfront therapy include encouraging results with closely matched unrelated donor transplants in younger patients and the emerging benefits of eltrombopag combined with initial IST, with randomized studies underway. In the refractory setting, several therapeutic options exist, with improving outcomes of matched unrelated donor and haploidentical bone marrow transplantation as well as the addition of eltrombopag to the non-transplant AA armamentarium. With the recent appreciation of frequent clonal hematopoiesis in AA patients and with the growing use of next-generation sequencing in the clinic, utmost caution should be exercised in interpreting the significance of somatic mutations in AA. Future longitudinal studies of large numbers of patients are needed to determine the prognostic significance of somatic mutations and to guide optimal surveillance and"
+      },
+      {
+        "claim_id": "cl_0614b4427e743ca212d80d61",
+        "claim_text": "Frontline therapy in older adult patients and in all patients lacking a matched sibling donor involves immunosuppressive therapy (IST) with horse antithymocyte globulin and cyclosporine A. Recent improvements in upfront therapy include encouraging results with closely matched unrelated donor transplants in younger patients and the emerging benefits of eltrombopag combined with initial IST, with randomized studies underway.",
+        "marked_source_passage": "Acquired aplastic anemia (AA) is a rare, life-threatening bone marrow failure (BMF) disorder that affects patients of all ages and is caused by lymphocyte destruction of early hematopoietic cells. Diagnosis of AA requires a comprehensive approach with prompt evaluation for inherited and secondary causes of bone marrow aplasia, while providing aggressive supportive care. The choice of frontline therapy is determined by a number of factors including AA severity, age of the patient, donor availability, and access to optimal therapies. For newly diagnosed severe aplastic anemia, bone marrow transplant should be pursued in all pediatric patients and in younger adult patients when a matched sibling donor is available. <<<CLAIM>>>Frontline therapy in older adult patients and in all patients lacking a matched sibling donor involves immunosuppressive therapy (IST) with horse antithymocyte globulin and cyclosporine A. Recent improvements in upfront therapy include encouraging results with closely matched unrelated donor transplants in younger patients and the emerging benefits of eltrombopag combined with initial IST, with randomized studies underway.<<<END_CLAIM>>> In the refractory setting, several therapeutic options exist, with improving outcomes of matched unrelated donor and haploidentical bone marrow transplantation as well as the addition of eltrombopag to the non-transplant AA armamentarium. With the recent appreciation of frequent clonal hematopoiesis in AA patients and with the growing use of next-generation sequencing in the clinic, utmost caution should be exercised in interpreting the significance of somatic mutations in AA. Future longitudinal studies of large numbers of patients are needed to determine the prognostic significance of somatic mutations and to guide optimal surveillance and"
+      },
+      {
+        "claim_id": "cl_bf645df9235738ff8b214b23",
+        "claim_text": "In the refractory setting, several therapeutic options exist, with improving outcomes of matched unrelated donor and haploidentical bone marrow transplantation as well as the addition of eltrombopag to the non-transplant AA armamentarium.",
+        "marked_source_passage": "Acquired aplastic anemia (AA) is a rare, life-threatening bone marrow failure (BMF) disorder that affects patients of all ages and is caused by lymphocyte destruction of early hematopoietic cells. Diagnosis of AA requires a comprehensive approach with prompt evaluation for inherited and secondary causes of bone marrow aplasia, while providing aggressive supportive care. The choice of frontline therapy is determined by a number of factors including AA severity, age of the patient, donor availability, and access to optimal therapies. For newly diagnosed severe aplastic anemia, bone marrow transplant should be pursued in all pediatric patients and in younger adult patients when a matched sibling donor is available. Frontline therapy in older adult patients and in all patients lacking a matched sibling donor involves immunosuppressive therapy (IST) with horse antithymocyte globulin and cyclosporine A. Recent improvements in upfront therapy include encouraging results with closely matched unrelated donor transplants in younger patients and the emerging benefits of eltrombopag combined with initial IST, with randomized studies underway. <<<CLAIM>>>In the refractory setting, several therapeutic options exist, with improving outcomes of matched unrelated donor and haploidentical bone marrow transplantation as well as the addition of eltrombopag to the non-transplant AA armamentarium.<<<END_CLAIM>>> With the recent appreciation of frequent clonal hematopoiesis in AA patients and with the growing use of next-generation sequencing in the clinic, utmost caution should be exercised in interpreting the significance of somatic mutations in AA. Future longitudinal studies of large numbers of patients are needed to determine the prognostic significance of somatic mutations and to guide optimal surveillance and"
+      },
+      {
+        "claim_id": "cl_972eee87d90223490b1179ed",
+        "claim_text": "With the recent appreciation of frequent clonal hematopoiesis in AA patients and with the growing use of next-generation sequencing in the clinic, utmost caution should be exercised in interpreting the significance of somatic mutations in AA.",
+        "marked_source_passage": "Acquired aplastic anemia (AA) is a rare, life-threatening bone marrow failure (BMF) disorder that affects patients of all ages and is caused by lymphocyte destruction of early hematopoietic cells. Diagnosis of AA requires a comprehensive approach with prompt evaluation for inherited and secondary causes of bone marrow aplasia, while providing aggressive supportive care. The choice of frontline therapy is determined by a number of factors including AA severity, age of the patient, donor availability, and access to optimal therapies. For newly diagnosed severe aplastic anemia, bone marrow transplant should be pursued in all pediatric patients and in younger adult patients when a matched sibling donor is available. Frontline therapy in older adult patients and in all patients lacking a matched sibling donor involves immunosuppressive therapy (IST) with horse antithymocyte globulin and cyclosporine A. Recent improvements in upfront therapy include encouraging results with closely matched unrelated donor transplants in younger patients and the emerging benefits of eltrombopag combined with initial IST, with randomized studies underway. In the refractory setting, several therapeutic options exist, with improving outcomes of matched unrelated donor and haploidentical bone marrow transplantation as well as the addition of eltrombopag to the non-transplant AA armamentarium. <<<CLAIM>>>With the recent appreciation of frequent clonal hematopoiesis in AA patients and with the growing use of next-generation sequencing in the clinic, utmost caution should be exercised in interpreting the significance of somatic mutations in AA.<<<END_CLAIM>>> Future longitudinal studies of large numbers of patients are needed to determine the prognostic significance of somatic mutations and to guide optimal surveillance and"
+      },
+      {
+        "claim_id": "cl_55811484aecbe8dbc6cfd61a",
+        "claim_text": "Future longitudinal studies of large numbers of patients are needed to determine the prognostic significance of somatic mutations and to guide optimal surveillance and",
+        "marked_source_passage": "Acquired aplastic anemia (AA) is a rare, life-threatening bone marrow failure (BMF) disorder that affects patients of all ages and is caused by lymphocyte destruction of early hematopoietic cells. Diagnosis of AA requires a comprehensive approach with prompt evaluation for inherited and secondary causes of bone marrow aplasia, while providing aggressive supportive care. The choice of frontline therapy is determined by a number of factors including AA severity, age of the patient, donor availability, and access to optimal therapies. For newly diagnosed severe aplastic anemia, bone marrow transplant should be pursued in all pediatric patients and in younger adult patients when a matched sibling donor is available. Frontline therapy in older adult patients and in all patients lacking a matched sibling donor involves immunosuppressive therapy (IST) with horse antithymocyte globulin and cyclosporine A. Recent improvements in upfront therapy include encouraging results with closely matched unrelated donor transplants in younger patients and the emerging benefits of eltrombopag combined with initial IST, with randomized studies underway. In the refractory setting, several therapeutic options exist, with improving outcomes of matched unrelated donor and haploidentical bone marrow transplantation as well as the addition of eltrombopag to the non-transplant AA armamentarium. With the recent appreciation of frequent clonal hematopoiesis in AA patients and with the growing use of next-generation sequencing in the clinic, utmost caution should be exercised in interpreting the significance of somatic mutations in AA. <<<CLAIM>>>Future longitudinal studies of large numbers of patients are needed to determine the prognostic significance of somatic mutations and to guide optimal surveillance and<<<END_CLAIM>>>"
+      }
+    ],
+    "clinical_case": "A 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Treatment with methylprednisolone at a dose of 1 g/kg/day for 5 days."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Study of siblings and if any of them is HLA compatible, allogeneic transplantation of hematopoietic progenitors."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemotherapy support."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Chemotherapy and if response autologous transplantation of hematopoietic progenitors."
+      }
+    ],
+    "question": "What would be the fundamental therapeutic approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 126,
+    "prompt_token_count": 1522,
+    "total_token_count": 1648
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_469ba5d5cab528a4f2141816",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_0614b4427e743ca212d80d61",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_bf645df9235738ff8b214b23",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_972eee87d90223490b1179ed",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_55811484aecbe8dbc6cfd61a",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "SUPPORT"
+          }
+        ]
+      }
+    ]
+  }
+}

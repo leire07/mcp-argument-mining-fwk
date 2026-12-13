@@ -1,0 +1,430 @@
+{
+  "batch_index": 26,
+  "call_id": "b96c19b71408e0b1fe6361fe",
+  "completed_at": "2026-11-29T16:16:34.862359+00:00",
+  "cost": null,
+  "model": "gpt-5",
+  "pair_count": 24,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": [
+    {
+      "actions": {
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {},
+        "state_delta": {
+          "stance_output": {
+            "decisions": [
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_9d4a3e6bbe66b6544ef47916",
+                "options": [
+                  {
+                    "justification": "The claim identifies SSRI-associated hyponatremia risk factors present in the case, providing an alternative explanation to Addison's disease.",
+                    "option_number": 1,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim discusses risk factors for SSRI-associated hyponatremia but does not address hypertonic saline treatment.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim links the patient's profile and SSRI use to hyponatremia, supporting management directed at SSRI-associated hyponatremia.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim supports SSRI-associated hyponatremia in an elderly woman rather than diabetes insipidus.",
+                    "option_number": 4,
+                    "stance": "ATTACK"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_523190a70e1691e61ed748ab",
+                "options": [
+                  {
+                    "justification": "The claim states that hyponatremia can occur soon after SSRI treatment, supporting an SSRI-related cause instead of Addison's disease.",
+                    "option_number": 1,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim describes timing and resolution of SSRI-associated hyponatremia without discussing hypertonic saline use.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim supports the interpretation that the patient's hyponatremia is related to SSRI treatment and may improve after stopping it.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim attributes the hyponatremia to SSRI treatment rather than diabetes insipidus requiring brain MRI.",
+                    "option_number": 4,
+                    "stance": "ATTACK"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_0d93cdb7e5105bc0afce559e",
+                "options": [
+                  {
+                    "justification": "The claim attributes hyponatremia to SIADH from SSRIs rather than Addison's disease.",
+                    "option_number": 1,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim explains the mechanism of SSRI-induced hyponatremia but does not mention hypertonic saline indications.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim supports treating the patient as having SIADH related to SSRI use.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim identifies SIADH from SSRIs as the mechanism instead of diabetes insipidus.",
+                    "option_number": 4,
+                    "stance": "ATTACK"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_a2670ee8a5af631592a961f8",
+                "options": [
+                  {
+                    "justification": "The claim recommends water restriction and loop diuretics for SSRI-associated hyponatremia rather than corticosteroids for Addison's disease.",
+                    "option_number": 1,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim recommends water restriction and mild diuresis for isovolemic hypotonic hyponatremia rather than immediate hypertonic saline.",
+                    "option_number": 2,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim directly states that water restriction is part of treatment for SSRI-associated isovolemic hypotonic hyponatremia.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim provides a treatment approach for SSRI-associated hyponatremia rather than evaluation for diabetes insipidus.",
+                    "option_number": 4,
+                    "stance": "ATTACK"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_77a79b4b6c2618e73862899b",
+                "options": [
+                  {
+                    "justification": "The claim recommends loop diuretics and hypertonic saline for severe hyponatremia rather than corticosteroids for Addison's disease.",
+                    "option_number": 1,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim states that severe cases of SSRI-associated hyponatremia may be treated with hypertonic saline.",
+                    "option_number": 2,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim discusses treatment of more severe cases with hypertonic saline rather than water restriction or slow saline infusion.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim addresses treatment of severe SSRI-associated hyponatremia rather than investigation for diabetes insipidus.",
+                    "option_number": 4,
+                    "stance": "ATTACK"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_7b73640e648016d8ea315138",
+                "options": [
+                  {
+                    "justification": "The claim only notes limited reports of SSRI rechallenge or substitution and does not address Addison's disease treatment.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim discusses rechallenge and substitution of antidepressants without mentioning hypertonic saline.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim concerns antidepressant rechallenge or substitution rather than management with water restriction or saline.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim discusses antidepressant rechallenge or substitution and does not address diabetes insipidus evaluation.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "author": "ijcai_stance_agent",
+      "content": {
+        "parts": [
+          {
+            "text": "{\"decisions\":[{\"claim_id\":\"cl_9d4a3e6bbe66b6544ef47916\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"ATTACK\",\"justification\":\"The claim identifies SSRI-associated hyponatremia risk factors present in the case, providing an alternative explanation to Addison's disease.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim discusses risk factors for SSRI-associated hyponatremia but does not address hypertonic saline treatment.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim links the patient's profile and SSRI use to hyponatremia, supporting management directed at SSRI-associated hyponatremia.\"},{\"option_number\":4,\"stance\":\"ATTACK\",\"justification\":\"The claim supports SSRI-associated hyponatremia in an elderly woman rather than diabetes insipidus.\"}]},{\"claim_id\":\"cl_523190a70e1691e61ed748ab\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"ATTACK\",\"justification\":\"The claim states that hyponatremia can occur soon after SSRI treatment, supporting an SSRI-related cause instead of Addison's disease.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim describes timing and resolution of SSRI-associated hyponatremia without discussing hypertonic saline use.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim supports the interpretation that the patient's hyponatremia is related to SSRI treatment and may improve after stopping it.\"},{\"option_number\":4,\"stance\":\"ATTACK\",\"justification\":\"The claim attributes the hyponatremia to SSRI treatment rather than diabetes insipidus requiring brain MRI.\"}]},{\"claim_id\":\"cl_0d93cdb7e5105bc0afce559e\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"ATTACK\",\"justification\":\"The claim attributes hyponatremia to SIADH from SSRIs rather than Addison's disease.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim explains the mechanism of SSRI-induced hyponatremia but does not mention hypertonic saline indications.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim supports treating the patient as having SIADH related to SSRI use.\"},{\"option_number\":4,\"stance\":\"ATTACK\",\"justification\":\"The claim identifies SIADH from SSRIs as the mechanism instead of diabetes insipidus.\"}]},{\"claim_id\":\"cl_a2670ee8a5af631592a961f8\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"ATTACK\",\"justification\":\"The claim recommends water restriction and loop diuretics for SSRI-associated hyponatremia rather than corticosteroids for Addison's disease.\"},{\"option_number\":2,\"stance\":\"ATTACK\",\"justification\":\"The claim recommends water restriction and mild diuresis for isovolemic hypotonic hyponatremia rather than immediate hypertonic saline.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The claim directly states that water restriction is part of treatment for SSRI-associated isovolemic hypotonic hyponatremia.\"},{\"option_number\":4,\"stance\":\"ATTACK\",\"justification\":\"The claim provides a treatment approach for SSRI-associated hyponatremia rather than evaluation for diabetes insipidus.\"}]},{\"claim_id\":\"cl_77a79b4b6c2618e73862899b\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"ATTACK\",\"justification\":\"The claim recommends loop diuretics and hypertonic saline for severe hyponatremia rather than corticosteroids for Addison's disease.\"},{\"option_number\":2,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that severe cases of SSRI-associated hyponatremia may be treated with hypertonic saline.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim discusses treatment of more severe cases with hypertonic saline rather than water restriction or slow saline infusion.\"},{\"option_number\":4,\"stance\":\"ATTACK\",\"justification\":\"The claim addresses treatment of severe SSRI-associated hyponatremia rather than investigation for diabetes insipidus.\"}]},{\"claim_id\":\"cl_7b73640e648016d8ea315138\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim only notes limited reports of SSRI rechallenge or substitution and does not address Addison's disease treatment.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim discusses rechallenge and substitution of antidepressants without mentioning hypertonic saline.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim concerns antidepressant rechallenge or substitution rather than management with water restriction or saline.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim discusses antidepressant rechallenge or substitution and does not address diabetes insipidus evaluation.\"}]}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finish_reason": "STOP",
+      "id": "10ff827b-a058-4e9b-bd54-ef36bff3251a",
+      "invocation_id": "e-aedaa411-1318-4b0a-a887-cfb9f45756c3",
+      "model_version": "gpt-5",
+      "node_info": {
+        "path": "ijcai_stance_agent@1"
+      },
+      "partial": false,
+      "timestamp": 1795968984.2080526,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 1099,
+        "prompt_token_count": 2631,
+        "total_token_count": 3730
+      }
+    }
+  ],
+  "rendered_request_sha256": "0a8c2d7fd7c62a2c597fb70d783cf085c9f354d63ea56757ba6e26d357bc3129",
+  "request": {
+    "case_id": "571_170",
+    "claims": [
+      {
+        "claim_id": "cl_9d4a3e6bbe66b6544ef47916",
+        "claim_text": "Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. <<<CLAIM>>>Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration.<<<END_CLAIM>>> In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred."
+      },
+      {
+        "claim_id": "cl_523190a70e1691e61ed748ab",
+        "claim_text": "In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. <<<CLAIM>>>In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued.<<<END_CLAIM>>> The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred."
+      },
+      {
+        "claim_id": "cl_0d93cdb7e5105bc0afce559e",
+        "claim_text": "The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. <<<CLAIM>>>The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH.<<<END_CLAIM>>> Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred."
+      },
+      {
+        "claim_id": "cl_a2670ee8a5af631592a961f8",
+        "claim_text": "Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. <<<CLAIM>>>Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic.<<<END_CLAIM>>> More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred."
+      },
+      {
+        "claim_id": "cl_77a79b4b6c2618e73862899b",
+        "claim_text": "More severe cases may be treated with higher doses of loop diuretics and hypertonic saline.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. <<<CLAIM>>>More severe cases may be treated with higher doses of loop diuretics and hypertonic saline.<<<END_CLAIM>>> There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class. In some, but not all, cases hyponatremia recurred."
+      },
+      {
+        "claim_id": "cl_7b73640e648016d8ea315138",
+        "claim_text": "There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class.",
+        "marked_source_passage": "Numerous case reports, observational studies, and case-controlled studies, as well as one prospective clinical trial, have reported hyponatremia associated with SSRI use, with the incidence varying from 0.5% to 32%. Risk factors for the development of hyponatremia with SSRIs include older age, female gender, concomitant use of diuretics, low body weight, and lower baseline serum sodium concentration. In published reports, hyponatremia developed within the first few weeks of treatment and resolved within 2 weeks after therapy was discontinued. The mechanism by which SSRIs cause hyponatremia is thought to be secondary to development of SIADH. Treatment of isovolemia hypotonic hyponatremia associated with SSRI use includes water restriction and mild diuresis with a loop diuretic. More severe cases may be treated with higher doses of loop diuretics and hypertonic saline. <<<CLAIM>>>There have been few reports of rechallenge with the same or another SSRI or substitution of another agent from a different therapeutic class.<<<END_CLAIM>>> In some, but not all, cases hyponatremia recurred."
+      }
+    ],
+    "clinical_case": "A 75-year-old woman on sertraline treatment who comes to the emergency department with confusional symptoms.\nThere is no evidence of edema and blood pressure is 130/70.\nThe blood test shows Na 126 mEq/l and K 4 mEq/l, natriuria is 45 mEq/l and diuretic intake has been ruled out.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- It is Addison's disease and corticosteroids should be administered immediately."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Administer hypertonic saline to restore natremia as soon as possible."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Indicate water restriction and if natremia does not rise, switch to slow infusion of saline."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Request brain MRI, since it is probably diabetes insipidus."
+      }
+    ],
+    "question": "Which of the following is the most correct approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "2026-11-29T16:16:24.198571+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "cached_content_token_count": 0,
+    "candidates_token_count": 1099,
+    "prompt_token_count": 2631,
+    "total_token_count": 3730
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_9d4a3e6bbe66b6544ef47916",
+        "options": [
+          {
+            "justification": "The claim identifies SSRI-associated hyponatremia risk factors present in the case, providing an alternative explanation to Addison's disease.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim discusses risk factors for SSRI-associated hyponatremia but does not address hypertonic saline treatment.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim links the patient's profile and SSRI use to hyponatremia, supporting management directed at SSRI-associated hyponatremia.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim supports SSRI-associated hyponatremia in an elderly woman rather than diabetes insipidus.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_523190a70e1691e61ed748ab",
+        "options": [
+          {
+            "justification": "The claim states that hyponatremia can occur soon after SSRI treatment, supporting an SSRI-related cause instead of Addison's disease.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim describes timing and resolution of SSRI-associated hyponatremia without discussing hypertonic saline use.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim supports the interpretation that the patient's hyponatremia is related to SSRI treatment and may improve after stopping it.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim attributes the hyponatremia to SSRI treatment rather than diabetes insipidus requiring brain MRI.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_0d93cdb7e5105bc0afce559e",
+        "options": [
+          {
+            "justification": "The claim attributes hyponatremia to SIADH from SSRIs rather than Addison's disease.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim explains the mechanism of SSRI-induced hyponatremia but does not mention hypertonic saline indications.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim supports treating the patient as having SIADH related to SSRI use.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim identifies SIADH from SSRIs as the mechanism instead of diabetes insipidus.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_a2670ee8a5af631592a961f8",
+        "options": [
+          {
+            "justification": "The claim recommends water restriction and loop diuretics for SSRI-associated hyponatremia rather than corticosteroids for Addison's disease.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim recommends water restriction and mild diuresis for isovolemic hypotonic hyponatremia rather than immediate hypertonic saline.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim directly states that water restriction is part of treatment for SSRI-associated isovolemic hypotonic hyponatremia.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim provides a treatment approach for SSRI-associated hyponatremia rather than evaluation for diabetes insipidus.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_77a79b4b6c2618e73862899b",
+        "options": [
+          {
+            "justification": "The claim recommends loop diuretics and hypertonic saline for severe hyponatremia rather than corticosteroids for Addison's disease.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim states that severe cases of SSRI-associated hyponatremia may be treated with hypertonic saline.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim discusses treatment of more severe cases with hypertonic saline rather than water restriction or slow saline infusion.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim addresses treatment of severe SSRI-associated hyponatremia rather than investigation for diabetes insipidus.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_7b73640e648016d8ea315138",
+        "options": [
+          {
+            "justification": "The claim only notes limited reports of SSRI rechallenge or substitution and does not address Addison's disease treatment.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim discusses rechallenge and substitution of antidepressants without mentioning hypertonic saline.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim concerns antidepressant rechallenge or substitution rather than management with water restriction or saline.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim discusses antidepressant rechallenge or substitution and does not address diabetes insipidus evaluation.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

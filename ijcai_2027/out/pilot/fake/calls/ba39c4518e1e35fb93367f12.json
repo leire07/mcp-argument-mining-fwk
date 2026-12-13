@@ -1,0 +1,391 @@
+{
+  "batch_index": 12,
+  "call_id": "ba39c4518e1e35fb93367f12",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_e20e91874c45a13d8f68021c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_9f5cc43064e23411bd220359",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_4942ffec4f7a3c5a054c94dd",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_bcb2a005c9876dcb133dbd94",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_d641284136b320d945cf5461",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "d0ca8b4a672aafc0bf96a8674b6b95f047f8b34bfba7ac62b2095d7e7b076e42",
+  "request": {
+    "case_id": "235_107",
+    "claims": [
+      {
+        "claim_id": "cl_e20e91874c45a13d8f68021c",
+        "claim_text": "Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes.",
+        "marked_source_passage": "<<<CLAIM>>>Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes.<<<END_CLAIM>>> Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF). Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions. Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course. The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor. Unrelated donor HSCT in adults should be considered after lack of response to IST, and up front for young adults with severe infections and a readily available matched unrelated donor. Management of IBMF, AA in pregnancy and in elderly require special attention. In view of the rarity of AA and complexity of management, appropriate discussion in multidisciplinary meetings and involvement of expert centres is strongly recommended to improve patient outcomes."
+      },
+      {
+        "claim_id": "cl_9f5cc43064e23411bd220359",
+        "claim_text": "Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF).",
+        "marked_source_passage": "Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes. <<<CLAIM>>>Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF).<<<END_CLAIM>>> Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions. Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course. The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor. Unrelated donor HSCT in adults should be considered after lack of response to IST, and up front for young adults with severe infections and a readily available matched unrelated donor. Management of IBMF, AA in pregnancy and in elderly require special attention. In view of the rarity of AA and complexity of management, appropriate discussion in multidisciplinary meetings and involvement of expert centres is strongly recommended to improve patient outcomes."
+      },
+      {
+        "claim_id": "cl_4942ffec4f7a3c5a054c94dd",
+        "claim_text": "Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions.",
+        "marked_source_passage": "Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes. Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF). <<<CLAIM>>>Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions.<<<END_CLAIM>>> Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course. The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor. Unrelated donor HSCT in adults should be considered after lack of response to IST, and up front for young adults with severe infections and a readily available matched unrelated donor. Management of IBMF, AA in pregnancy and in elderly require special attention. In view of the rarity of AA and complexity of management, appropriate discussion in multidisciplinary meetings and involvement of expert centres is strongly recommended to improve patient outcomes."
+      },
+      {
+        "claim_id": "cl_bcb2a005c9876dcb133dbd94",
+        "claim_text": "Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course.",
+        "marked_source_passage": "Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes. Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF). Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions. <<<CLAIM>>>Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course.<<<END_CLAIM>>> The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor. Unrelated donor HSCT in adults should be considered after lack of response to IST, and up front for young adults with severe infections and a readily available matched unrelated donor. Management of IBMF, AA in pregnancy and in elderly require special attention. In view of the rarity of AA and complexity of management, appropriate discussion in multidisciplinary meetings and involvement of expert centres is strongly recommended to improve patient outcomes."
+      },
+      {
+        "claim_id": "cl_d641284136b320d945cf5461",
+        "claim_text": "The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor.",
+        "marked_source_passage": "Pancytopenia with hypocellular bone marrow is the hallmark of aplastic anaemia (AA) and the diagnosis is confirmed after careful evaluation, following exclusion of alternate diagnosis including hypoplastic myelodysplastic syndromes. Emerging use of molecular cyto-genomics is helpful in delineating immune mediated AA from inherited bone marrow failures (IBMF). Camitta criteria is used to assess disease severity, which along with age and availability of human leucocyte antigen compatible donor are determinants for therapeutic decisions. Supportive care with blood and platelet transfusion support, along with anti-microbial prophylaxis and prompt management of opportunistic infections remain key throughout the disease course. <<<CLAIM>>>The standard first-line treatment for newly diagnosed acquired severe/very severe AA patients is horse anti-thymocyte globulin and ciclosporin-based immunosuppressive therapy (IST) with eltrombopag or allogeneic haemopoietic stem cell transplant (HSCT) from a matched sibling donor.<<<END_CLAIM>>> Unrelated donor HSCT in adults should be considered after lack of response to IST, and up front for young adults with severe infections and a readily available matched unrelated donor. Management of IBMF, AA in pregnancy and in elderly require special attention. In view of the rarity of AA and complexity of management, appropriate discussion in multidisciplinary meetings and involvement of expert centres is strongly recommended to improve patient outcomes."
+      }
+    ],
+    "clinical_case": "A 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Treatment with methylprednisolone at a dose of 1 g/kg/day for 5 days."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Study of siblings and if any of them is HLA compatible, allogeneic transplantation of hematopoietic progenitors."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemotherapy support."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Chemotherapy and if response autologous transplantation of hematopoietic progenitors."
+      }
+    ],
+    "question": "What would be the fundamental therapeutic approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 126,
+    "prompt_token_count": 1201,
+    "total_token_count": 1327
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_e20e91874c45a13d8f68021c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_9f5cc43064e23411bd220359",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_4942ffec4f7a3c5a054c94dd",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_bcb2a005c9876dcb133dbd94",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_d641284136b320d945cf5461",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "batch_index": 4,
+  "call_id": "f36fb2a63a6f7bce4d419c1b",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 24,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_f501a44f11092cc3654b38b5",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_f12fb7bd2731d34be582344c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_d5b303b61a9223a62b91a718",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_2c8c9e8723ef525e81105c42",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_386f366ece572d6ed5e8430c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_2836ce15f12a7a3a9f1a0c71",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "accc938213dbd4efb915ff79659fd004d868d66731772e2102c9c1e67dc14e21",
+  "request": {
+    "case_id": "467_92",
+    "claims": [
+      {
+        "claim_id": "cl_f501a44f11092cc3654b38b5",
+        "claim_text": "Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures.",
+        "marked_source_passage": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. <<<CLAIM>>>Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures.<<<END_CLAIM>>> Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain."
+      },
+      {
+        "claim_id": "cl_f12fb7bd2731d34be582344c",
+        "claim_text": "Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "marked_source_passage": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. <<<CLAIM>>>Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.<<<END_CLAIM>>>"
+      },
+      {
+        "claim_id": "cl_d5b303b61a9223a62b91a718",
+        "claim_text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery.",
+        "marked_source_passage": "<<<CLAIM>>>Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery.<<<END_CLAIM>>> This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time."
+      },
+      {
+        "claim_id": "cl_2c8c9e8723ef525e81105c42",
+        "claim_text": "This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations.",
+        "marked_source_passage": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. <<<CLAIM>>>This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations.<<<END_CLAIM>>> Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time."
+      },
+      {
+        "claim_id": "cl_386f366ece572d6ed5e8430c",
+        "claim_text": "Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve.",
+        "marked_source_passage": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. <<<CLAIM>>>Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve.<<<END_CLAIM>>> In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time."
+      },
+      {
+        "claim_id": "cl_2836ce15f12a7a3a9f1a0c71",
+        "claim_text": "In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning.",
+        "marked_source_passage": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. <<<CLAIM>>>In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning.<<<END_CLAIM>>> Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time."
+      }
+    ],
+    "clinical_case": "A woman presenting with difficulty walking after gynecologic surgery.\nShe has mild thigh pain and leg failure on support.\nOn examination she has weakness in hip flexion and knee extension, and dysesthesias in the anterior aspect of the thigh.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Femoral nerve neuropathy."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Meralgia paresthetica of the femoral cutaneous nerve."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Obturator nerve neuropathy."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Neuropathy of the sciatic nerve."
+      }
+    ],
+    "question": "What is the most probable diagnosis of suspicion:"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 121,
+    "prompt_token_count": 1219,
+    "total_token_count": 1340
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_f501a44f11092cc3654b38b5",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_f12fb7bd2731d34be582344c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_d5b303b61a9223a62b91a718",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_2c8c9e8723ef525e81105c42",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_386f366ece572d6ed5e8430c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_2836ce15f12a7a3a9f1a0c71",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

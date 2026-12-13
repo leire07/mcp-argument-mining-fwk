@@ -1,0 +1,391 @@
+{
+  "batch_index": 15,
+  "call_id": "87c66a5226617f44e874bf94",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_c13545a7c638096a054f46de",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_e9f8372a3f39dd029c628a06",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_635b1be99da7ac278c566c4e",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_f24ca565d0fe13c29d0db6b8",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_39c5fdcc1fb9a634ebd1645c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "a3bd110c98544d05ae954eb1af7ab6c8468f43ed37ac32af6c53558372a2bfff",
+  "request": {
+    "case_id": "235_107",
+    "claims": [
+      {
+        "claim_id": "cl_c13545a7c638096a054f46de",
+        "claim_text": "Finally, the panel suggests either calcineurin inhibitor plus methotrexate or post-transplant cyclophosphamide-based graft-versus-host disease (GVHD) prophylaxis for matched related or matched unrelated donor recipients.",
+        "marked_source_passage": "Allogeneic hematopoietic cell transplantation (HCT) is a potentially curative treatment for severe aplastic anemia (SAA). Existing guidance about HCT in SAA is primarily derived from expert reviews, registry data and societal guidelines; however, transplant-specific guidelines for SAA are lacking. A panel of SAA experts, both pediatric and adult transplant physicians, developed consensus recommendations using Grading of Recommendation, Assessment, Development, and Evaluation (GRADE) methodology employing a GRADE guideline development tool. The panel agrees with previous recommendations for the preferential use of bone marrow as a graft source and the use of rabbit over horse antithymocyte globulin (ATG) for HCT conditioning. Fludarabine containing regimens are preferred for patients at high risk of graft failure and those receiving matched unrelated or haploidentical donor transplant. Given advancements in HCT, the panel does not endorse the historical 40-year age cut-off for considering upfront HCT in adults, acknowledging that fit older patients may also benefit from HCT. The panel also endorses increased utilization of HCT by prioritizing matched unrelated or haploidentical donor HCT over immunosuppressive therapy in children and adults who lack a matched related donor. <<<CLAIM>>>Finally, the panel suggests either calcineurin inhibitor plus methotrexate or post-transplant cyclophosphamide-based graft-versus-host disease (GVHD) prophylaxis for matched related or matched unrelated donor recipients.<<<END_CLAIM>>> These recommendations reflect a significant advancement in transplant strategies for SAA and highlight the importance of ongoing and further research to revisit current evidence in terms of donor choice, conditioning chemotherapy, GVHD prophylaxis and post-transplant"
+      },
+      {
+        "claim_id": "cl_e9f8372a3f39dd029c628a06",
+        "claim_text": "These recommendations reflect a significant advancement in transplant strategies for SAA and highlight the importance of ongoing and further research to revisit current evidence in terms of donor choice, conditioning chemotherapy, GVHD prophylaxis and post-transplant",
+        "marked_source_passage": "Allogeneic hematopoietic cell transplantation (HCT) is a potentially curative treatment for severe aplastic anemia (SAA). Existing guidance about HCT in SAA is primarily derived from expert reviews, registry data and societal guidelines; however, transplant-specific guidelines for SAA are lacking. A panel of SAA experts, both pediatric and adult transplant physicians, developed consensus recommendations using Grading of Recommendation, Assessment, Development, and Evaluation (GRADE) methodology employing a GRADE guideline development tool. The panel agrees with previous recommendations for the preferential use of bone marrow as a graft source and the use of rabbit over horse antithymocyte globulin (ATG) for HCT conditioning. Fludarabine containing regimens are preferred for patients at high risk of graft failure and those receiving matched unrelated or haploidentical donor transplant. Given advancements in HCT, the panel does not endorse the historical 40-year age cut-off for considering upfront HCT in adults, acknowledging that fit older patients may also benefit from HCT. The panel also endorses increased utilization of HCT by prioritizing matched unrelated or haploidentical donor HCT over immunosuppressive therapy in children and adults who lack a matched related donor. Finally, the panel suggests either calcineurin inhibitor plus methotrexate or post-transplant cyclophosphamide-based graft-versus-host disease (GVHD) prophylaxis for matched related or matched unrelated donor recipients. <<<CLAIM>>>These recommendations reflect a significant advancement in transplant strategies for SAA and highlight the importance of ongoing and further research to revisit current evidence in terms of donor choice, conditioning chemotherapy, GVHD prophylaxis and post-transplant<<<END_CLAIM>>>"
+      },
+      {
+        "claim_id": "cl_635b1be99da7ac278c566c4e",
+        "claim_text": "Acquired aplastic anemia (AA) is an immune-mediated bone marrow (BM) failure where marrow disruption is driven by a cytotoxic T-cell-mediated autoimmune attack against hematopoietic stem cells.",
+        "marked_source_passage": "<<<CLAIM>>>Acquired aplastic anemia (AA) is an immune-mediated bone marrow (BM) failure where marrow disruption is driven by a cytotoxic T-cell-mediated autoimmune attack against hematopoietic stem cells.<<<END_CLAIM>>> The key diagnostic challenge in children, but also in adults, is to exclude the possible underlying congenital condition and myelodysplasia. The choice of treatment options, either allogeneic hematopoietic cell transplantation (alloHCT) or immunosuppressive therapy (IST), depends on the patient's age, comorbidities, and access to a suitable donor and effective therapeutic agents. Since 2022, horse antithymocyte globulin (hATG) has been available again in Europe and is recommended for IST as a more effective option than rabbit ATG. Therefore, an update on immunosuppressive strategies is warranted. Despite an improved response to the new immunosuppression protocols with hATG and eltrombopag, some patients are not cured or remain at risk of aplasia relapse or clonal evolution and require postponed alloHCT. The transplantation field has evolved, becoming safer and more accessible. Upfront alloHCT from unrelated donors is becoming a tempting option. With the use of posttransplant cyclophosphamide, haploidentical HCT offers promising outcomes also in AA. In this paper, we present the state of the art in the management of severe AA for pediatric and adult patients based on the available guidelines and recently published studies."
+      },
+      {
+        "claim_id": "cl_f24ca565d0fe13c29d0db6b8",
+        "claim_text": "The key diagnostic challenge in children, but also in adults, is to exclude the possible underlying congenital condition and myelodysplasia.",
+        "marked_source_passage": "Acquired aplastic anemia (AA) is an immune-mediated bone marrow (BM) failure where marrow disruption is driven by a cytotoxic T-cell-mediated autoimmune attack against hematopoietic stem cells. <<<CLAIM>>>The key diagnostic challenge in children, but also in adults, is to exclude the possible underlying congenital condition and myelodysplasia.<<<END_CLAIM>>> The choice of treatment options, either allogeneic hematopoietic cell transplantation (alloHCT) or immunosuppressive therapy (IST), depends on the patient's age, comorbidities, and access to a suitable donor and effective therapeutic agents. Since 2022, horse antithymocyte globulin (hATG) has been available again in Europe and is recommended for IST as a more effective option than rabbit ATG. Therefore, an update on immunosuppressive strategies is warranted. Despite an improved response to the new immunosuppression protocols with hATG and eltrombopag, some patients are not cured or remain at risk of aplasia relapse or clonal evolution and require postponed alloHCT. The transplantation field has evolved, becoming safer and more accessible. Upfront alloHCT from unrelated donors is becoming a tempting option. With the use of posttransplant cyclophosphamide, haploidentical HCT offers promising outcomes also in AA. In this paper, we present the state of the art in the management of severe AA for pediatric and adult patients based on the available guidelines and recently published studies."
+      },
+      {
+        "claim_id": "cl_39c5fdcc1fb9a634ebd1645c",
+        "claim_text": "The choice of treatment options, either allogeneic hematopoietic cell transplantation (alloHCT) or immunosuppressive therapy (IST), depends on the patient's age, comorbidities, and access to a suitable donor and effective therapeutic agents.",
+        "marked_source_passage": "Acquired aplastic anemia (AA) is an immune-mediated bone marrow (BM) failure where marrow disruption is driven by a cytotoxic T-cell-mediated autoimmune attack against hematopoietic stem cells. The key diagnostic challenge in children, but also in adults, is to exclude the possible underlying congenital condition and myelodysplasia. <<<CLAIM>>>The choice of treatment options, either allogeneic hematopoietic cell transplantation (alloHCT) or immunosuppressive therapy (IST), depends on the patient's age, comorbidities, and access to a suitable donor and effective therapeutic agents.<<<END_CLAIM>>> Since 2022, horse antithymocyte globulin (hATG) has been available again in Europe and is recommended for IST as a more effective option than rabbit ATG. Therefore, an update on immunosuppressive strategies is warranted. Despite an improved response to the new immunosuppression protocols with hATG and eltrombopag, some patients are not cured or remain at risk of aplasia relapse or clonal evolution and require postponed alloHCT. The transplantation field has evolved, becoming safer and more accessible. Upfront alloHCT from unrelated donors is becoming a tempting option. With the use of posttransplant cyclophosphamide, haploidentical HCT offers promising outcomes also in AA. In this paper, we present the state of the art in the management of severe AA for pediatric and adult patients based on the available guidelines and recently published studies."
+      }
+    ],
+    "clinical_case": "A 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Treatment with methylprednisolone at a dose of 1 g/kg/day for 5 days."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Study of siblings and if any of them is HLA compatible, allogeneic transplantation of hematopoietic progenitors."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemotherapy support."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Chemotherapy and if response autologous transplantation of hematopoietic progenitors."
+      }
+    ],
+    "question": "What would be the fundamental therapeutic approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 126,
+    "prompt_token_count": 1297,
+    "total_token_count": 1423
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_c13545a7c638096a054f46de",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_e9f8372a3f39dd029c628a06",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_635b1be99da7ac278c566c4e",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "ATTACK"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_f24ca565d0fe13c29d0db6b8",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_39c5fdcc1fb9a634ebd1645c",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

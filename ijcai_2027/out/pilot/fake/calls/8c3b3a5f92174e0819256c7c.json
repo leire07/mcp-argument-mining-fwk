@@ -1,0 +1,391 @@
+{
+  "batch_index": 20,
+  "call_id": "8c3b3a5f92174e0819256c7c",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_1eed62cf7a300eb159d7ff78",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_52ccf9943daf385ad16e93bd",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_798d9ea8b0a9021446f6f6a7",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_8f532715ecec148f973e916f",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_32fa9963088b07acfe45ac28",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "bc11410d8bf4963dabbf5011722ab50e3a250864ea69c3aad80ded84cf85ebbb",
+  "request": {
+    "case_id": "235_107",
+    "claims": [
+      {
+        "claim_id": "cl_1eed62cf7a300eb159d7ff78",
+        "claim_text": "Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor.",
+        "marked_source_passage": "Management of acquired aplastic anemia (AA) in emerging countries depends on the means of prognostic stratification, treatment and logistics available. During the 13th annual harmonization workshop of the francophone Society of bone marrow transplantation and cellular therapy (SFGM-TC), a designated working group reviewed the literature in order to elaborate unified guidelines for allogeneic hematopoietic cell transplantation (Allo-HCT) in this disease. In terms of practice, the conclusions are as follows; The use of anti-tymocyte globuline (ATG) is mainly from rabbit and very little from horse. <<<CLAIM>>>Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor.<<<END_CLAIM>>> The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA. For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended. If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status. Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended."
+      },
+      {
+        "claim_id": "cl_52ccf9943daf385ad16e93bd",
+        "claim_text": "The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA.",
+        "marked_source_passage": "Management of acquired aplastic anemia (AA) in emerging countries depends on the means of prognostic stratification, treatment and logistics available. During the 13th annual harmonization workshop of the francophone Society of bone marrow transplantation and cellular therapy (SFGM-TC), a designated working group reviewed the literature in order to elaborate unified guidelines for allogeneic hematopoietic cell transplantation (Allo-HCT) in this disease. In terms of practice, the conclusions are as follows; The use of anti-tymocyte globuline (ATG) is mainly from rabbit and very little from horse. Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor. <<<CLAIM>>>The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA.<<<END_CLAIM>>> For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended. If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status. Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended."
+      },
+      {
+        "claim_id": "cl_798d9ea8b0a9021446f6f6a7",
+        "claim_text": "For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended.",
+        "marked_source_passage": "Management of acquired aplastic anemia (AA) in emerging countries depends on the means of prognostic stratification, treatment and logistics available. During the 13th annual harmonization workshop of the francophone Society of bone marrow transplantation and cellular therapy (SFGM-TC), a designated working group reviewed the literature in order to elaborate unified guidelines for allogeneic hematopoietic cell transplantation (Allo-HCT) in this disease. In terms of practice, the conclusions are as follows; The use of anti-tymocyte globuline (ATG) is mainly from rabbit and very little from horse. Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor. The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA. <<<CLAIM>>>For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended.<<<END_CLAIM>>> If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status. Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended."
+      },
+      {
+        "claim_id": "cl_8f532715ecec148f973e916f",
+        "claim_text": "If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status.",
+        "marked_source_passage": "Management of acquired aplastic anemia (AA) in emerging countries depends on the means of prognostic stratification, treatment and logistics available. During the 13th annual harmonization workshop of the francophone Society of bone marrow transplantation and cellular therapy (SFGM-TC), a designated working group reviewed the literature in order to elaborate unified guidelines for allogeneic hematopoietic cell transplantation (Allo-HCT) in this disease. In terms of practice, the conclusions are as follows; The use of anti-tymocyte globuline (ATG) is mainly from rabbit and very little from horse. Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor. The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA. For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended. <<<CLAIM>>>If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status.<<<END_CLAIM>>> Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended."
+      },
+      {
+        "claim_id": "cl_32fa9963088b07acfe45ac28",
+        "claim_text": "Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended.",
+        "marked_source_passage": "Management of acquired aplastic anemia (AA) in emerging countries depends on the means of prognostic stratification, treatment and logistics available. During the 13th annual harmonization workshop of the francophone Society of bone marrow transplantation and cellular therapy (SFGM-TC), a designated working group reviewed the literature in order to elaborate unified guidelines for allogeneic hematopoietic cell transplantation (Allo-HCT) in this disease. In terms of practice, the conclusions are as follows; The use of anti-tymocyte globuline (ATG) is mainly from rabbit and very little from horse. Access to bone marrow graft, total body irradiation, and the international unrelated donor registries is limited, which justifies the use of peripheral blood stem cells, chemotherapy-based conditioning, and related alternative donor. The workshop recommends matched sibling allo-HCT in all patients aged less than 40 years with acquired severe or very severe AA. For patients aged over than 40 years, or who lack an HLA-identical donor, treatment with the combination of cyclosporin, horse ATG, eltrombopag or cyclosporine, eltrombopag is recommended. If horse ATG and eltrombopag are not available, matched sibling allo-HCT may be indicated as first-line therapy in patients aged between 40-60 years, and good performance status. <<<CLAIM>>>Although, in patients who have failed immunosuppressive treatments and thrombopoietin agonists, and in the absence of HLA-matched donor, a haplo-identical allo-HCT with modified Baltimore conditioning is recommended.<<<END_CLAIM>>>"
+      }
+    ],
+    "clinical_case": "A 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Treatment with methylprednisolone at a dose of 1 g/kg/day for 5 days."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Study of siblings and if any of them is HLA compatible, allogeneic transplantation of hematopoietic progenitors."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemotherapy support."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Chemotherapy and if response autologous transplantation of hematopoietic progenitors."
+      }
+    ],
+    "question": "What would be the fundamental therapeutic approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 126,
+    "prompt_token_count": 1283,
+    "total_token_count": 1409
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_1eed62cf7a300eb159d7ff78",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_52ccf9943daf385ad16e93bd",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_798d9ea8b0a9021446f6f6a7",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_8f532715ecec148f973e916f",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_32fa9963088b07acfe45ac28",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

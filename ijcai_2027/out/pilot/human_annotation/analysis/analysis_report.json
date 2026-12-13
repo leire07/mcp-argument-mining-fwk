@@ -1,0 +1,189 @@
+{
+  "agent_human": {
+    "applicability": {
+      "agent_counts": {
+        "APLICA": 20,
+        "PARCIAL": 10
+      },
+      "agreement": {
+        "disagreements": 19,
+        "judgments": 30,
+        "match_fraction": 0.36666666666666664,
+        "matches": 11
+      },
+      "confusion_matrix": {
+        "APLICA": {
+          "APLICA": 4,
+          "NO_APLICA": 0,
+          "PARCIAL": 0
+        },
+        "NO_APLICA": {
+          "APLICA": 2,
+          "NO_APLICA": 0,
+          "PARCIAL": 3
+        },
+        "PARCIAL": {
+          "APLICA": 14,
+          "NO_APLICA": 0,
+          "PARCIAL": 7
+        }
+      },
+      "human_counts": {
+        "APLICA": 4,
+        "NO_APLICA": 5,
+        "PARCIAL": 21
+      },
+      "one_vs_rest": {
+        "APLICA": {
+          "coincidencia_negativa": 10,
+          "coincidencia_positiva": 4,
+          "falso_negativo": 0,
+          "falso_positivo": 16
+        },
+        "NO_APLICA": {
+          "coincidencia_negativa": 25,
+          "coincidencia_positiva": 0,
+          "falso_negativo": 5,
+          "falso_positivo": 0
+        },
+        "PARCIAL": {
+          "coincidencia_negativa": 6,
+          "coincidencia_positiva": 7,
+          "falso_negativo": 14,
+          "falso_positivo": 3
+        }
+      }
+    },
+    "comparison": "GPT-5 frente exclusivamente a la primera anotación humana",
+    "disagreement_rows": 65,
+    "stance": {
+      "agent_counts": {
+        "ATTACK": 24,
+        "NONE": 81,
+        "SUPPORT": 30
+      },
+      "agreement": {
+        "disagreements": 46,
+        "judgments": 135,
+        "match_fraction": 0.6592592592592592,
+        "matches": 89
+      },
+      "confusion_matrix": {
+        "ATTACK": {
+          "ATTACK": 5,
+          "NONE": 0,
+          "SUPPORT": 0
+        },
+        "NONE": {
+          "ATTACK": 19,
+          "NONE": 81,
+          "SUPPORT": 27
+        },
+        "SUPPORT": {
+          "ATTACK": 0,
+          "NONE": 0,
+          "SUPPORT": 3
+        }
+      },
+      "human_counts": {
+        "ATTACK": 5,
+        "NONE": 127,
+        "SUPPORT": 3
+      },
+      "one_vs_rest": {
+        "ATTACK": {
+          "coincidencia_negativa": 111,
+          "coincidencia_positiva": 5,
+          "falso_negativo": 0,
+          "falso_positivo": 19
+        },
+        "NONE": {
+          "coincidencia_negativa": 8,
+          "coincidencia_positiva": 81,
+          "falso_negativo": 46,
+          "falso_positivo": 0
+        },
+        "SUPPORT": {
+          "coincidencia_negativa": 105,
+          "coincidencia_positiva": 3,
+          "falso_negativo": 0,
+          "falso_positivo": 27
+        }
+      }
+    }
+  },
+  "header": "Diagnóstico dirigido de seis casos; no es una estimación general de precisión o recall.",
+  "human_reannotation": {
+    "applicability": {
+      "disagreements": 6,
+      "judgments": 12,
+      "match_fraction": 0.5,
+      "matches": 6
+    },
+    "autonomy": {
+      "disagreements": 4,
+      "judgments": 12,
+      "match_fraction": 0.6666666666666666,
+      "matches": 8
+    },
+    "comparison": "Primera y segunda anotación humanas, mantenidas por separado",
+    "context_reason": {
+      "disagreements": 4,
+      "judgments": 12,
+      "match_fraction": 0.6666666666666666,
+      "matches": 8
+    },
+    "disagreement_rows_including_context_reason": 25,
+    "stance": {
+      "disagreements": 11,
+      "judgments": 52,
+      "match_fraction": 0.7884615384615384,
+      "matches": 41
+    }
+  },
+  "input_validation": {
+    "clinical_items": 17,
+    "external_items": 30,
+    "files": [
+      {
+        "file": "pilot_autonomy_completed.csv",
+        "headers_exact": true,
+        "immutable_content_exact": true,
+        "item_ids_exact": true,
+        "rows": 47
+      },
+      {
+        "file": "pilot_relations_completed.csv",
+        "headers_exact": true,
+        "immutable_content_exact": true,
+        "item_ids_exact": true,
+        "rows": 47
+      },
+      {
+        "file": "pilot_reannotation_autonomy_completed.csv",
+        "headers_exact": true,
+        "immutable_content_exact": true,
+        "item_ids_exact": true,
+        "rows": 12
+      },
+      {
+        "file": "pilot_reannotation_relations_completed.csv",
+        "headers_exact": true,
+        "immutable_content_exact": true,
+        "item_ids_exact": true,
+        "rows": 12
+      }
+    ],
+    "first_pass_items": 47,
+    "reannotation_items": 12,
+    "supplied_discrepancy_file": {
+      "calculated_judgment_changes": 21,
+      "context_reason_changes_reported_separately": 4,
+      "extra_in_supplied": [],
+      "matches_calculated_judgment_changes": true,
+      "missing_from_supplied": [],
+      "supplied_rows": 21
+    }
+  },
+  "label_policy": "No human labels were changed or fused; GPT-5 predictions were used only for comparison."
+}

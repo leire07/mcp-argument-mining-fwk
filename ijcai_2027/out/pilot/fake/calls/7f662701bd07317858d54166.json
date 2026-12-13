@@ -1,0 +1,391 @@
+{
+  "batch_index": 14,
+  "call_id": "7f662701bd07317858d54166",
+  "completed_at": "1970-01-01T00:00:00+00:00",
+  "cost": null,
+  "model": "fake-deterministic-v1",
+  "pair_count": 25,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_3b82aa945367015d3a6b12c3",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_e5c1acc8d695ab4911a61a5a",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_af1c96a91c50a443f05dc8d2",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_78c378accf371313a5b9b68e",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_4d93119d2be170bfa0d36950",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_request_sha256": "d8e109a9a36c0d8d1829767ae8bb9d1c6d91f44c2fd62381231984b3a6014c1d",
+  "request": {
+    "case_id": "235_107",
+    "claims": [
+      {
+        "claim_id": "cl_3b82aa945367015d3a6b12c3",
+        "claim_text": "A panel of SAA experts, both pediatric and adult transplant physicians, developed consensus recommendations using Grading of Recommendation, Assessment, Development, and Evaluation (GRADE) methodology employing a GRADE guideline development tool.",
+        "marked_source_passage": "Allogeneic hematopoietic cell transplantation (HCT) is a potentially curative treatment for severe aplastic anemia (SAA). Existing guidance about HCT in SAA is primarily derived from expert reviews, registry data and societal guidelines; however, transplant-specific guidelines for SAA are lacking. <<<CLAIM>>>A panel of SAA experts, both pediatric and adult transplant physicians, developed consensus recommendations using Grading of Recommendation, Assessment, Development, and Evaluation (GRADE) methodology employing a GRADE guideline development tool.<<<END_CLAIM>>> The panel agrees with previous recommendations for the preferential use of bone marrow as a graft source and the use of rabbit over horse antithymocyte globulin (ATG) for HCT conditioning. Fludarabine containing regimens are preferred for patients at high risk of graft failure and those receiving matched unrelated or haploidentical donor transplant. Given advancements in HCT, the panel does not endorse the historical 40-year age cut-off for considering upfront HCT in adults, acknowledging that fit older patients may also benefit from HCT. The panel also endorses increased utilization of HCT by prioritizing matched unrelated or haploidentical donor HCT over immunosuppressive therapy in children and adults who lack a matched related donor. Finally, the panel suggests either calcineurin inhibitor plus methotrexate or post-transplant cyclophosphamide-based graft-versus-host disease (GVHD) prophylaxis for matched related or matched unrelated donor recipients. These recommendations reflect a significant advancement in transplant strategies for SAA and highlight the importance of ongoing and further research to revisit current evidence in terms of donor choice, conditioning chemotherapy, GVHD prophylaxis and post-transplant"
+      },
+      {
+        "claim_id": "cl_e5c1acc8d695ab4911a61a5a",
+        "claim_text": "The panel agrees with previous recommendations for the preferential use of bone marrow as a graft source and the use of rabbit over horse antithymocyte globulin (ATG) for HCT conditioning.",
+        "marked_source_passage": "Allogeneic hematopoietic cell transplantation (HCT) is a potentially curative treatment for severe aplastic anemia (SAA). Existing guidance about HCT in SAA is primarily derived from expert reviews, registry data and societal guidelines; however, transplant-specific guidelines for SAA are lacking. A panel of SAA experts, both pediatric and adult transplant physicians, developed consensus recommendations using Grading of Recommendation, Assessment, Development, and Evaluation (GRADE) methodology employing a GRADE guideline development tool. <<<CLAIM>>>The panel agrees with previous recommendations for the preferential use of bone marrow as a graft source and the use of rabbit over horse antithymocyte globulin (ATG) for HCT conditioning.<<<END_CLAIM>>> Fludarabine containing regimens are preferred for patients at high risk of graft failure and those receiving matched unrelated or haploidentical donor transplant. Given advancements in HCT, the panel does not endorse the historical 40-year age cut-off for considering upfront HCT in adults, acknowledging that fit older patients may also benefit from HCT. The panel also endorses increased utilization of HCT by prioritizing matched unrelated or haploidentical donor HCT over immunosuppressive therapy in children and adults who lack a matched related donor. Finally, the panel suggests either calcineurin inhibitor plus methotrexate or post-transplant cyclophosphamide-based graft-versus-host disease (GVHD) prophylaxis for matched related or matched unrelated donor recipients. These recommendations reflect a significant advancement in transplant strategies for SAA and highlight the importance of ongoing and further research to revisit current evidence in terms of donor choice, conditioning chemotherapy, GVHD prophylaxis and post-transplant"
+      },
+      {
+        "claim_id": "cl_af1c96a91c50a443f05dc8d2",
+        "claim_text": "Fludarabine containing regimens are preferred for patients at high risk of graft failure and those receiving matched unrelated or haploidentical donor transplant.",
+        "marked_source_passage": "Allogeneic hematopoietic cell transplantation (HCT) is a potentially curative treatment for severe aplastic anemia (SAA). Existing guidance about HCT in SAA is primarily derived from expert reviews, registry data and societal guidelines; however, transplant-specific guidelines for SAA are lacking. A panel of SAA experts, both pediatric and adult transplant physicians, developed consensus recommendations using Grading of Recommendation, Assessment, Development, and Evaluation (GRADE) methodology employing a GRADE guideline development tool. The panel agrees with previous recommendations for the preferential use of bone marrow as a graft source and the use of rabbit over horse antithymocyte globulin (ATG) for HCT conditioning. <<<CLAIM>>>Fludarabine containing regimens are preferred for patients at high risk of graft failure and those receiving matched unrelated or haploidentical donor transplant.<<<END_CLAIM>>> Given advancements in HCT, the panel does not endorse the historical 40-year age cut-off for considering upfront HCT in adults, acknowledging that fit older patients may also benefit from HCT. The panel also endorses increased utilization of HCT by prioritizing matched unrelated or haploidentical donor HCT over immunosuppressive therapy in children and adults who lack a matched related donor. Finally, the panel suggests either calcineurin inhibitor plus methotrexate or post-transplant cyclophosphamide-based graft-versus-host disease (GVHD) prophylaxis for matched related or matched unrelated donor recipients. These recommendations reflect a significant advancement in transplant strategies for SAA and highlight the importance of ongoing and further research to revisit current evidence in terms of donor choice, conditioning chemotherapy, GVHD prophylaxis and post-transplant"
+      },
+      {
+        "claim_id": "cl_78c378accf371313a5b9b68e",
+        "claim_text": "Given advancements in HCT, the panel does not endorse the historical 40-year age cut-off for considering upfront HCT in adults, acknowledging that fit older patients may also benefit from HCT.",
+        "marked_source_passage": "Allogeneic hematopoietic cell transplantation (HCT) is a potentially curative treatment for severe aplastic anemia (SAA). Existing guidance about HCT in SAA is primarily derived from expert reviews, registry data and societal guidelines; however, transplant-specific guidelines for SAA are lacking. A panel of SAA experts, both pediatric and adult transplant physicians, developed consensus recommendations using Grading of Recommendation, Assessment, Development, and Evaluation (GRADE) methodology employing a GRADE guideline development tool. The panel agrees with previous recommendations for the preferential use of bone marrow as a graft source and the use of rabbit over horse antithymocyte globulin (ATG) for HCT conditioning. Fludarabine containing regimens are preferred for patients at high risk of graft failure and those receiving matched unrelated or haploidentical donor transplant. <<<CLAIM>>>Given advancements in HCT, the panel does not endorse the historical 40-year age cut-off for considering upfront HCT in adults, acknowledging that fit older patients may also benefit from HCT.<<<END_CLAIM>>> The panel also endorses increased utilization of HCT by prioritizing matched unrelated or haploidentical donor HCT over immunosuppressive therapy in children and adults who lack a matched related donor. Finally, the panel suggests either calcineurin inhibitor plus methotrexate or post-transplant cyclophosphamide-based graft-versus-host disease (GVHD) prophylaxis for matched related or matched unrelated donor recipients. These recommendations reflect a significant advancement in transplant strategies for SAA and highlight the importance of ongoing and further research to revisit current evidence in terms of donor choice, conditioning chemotherapy, GVHD prophylaxis and post-transplant"
+      },
+      {
+        "claim_id": "cl_4d93119d2be170bfa0d36950",
+        "claim_text": "The panel also endorses increased utilization of HCT by prioritizing matched unrelated or haploidentical donor HCT over immunosuppressive therapy in children and adults who lack a matched related donor.",
+        "marked_source_passage": "Allogeneic hematopoietic cell transplantation (HCT) is a potentially curative treatment for severe aplastic anemia (SAA). Existing guidance about HCT in SAA is primarily derived from expert reviews, registry data and societal guidelines; however, transplant-specific guidelines for SAA are lacking. A panel of SAA experts, both pediatric and adult transplant physicians, developed consensus recommendations using Grading of Recommendation, Assessment, Development, and Evaluation (GRADE) methodology employing a GRADE guideline development tool. The panel agrees with previous recommendations for the preferential use of bone marrow as a graft source and the use of rabbit over horse antithymocyte globulin (ATG) for HCT conditioning. Fludarabine containing regimens are preferred for patients at high risk of graft failure and those receiving matched unrelated or haploidentical donor transplant. Given advancements in HCT, the panel does not endorse the historical 40-year age cut-off for considering upfront HCT in adults, acknowledging that fit older patients may also benefit from HCT. <<<CLAIM>>>The panel also endorses increased utilization of HCT by prioritizing matched unrelated or haploidentical donor HCT over immunosuppressive therapy in children and adults who lack a matched related donor.<<<END_CLAIM>>> Finally, the panel suggests either calcineurin inhibitor plus methotrexate or post-transplant cyclophosphamide-based graft-versus-host disease (GVHD) prophylaxis for matched related or matched unrelated donor recipients. These recommendations reflect a significant advancement in transplant strategies for SAA and highlight the importance of ongoing and further research to revisit current evidence in terms of donor choice, conditioning chemotherapy, GVHD prophylaxis and post-transplant"
+      }
+    ],
+    "clinical_case": "A 71-year-old man presenting with severe pancytopenia without presence of immature cells and with a bone marrow study suggestive of severe aplastic anemia.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Treatment with methylprednisolone at a dose of 1 g/kg/day for 5 days."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Study of siblings and if any of them is HLA compatible, allogeneic transplantation of hematopoietic progenitors."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Immunosuppressive therapy with cyclosporine and antithymocyte immunoglobulin."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Hemotherapy support."
+      },
+      {
+        "option_number": 5,
+        "text": "5- Chemotherapy and if response autologous transplantation of hematopoietic progenitors."
+      }
+    ],
+    "question": "What would be the fundamental therapeutic approach?"
+  },
+  "sanitized_error": null,
+  "started_at": "1970-01-01T00:00:00+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "candidates_token_count": 126,
+    "prompt_token_count": 1401,
+    "total_token_count": 1527
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_3b82aa945367015d3a6b12c3",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_e5c1acc8d695ab4911a61a5a",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_af1c96a91c50a443f05dc8d2",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_78c378accf371313a5b9b68e",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_4d93119d2be170bfa0d36950",
+        "options": [
+          {
+            "justification": "Deterministic fake classification for option 1.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 2.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 3.",
+            "option_number": 3,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "Deterministic fake classification for option 4.",
+            "option_number": 4,
+            "stance": "NONE"
+          },
+          {
+            "justification": "Deterministic fake classification for option 5.",
+            "option_number": 5,
+            "stance": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "batch_index": 4,
+  "call_id": "6af3147b5dfeace99a929320",
+  "completed_at": "2026-11-29T16:13:49.349171+00:00",
+  "cost": null,
+  "model": "gpt-5",
+  "pair_count": 24,
+  "prompt_template_sha256": "1d14764fb85221d797c64499101991b549d6a62ecf1043553a9b4f8ba919704c",
+  "raw_response": [
+    {
+      "actions": {
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {},
+        "state_delta": {
+          "stance_output": {
+            "decisions": [
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_f501a44f11092cc3654b38b5",
+                "options": [
+                  {
+                    "justification": "The claim discusses MRI and MRN visualization of lumbar plexus disorders without addressing femoral neuropathy diagnosis specifically.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim only states that imaging techniques improve visualization of lumbar plexus and peripheral nerve pathology in general.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The text concerns imaging advances for lumbar plexus conditions and does not mention obturator neuropathy.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim refers broadly to imaging of peripheral nerves and surrounding structures without discussing sciatic neuropathy.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "PARCIAL",
+                "claim_id": "cl_f12fb7bd2731d34be582344c",
+                "options": [
+                  {
+                    "justification": "The claim proposes a diagnostic imaging approach for atypical low back pain with lumbar plexus involvement, not specifically femoral neuropathy after surgery.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The text concerns lumbar plexus imaging in atypical low back pain and does not discuss lateral femoral cutaneous neuropathy.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim does not mention obturator neuropathy or findings distinguishing it.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement is about recognizing lumbar plexus involvement in atypical low back pain rather than sciatic neuropathy.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_d5b303b61a9223a62b91a718",
+                "options": [
+                  {
+                    "justification": "The claim states that perioperative peripheral nerve injuries are complications of surgical care that can cause motor and sensory deficits, matching the postoperative neuropathic presentation.",
+                    "option_number": 1,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim indicates perioperative peripheral nerve injuries may produce sensory deficits after surgery, which is compatible with this option.",
+                    "option_number": 2,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The statement describes perioperative peripheral nerve injuries causing postoperative deficits, which could include obturator neuropathy.",
+                    "option_number": 3,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim broadly supports the possibility of a postoperative peripheral nerve injury affecting the sciatic nerve.",
+                    "option_number": 4,
+                    "stance": "SUPPORT"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_2c8c9e8723ef525e81105c42",
+                "options": [
+                  {
+                    "justification": "The claim only summarizes topics covered in a review of perioperative peripheral nerve injuries without identifying femoral neuropathy.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement discusses review contents about perioperative nerve injuries and electrodiagnostic testing in general.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The text does not provide findings specific to obturator neuropathy.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim broadly references perioperative nerve injury review topics without specifically supporting sciatic neuropathy.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "NO_APLICA",
+                "claim_id": "cl_386f366ece572d6ed5e8430c",
+                "options": [
+                  {
+                    "justification": "The claim concerns upper-limb perioperative nerve injuries and does not address femoral neuropathy.",
+                    "option_number": 1,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The statement is limited to upper-limb nerve involvement and not lateral femoral cutaneous neuropathy.",
+                    "option_number": 2,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The claim discusses brachial plexus, ulnar, and median nerves rather than obturator neuropathy.",
+                    "option_number": 3,
+                    "stance": "NONE"
+                  },
+                  {
+                    "justification": "The text addresses upper-limb perioperative nerve injuries and not sciatic neuropathy.",
+                    "option_number": 4,
+                    "stance": "NONE"
+                  }
+                ]
+              },
+              {
+                "applicability": "APLICA",
+                "claim_id": "cl_2836ce15f12a7a3a9f1a0c71",
+                "options": [
+                  {
+                    "justification": "The claim identifies lower-limb perioperative nerve injuries as commonly involving the lateral femoral cutaneous, sciatic, and common fibular nerves, not the femoral nerve.",
+                    "option_number": 1,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim explicitly states that lower-limb perioperative presentations commonly involve the lateral femoral cutaneous nerve.",
+                    "option_number": 2,
+                    "stance": "SUPPORT"
+                  },
+                  {
+                    "justification": "The claim lists common lower-limb perioperative nerve injuries and does not include the obturator nerve.",
+                    "option_number": 3,
+                    "stance": "ATTACK"
+                  },
+                  {
+                    "justification": "The claim explicitly states that lower-limb perioperative presentations commonly involve the sciatic nerve.",
+                    "option_number": 4,
+                    "stance": "SUPPORT"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "author": "ijcai_stance_agent",
+      "content": {
+        "parts": [
+          {
+            "text": "{\"decisions\":[{\"claim_id\":\"cl_f501a44f11092cc3654b38b5\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim discusses MRI and MRN visualization of lumbar plexus disorders without addressing femoral neuropathy diagnosis specifically.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The claim only states that imaging techniques improve visualization of lumbar plexus and peripheral nerve pathology in general.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The text concerns imaging advances for lumbar plexus conditions and does not mention obturator neuropathy.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim refers broadly to imaging of peripheral nerves and surrounding structures without discussing sciatic neuropathy.\"}]},{\"claim_id\":\"cl_f12fb7bd2731d34be582344c\",\"applicability\":\"PARCIAL\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim proposes a diagnostic imaging approach for atypical low back pain with lumbar plexus involvement, not specifically femoral neuropathy after surgery.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The text concerns lumbar plexus imaging in atypical low back pain and does not discuss lateral femoral cutaneous neuropathy.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim does not mention obturator neuropathy or findings distinguishing it.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The statement is about recognizing lumbar plexus involvement in atypical low back pain rather than sciatic neuropathy.\"}]},{\"claim_id\":\"cl_d5b303b61a9223a62b91a718\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"SUPPORT\",\"justification\":\"The claim states that perioperative peripheral nerve injuries are complications of surgical care that can cause motor and sensory deficits, matching the postoperative neuropathic presentation.\"},{\"option_number\":2,\"stance\":\"SUPPORT\",\"justification\":\"The claim indicates perioperative peripheral nerve injuries may produce sensory deficits after surgery, which is compatible with this option.\"},{\"option_number\":3,\"stance\":\"SUPPORT\",\"justification\":\"The statement describes perioperative peripheral nerve injuries causing postoperative deficits, which could include obturator neuropathy.\"},{\"option_number\":4,\"stance\":\"SUPPORT\",\"justification\":\"The claim broadly supports the possibility of a postoperative peripheral nerve injury affecting the sciatic nerve.\"}]},{\"claim_id\":\"cl_2c8c9e8723ef525e81105c42\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim only summarizes topics covered in a review of perioperative peripheral nerve injuries without identifying femoral neuropathy.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The statement discusses review contents about perioperative nerve injuries and electrodiagnostic testing in general.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The text does not provide findings specific to obturator neuropathy.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The claim broadly references perioperative nerve injury review topics without specifically supporting sciatic neuropathy.\"}]},{\"claim_id\":\"cl_386f366ece572d6ed5e8430c\",\"applicability\":\"NO_APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"NONE\",\"justification\":\"The claim concerns upper-limb perioperative nerve injuries and does not address femoral neuropathy.\"},{\"option_number\":2,\"stance\":\"NONE\",\"justification\":\"The statement is limited to upper-limb nerve involvement and not lateral femoral cutaneous neuropathy.\"},{\"option_number\":3,\"stance\":\"NONE\",\"justification\":\"The claim discusses brachial plexus, ulnar, and median nerves rather than obturator neuropathy.\"},{\"option_number\":4,\"stance\":\"NONE\",\"justification\":\"The text addresses upper-limb perioperative nerve injuries and not sciatic neuropathy.\"}]},{\"claim_id\":\"cl_2836ce15f12a7a3a9f1a0c71\",\"applicability\":\"APLICA\",\"options\":[{\"option_number\":1,\"stance\":\"ATTACK\",\"justification\":\"The claim identifies lower-limb perioperative nerve injuries as commonly involving the lateral femoral cutaneous, sciatic, and common fibular nerves, not the femoral nerve.\"},{\"option_number\":2,\"stance\":\"SUPPORT\",\"justification\":\"The claim explicitly states that lower-limb perioperative presentations commonly involve the lateral femoral cutaneous nerve.\"},{\"option_number\":3,\"stance\":\"ATTACK\",\"justification\":\"The claim lists common lower-limb perioperative nerve injuries and does not include the obturator nerve.\"},{\"option_number\":4,\"stance\":\"SUPPORT\",\"justification\":\"The claim explicitly states that lower-limb perioperative presentations commonly involve the sciatic nerve.\"}]}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finish_reason": "STOP",
+      "id": "a7e4400b-2d53-4883-bc3c-636e83996516",
+      "invocation_id": "e-82dd084d-08e9-49bb-a104-4491c9a08f3f",
+      "model_version": "gpt-5",
+      "node_info": {
+        "path": "ijcai_stance_agent@1"
+      },
+      "partial": false,
+      "timestamp": 1795968819.149706,
+      "usage_metadata": {
+        "cached_content_token_count": 2176,
+        "candidates_token_count": 1031,
+        "prompt_token_count": 2630,
+        "total_token_count": 3661
+      }
+    }
+  ],
+  "rendered_request_sha256": "accc938213dbd4efb915ff79659fd004d868d66731772e2102c9c1e67dc14e21",
+  "request": {
+    "case_id": "467_92",
+    "claims": [
+      {
+        "claim_id": "cl_f501a44f11092cc3654b38b5",
+        "claim_text": "Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures.",
+        "marked_source_passage": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. <<<CLAIM>>>Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures.<<<END_CLAIM>>> Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain."
+      },
+      {
+        "claim_id": "cl_f12fb7bd2731d34be582344c",
+        "claim_text": "Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.",
+        "marked_source_passage": "Low back pain (LBP) is one of the most common causes of medical consultation worldwide and is typically attributed to degenerative spinal disorders. However, a subset of patients presents with LBP related to extra-spinal conditions, including disorders of the lumbar plexus. These conditions are often underrecognized and may mimic lumbar radiculopathy, leading to delayed diagnosis or inappropriate management. The lumbar plexus, formed by the anterior rami of L1-L4 nerve roots, lies deep within the psoas muscle and can be affected by a wide range of pathological processes, including traumatic, compressive, inflammatory, infectious, and neoplastic conditions. A targeted literature search of the PubMed/MEDLINE database was performed to identify relevant English-language articles on lumbar plexus disorders, their imaging features, and diagnostic strategies published from inception to June 2026; representative imaging examples were selected from the co-authors' clinical archives. The review summarizes the relevant anatomy, clinical presentation, and key imaging features of the most common plexus pathologies, including retroperitoneal tumors, psoas hematomas, inflammatory plexopathies, and iatrogenic injuries. Advances in imaging techniques, particularly magnetic resonance imaging (MRI) and magnetic resonance neurography (MRN), have significantly improved the ability to visualize the lumbar plexus and detect pathological changes involving peripheral nerves and surrounding structures. <<<CLAIM>>>Additionally, a practical diagnostic imaging approach is proposed to assist radiologists and clinicians in recognizing lumbar plexus involvement in patients with atypical low back pain.<<<END_CLAIM>>>"
+      },
+      {
+        "claim_id": "cl_d5b303b61a9223a62b91a718",
+        "claim_text": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery.",
+        "marked_source_passage": "<<<CLAIM>>>Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery.<<<END_CLAIM>>> This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time."
+      },
+      {
+        "claim_id": "cl_2c8c9e8723ef525e81105c42",
+        "claim_text": "This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations.",
+        "marked_source_passage": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. <<<CLAIM>>>This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations.<<<END_CLAIM>>> Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time."
+      },
+      {
+        "claim_id": "cl_386f366ece572d6ed5e8430c",
+        "claim_text": "Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve.",
+        "marked_source_passage": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. <<<CLAIM>>>Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve.<<<END_CLAIM>>> In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning. Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time."
+      },
+      {
+        "claim_id": "cl_2836ce15f12a7a3a9f1a0c71",
+        "claim_text": "In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning.",
+        "marked_source_passage": "Perioperative peripheral nerve injuries (PPNIs) are complications of surgical and procedural care and may cause neuropathic pain and motor or sensory deficits that delay functional recovery. This narrative review summarizes common patterns of PPNI involving the extremities, practical bedside recognition, the role and timing of electrodiagnostic testing, and key rehabilitation considerations. Upper-limb involvement most often affects the brachial plexus, ulnar nerve, and median nerve. <<<CLAIM>>>In contrast, lower-limb presentations commonly involve the lateral femoral cutaneous, sciatic, and common fibular nerves, often in the setting of prolonged procedures and positioning.<<<END_CLAIM>>> Electrodiagnostic studies complement the clinical examination by refining localization, distinguishing conduction block from axonal injury, and informing prognosis and follow-up planning. From a rehabilitation perspective, early detection supports prompt mitigation of ongoing compression or traction, symptom management, protection of insensate tissues, and timely functional strategies (including orthoses and task-oriented therapy) while recovery is monitored over time."
+      }
+    ],
+    "clinical_case": "A woman presenting with difficulty walking after gynecologic surgery.\nShe has mild thigh pain and leg failure on support.\nOn examination she has weakness in hip flexion and knee extension, and dysesthesias in the anterior aspect of the thigh.",
+    "options": [
+      {
+        "option_number": 1,
+        "text": "1- Femoral nerve neuropathy."
+      },
+      {
+        "option_number": 2,
+        "text": "2- Meralgia paresthetica of the femoral cutaneous nerve."
+      },
+      {
+        "option_number": 3,
+        "text": "3- Obturator nerve neuropathy."
+      },
+      {
+        "option_number": 4,
+        "text": "4- Neuropathy of the sciatic nerve."
+      }
+    ],
+    "question": "What is the most probable diagnosis of suspicion:"
+  },
+  "sanitized_error": null,
+  "started_at": "2026-11-29T16:13:39.142778+00:00",
+  "status": "validated",
+  "temperature": 0,
+  "usage": {
+    "cached_content_token_count": 2176,
+    "candidates_token_count": 1031,
+    "prompt_token_count": 2630,
+    "total_token_count": 3661
+  },
+  "validated_output": {
+    "decisions": [
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_f501a44f11092cc3654b38b5",
+        "options": [
+          {
+            "justification": "The claim discusses MRI and MRN visualization of lumbar plexus disorders without addressing femoral neuropathy diagnosis specifically.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim only states that imaging techniques improve visualization of lumbar plexus and peripheral nerve pathology in general.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The text concerns imaging advances for lumbar plexus conditions and does not mention obturator neuropathy.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim refers broadly to imaging of peripheral nerves and surrounding structures without discussing sciatic neuropathy.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "PARCIAL",
+        "claim_id": "cl_f12fb7bd2731d34be582344c",
+        "options": [
+          {
+            "justification": "The claim proposes a diagnostic imaging approach for atypical low back pain with lumbar plexus involvement, not specifically femoral neuropathy after surgery.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The text concerns lumbar plexus imaging in atypical low back pain and does not discuss lateral femoral cutaneous neuropathy.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim does not mention obturator neuropathy or findings distinguishing it.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement is about recognizing lumbar plexus involvement in atypical low back pain rather than sciatic neuropathy.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_d5b303b61a9223a62b91a718",
+        "options": [
+          {
+            "justification": "The claim states that perioperative peripheral nerve injuries are complications of surgical care that can cause motor and sensory deficits, matching the postoperative neuropathic presentation.",
+            "option_number": 1,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim indicates perioperative peripheral nerve injuries may produce sensory deficits after surgery, which is compatible with this option.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The statement describes perioperative peripheral nerve injuries causing postoperative deficits, which could include obturator neuropathy.",
+            "option_number": 3,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim broadly supports the possibility of a postoperative peripheral nerve injury affecting the sciatic nerve.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_2c8c9e8723ef525e81105c42",
+        "options": [
+          {
+            "justification": "The claim only summarizes topics covered in a review of perioperative peripheral nerve injuries without identifying femoral neuropathy.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement discusses review contents about perioperative nerve injuries and electrodiagnostic testing in general.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The text does not provide findings specific to obturator neuropathy.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim broadly references perioperative nerve injury review topics without specifically supporting sciatic neuropathy.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "NO_APLICA",
+        "claim_id": "cl_386f366ece572d6ed5e8430c",
+        "options": [
+          {
+            "justification": "The claim concerns upper-limb perioperative nerve injuries and does not address femoral neuropathy.",
+            "option_number": 1,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The statement is limited to upper-limb nerve involvement and not lateral femoral cutaneous neuropathy.",
+            "option_number": 2,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The claim discusses brachial plexus, ulnar, and median nerves rather than obturator neuropathy.",
+            "option_number": 3,
+            "stance": "NONE"
+          },
+          {
+            "justification": "The text addresses upper-limb perioperative nerve injuries and not sciatic neuropathy.",
+            "option_number": 4,
+            "stance": "NONE"
+          }
+        ]
+      },
+      {
+        "applicability": "APLICA",
+        "claim_id": "cl_2836ce15f12a7a3a9f1a0c71",
+        "options": [
+          {
+            "justification": "The claim identifies lower-limb perioperative nerve injuries as commonly involving the lateral femoral cutaneous, sciatic, and common fibular nerves, not the femoral nerve.",
+            "option_number": 1,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim explicitly states that lower-limb perioperative presentations commonly involve the lateral femoral cutaneous nerve.",
+            "option_number": 2,
+            "stance": "SUPPORT"
+          },
+          {
+            "justification": "The claim lists common lower-limb perioperative nerve injuries and does not include the obturator nerve.",
+            "option_number": 3,
+            "stance": "ATTACK"
+          },
+          {
+            "justification": "The claim explicitly states that lower-limb perioperative presentations commonly involve the sciatic nerve.",
+            "option_number": 4,
+            "stance": "SUPPORT"
+          }
+        ]
+      }
+    ]
+  }
+}

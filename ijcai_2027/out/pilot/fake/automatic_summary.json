@@ -1,0 +1,78 @@
+{
+  "applicability_counts_by_case": {
+    "121_114": {
+      "APLICA": 5,
+      "NO_APLICA": 6,
+      "PARCIAL": 16
+    },
+    "233_104": {
+      "APLICA": 23,
+      "NO_APLICA": 17,
+      "PARCIAL": 15
+    },
+    "235_107": {
+      "APLICA": 16,
+      "NO_APLICA": 10,
+      "PARCIAL": 20
+    },
+    "299_104": {
+      "APLICA": 3,
+      "NO_APLICA": 2,
+      "PARCIAL": 3
+    },
+    "467_92": {
+      "APLICA": 3,
+      "NO_APLICA": 8,
+      "PARCIAL": 3
+    },
+    "571_170": {
+      "APLICA": 18,
+      "NO_APLICA": 14,
+      "PARCIAL": 18
+    }
+  },
+  "calls_expected": 41,
+  "calls_failed": [],
+  "calls_validated": 41,
+  "header": "diagnóstico dirigido",
+  "mode": "fake",
+  "model": "fake-deterministic-v1",
+  "pairs_validated": 928,
+  "stance_counts_by_case": {
+    "121_114": {
+      "ATTACK": 8,
+      "NONE": 107,
+      "SUPPORT": 20
+    },
+    "233_104": {
+      "ATTACK": 18,
+      "NONE": 222,
+      "SUPPORT": 35
+    },
+    "235_107": {
+      "ATTACK": 17,
+      "NONE": 181,
+      "SUPPORT": 32
+    },
+    "299_104": {
+      "ATTACK": 2,
+      "NONE": 28,
+      "SUPPORT": 2
+    },
+    "467_92": {
+      "ATTACK": 2,
+      "NONE": 52,
+      "SUPPORT": 2
+    },
+    "571_170": {
+      "ATTACK": 9,
+      "NONE": 162,
+      "SUPPORT": 29
+    }
+  },
+  "usage": {
+    "candidates_token_count": 4681,
+    "prompt_token_count": 44895,
+    "total_token_count": 49576
+  }
+}
